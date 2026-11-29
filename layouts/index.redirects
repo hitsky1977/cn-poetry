@@ -1,0 +1,61 @@
+# ===== wiki 迁移到 tales 子站 =====
+/wiki/                  https://tales.cn-poetry.com/               301
+/wiki/jueju.html        https://tales.cn-poetry.com/jueju/         301
+/wiki/lvshi.html        https://tales.cn-poetry.com/lvshi/         301
+/wiki/yongwushi.html    https://tales.cn-poetry.com/yongwushi/     301
+/wiki/yijing.html       https://tales.cn-poetry.com/yijing/        301
+/wiki/*                 https://tales.cn-poetry.com/               301
+
+# ===== 旧分页 index_N.html -> 诗人主页 =====
+/baijuyi-poems/index_2.html /bai-juyi/      301
+/dufu-poetry/index_2.html /du-fu/        301
+/dufu-poetry/index_3.html /du-fu/        301
+/dufu-poetry/index_4.html /du-fu/        301
+/libai-poetry/index_2.html /li-bai/       301
+/libai-poetry/index_3.html /li-bai/       301
+/liqingzhao-poems/index_2.html /li-qingzhao/   301
+/lishangyin-poetry/index_2.html  /li-shangyin/  301
+/nalanxingde-poems/index_2.html  /nalan-xingde/  301
+/ouyangxiu-poems/index_2.html /ouyang-xiu/    301
+/su-shi-poems/index_2.html /su-shi/       301
+/su-shi-poems/index_3.html /su-shi/       301
+/su-shi-poems/index_4.html /su-shi/       301
+/su-shi-poems/index_5.html /su-shi/       301
+/tao-yuanming-poems/index_2.html /tao-yuanming/ 301
+/wangwei-poems/index_2.html /wang-wei/      301
+/yuxuanji-poems/index_2.html /yu-xuanji/     301
+/zenggong-poems/index_2.html /zeng-gong/     301
+
+# ===== 旧栏目首页 =====
+/chinese-poetry/            /dynasties/                 301
+/collections/               /vibes-index/               301
+/famous-tang-poems/         /dynasties/tang/            301
+/four-paragons-early-tang/  /dynasties/tang/            301
+# 唐宋八大家：计划建专题页，切勿加 redirect 规则（Cloudflare 规则优先于静态文件，会屏蔽新页面）
+# 现代诗：二级域名 vs 主站目录待定，确定后取消注释对应行
+# 二级目录方案: /modern-chinese-poetry/  /xu-zhimo/  301
+# 二级域名方案: /modern-chinese-poetry/  https://modern.cn-poetry.com/  301
+# usermap：确认删除，不加规则，自然 404 从索引中消退
+
+# ===== 漏配的诗歌别名 =====
+/su-shi-poems/courtyard-full-of-fragrance.html  /su-shi/courtyard-full-of-fragrance/  301
+
+# ===== 旧 sitemap 文件名兼容（百度/Google 后台已提交的地址） =====
+/sitemap_google.xml  /sitemap.xml  301
+/sitemap_baidu.xml   /sitemap.xml  301
+
+# ===== 历史诗歌旧路径（以下由 Hugo 从各页面 front matter 的 aliases 自动生成，请勿手写） =====
+{{ range .Site.Pages -}}
+{{ $p := . -}}
+{{ range .Aliases -}}
+{{ $a := . -}}
+{{ $isDir := not (strings.Contains $a ".") -}}
+{{ $aNorm := cond $isDir (printf "%s/" $a) $a -}}
+{{ if ne $aNorm $p.RelPermalink -}}
+{{ $a }} {{ $p.RelPermalink }} 301
+{{ if $isDir -}}
+{{ $a }}/ {{ $p.RelPermalink }} 301
+{{ end -}}
+{{ end -}}
+{{ end -}}
+{{ end -}}

@@ -1,0 +1,63 @@
+{{- $currentPermalink := .RelPermalink -}}
+{{- $vibePages := where site.RegularPages "Section" "vibes-index" -}}
+
+<aside class="sticky-sidebar-aside" aria-label="Explore Vibes and Archive">
+
+  {{/* 1. 站内快捷搜索（复用 tang-2026.css 第 6 节样式） */}}
+  <form action="{{ "/search.html" | relURL }}" method="get" class="sidebar-search-form" role="search">
+    <input type="search" name="q" placeholder="Search poems, poets, vibes..." aria-label="Search poems">
+    <button type="submit" aria-label="Search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4a6741" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+    </button>
+  </form>
+
+  {{/* 2. Vibes Index 意境专题导览 */}}
+  <div class="mb-5">
+    <h2 class="sidebar-heading mt-0">Explore by Vibe</h2>
+    <ul class="sidebar-list">
+      {{- if gt (len $vibePages) 0 -}}
+        {{- range first 8 $vibePages -}}
+        <li>
+          <a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $currentPermalink }} class="has-text-bamboo has-text-weight-semibold"{{ end }}>
+            {{ .Params.breadcrumb_title | default .Title }}
+          </a>
+        </li>
+        {{- end -}}
+      {{- else -}}
+        {{/* 若 vibes-index 尚未完全生成时的默认快捷入口 */}}
+        <li><a href="{{ "/vibes-index/poems-about-moon/" | relURL }}">Moon &amp; Solitude</a></li>
+        <li><a href="{{ "/vibes-index/chinese-poems-homesickness/" | relURL }}">Homesickness &amp; Exile</a></li>
+        <li><a href="{{ "/vibes-index/chinese-kids-know-poems/" | relURL }}">Classics Every Child Knows</a></li>
+        <li><a href="{{ "/vibes-index/nature-zen-poems/" | relURL }}">Nature &amp; Zen Retreat</a></li>
+        <li><a href="{{ "/vibes-index/friendship-farewell-poems/" | relURL }}">Friendship &amp; Farewell</a></li>
+        <li><a href="{{ "/vibes-index/seasons-flowers-poems/" | relURL }}">Seasons &amp; Blossoms</a></li>
+      {{- end -}}
+    </ul>
+
+    <div class="mt-3">
+      <a href="{{ "/vibes-index/" | relURL }}" class="vibe-read-more">
+        Browse full Vibes Index →
+      </a>
+    </div>
+  </div>
+
+  {{/* 3. 站点文书与档案导航卡片 */}}
+  <div class="sticky-sidebar-card mt-4">
+    <p class="archive-kicker mb-2">Trust &amp; Archive</p>
+    <p class="is-size-7 has-text-grey mb-3" style="line-height: 1.65;">
+      Explore our editorial standards, translator tributes, and open-access policies.
+    </p>
+    <ul class="sidebar-list">
+      <li><a href="{{ "/about/" | relURL }}">About CN-Poetry</a></li>
+      <li><a href="{{ "/translation-methodology/" | relURL }}">Translation Methodology</a></li>
+      <li><a href="{{ "/translators/" | relURL }}">Translators &amp; Tribute</a></li>
+      <li><a href="{{ "/copyright-use/" | relURL }}">Copyright &amp; Fair Use</a></li>
+      <li><a href="{{ "/contact-scholars/" | relURL }}">Contact Our Scholars</a></li>
+      <li><a href="{{ "/privacy-policy/" | relURL }}">Privacy &amp; Policy</a></li>
+    </ul>
+  </div>
+
+</aside>

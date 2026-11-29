@@ -1,0 +1,266 @@
+{{- define "main" -}}
+{{- $maoSection := site.GetPage "/modern-chinese-poetry/mao-zedong-poetry" -}}
+{{- $poems := .RegularPages -}}
+
+{{- /* 动态收集去重后的诗人列表与流派列表 */ -}}
+{{- $poetList := slice -}}
+{{- $schoolList := slice -}}
+{{- range $poems -}}
+  {{- $p := humanize (.Params.poet | default "") -}}
+  {{- if and $p (not (in $poetList $p)) -}}
+    {{- $poetList = $poetList | append $p -}}
+  {{- end -}}
+  {{- $s := .Params.school | default "" -}}
+  {{- if and $s (not (in $schoolList $s)) -}}
+    {{- $schoolList = $schoolList | append $s -}}
+  {{- end -}}
+{{- end -}}
+
+<div class="modern-poetry-theme">
+
+  {{/* 卷首导读通栏 */}}
+  <header class="modern-hero-band">
+    <div class="container">
+      <span class="modern-hero-kicker">Modern Chinese Verse · 1917 – Present</span>
+      <h1 class="title is-2 serif has-text-dark mb-3">
+        {{ .Title }}
+        {{- with .Params.title_zh -}}
+        <span class="is-size-4 has-text-grey has-text-weight-normal ml-2" lang="zh-Hans">（{{ . }}）</span>
+        {{- end -}}
+      </h1>
+      <p class="modern-hero-lead mb-0">
+        {{- .Params.lead_en | default .Description | default "From the New Culture Movement and the Crescent Moon School to the Misty Poets of the late twentieth century—explore bilingual renderings, historical context, and close literary readings of modern Chinese poetry." -}}
+      </p>
+      {{- with .Params.lead_zh -}}
+      <p class="is-size-6 has-text-grey mt-2 mb-0" lang="zh-Hans">{{ . }}</p>
+      {{- end -}}
+    </div>
+  </header>
+
+  <main class="section pt-5 pb-6">
+    <div class="container">
+
+      {{/* 独立子合集置顶横幅：毛泽东诗词专题 */}}
+      {{- if $maoSection -}}
+      <section class="mao-featured-banner" aria-label="Featured Collection: Mao Zedong Poetry">
+        <div class="columns is-vcentered">
+          <div class="column is-8">
+            <div class="is-flex is-align-items-center is-flex-wrap-wrap mb-2" style="gap: 0.65rem;">
+              <span class="mao-seal-badge">Special Anthology · 专题合集</span>
+              <span class="is-size-7 has-text-grey">
+                {{ len $maoSection.RegularPages }} Classical-Form Poems &amp; Chronicles
+              </span>
+            </div>
+            <h2 class="title is-4 serif has-text-dark mb-2">
+              <a href="{{ $maoSection.RelPermalink }}" class="has-text-dark">
+                {{ $maoSection.Title }}
+                <span class="is-size-5 has-text-grey has-text-weight-normal ml-1" lang="zh-Hans">（毛泽东诗词选集）</span>
+              </a>
+            </h2>
+            <p class="is-size-6 has-text-grey-dark mb-0" style="line-height: 1.7;">
+              {{ $maoSection.Description | default "Composed in traditional Ci and Shi meters against the sweeping backdrop of twentieth-century Chinese history—featuring chronological annotations, calligraphy context, and bilingual translations." }}
+            </p>
+          </div>
+          <div class="column is-4 has-text-right-tablet">
+            <a href="{{ $maoSection.RelPermalink }}" class="button btn-mao-outline">
+              Explore Anthology →
+            </a>
+          </div>
+        </div>
+      </section>
+      {{- end -}}
+
+      {{/* 前端多维筛选栏（仅当存在扁平单篇诗歌时渲染） */}}
+      {{- if gt (len $poems) 0 -}}
+      <section class="modern-filter-panel" aria-label="Filter Modern Poems">
+        <div class="is-flex is-justify-content-space-between is-align-items-center is-flex-wrap-wrap mb-3" style="gap: 0.75rem;">
+          <div class="is-size-7 has-text-weight-bold is-uppercase has-text-bamboo" style="letter-spacing: 1px;">
+            Browse Selected Modern Poems (<span id="modern-visible-count">{{ len $poems }}</span>)
+          </div>
+          <div style="min-width: 240px; max-width: 320px; width: 100%;">
+            <input
+              type="search"
+              id="modern-quick-search"
+              class="input is-small"
+              placeholder="Filter by title, poet, or line..."
+              aria-label="Filter modern poems by keyword">
+          </div>
+        </div>
+
+        {{/* 按诗人筛选 */}}
+        {{- if gt (len $poetList) 1 -}}
+        <div class="modern-filter-row mb-2">
+          <span class="modern-filter-label">Poet</span>
+          <div class="modern-filter-pills" data-filter-group="poet">
+            <button type="button" class="modern-filter-pill is-active" data-filter-value="all">All Poets</button>
+            {{- range sort $poetList -}}
+            <button type="button" class="modern-filter-pill" data-filter-value="{{ . | lower }}">{{ . }}</button>
+            {{- end -}}
+          </div>
+        </div>
+        {{- end -}}
+
+        {{/* 按流派筛选 */}}
+        {{- if gt (len $schoolList) 1 -}}
+        <div class="modern-filter-row">
+          <span class="modern-filter-label">School</span>
+          <div class="modern-filter-pills" data-filter-group="school">
+            <button type="button" class="modern-filter-pill is-active" data-filter-value="all">All Schools</button>
+            {{- range sort $schoolList -}}
+            <button type="button" class="modern-filter-pill" data-filter-value="{{ . | lower }}">{{ . }}</button>
+            {{- end -}}
+          </div>
+        </div>
+        {{- end -}}
+      </section>
+
+      {{/* 扁平单篇现代诗双栏卡片网格 */}}
+      <div class="columns is-multiline" id="modern-poem-grid">
+        {{- range $poems -}}
+        {{- $poetName := humanize (.Params.poet | default "") -}}
+        {{- $schoolName := .Params.school | default "" -}}
+        {{- $searchBlob := printf "%s %s %s %s %s" .Title (.Params.title_zh | default "") $poetName $schoolName (.Params.english | default "") | lower -}}
+
+        <div
+          class="column is-6 modern-poem-item"
+          data-poet="{{ $poetName | lower }}"
+          data-school="{{ $schoolName | lower }}"
+          data-search="{{ $searchBlob }}">
+          <article class="modern-poem-card">
+            <div class="is-flex is-justify-content-space-between is-align-items-center is-flex-wrap-wrap mb-2" style="gap: 0.5rem;">
+              {{- if $poetName -}}
+              <span class="is-size-7 has-text-weight-semibold has-text-bamboo">
+                {{ $poetName }}
+                {{- with .Params.year }} · <span class="has-text-grey has-text-weight-normal">{{ . }}</span>{{ end -}}
+              </span>
+              {{- end -}}
+              {{- with $schoolName -}}
+              <span class="modern-school-tag">{{ . }}</span>
+              {{- end -}}
+            </div>
+
+            <h2 class="title is-4 serif mb-1">
+              <a href="{{ .RelPermalink }}">
+                {{ .Title }}
+                {{- with .Params.title_zh -}}
+                <span class="is-size-6 has-text-grey has-text-weight-normal ml-1" lang="zh-Hans">《{{ . }}》</span>
+                {{- end -}}
+              </a>
+            </h2>
+
+            {{/* 截取英文译文前 3 行作为诗意导览 */}}
+            {{- with .Params.english -}}
+            <div class="modern-verse-excerpt serif is-italic">
+              {{- $lines := slice -}}
+              {{- range split (trim . "\n\r ") "\n" -}}
+                {{- $clean := trim . " \r" -}}
+                {{- if ne $clean "" -}}
+                  {{- $lines = $lines | append $clean -}}
+                {{- end -}}
+              {{- end -}}
+              {{- range first 3 $lines -}}
+              <p>{{ . }}</p>
+              {{- end -}}
+            </div>
+            {{- end -}}
+
+            <div class="modern-card-footer is-flex is-justify-content-space-between is-align-items-center">
+              <span class="is-size-7 has-text-grey">{{ .ReadingTime }} min analysis</span>
+              <a href="{{ .RelPermalink }}" class="is-size-7 has-text-weight-semibold has-text-bamboo">
+                Read Poem &amp; Commentary →
+              </a>
+            </div>
+          </article>
+        </div>
+        {{- end -}}
+      </div>
+
+      {{/* 筛选无结果提示 */}}
+      <div id="modern-empty-state" class="has-text-centered py-6" hidden>
+        <p class="is-size-5 serif has-text-grey mb-3">No poems match the current filter combination.</p>
+        <button type="button" id="modern-reset-filters" class="button is-small btn-bamboo-outline">
+          Reset All Filters
+        </button>
+      </div>
+      {{- end -}}
+
+      {{/* 若 _index.md 底部写有现代诗文学演进导读正文，自动展示 */}}
+      {{- if .Content -}}
+      <section class="analysis-section mt-6 pt-4" style="border-top: 1px solid var(--border-light);">
+        <div class="analysis-content">
+          {{ .Content }}
+        </div>
+      </section>
+      {{- end -}}
+
+    </div>
+  </main>
+</div>
+
+{{- if gt (len $poems) 0 -}}
+<script>
+(function () {
+  var grid = document.getElementById('modern-poem-grid');
+  if (!grid) return;
+
+  var items = Array.prototype.slice.call(grid.querySelectorAll('.modern-poem-item'));
+  var countEl = document.getElementById('modern-visible-count');
+  var emptyEl = document.getElementById('modern-empty-state');
+  var searchInput = document.getElementById('modern-quick-search');
+  var resetBtn = document.getElementById('modern-reset-filters');
+
+  var state = { poet: 'all', school: 'all', query: '' };
+
+  function applyFilters() {
+    var visible = 0;
+    items.forEach(function (item) {
+      var matchPoet = state.poet === 'all' || item.getAttribute('data-poet') === state.poet;
+      var matchSchool = state.school === 'all' || item.getAttribute('data-school') === state.school;
+      var matchQuery = !state.query || item.getAttribute('data-search').indexOf(state.query) !== -1;
+
+      var show = matchPoet && matchSchool && matchQuery;
+      item.hidden = !show;
+      if (show) visible++;
+    });
+
+    if (countEl) countEl.textContent = visible;
+    if (emptyEl) emptyEl.hidden = visible > 0;
+  }
+
+  document.querySelectorAll('.modern-filter-pills').forEach(function (group) {
+    var groupName = group.getAttribute('data-filter-group');
+    group.addEventListener('click', function (e) {
+      var btn = e.target.closest('.modern-filter-pill');
+      if (!btn) return;
+      group.querySelectorAll('.modern-filter-pill').forEach(function (b) {
+        b.classList.remove('is-active');
+      });
+      btn.classList.add('is-active');
+      state[groupName] = btn.getAttribute('data-filter-value');
+      applyFilters();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', function () {
+      state.query = this.value.trim().toLowerCase();
+      applyFilters();
+    });
+  }
+
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function () {
+      state = { poet: 'all', school: 'all', query: '' };
+      if (searchInput) searchInput.value = '';
+      document.querySelectorAll('.modern-filter-pills').forEach(function (group) {
+        group.querySelectorAll('.modern-filter-pill').forEach(function (b, idx) {
+          b.classList.toggle('is-active', idx === 0);
+        });
+      });
+      applyFilters();
+    });
+  }
+})();
+</script>
+{{- end -}}
+{{- end -}}

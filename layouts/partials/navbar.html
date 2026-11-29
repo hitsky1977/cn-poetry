@@ -1,0 +1,46 @@
+<nav class="navbar site-navbar" role="navigation" aria-label="main navigation">
+  <div class="container">
+    <div class="navbar-brand">
+      <a class="navbar-item brand-logo-wrap" href="{{ "/" | relURL }}" title="CN-Poetry Home">
+        <img src="{{ "img/logo.svg" | relURL }}" alt="CN-Poetry Logo" width="28" height="28">
+        <span class="serif brand-title">CN-Poetry</span>
+      </a>
+
+      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainNavbarMenu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </a>
+    </div>
+
+    <div id="mainNavbarMenu" class="navbar-menu">
+      <div class="navbar-start nav-center-group">
+        <a class="navbar-item" href="{{ "/dynasties/tang/" | relURL }}">Tang Dynasty</a>
+        <a class="navbar-item" href="{{ "/dynasties/song/" | relURL }}">Song Dynasty</a>
+        <a class="navbar-item" href="{{ "/vibes-index/" | relURL }}">Vibes</a>
+        <a class="navbar-item" href="{{ "/classical-chinese-poetry-forms/" | relURL }}">Poetic Forms</a>
+        <a class="navbar-item" href="{{ "/poets/" | relURL }}">Poets</a>
+      </div>
+
+      <div class="navbar-end">
+        <a class="navbar-item tales-wiki-link" href="https://tales.cn-poetry.com/" target="_blank" rel="noopener">
+          Tales &amp; Wiki
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const burger = document.querySelector('.navbar-burger');
+  const menu = document.getElementById('mainNavbarMenu');
+  if (burger && menu) {
+    burger.addEventListener('click', () => {
+      burger.classList.toggle('is-active');
+      menu.classList.toggle('is-active');
+    });
+  }
+});
+</script>

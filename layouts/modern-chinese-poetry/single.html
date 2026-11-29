@@ -1,0 +1,403 @@
+{{- define "main" -}}
+
+{{- $isMao := or (in .RelPermalink "/mao-zedong-poetry/") (eq (lower (.Params.poet | default "")) "mao zedong") -}}
+{{- $poetName := humanize (.Params.poet | default (cond $isMao "Mao Zedong" "")) -}}
+{{- $verseForm := .Params.verse_form | default (cond $isMao "classical" "modern") -}}
+{{- $isClassicalForm := eq $verseForm "classical" -}}
+
+{{- $collectionUrl := cond $isMao ("/modern-chinese-poetry/mao-zedong-poetry/" | relURL) ("/modern-chinese-poetry/" | relURL) -}}
+{{- $poetLinkUrl := cond $isMao $collectionUrl (printf "%s?q=%s" ("/search.html" | relURL) ($poetName | urlquery)) -}}
+
+<div class="modern-poetry-theme{{ if $isMao }} is-mao-collection{{ end }}">
+
+  {{/* 主体双栏区 (8/4 网格) */}}
+  <main class="section pt-5 pb-6">
+    <div class="container">
+      <div class="columns is-variable is-7">
+
+        {{/* 左侧主阅读栏 */}}
+        <div class="column is-8">
+
+          {{/* 诗题页头 */}}
+          <header class="poem-header">
+            {{/* 专题 / 流派 / 年代眉标 */}}
+            <div class="is-flex is-align-items-center is-flex-wrap-wrap mb-3" style="gap: 0.55rem;">
+              {{- if $isMao -}}
+              <span class="mao-seal-badge">Mao Zedong Poetry · 毛泽东诗词</span>
+              {{- end -}}
+              {{- with .Params.school -}}
+              <span class="modern-school-tag">{{ . }}</span>
+              {{- end -}}
+              {{- with .Params.cipai -}}
+              <span class="modern-meta-chip" lang="zh-Hans">词牌 / 体裁：{{ . }}</span>
+              {{- end -}}
+              {{- with .Params.year -}}
+              <span class="modern-meta-chip">Written in {{ . }}</span>
+              {{- end -}}
+            </div>
+
+            <h1 class="title is-3 serif has-text-bamboo mb-3">{{ .Title }}</h1>
+
+            <div class="is-flex is-align-items-center is-flex-wrap-wrap" style="gap: 0.75rem;">
+              {{- if $poetName -}}
+              <span class="has-text-grey is-italic">
+                Poetry of <a href="{{ $poetLinkUrl }}" class="classical-link">{{ $poetName }}</a>
+              </span>
+              {{- end -}}
+              {{- with .Params.title_zh -}}
+              <span class="poem-title-zh" lang="zh-Hans">《{{ . }}》</span>
+              {{- end -}}
+            </div>
+          </header>
+
+          {{/* 英文译文框（支持按空行分节） */}}
+          {{- with .Params.english -}}
+          <article class="poem-eng-box{{ if not $isClassicalForm }} is-modern-stanza{{ end }}">
+            <h2 class="is-size-7 has-text-bamboo is-uppercase has-text-weight-bold mb-3" style="letter-spacing: 1.2px;">
+              English Rendering
+            </h2>
+            <div class="serif poem-eng-lines">
+              {{- $normEng := replace (trim . "\n\r ") "\r\n" "\n" -}}
+              {{- range split $normEng "\n\n" -}}
+                {{- $stanza := trim . "\n " -}}
+                {{- if ne $stanza "" -}}
+                <div class="verse-stanza">
+                  {{- range split $stanza "\n" -}}
+                    {{- $line := trim . " " -}}
+                    {{- if ne $line "" -}}
+                    <p>{{ $line }}</p>
+                    {{- end -}}
+                  {{- end -}}
+                </div>
+                {{- end -}}
+              {{- end -}}
+            </div>
+          </article>
+          {{- end -}}
+
+          {{/* 意境配图 */}}
+          {{- with .Params.image -}}
+          <figure class="poem-figure">
+            <img
+              src="{{ . }}"
+              onerror="this.onerror=null;this.src='https://static.cn-poetry.com/poem-photo.webp';"
+              alt="{{ $.Title }}{{ with $poetName }} by {{ . }}{{ end }}{{ with $.Params.legacy_tags }} - {{ delimit . " " }}{{ end }}"
+              fetchpriority="high"
+              loading="eager">
+            <figcaption class="is-size-7 has-text-grey mt-3 is-italic">
+              "{{ $.Title }}"{{ with $poetName }} by {{ . }}{{ end }}
+            </figcaption>
+          </figure>
+          {{- end -}}
+
+          {{/* 中文原文框（支持简/繁切换与诗节留白） */}}
+          {{- $simp := .Params.chinese_simplified -}}
+          {{- $trad := .Params.chinese_traditional -}}
+          {{- if or $simp $trad -}}
+          <section class="poem-cn-box{{ if not $isClassicalForm }} is-modern-verse{{ end }}" id="poem-cn-box">
+            <div class="is-flex is-justify-content-space-between is-align-items-center mb-4">
+              <h2 class="is-size-7 has-text-grey is-uppercase has-text-weight-semibold mb-0" style="letter-spacing: 2px;">
+                Original Text <span lang="zh-Hans" style="text-transform: none;">(中文原文)</span>
+              </h2>
+              {{- if and $simp $trad -}}
+              <div class="buttons has-addons mb-0" role="group" aria-label="Script switcher">
+                <button type="button" class="button is-small is-selected has-background-light has-text-weight-bold" data-script-btn="simp" onclick="switchPoemScript('simp')">简体</button>
+                <button type="button" class="button is-small" data-script-btn="trad" onclick="switchPoemScript('trad')">繁體</button>
+              </div>
+              {{- end -}}
+            </div>
+
+            {{- with $simp -}}
+            <div class="poem-cn-lines" lang="zh-Hans" data-script-panel="simp">
+              {{- $normSimp := replace (trim . "\n\r ") "\r\n" "\n" -}}
+              {{- range split $normSimp "\n\n" -}}
+                {{- $stanza := trim . "\n " -}}
+                {{- if ne $stanza "" -}}
+                <div class="verse-stanza">
+                  {{- range split $stanza "\n" -}}
+                    {{- $line := trim . " " -}}
+                    {{- if ne $line "" -}}
+                    <p>{{ $line }}</p>
+                    {{- end -}}
+                  {{- end -}}
+                </div>
+                {{- end -}}
+              {{- end -}}
+            </div>
+            {{- end -}}
+
+            {{- with $trad -}}
+            <div class="poem-cn-lines" lang="zh-Hant" data-script-panel="trad" {{ if $simp }}hidden{{ end }}>
+              {{- $normTrad := replace (trim . "\n\r ") "\r\n" "\n" -}}
+              {{- range split $normTrad "\n\n" -}}
+                {{- $stanza := trim . "\n " -}}
+                {{- if ne $stanza "" -}}
+                <div class="verse-stanza">
+                  {{- range split $stanza "\n" -}}
+                    {{- $line := trim . " " -}}
+                    {{- if ne $line "" -}}
+                    <p>{{ $line }}</p>
+                    {{- end -}}
+                  {{- end -}}
+                </div>
+                {{- end -}}
+              {{- end -}}
+            </div>
+            {{- end -}}
+          </section>
+          {{- if and $simp $trad -}}
+          <script>
+            function switchPoemScript(mode) {
+              var box = document.getElementById('poem-cn-box');
+              if (!box) return;
+              box.querySelectorAll('[data-script-panel]').forEach(function (el) {
+                el.hidden = el.getAttribute('data-script-panel') !== mode;
+              });
+              box.querySelectorAll('[data-script-btn]').forEach(function (btn) {
+                var active = btn.getAttribute('data-script-btn') === mode;
+                btn.classList.toggle('is-selected', active);
+                btn.classList.toggle('has-background-light', active);
+                btn.classList.toggle('has-text-weight-bold', active);
+              });
+            }
+          </script>
+          {{- end -}}
+          {{- end -}}
+
+          {{/* 中英双语诗句卡片 */}}
+          {{- with .Params.poster_image -}}
+          <section class="poster-card-box has-text-centered" aria-label="Bilingual Poetry Card">
+            <p class="is-size-7 has-text-bamboo is-uppercase has-text-weight-bold mb-3" style="letter-spacing: 1px;">
+              Bilingual Verse Card
+            </p>
+            <img
+              src="{{ . }}"
+              alt="{{ $.Title }}{{ with $.Params.title_zh }} ({{ . }}){{ end }}{{ with $poetName }} by {{ . }}{{ end }} - Bilingual Chinese English Poem Card"
+              loading="lazy">
+            <div class="mt-3">
+              <a href="{{ . }}" download="{{ $.File.ContentBaseName }}-poetry-card.webp" target="_blank" rel="noopener" class="button is-small btn-bamboo-outline">
+                ↓ Save / View Poetry Card
+              </a>
+            </div>
+          </section>
+          {{- end -}}
+
+          {{/* 时代与创作背景卡片 (Historical & Literary Context) */}}
+          {{- with .Params.historical_context -}}
+          <section class="modern-context-box mb-5" aria-label="Historical and Literary Context">
+            <div class="is-flex is-justify-content-space-between is-align-items-center is-flex-wrap-wrap mb-2" style="gap: 0.5rem;">
+              <h2 class="is-size-7 is-uppercase has-text-weight-bold modern-context-kicker mb-0" style="letter-spacing: 1.3px;">
+                Historical &amp; Literary Context <span lang="zh-Hans" style="text-transform: none; letter-spacing: 0;">（时代背景）</span>
+              </h2>
+              {{- with $.Params.location -}}
+              <span class="is-size-7 has-text-grey">📍 {{ . }}</span>
+              {{- end -}}
+            </div>
+            <p class="is-size-6 has-text-grey-dark mb-0" style="line-height: 1.78;">
+              {{ . }}
+            </p>
+            {{- with $.Params.historical_context_zh -}}
+            <p class="is-size-7 has-text-grey mt-2 mb-0" lang="zh-Hans" style="line-height: 1.8;">
+              {{ . }}
+            </p>
+            {{- end -}}
+          </section>
+          {{- end -}}
+
+          {{/* 文化解析与赏析正文 (.Content) */}}
+          {{- if .Content -}}
+          <section class="analysis-section mb-5" id="literary-analysis">
+            <div class="analysis-header is-flex is-justify-content-space-between is-align-items-center is-flex-wrap-wrap mb-4">
+              <div class="is-size-7 is-uppercase has-text-bamboo has-text-weight-bold mb-0" style="letter-spacing: 1.5px;">
+                Literary Analysis &amp; Close Reading
+                <span class="has-text-grey has-text-weight-normal ml-1" lang="zh-Hans" style="text-transform: none; letter-spacing: 0;">（深度赏析）</span>
+              </div>
+              <span class="is-size-7 has-text-grey">
+                {{ .ReadingTime }} min read
+              </span>
+            </div>
+
+            {{/* 当正文包含 2 个及以上 H2 标题时，自动生成赏析导览目录 */}}
+            {{- if ge (len (findRE "<h2" (string .Content))) 2 -}}
+            <div class="analysis-toc mb-5">
+              <p class="is-size-7 is-uppercase has-text-weight-bold has-text-grey mb-2" style="letter-spacing: 1.2px;">
+                In This Commentary
+              </p>
+              {{ .TableOfContents }}
+            </div>
+            {{- end -}}
+
+            <div class="analysis-content">
+              {{ .Content }}
+            </div>
+          </section>
+          {{- end -}}
+
+          {{/* 展示型标签 */}}
+          {{- with .Params.legacy_tags -}}
+          <div class="legacy-tag-box">
+            <span class="is-block is-size-7 has-text-weight-bold is-uppercase mb-3" style="color: #5a6b63; letter-spacing: 1px;">
+              Related Themes
+            </span>
+            <div>
+              {{- range . -}}
+              <span class="tag-pill">#{{ . }}</span>
+              {{- end -}}
+            </div>
+          </div>
+          {{- end -}}
+
+          {{/* 赞赏支持模块 */}}
+          <div class="curator-support-box">
+            <h3 class="is-size-6 serif has-text-weight-bold has-text-dark mb-2">Support this Digital Archive</h3>
+            <p class="is-size-7 has-text-grey mb-3">
+              Every poem and essay on <strong>cn-poetry.com</strong> is meticulously curated. Your support helps keep this library free and growing.
+            </p>
+            <a href="https://buymeacoffee.com/hitsky" rel="nofollow noopener me" target="_blank" class="button is-small is-dark px-4">
+              🍵 Buy me a tea
+            </a>
+          </div>
+
+          {{/* 阅读指南模块（根据旧体格律或现代白话自动匹配导读） */}}
+          <section class="poetry-guide-box">
+            <h4 class="is-size-7 is-uppercase has-text-bamboo has-text-weight-bold mb-4" style="letter-spacing: 1px;">
+              Reader's Companion
+            </h4>
+            {{- if $isClassicalForm -}}
+            <div class="columns">
+              <div class="column is-6">
+                <h5 class="is-size-6 has-text-weight-bold serif mb-1">Classical Meter, Modern Epic</h5>
+                <p class="is-size-7 has-text-grey-dark mb-0">
+                  Composed in traditional <strong>Ci</strong> and <strong>Shi</strong> forms, these verses pour twentieth-century historical upheavals into centuries-old tonal and rhythmic vessels.
+                </p>
+              </div>
+              <div class="column is-6">
+                <h5 class="is-size-6 has-text-weight-bold serif mb-1">Landscape &amp; Historical Vision</h5>
+                <p class="is-size-7 has-text-grey-dark mb-0">
+                  Notice how vast geographical imagery—mountains, rivers, and seasonal storms—mirrors pivotal moments in modern Chinese history.
+                </p>
+              </div>
+            </div>
+            {{- else -}}
+            <div class="columns">
+              <div class="column is-6">
+                <h5 class="is-size-6 has-text-weight-bold serif mb-1">Vernacular Cadence &amp; Form</h5>
+                <p class="is-size-7 has-text-grey-dark mb-0">
+                  Liberated from strict classical tonal rules after 1917, modern Chinese poetry creates music through <strong>stanza architecture</strong>, spoken rhythm, and visual line breaks.
+                </p>
+              </div>
+              <div class="column is-6">
+                <h5 class="is-size-6 has-text-weight-bold serif mb-1">Dialogue with Tradition</h5>
+                <p class="is-size-7 has-text-grey-dark mb-0">
+                  Even in free verse, classic motifs—moonlight, parting, and fleeting time—reappear transformed through modern psychological depth.
+                </p>
+              </div>
+            </div>
+            {{- end -}}
+          </section>
+
+        </div>
+
+        {{/* 右侧辅助与推荐栏 */}}
+        <aside class="column is-4">
+
+          {{/* 站内搜索框 */}}
+          <form action="{{ "/search.html" | relURL }}" method="get" class="sidebar-search-form">
+            <input type="text" name="q" placeholder="Search poet, theme, or imagery..." required aria-label="Search poems">
+            <button type="submit" aria-label="Submit search" class="has-text-bamboo">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </form>
+
+          {{/* 同诗人或同专题下的其他作品 */}}
+          {{- $allModernPages := where site.RegularPages "Section" "modern-chinese-poetry" -}}
+          {{- if $isMao -}}
+            {{- $maoSection := site.GetPage "/modern-chinese-poetry/mao-zedong-poetry" -}}
+            {{- if $maoSection -}}
+              {{- $moreMao := where $maoSection.RegularPages "RelPermalink" "ne" .RelPermalink -}}
+              {{- if gt (len $moreMao) 0 -}}
+              <div class="sidebar-heading" style="margin-top: 0;">More in Mao Zedong Poetry</div>
+              <ul class="sidebar-list">
+                {{- range first 6 $moreMao -}}
+                <li><a href="{{ .RelPermalink }}" title="{{ .Title }}">{{ .Title }}</a></li>
+                {{- end -}}
+              </ul>
+              {{- end -}}
+            {{- end -}}
+          {{- else if .Params.poet -}}
+            {{- $samePoetModern := where (where $allModernPages "Params.poet" .Params.poet) "RelPermalink" "ne" .RelPermalink -}}
+            {{- if gt (len $samePoetModern) 0 -}}
+            <div class="sidebar-heading" style="margin-top: 0;">More by {{ $poetName }}</div>
+            <ul class="sidebar-list">
+              {{- range first 6 $samePoetModern -}}
+              <li><a href="{{ .RelPermalink }}" title="{{ .Title }}">{{ .Title }}</a></li>
+              {{- end -}}
+            </ul>
+            {{- end -}}
+          {{- end -}}
+
+          {{/* 现代诗精选推荐 */}}
+          {{- $otherModern := where $allModernPages "RelPermalink" "ne" .RelPermalink -}}
+          {{- if gt (len $otherModern) 0 -}}
+          <div class="sidebar-heading">Modern Verse Anthology</div>
+          <ul class="sidebar-list">
+            {{- range first 6 $otherModern -}}
+            <li><a href="{{ .RelPermalink }}" title="{{ .Title }}">{{ .Title }}</a></li>
+            {{- end -}}
+          </ul>
+          {{- end -}}
+
+          {{/* 跨时代意象专题（动态读取 vibes-index） */}}
+          {{- $vibesSection := site.GetPage "/vibes-index" -}}
+          {{- $topicPages := slice -}}
+          {{- if $vibesSection -}}
+            {{- $topicPages = $vibesSection.RegularPages.ByWeight -}}
+          {{- end -}}
+          {{- if gt (len $topicPages) 0 -}}
+          <div class="sidebar-heading">Explore Poetic Vibes</div>
+          <ul class="sidebar-list">
+            {{- range first 5 $topicPages -}}
+            {{- $topicLabel := .Title -}}
+            {{- with .File -}}
+              {{- $topicLabel = .ContentBaseName | humanize | title -}}
+            {{- end -}}
+            <li><a href="{{ .RelPermalink }}" title="{{ .Title }}">{{ $topicLabel }}</a></li>
+            {{- end -}}
+          </ul>
+          {{- end -}}
+
+          {{/* 粘性固定的现代诗总览引导卡片 */}}
+          <div class="sticky-sidebar-card">
+            {{- if $isMao -}}
+            <h6 class="is-size-6 has-text-weight-bold serif has-text-dark mb-2">Mao Zedong Poetry</h6>
+            <p class="is-size-7 has-text-grey mb-4" style="line-height: 1.65;">
+              Explore the complete chronological anthology of Mao Zedong's classical-form Ci and Shi poems with historical background and bilingual commentary.
+            </p>
+            <a href="{{ "/modern-chinese-poetry/mao-zedong-poetry/" | relURL }}" class="button is-small is-fullwidth btn-mao-outline mb-2">
+              View Mao Zedong Anthology →
+            </a>
+            <a href="{{ "/modern-chinese-poetry/" | relURL }}" class="button is-small is-fullwidth btn-bamboo-outline">
+              All Modern Chinese Poetry →
+            </a>
+            {{- else -}}
+            <h6 class="is-size-6 has-text-weight-bold serif has-text-dark mb-2">Modern Chinese Poetry</h6>
+            <p class="is-size-7 has-text-grey mb-4" style="line-height: 1.65;">
+              From the Crescent Moon School to the Misty Poets—browse our bilingual archive of twentieth-century Chinese verse and close readings.
+            </p>
+            <a href="{{ "/modern-chinese-poetry/" | relURL }}" class="button is-small is-fullwidth btn-bamboo-outline">
+              View All Modern Poems →
+            </a>
+            {{- end -}}
+          </div>
+
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+</div>
+{{- end -}}

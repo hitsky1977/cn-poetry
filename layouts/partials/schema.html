@@ -1,0 +1,157 @@
+{{- if ne .Kind "404" -}}
+
+{{- $siteUrl := "/" | absURL -}}
+{{- $orgId := printf "%s#organization" $siteUrl -}}
+{{- $webId := printf "%s#website" $siteUrl -}}
+
+{{- /* 1. 全站基础实体：Organization 与 WebSite（附带站内搜索 Action） */ -}}
+{{- $orgNode := dict
+  "@type" "Organization"
+  "@id" $orgId
+  "name" "CN-Poetry"
+  "url" $siteUrl
+-}}
+
+{{- $websiteNode := dict
+  "@type" "WebSite"
+  "@id" $webId
+  "name" "CN-Poetry"
+  "url" $siteUrl
+  "publisher" (dict "@id" $orgId)
+  "potentialAction" (dict
+    "@type" "SearchAction"
+    "target" (printf "%s?q={search_term_string}" ("/search.html" | absURL))
+    "query-input" "required name=search_term_string"
+  )
+-}}
+
+{{- $graph := slice $orgNode $websiteNode -}}
+
+{{- /* 2. 页面类型识别 */ -}}
+{{- $hasPoetParent := and .Parent (in (slice "poet" "poets") .Parent.Type) (ne .Parent.RelPermalink ("/poets/" | relURL)) -}}
+{{- $isPoemPage := and .IsPage (or $hasPoetParent (eq .Section "poets") (ne (.Params.poet | default "") "")) -}}
+{{- $isPoetProfile := and (eq .Section "poets") (eq .Kind "section") (ne .RelPermalink ("/poets/" | relURL)) -}}
+
+{{- /* 3. 非首页自动生成 BreadcrumbList（与 breadcrumb_2.html 逻辑对齐） */ -}}
+{{- if and (not .IsHome) (ne .Params.breadcrumb false) -}}
+  {{- $currentLabel := .Title -}}
+  {{- if .Params.breadcrumb_title -}}
+    {{- $currentLabel = .Params.breadcrumb_title -}}
+  {{- else if ne .LinkTitle .Title -}}
+    {{- $currentLabel = .LinkTitle -}}
+  {{- else if not $isPoemPage -}}
+    {{- $slug := path.Base (strings.TrimRight "/" .RelPermalink) -}}
+    {{- if and $slug (ne $slug ".") (ne $slug "/") -}}
+      {{- $currentLabel = title (humanize $slug) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $currentLabel = replaceRE `\s*[|\-–—]\s*CN-Poetry.*$` "" $currentLabel -}}
+
+  {{- $bcItems := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" $siteUrl) -}}
+  {{- $pos := 2 -}}
+
+  {{- if and $isPoemPage (eq .Section "poets") -}}
+    {{- $poetName := (cond (eq (.Params.poet | default "") (lower (.Params.poet | default ""))) ((.Params.poet | default "") | replaceRE "-" " " | title) .Params.poet) -}}
+    {{- $poetAbsUrl := "/poets/" | absURL -}}
+    {{- if $hasPoetParent -}}
+      {{- $poetAbsUrl = .Parent.Permalink -}}
+      {{- $poetName = .Parent.Params.breadcrumb_title | default .Parent.Title -}}
+    {{- end -}}
+    {{- if $poetName -}}
+      {{- $bcItems = $bcItems | append (dict "@type" "ListItem" "position" $pos "name" $poetName "item" $poetAbsUrl) -}}
+      {{- $pos = add $pos 1 -}}
+    {{- end -}}
+  {{- else -}}
+    {{- range .Ancestors.Reverse -}}
+      {{- if not .IsHome -}}
+        {{- $aLabel := .Params.breadcrumb_title | default .Title -}}
+        {{- $bcItems = $bcItems | append (dict "@type" "ListItem" "position" $pos "name" $aLabel "item" .Permalink) -}}
+        {{- $pos = add $pos 1 -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- $bcItems = $bcItems | append (dict "@type" "ListItem" "position" $pos "name" $currentLabel "item" .Permalink) -}}
+
+  {{- $bcNode := dict
+    "@type" "BreadcrumbList"
+    "@id" (printf "%s#breadcrumb" .Permalink)
+    "itemListElement" $bcItems
+  -}}
+  {{- $graph = $graph | append $bcNode -}}
+{{- end -}}
+
+{{- /* 4. 各业务页面专属核心实体 */ -}}
+
+{{- /* 4A. 单首诗词页 -> Poem */ -}}
+{{- if $isPoemPage -}}
+  {{- $poetName := cond $hasPoetParent .Parent.Title ((cond (eq (.Params.poet | default "") (lower (.Params.poet | default ""))) ((.Params.poet | default "") | replaceRE "-" " " | title) .Params.poet)) -}}
+  {{- $poemNode := dict
+    "@type" "Poem"
+    "@id" (printf "%s#poem" .Permalink)
+    "name" .Title
+    "url" .Permalink
+    "isPartOf" (dict "@id" $webId)
+    "inLanguage" (slice "en" "zh-Hans")
+  -}}
+  {{- with .Params.title_zh -}}
+    {{- $poemNode = merge $poemNode (dict "alternativeHeadline" .) -}}
+  {{- end -}}
+  {{- if $poetName -}}
+    {{- $authorObj := dict "@type" "Person" "name" $poetName -}}
+    {{- if $hasPoetParent -}}
+      {{- $authorObj = merge $authorObj (dict "@id" (printf "%s#person" .Parent.Permalink) "url" .Parent.Permalink) -}}
+    {{- end -}}
+    {{- $poemNode = merge $poemNode (dict "author" $authorObj) -}}
+  {{- end -}}
+  {{- with .Params.image -}}
+    {{- $poemNode = merge $poemNode (dict "image" (. | absURL)) -}}
+  {{- end -}}
+  {{- with .Params.legacy_tags -}}
+    {{- $poemNode = merge $poemNode (dict "genre" .) -}}
+  {{- end -}}
+  {{- $graph = $graph | append $poemNode -}}
+
+{{- /* 4B. 单个诗人主页 -> Person */ -}}
+{{- else if $isPoetProfile -}}
+  {{- $personNode := dict
+    "@type" "Person"
+    "@id" (printf "%s#person" .Permalink)
+    "name" .Title
+    "url" .Permalink
+    "mainEntityOfPage" .Permalink
+  -}}
+  {{- with .Params.title_zh -}}
+    {{- $personNode = merge $personNode (dict "alternateName" .) -}}
+  {{- end -}}
+  {{- with (.Description | default .Params.epithet) -}}
+    {{- $personNode = merge $personNode (dict "description" .) -}}
+  {{- end -}}
+  {{- with (.Params.portrait | default .Params.image) -}}
+    {{- $personNode = merge $personNode (dict "image" (. | absURL)) -}}
+  {{- end -}}
+  {{- $graph = $graph | append $personNode -}}
+
+{{- /* 4C. 诗人总名录 / 意象专题 / 朝代列表 -> CollectionPage */ -}}
+{{- else if not .IsHome -}}
+  {{- $colNode := dict
+    "@type" "CollectionPage"
+    "@id" (printf "%s#collection" .Permalink)
+    "name" .Title
+    "url" .Permalink
+    "isPartOf" (dict "@id" $webId)
+  -}}
+  {{- with (.Description | default .Params.lead_en) -}}
+    {{- $colNode = merge $colNode (dict "description" .) -}}
+  {{- end -}}
+  {{- with .Params.image -}}
+    {{- $colNode = merge $colNode (dict "image" (. | absURL)) -}}
+  {{- end -}}
+  {{- $graph = $graph | append $colNode -}}
+{{- end -}}
+
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}
+</script>
+
+{{- end -}}

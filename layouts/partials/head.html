@@ -1,0 +1,90 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+{{- $poetName := "" -}}
+{{- if and .Parent (eq .Parent.Section "poets") -}}
+  {{- $poetName = .Parent.Title -}}
+{{- else if .Params.poet -}}
+  {{- if eq .Params.poet (lower .Params.poet) -}}
+    {{- $poetName = .Params.poet | replaceRE "-" " " | title -}}
+  {{- else -}}
+    {{- $poetName = .Params.poet -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $pageTitle := .Title -}}
+{{- $isPoem := and .IsPage (in (slice "poets" "modern-chinese-poetry") .Section) -}}
+{{- if and $isPoem $poetName -}}
+  {{- $pageTitle = printf "%s by %s: English Translation" .Title $poetName -}}
+{{- else if and (eq .Section "poets") (eq .Kind "section") (ne .RelPermalink ("/poets/" | relURL)) -}}
+  {{- if .Params.epithet -}}
+    {{- $pageTitle = printf "%s Poems - %s" .Title .Params.epithet -}}
+  {{- else -}}
+    {{- $pageTitle = printf "%s - Poems, Biography & Complete Anthology" .Title -}}
+  {{- end -}}
+{{- else if not .IsHome -}}
+  {{- $pageTitle = .Title -}}
+{{- end -}}
+
+<title>{{ $pageTitle }}</title>
+
+{{- $desc := .Description -}}
+{{- if and (not $desc) $isPoem $poetName -}}
+  {{- $zh := .Params.title_zh | default "" -}}
+  {{- $zhPart := cond (ne $zh "") (printf " (《%s》)" $zh) "" -}}
+  {{- $desc = printf "Explore the English translation, original Chinese text, and deep cultural analysis of “%s”%s, a classical poetry masterpiece by %s." .Title $zhPart $poetName -}}
+{{- else if not $desc -}}
+  {{- $desc = .Summary -}}
+{{- end -}}
+<meta name="description" content="{{ $desc | plainify | truncate 160 }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="icon" type="image/svg+xml" href="{{ "img/logo.svg" | relURL }}">
+<link rel="apple-touch-icon" href="{{ "img/logo.png" | relURL }}">
+
+{{/* 静态资源预连接 */}}
+<link rel="dns-prefetch" href="https://static.cn-poetry.com">
+<link rel="preconnect" href="https://static.cn-poetry.com" crossorigin>
+
+{{/* Hugo Pipes 合并并压缩本地 Bulma 与 tang-2026.css */}}
+{{- $bulma := resources.Get "css/bulma.min.css" -}}
+{{- $custom := resources.Get "css/tang-2026.css" -}}
+{{- $bundle := slice $bulma $custom | resources.Concat "css/bundle.css" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $bundle.RelPermalink }}" integrity="{{ $bundle.Data.Integrity }}">
+
+{{/* Open Graph & Twitter Meta */}}
+{{- $ogImg := .Params.image | default .Params.poster_image | default "https://static.cn-poetry.com/poem-photo.webp" -}}
+<meta property="og:title" content="{{ $pageTitle }}">
+<meta property="og:type" content="{{ if $isPoem }}article{{ else }}website{{ end }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ $ogImg }}">
+<meta property="og:description" content="{{ $desc | plainify | truncate 160 }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary_large_image">
+
+{{/* 结构化数据 (JSON-LD)：原生服务端输出，同时声明 image 与 poster_image */}}
+{{- if eq .Type "poem" -}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ printf "%s (%s)" .Title (.Params.title_zh | default "") | jsonify }},
+  "author": {
+    "@type": "Person",
+    "name": {{ $poetName | jsonify }}
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CN-Poetry",
+    "url": "https://www.cn-poetry.com/"
+  },
+  "image": [
+    {{- if .Params.image }}{{ .Params.image | jsonify }}{{ end -}}
+    {{- if and .Params.image .Params.poster_image }},{{ end -}}
+    {{- if .Params.poster_image }}{{ .Params.poster_image | jsonify }}{{ end -}}
+  ],
+  "mainEntityOfPage": {{ .Permalink | jsonify }},
+  "description": {{ ($desc | plainify | truncate 160) | jsonify }}
+}
+</script>
+{{- end -}}

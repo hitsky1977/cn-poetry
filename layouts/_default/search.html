@@ -1,0 +1,437 @@
+{{- define "main" -}}
+
+{{/* 1. 顶部搜索框通栏 */}}
+<header class="search-hero-band">
+  <div class="container has-text-centered">
+    <h1 class="title is-2 is-size-3-mobile serif has-text-dark mb-2">Search Classical Chinese Poetry</h1>
+    <p class="is-size-6 has-text-grey mb-4">
+      Explore 1,400+ Tang &amp; Song masterpieces by title, poet, Chinese characters, or imagery
+    </p>
+
+    <div class="home-search-form mb-3">
+      <div class="home-search-box">
+        <input type="search"
+               id="siteSearchInput"
+               class="home-search-input"
+               placeholder="Search 'Moon', 'Li Bai', '静夜思', 'Farewell'..."
+               aria-label="Search poems"
+               autocomplete="off"
+               autofocus>
+        <button type="button" id="siteSearchClear" class="search-clear-btn is-hidden" aria-label="Clear search">✕</button>
+        <button type="button" id="siteSearchBtn" class="home-search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    {{/* 快捷热词标签 */}}
+    <div class="search-quick-tags" id="searchQuickTags">
+      <span class="is-size-7 has-text-grey mr-1">Popular:</span>
+      <button type="button" class="search-quick-tag" data-query="Moon">Moon</button>
+      <button type="button" class="search-quick-tag" data-query="Li Bai">Li Bai</button>
+      <button type="button" class="search-quick-tag" data-query="Du Fu">Du Fu</button>
+      <button type="button" class="search-quick-tag" data-query="Su Shi">Su Shi</button>
+      <button type="button" class="search-quick-tag" data-query="Spring">Spring</button>
+      <button type="button" class="search-quick-tag" data-query="Farewell">Farewell</button>
+      <button type="button" class="search-quick-tag" data-query="静夜思" lang="zh-Hans">静夜思</button>
+      <button type="button" class="search-quick-tag" data-query="李白" lang="zh-Hans">李白</button>
+    </div>
+  </div>
+</header>
+
+{{/* 2. 检索结果主区域（左右双栏） */}}
+<main class="section pt-5 pb-6" id="main-content">
+  <div class="container">
+    <div class="columns is-variable is-7">
+
+      {{/* 左侧：状态栏 + 结果列表 + 分页 */}}
+      <div class="column is-8">
+
+        {{/* 状态栏与朝代筛选 */}}
+        <div class="search-toolbar is-flex is-justify-content-space-between is-align-items-center is-flex-wrap-wrap mb-4">
+          <p id="searchStatus" class="is-size-6 has-text-grey-dark mb-2">Loading poetry index...</p>
+
+          <div class="buttons has-addons mb-2" id="dynastyFilterGroup" role="group" aria-label="Filter by dynasty">
+            <button type="button" class="button is-small is-selected btn-dynasty-active" data-dynasty="all">All Dynasties</button>
+            <button type="button" class="button is-small" data-dynasty="tang">Tang Dynasty</button>
+            <button type="button" class="button is-small" data-dynasty="song">Song Dynasty</button>
+          </div>
+        </div>
+
+        {{/* 结果列表容器 */}}
+        <div id="searchResultsList"></div>
+
+        {{/* 分页导航容器 */}}
+        <nav id="searchPagination" class="pagination is-centered is-small mt-5 is-hidden" role="navigation" aria-label="Search results pagination"></nav>
+
+      </div>
+
+      {{/* 右侧：站内链接导航 + 谷歌广告位 */}}
+      <aside class="column is-4">
+
+        {{/* 诗体导航 */}}
+        <div class="sidebar-heading" style="margin-top: 0;">Classical Poetry Forms</div>
+        <ul class="sidebar-list">
+          <li><a href="{{ "/classical-chinese-poetry-forms/" | relURL }}">All Classical Poetry Forms &amp; Meters</a></li>
+          <li><a href="{{ "/shi-poetry/" | relURL }}">Shi Poetry (诗) — Classical Verse</a></li>
+          <li><a href="{{ "/ci-poetry/" | relURL }}">Ci Poetry (词) — Song Lyrics</a></li>
+          <li><a href="{{ "/yuefu-poetry/" | relURL }}">Yuefu (乐府) — Music Bureau Ballads</a></li>
+          <li><a href="{{ "/wuyan-jueju/" | relURL }}">Five-Character Quatrain (五言绝句)</a></li>
+          <li><a href="{{ "/qiyan-lvshi/" | relURL }}">Seven-Character Regulated Verse (七言律诗)</a></li>
+        </ul>
+
+        {{/* 诗人及专题快捷入口 */}}
+        <div class="sidebar-heading">Browse Poets &amp; Moods</div>
+        <ul class="sidebar-list">
+          <li><a href="{{ "/poets/" | relURL }}">All Classical Poets Directory</a></li>
+          {{- with site.GetPage "/poets" -}}
+            {{- range first 6 .Sections -}}
+            <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+            {{- end -}}
+          {{- end -}}
+          <li><a href="{{ "/vibes-index/" | relURL }}">Vibe Index — Poems by Mood &amp; Imagery</a></li>
+        </ul>
+
+        {{/* 谷歌广告位（吸顶容器，避免加载时页面跳动） */}}
+        <div class="mt-5" style="position: sticky; top: 1.5rem;">
+          <div class="box p-3 has-text-centered" style="background-color: #f8faf9; border: 1px solid #e6ece8; box-shadow: none; min-height: 280px;">
+            <p class="is-size-7 has-text-grey-light is-uppercase mb-2" style="letter-spacing: 0.8px; font-size: 0.65rem;">
+              Advertisement
+            </p>
+            {{/*
+              上线 Google AdSense 时，取消下方代码块注释并替换 data-ad-client 与 data-ad-slot：
+              <ins class="adsbygoogle"
+                   style="display:block"
+                   data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+                   data-ad-slot="XXXXXXXXXX"
+                   data-ad-format="auto"
+                   data-full-width-responsive="true"></ins>
+              <script>
+                   (adsbygoogle = window.adsbygoogle || []).push({});
+              </script>
+            */}}
+            <div id="sidebar-ad-slot" class="is-flex is-align-items-center is-justify-content-center has-text-grey-light is-size-7" style="min-height: 230px;">
+              <span>Ad Space (300×250 / Responsive)</span>
+            </div>
+          </div>
+        </div>
+
+      </aside>
+
+    </div>
+  </div>
+</main>
+
+<script type="module">
+import Fuse from "{{ "/js/fuse.min.js" | relURL }}";
+
+function initSearch() {
+  const indexUrl = "{{ "/index.json" | relURL }}";
+  const PAGE_SIZE = 15;
+
+  const inputEl = document.getElementById("siteSearchInput");
+  const clearBtn = document.getElementById("siteSearchClear");
+  const searchBtn = document.getElementById("siteSearchBtn");
+  const statusEl = document.getElementById("searchStatus");
+  const listEl = document.getElementById("searchResultsList");
+  const paginationEl = document.getElementById("searchPagination");
+  const mainContentEl = document.getElementById("main-content");
+  const filterBtns = document.querySelectorAll("#dynastyFilterGroup button");
+  const quickTags = document.querySelectorAll(".search-quick-tag");
+
+  let fuse = null;
+  let allPoems = [];
+  let activeDynasty = "all";
+  let currentPage = 1;
+
+  function escapeHtml(str) {
+    if (!str) return "";
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function highlightText(text, query) {
+    const safeText = escapeHtml(text);
+    const cleanQuery = query.trim();
+    if (!cleanQuery) return safeText;
+    const tokens = cleanQuery.split(/\s+/).filter(Boolean).map(t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    if (tokens.length === 0) return safeText;
+    const regex = new RegExp("(" + tokens.join("|") + ")", "gi");
+    return safeText.replace(regex, '<mark class="search-highlight">$1</mark>');
+  }
+
+  function truncateSnippet(text, query, maxLen = 170) {
+    if (!text) return "";
+    if (text.length <= maxLen) return text;
+    const lowerText = text.toLowerCase();
+    const firstTerm = query.trim().toLowerCase().split(/\s+/)[0] || "";
+    const hitPos = firstTerm ? lowerText.indexOf(firstTerm) : -1;
+    if (hitPos > 50) {
+      const start = Math.max(0, hitPos - 45);
+      return "…" + text.slice(start, start + maxLen).trim() + "…";
+    }
+    return text.slice(0, maxLen).trim() + "…";
+  }
+
+  function syncUrl(query, page) {
+    const url = new URL(window.location.href);
+    if (query.trim()) {
+      url.searchParams.set("q", query.trim());
+    } else {
+      url.searchParams.delete("q");
+    }
+    if (page > 1) {
+      url.searchParams.set("page", String(page));
+    } else {
+      url.searchParams.delete("page");
+    }
+    window.history.replaceState({}, "", url.toString());
+  }
+
+  function buildPageNumbers(current, total) {
+    if (total <= 7) {
+      return Array.from({ length: total }, (_, i) => i + 1);
+    }
+    const pages = [1];
+    if (current > 3) pages.push("...");
+    const start = Math.max(2, current - 1);
+    const end = Math.min(total - 1, current + 1);
+    for (let i = start; i <= end; i++) {
+      pages.push(i);
+    }
+    if (current < total - 2) pages.push("...");
+    pages.push(total);
+    return pages;
+  }
+
+  function renderPagination(totalItems, query) {
+    const totalPages = Math.ceil(totalItems / PAGE_SIZE);
+    if (totalPages <= 1) {
+      paginationEl.classList.add("is-hidden");
+      paginationEl.innerHTML = "";
+      return;
+    }
+
+    paginationEl.classList.remove("is-hidden");
+    const pages = buildPageNumbers(currentPage, totalPages);
+
+    const prevDisabled = currentPage <= 1 ? "disabled" : "";
+    const nextDisabled = currentPage >= totalPages ? "disabled" : "";
+
+    const pageLinksHtml = pages.map(p => {
+      if (p === "...") {
+        return `<li><span class="pagination-ellipsis">&hellip;</span></li>`;
+      }
+      const isCurrent = p === currentPage;
+      const activeStyle = isCurrent
+        ? 'style="background-color: #4a6741; border-color: #4a6741; color: #fff;"'
+        : "";
+      return `
+        <li>
+          <a href="?q=${encodeURIComponent(query.trim())}&page=${p}"
+             class="pagination-link ${isCurrent ? "is-current" : ""}"
+             data-page="${p}"
+             aria-label="Page ${p}"
+             ${isCurrent ? 'aria-current="page"' : ""}
+             ${activeStyle}>${p}</a>
+        </li>`;
+    }).join("");
+
+    paginationEl.innerHTML = `
+      <a href="#" class="pagination-previous" data-page="${currentPage - 1}" ${prevDisabled}>Previous</a>
+      <a href="#" class="pagination-next" data-page="${currentPage + 1}" ${nextDisabled}>Next page</a>
+      <ul class="pagination-list">${pageLinksHtml}</ul>
+    `;
+  }
+
+  function renderResults(items, query, shouldScroll = false) {
+    const filtered = activeDynasty === "all"
+      ? items
+      : items.filter(item => (item.dynasty || "").toLowerCase() === activeDynasty);
+
+    const total = filtered.length;
+    const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+    if (currentPage > totalPages) currentPage = totalPages;
+    if (currentPage < 1) currentPage = 1;
+
+    syncUrl(query, currentPage);
+
+    if (total === 0) {
+      paginationEl.classList.add("is-hidden");
+      paginationEl.innerHTML = "";
+      statusEl.innerHTML = query.trim()
+        ? `No poems matched <strong>"${escapeHtml(query)}"</strong>.`
+        : `No poems found under the selected dynasty filter.`;
+      listEl.innerHTML = `
+        <div class="box has-background-light has-text-centered py-5">
+          <p class="has-text-grey-dark mb-2">No matching poems found. Try searching with:</p>
+          <p class="is-size-7 has-text-grey">Poet names (e.g. <em>Li Bai</em>, <em>Su Shi</em>), imagery (e.g. <em>Moon</em>, <em>Bamboo</em>), or Chinese titles (e.g. <em>春晓</em>).</p>
+        </div>`;
+      return;
+    }
+
+    const startIdx = (currentPage - 1) * PAGE_SIZE;
+    const displayItems = filtered.slice(startIdx, startIdx + PAGE_SIZE);
+    const rangeStart = startIdx + 1;
+    const rangeEnd = startIdx + displayItems.length;
+
+    if (!query.trim()) {
+      statusEl.innerHTML = `Showing <strong>${rangeStart}–${rangeEnd}</strong> of <strong>${total}</strong> indexed works. Enter a keyword above to search.`;
+    } else {
+      statusEl.innerHTML = `Found <strong>${total}</strong> matching poem${total > 1 ? "s" : ""} for <strong>"${escapeHtml(query)}"</strong> (showing ${rangeStart}–${rangeEnd}):`;
+    }
+
+    listEl.innerHTML = displayItems.map(poem => {
+      const titleHtml = highlightText(poem.title, query);
+      const titleZhHtml = poem.title_zh ? `<span class="search-card-zh" lang="zh-Hans">${highlightText(poem.title_zh, query)}</span>` : "";
+      const poetHtml = poem.poet ? highlightText(poem.poet, query) : "";
+      const poetZhHtml = poem.poet_zh ? ` (${highlightText(poem.poet_zh, query)})` : "";
+      const dynastyLabel = poem.dynasty ? poem.dynasty.charAt(0).toUpperCase() + poem.dynasty.slice(1) + " Dynasty" : "";
+      const snippetRaw = truncateSnippet(poem.english || poem.chinese, query);
+      const snippetHtml = highlightText(snippetRaw, query);
+      const zhLine = poem.chinese ? `<p class="search-card-chinese is-size-7 has-text-grey mt-1 mb-0" lang="zh-Hans">${highlightText(truncateSnippet(poem.chinese, query, 60), query)}</p>` : "";
+
+      return `
+        <article class="search-result-card">
+          <div class="is-flex is-justify-content-space-between is-align-items-baseline is-flex-wrap-wrap mb-1">
+            <h2 class="title is-5 serif mb-1">
+              <a href="${escapeHtml(poem.url)}">${titleHtml}</a>
+              ${titleZhHtml}
+            </h2>
+            ${dynastyLabel ? `<span class="tag is-light is-size-7">${escapeHtml(dynastyLabel)}</span>` : ""}
+          </div>
+          <p class="is-size-7 has-text-bamboo has-text-weight-semibold mb-2">
+            ${poetHtml}${poetZhHtml}
+          </p>
+          <p class="is-size-6 has-text-grey-dark mb-0" style="line-height: 1.65;">${snippetHtml}</p>
+          ${zhLine}
+        </article>
+      `;
+    }).join("");
+
+    renderPagination(total, query);
+
+    if (shouldScroll && mainContentEl) {
+      mainContentEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  function runSearch(resetPage = true, shouldScroll = false) {
+    if (resetPage) currentPage = 1;
+    const query = inputEl.value || "";
+    clearBtn.classList.toggle("is-hidden", !query.length);
+
+    if (!fuse) return;
+    if (!query.trim()) {
+      renderResults(allPoems, "", shouldScroll);
+      return;
+    }
+    const rawResults = fuse.search(query.trim());
+    renderResults(rawResults.map(r => r.item), query, shouldScroll);
+  }
+
+  // 加载 index.json 并初始化 Fuse 实例
+  fetch(indexUrl)
+    .then(res => {
+      if (!res.ok) throw new Error("Failed to load search index");
+      return res.json();
+    })
+    .then(data => {
+      allPoems = data || [];
+      fuse = new Fuse(allPoems, {
+        includeScore: true,
+        shouldSort: true,
+        ignoreLocation: true,
+        threshold: 0.3,
+        minMatchCharLength: 1,
+        keys: [
+          { name: "title",    weight: 0.30 },
+          { name: "title_zh", weight: 0.30 },
+          { name: "poet",     weight: 0.20 },
+          { name: "poet_zh",  weight: 0.20 },
+          { name: "vibes",    weight: 0.15 },
+          { name: "english",  weight: 0.12 },
+          { name: "chinese",  weight: 0.12 }
+        ]
+      });
+
+      const params = new URLSearchParams(window.location.search);
+      const initialQuery = params.get("q") || "";
+      const initialPage = parseInt(params.get("page") || "1", 10);
+      if (initialQuery) {
+        inputEl.value = initialQuery;
+      }
+      currentPage = Number.isNaN(initialPage) || initialPage < 1 ? 1 : initialPage;
+      runSearch(false, false);
+    })
+    .catch(() => {
+      statusEl.textContent = "Unable to load the search index. Please refresh the page.";
+    });
+
+  // 事件绑定
+  let debounceTimer = null;
+  inputEl.addEventListener("input", function () {
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(() => runSearch(true, false), 120);
+  });
+
+  inputEl.addEventListener("keydown", function (e) {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      clearTimeout(debounceTimer);
+      runSearch(true, false);
+    }
+  });
+
+  searchBtn.addEventListener("click", () => runSearch(true, false));
+
+  clearBtn.addEventListener("click", function () {
+    inputEl.value = "";
+    inputEl.focus();
+    runSearch(true, false);
+  });
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener("click", function () {
+      filterBtns.forEach(b => b.classList.remove("is-selected", "btn-dynasty-active"));
+      this.classList.add("is-selected", "btn-dynasty-active");
+      activeDynasty = this.dataset.dynasty;
+      runSearch(true, false);
+    });
+  });
+
+  quickTags.forEach(tag => {
+    tag.addEventListener("click", function () {
+      inputEl.value = this.dataset.query;
+      runSearch(true, false);
+    });
+  });
+
+  paginationEl.addEventListener("click", function (e) {
+    const link = e.target.closest("[data-page]");
+    if (!link) return;
+    e.preventDefault();
+    if (link.hasAttribute("disabled")) return;
+    const targetPage = parseInt(link.dataset.page, 10);
+    if (!Number.isNaN(targetPage) && targetPage !== currentPage) {
+      currentPage = targetPage;
+      runSearch(false, true);
+    }
+  });
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initSearch);
+} else {
+  initSearch();
+}
+</script>
+
+{{- end -}}

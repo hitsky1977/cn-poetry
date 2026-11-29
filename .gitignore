@@ -1,0 +1,17 @@
+# === Hugo 构建与缓存 ===
+/public/
+/resources/
+/.hugo_build.lock
+.hugo_build.lock
+/unmatched_tang300.txt
+/review_traditional.txt
+/tangshisanbaishou.json
+/唐诗三百首.json
+/hugo_stats.json
+
+# === 模板备份文件不同步（2026-10-25）===
+# *.bak 全站生效，layouts 下的 xxx.html.bak 自然覆盖；
+# 若只针对 layouts 目录，可换成：/layouts/**/*.bak
+*.bak
+*.csv
+*.py

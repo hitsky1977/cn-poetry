@@ -1,0 +1,106 @@
+{{- define "main" -}}
+
+<main class="section pt-4 pb-6">
+  <div class="container">
+    <div class="columns is-variable is-7">
+
+      {{/* 左侧主内容区 (8列) */}}
+      <div class="column is-8-desktop">
+
+        {{/* 1. 页面卷首标题区 */}}
+        <header class="poem-header mb-5">
+          {{- with .Params.kicker -}}
+          <p class="archive-kicker">{{ . }}</p>
+          {{- end -}}
+          <h1 class="title is-1 is-size-2-mobile serif has-text-dark mb-2">{{ .Title }}</h1>
+          {{- with .Params.subtitle -}}
+          <p class="subtitle is-5 has-text-grey mt-2 mb-0" style="line-height: 1.7;">{{ . }}</p>
+          {{- end -}}
+        </header>
+
+        {{/* 2. 核心译者卡片列表 */}}
+        {{- with .Params.translators -}}
+        <section class="mb-5" aria-label="Featured Translators">
+          <h2 class="title is-4 serif has-text-dark mb-4 pb-2" style="border-bottom: 1px solid var(--border-light);">
+            Featured Translators
+          </h2>
+
+          {{- range . -}}
+          <article class="translator-card mb-4">
+            <div class="columns is-vcentered is-variable is-5">
+              <div class="column is-narrow has-text-centered">
+                {{- if .avatar -}}
+                <img src="{{ .avatar }}" alt="{{ .name }}" class="translator-avatar-img" width="84" height="84" loading="lazy">
+                {{- else -}}
+                <div class="translator-monogram serif" aria-hidden="true">{{ .initials }}</div>
+                {{- end -}}
+              </div>
+
+              <div class="column">
+                <div class="is-flex is-flex-wrap-wrap is-align-items-center mb-2" style="gap: 0.65rem;">
+                  <h3 class="title is-5 serif has-text-dark mb-0">
+                    {{ .name }}
+                    {{- with .name_zh -}}
+                    <span class="has-text-weight-normal has-text-grey is-size-6 ml-1" lang="zh-Hans">({{ . }})</span>
+                    {{- end -}}
+                  </h3>
+                  {{- with .badge -}}
+                  <span class="translator-badge">{{ . }}</span>
+                  {{- end -}}
+                </div>
+
+                <p class="has-text-grey-dark mb-0" style="font-size: 0.96rem; line-height: 1.75;">
+                  {{ .bio }}
+                </p>
+              </div>
+            </div>
+          </article>
+          {{- end -}}
+        </section>
+        {{- end -}}
+
+        {{/* 3. 存疑译文归属声明框 */}}
+        {{- with .Params.attribution_statement -}}
+        <section class="translator-statement-box mb-5">
+          <h2 class="archive-kicker mb-2">{{ .heading | default "Statement on Unconfirmed Attributions" }}</h2>
+          <p class="has-text-grey-dark mb-0" style="font-size: 0.96rem; line-height: 1.78;">
+            {{ .body }}
+          </p>
+        </section>
+        {{- end -}}
+
+        {{/* 4. 版权与公有领域政策正文 */}}
+        {{- if .Content -}}
+        <article class="content analysis-content">
+          {{ .Content }}
+        </article>
+        {{- end -}}
+
+      </div>
+
+      {{/* 右侧浮动栏 (4列) */}}
+      <div class="column is-4-desktop">
+        {{- partial "sidebar-vibes.html" . -}}
+      </div>
+
+    </div>
+  </div>
+</main>
+
+{{/* AboutPage 结构化数据 */}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "name": {{ .Title | jsonify }},
+  "url": {{ .Permalink | jsonify }},
+  "description": {{ (.Description | default .Params.subtitle) | jsonify }},
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "CN-Poetry",
+    "url": {{ site.BaseURL | jsonify }}
+  }
+}
+</script>
+
+{{- end -}}

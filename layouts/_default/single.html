@@ -1,0 +1,66 @@
+{{- define "main" -}}
+
+<main class="section archive-page-section">
+  <div class="container">
+    <div class="columns is-variable is-7">
+
+      {{/* 左侧主内容区 (8列) */}}
+      <div class="column is-8-desktop">
+        <article class="archive-container">
+          <header class="archive-header">
+            {{- with .Params.kicker -}}
+            <p class="archive-kicker">{{ . }}</p>
+            {{- end -}}
+
+            <h1 class="title is-2 is-size-3-mobile serif archive-title">{{ .Title }}</h1>
+
+            {{- with .Params.subtitle -}}
+            <p class="subtitle is-5 has-text-grey mt-2 mb-0">{{ . }}</p>
+            {{- end -}}
+
+            {{- with .Params.last_updated -}}
+            <p class="is-size-7 has-text-grey mt-2 mb-0">Last Updated: {{ . }}</p>
+            {{- end -}}
+          </header>
+
+          <div class="content analysis-content archive-content">
+            {{ .Content }}
+          </div>
+
+          {{- if ne .Params.show_seal false -}}
+          <div class="archive-seal-wrap">
+            <div class="archive-seal" aria-hidden="true">
+              <span>CN-Poetry</span>
+              <span>.com</span>
+            </div>
+          </div>
+          {{- end -}}
+        </article>
+      </div>
+
+      {{/* 右侧浮动栏 (4列) */}}
+      <div class="column is-4-desktop">
+        {{- partial "sidebar-vibes.html" . -}}
+      </div>
+
+    </div>
+  </div>
+</main>
+
+{{/* WebPage 结构化数据 */}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": {{ .Title | jsonify }},
+  "url": {{ .Permalink | jsonify }},
+  "description": {{ (.Description | default .Summary) | jsonify }},
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "CN-Poetry",
+    "url": {{ site.BaseURL | jsonify }}
+  }
+}
+</script>
+
+{{- end -}}

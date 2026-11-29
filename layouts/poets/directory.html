@@ -1,0 +1,235 @@
+{{- define "main" -}}
+
+{{- $allPoets := sort .Sections "Title" "asc" -}}
+{{- $allPoems := where site.RegularPages "Section" "poets" -}}
+
+{{/* CollectionPage 结构化数据 */}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Directory of Classical Chinese Poets",
+  "description": "Chronological and alphabetical index of {{ len $allPoets }} classical Chinese poets.",
+  "url": "{{ .Permalink }}",
+  "publisher": {
+    "@type": "Organization",
+    "name": "CN-Poetry"
+  }
+}
+</script>
+
+<main class="section pt-5 pb-6">
+  <div class="container">
+
+{{/* 2. 页头与卷首双语导读 */}}
+    <header class="directory-hero mb-6">
+      <div class="directory-hero-inner">
+        <div class="has-text-centered mb-5">
+          <p class="is-size-7 is-uppercase has-text-bamboo has-text-weight-bold mb-2" style="letter-spacing: 2px;">
+            The Infinite Scroll of Poets · <span lang="zh-Hans">历代诗人名录</span>
+          </p>
+          <h1 class="title is-1 is-size-2-mobile serif has-text-dark mb-3">
+            Chinese Poets Directory
+          </h1>
+          <p class="directory-lead has-text-grey-dark mb-2">
+            From the romantic brilliance of Li Bai to the tranquil recluse masters of the mountains, explore our curated archive of <strong>{{ len $allPoets }}</strong> classical poets and <strong>{{ len $allPoems }}</strong> translated works.
+          </p>
+        </div>
+
+        <div class="directory-manifesto">
+          <h2 class="title is-4 serif has-text-dark mb-4">
+            The Soul of the East: A Journey Through Millennia of Verse
+            <span class="is-size-5 has-text-grey has-text-weight-normal" lang="zh-Hans">（东方之魂：穿越千年的诗意旅程）</span>
+          </h2>
+
+          <p class="mb-3">
+            <strong>For millennia, poetry has stood at the spiritual center of Chinese civilization.</strong> In classical tradition, poets were far more than literary craftsmen—they were thinkers, statesmen, and chroniclers of human conscience, shaping the aesthetic ideal of <em>Yi Jing</em> (<span lang="zh-Hans">意境</span>), where inner emotion merges seamlessly with mountains, rivers, and seasons.
+          </p>
+
+          <p class="directory-manifesto-zh mb-4" lang="zh-Hans">
+            数千年来，诗歌始终是中华文明的精神底色。在古典传统中，诗人不仅是文字的匠人，更是思想者、士大夫与时代良知的守望者。从《诗经》的质朴吟咏到唐宋诗词的万千气象，他们共同铸就了情景交融、物我合一的“意境”美学。
+          </p>
+
+          <p class="mb-3">
+            This directory is designed as an enduring sanctuary for readers exploring the literary heritage of China—bridging ancient brush-and-ink artistry with modern digital reading through chronological dynasties and alphabetical indices.
+          </p>
+
+          <p class="directory-manifesto-zh mb-0" lang="zh-Hans">
+            本名录致力于为您呈现一座连接古典笔墨与现代阅读的诗歌殿堂，按朝代脉络与首字母索引系统梳理历代名家群像，助您跨越时空领略中国古典诗歌的恒久魅力。
+          </p>
+        </div>
+
+        {{/* 意象索引快捷导流 */}}
+        <div class="mt-4 pt-2 is-flex is-align-items-center is-flex-wrap-wrap" style="gap: 0.5rem;">
+          <span class="is-size-7 has-text-weight-bold is-uppercase has-text-grey mr-2" style="letter-spacing: 1px;">
+            Discover by Vibe:
+          </span>
+          <a href="{{ "/poems-about-moon/" | relURL }}" class="tag-pill">#The Eternal Moon</a>
+          <a href="{{ "/chinese-poems-homesickness/" | relURL }}" class="tag-pill">#Nostalgia &amp; Roots</a>
+          <a href="{{ "/chinese-poem-lotus-flower/" | relURL }}" class="tag-pill">#Zen &amp; Purity</a>
+          <a href="{{ "/chinese-farewell-poems/" | relURL }}" class="tag-pill">#Bonds &amp; Farewell</a>
+          <a href="{{ "/chinese-spring-poems/" | relURL }}" class="tag-pill">#Spring Awakening</a>
+          <a href="{{ "/vibes-index/" | relURL }}" class="is-size-7 has-text-bamboo has-text-weight-semibold ml-1">All Vibes →</a>
+        </div>
+      </div>
+    </header>
+
+    {{/* 3. 六位核心大师卡片 (自动读取各诗人元数据与实际作品数) */}}
+    {{- $featuredSlugs := slice "li-bai" "du-fu" "bai-juyi" "su-shi" "li-qingzhao" "tao-yuanming" -}}
+    <section class="mb-6">
+      <h2 class="title is-5 is-uppercase serif has-text-centered mb-4" style="letter-spacing: 1.5px;">
+        Featured Masters
+      </h2>
+      <div class="columns is-multiline">
+        {{- range $featuredSlugs -}}
+          {{- with site.GetPage (printf "/poets/%s" .) -}}
+          {{- $avatar := .Params.portrait | default .Params.image -}}
+          {{- $poemCount := len .RegularPages -}}
+          <div class="column is-4">
+            <a href="{{ .RelPermalink }}" class="box has-text-centered is-block h-100" style="border: 1px solid #e6ece8; box-shadow: none; transition: all 0.2s ease;">
+              {{- if $avatar -}}
+              <figure class="image is-64x64 is-inline-block mb-3">
+                <img src="{{ $avatar }}" alt="{{ .Title }}" class="is-rounded" loading="lazy" style="object-fit: cover; width: 64px; height: 64px;">
+              </figure>
+              {{- end -}}
+              <h3 class="title is-5 serif has-text-dark mb-1">
+                {{ .Title }}
+                {{- with .Params.title_zh -}}
+                <span class="is-size-6 has-text-grey has-text-weight-normal" lang="zh-Hans">（{{ . }}）</span>
+                {{- end -}}
+              </h3>
+              {{- with .Params.epithet -}}
+              <p class="is-size-7 has-text-grey mb-2">{{ . }}</p>
+              {{- end -}}
+              {{- if gt $poemCount 0 -}}
+              <span class="is-size-7 has-text-bamboo has-text-weight-semibold">{{ $poemCount }} Translated Works →</span>
+              {{- end -}}
+            </a>
+          </div>
+          {{- end -}}
+        {{- end -}}
+      </div>
+    </section>
+
+    {{/* 4. 朝代快捷跳转栏 + 实时搜索框 */}}
+    {{- $dynasties := slice
+      (dict "slug" "han" "name" "Han Dynasty" "years" "202 BC–220 AD" "desc" "Foundations of Yuefu folk ballads and classical lyricism.")
+      (dict "slug" "six-dynasties" "name" "Six Dynasties" "years" "220–589 AD" "desc" "Pastoral seclusion, Jian'an vigor, and early landscape aesthetics.")
+      (dict "slug" "tang" "name" "Tang Dynasty" "years" "618–907 AD" "desc" "The Golden Age of Classical Chinese Verse.")
+      (dict "slug" "five-dynasties" "name" "Five Dynasties" "years" "907–960 AD" "desc" "Intimate lyricism and the rise of the Ci poetic form.")
+      (dict "slug" "song" "name" "Song Dynasty" "years" "960–1279 AD" "desc" "The Golden Age of Ci lyrics and philosophical reflection.")
+      (dict "slug" "yuan" "name" "Yuan Dynasty" "years" "1271–1368 AD" "desc" "Dramatic verse and Sanqu songs of reclusion.")
+      (dict "slug" "ming" "name" "Ming Dynasty" "years" "1368–1644 AD" "desc" "Literati refinement and classical revival.")
+      (dict "slug" "qing" "name" "Qing Dynasty" "years" "1644–1912 AD" "desc" "Late imperial synthesis and poignant lyricism.")
+    -}}
+
+    <div class="box mb-6" style="background-color: #ffffff; border: 1px solid #e6ece8; box-shadow: 0 2px 10px rgba(0,0,0,0.03); position: sticky; top: 0; z-index: 20;">
+      <div class="columns is-vcentered is-multiline">
+        <div class="column is-8">
+          <div class="is-flex is-flex-wrap-wrap is-align-items-center" style="gap: 0.4rem;">
+            <span class="is-size-7 has-text-weight-bold has-text-grey mr-1">DYNASTY:</span>
+            {{- range $dynasties -}}
+              {{- $dPoets := where $allPoets "Params.dynasty" .slug -}}
+              {{- if gt (len $dPoets) 0 -}}
+              <a href="#dynasty-{{ .slug }}" class="button is-small is-light" style="font-size: 0.78rem;">
+                {{ .name }} <span class="has-text-grey ml-1">({{ len $dPoets }})</span>
+              </a>
+              {{- end -}}
+            {{- end -}}
+          </div>
+        </div>
+        <div class="column is-4">
+          <input
+            id="poetFilterInput"
+            type="search"
+            class="input is-small"
+            placeholder="Filter by English or Chinese name (e.g. Li Bai / 李白)..."
+            aria-label="Filter poets">
+        </div>
+      </div>
+    </div>
+
+    {{/* 5. 按朝代时间线 + A-Z 首字母分组渲染全部诗人 */}}
+    <div id="poetsArchiveContainer">
+      {{- range $d := $dynasties -}}
+        {{- $dPoets := where $allPoets "Params.dynasty" $d.slug -}}
+        {{- if gt (len $dPoets) 0 -}}
+        <section id="dynasty-{{ $d.slug }}" class="dynasty-section mb-6" style="scroll-margin-top: 90px;">
+          <div class="mb-4" style="border-left: 4px solid #4a6741; padding-left: 1rem;">
+            <h2 class="title is-3 serif mb-1">
+              {{ $d.name }}
+              <span class="is-size-5 has-text-weight-normal has-text-grey">({{ $d.years }})</span>
+            </h2>
+            <p class="is-size-7 has-text-grey">{{ $d.desc }} · {{ len $dPoets }} Poets</p>
+          </div>
+
+          {{ $.Scratch.Set "lastLetter" "" }}
+          <div class="columns is-multiline">
+            {{- range $dPoets -}}
+              {{- $firstChar := upper (substr .Title 0 1) -}}
+              {{- if ne $firstChar ($.Scratch.Get "lastLetter") -}}
+                {{- $.Scratch.Set "lastLetter" $firstChar -}}
+                <div class="column is-12 pb-1 pt-3 letter-divider">
+                  <div id="{{ $d.slug }}-{{ $firstChar }}" class="is-size-5 has-text-weight-bold" style="color: #b5c2ba; border-bottom: 1px solid #e6ece8; padding-bottom: 0.2rem;">
+                    {{ $firstChar }}
+                  </div>
+                </div>
+              {{- end -}}
+
+              {{- $pCount := len .RegularPages -}}
+              <div
+                class="column is-3-desktop is-6-tablet poet-item"
+                data-search="{{ lower .Title }} {{ .Params.title_zh }} {{ $d.slug }}">
+                <a href="{{ .RelPermalink }}" class="box is-block py-3 px-4 h-100" style="border: 1px solid #e6ece8; box-shadow: none; transition: border-color 0.2s;">
+                  <div class="is-flex is-justify-content-space-between is-align-items-baseline">
+                    <strong class="has-text-dark serif">{{ .Title }}</strong>
+                    {{- with .Params.title_zh -}}
+                    <span class="is-size-7 has-text-grey ml-2" lang="zh-Hans">{{ . }}</span>
+                    {{- end -}}
+                  </div>
+                  {{- if gt $pCount 0 -}}
+                  <div class="is-size-7 has-text-bamboo mt-1">
+                    {{ $pCount }} {{ cond (eq $pCount 1) "poem" "poems" }}
+                  </div>
+                  {{- end -}}
+                </a>
+              </div>
+            {{- end -}}
+          </div>
+        </section>
+        {{- end -}}
+      {{- end -}}
+    </div>
+
+  </div>
+</main>
+
+{{/* 轻量前端实时过滤脚本 */}}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const input = document.getElementById('poetFilterInput');
+  if (!input) return;
+
+  input.addEventListener('input', function () {
+    const q = this.value.trim().toLowerCase();
+    const sections = document.querySelectorAll('.dynasty-section');
+
+    sections.forEach(function (sec) {
+      let visibleCount = 0;
+      sec.querySelectorAll('.poet-item').forEach(function (item) {
+        const hay = item.getAttribute('data-search') || '';
+        const match = !q || hay.includes(q);
+        item.style.display = match ? '' : 'none';
+        if (match) visibleCount++;
+      });
+      // 搜索时隐藏空白字母分隔符，清空搜索时恢复
+      sec.querySelectorAll('.letter-divider').forEach(function (div) {
+        div.style.display = q ? 'none' : '';
+      });
+      sec.style.display = visibleCount > 0 ? '' : 'none';
+    });
+  });
+});
+</script>
+
+{{- end -}}

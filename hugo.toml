@@ -1,0 +1,60 @@
+baseURL = "https://www.cn-poetry.com/"
+languageCode = "en"
+title = "Classical Chinese Poetry"
+enableRobotsTXT = true
+
+# 历史旧 URL 的真 301 统一交由 Cloudflare Pages _redirects 处理（由 REDIRECTS 输出格式在构建时
+# 从各页面 front matter 的 aliases 自动生成），不再生成 alias meta-refresh 跳转页。
+# 注意：启用后必须删除 static/_redirects（避免与构建输出同路径冲突），手写规则移至 layouts/index.redirects.txt 模板顶部。
+disableAliases = true
+
+# 从 Git 提交历史读取每个文件的最后修改时间，供 sitemap.xml 输出 lastmod
+# （需要仓库包含 .git 历史；Cloudflare Pages 默认完整克隆，可正常工作）
+enableGitInfo = true
+
+# 仅保留朝代分类法；禁用 tags/categories/vibe，避免自动生成冗余的薄内容分类页
+[taxonomies]
+  dynasty = "dynasties"
+
+# 保持干净的 URL 结构，无缝兼容旧路径：
+# 1. poets 下的诗人主页与单首诗歌扁平化到 /<poet-slug>/ 与 /<poet-slug>/<poem-slug>/
+# 2. vibes-index 下的主题单页直接映射到根目录 /<vibe-slug>/，总索引 _index.md 仍保持 /vibes-index/
+# 3. classical-chinese-poetry-forms 下的体裁详情页映射到根目录 /<form-slug>/，总览页仍保持 /classical-chinese-poetry-forms/
+[permalinks]
+  [permalinks.page]
+    poets = "/:sections[1]/:slug/"
+    vibes-index = "/:contentbasename/"
+    classical-chinese-poetry-forms = "/:contentbasename/"
+  [permalinks.section]
+    poets = "/:sections[1]/"
+    classical-chinese-poetry-forms = "/classical-chinese-poetry-forms/"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      # 允许 Markdown 正文中保留 <span lang="zh-Hans"> 等语义标签
+      unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON", "REDIRECTS"]
+
+[outputFormats.JSON]
+  mediaType = "application/json"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
+
+# Cloudflare Pages 跳转规则输出（产物为根目录 _redirects）
+# 自定义无扩展名媒体类型，避免 Hugo 自动追加 .txt 后缀
+[mediaTypes]
+  [mediaTypes."text/x-redirects"]
+    suffixes = [""]
+
+[outputFormats.REDIRECTS]
+  mediaType = "text/x-redirects"
+  baseName = "_redirects"
+  isPlainText = true
+  notAlternative = true
+
+[build]
+  writeStats = true

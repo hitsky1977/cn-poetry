@@ -1,0 +1,97 @@
+{{- define "main" -}}
+
+{{- $pages := .Pages.ByWeight -}}
+
+
+
+<main class="section pt-5 pb-6">
+  <div class="container">
+
+    {{/* 2. 顶部导语与横幅区 */}}
+    <header class="vibes-header has-text-centered mb-6">
+      <h1 class="title is-2 serif mb-2">{{ .Title }}</h1>
+      {{- with .Params.title_zh -}}
+      <p class="subtitle is-6 has-text-grey mb-4" lang="zh-Hans">{{ . }}</p>
+      {{- end -}}
+
+      {{- with .Params.banner -}}
+      <figure class="image vibes-hero-figure mb-5">
+        <img src="{{ . }}" alt="{{ $.Title }}" loading="eager" decoding="async">
+      </figure>
+      {{- end -}}
+
+      {{- with .Params.lead_en -}}
+      <p class="subtitle is-4 has-text-bamboo is-italic mb-3">{{ . }}</p>
+      {{- end -}}
+
+      <div class="vibes-intro-copy">
+        {{- with .Params.desc_en -}}
+        <p class="has-text-grey-dark mb-3" style="line-height: 1.8;">{{ . }}</p>
+        {{- end -}}
+        {{- with .Params.desc_zh -}}
+        <p class="has-text-grey mb-0" lang="zh-Hans" style="line-height: 1.8;">{{ . }}</p>
+        {{- end -}}
+        {{- if .Content -}}
+        <div class="content has-text-grey-dark mt-3" style="line-height: 1.8;">
+          {{ .Content }}
+        </div>
+        {{- end -}}
+      </div>
+    </header>
+
+    {{/* 3. 已上线主题 + 规划中主题网格 */}}
+    <section class="vibes-section">
+      <div class="columns is-multiline">
+
+        {{/* 已上线主题（来自 content/vibes-index/*.md） */}}
+        {{- range $pages -}}
+        <div class="column is-4-desktop is-6-tablet">
+          <a href="{{ .RelPermalink }}" class="box vibe-card is-active">
+            <div class="vibe-card-top">
+              <span class="vibe-icon has-text-bamboo" aria-hidden="true">
+                {{- partial "vibe-icon.html" (.Params.icon | default "book") -}}
+              </span>
+              <span class="vibe-status is-active">Explore</span>
+            </div>
+
+            <h2 class="title is-5 serif mb-1">{{ .Title }}</h2>
+            {{- with .Params.subtitle -}}
+            <p class="is-size-7 has-text-grey mb-4">{{ . }}</p>
+            {{- end -}}
+
+            {{- with .Params.quote_zh -}}
+            <p class="vibe-quote" lang="zh-Hans">{{ . }}</p>
+            {{- end -}}
+          </a>
+        </div>
+        {{- end -}}
+
+        {{/* 规划中主题（来自 _index.md 的 planned_vibes） */}}
+        {{- range .Params.planned_vibes -}}
+        <div class="column is-4-desktop is-6-tablet">
+          <div class="box vibe-card is-planned" aria-disabled="true">
+            <div class="vibe-card-top">
+              <span class="vibe-icon" aria-hidden="true">
+                {{- partial "vibe-icon.html" (.icon | default "clock") -}}
+              </span>
+              <span class="vibe-status is-planned">Coming Soon</span>
+            </div>
+
+            <h2 class="title is-5 serif mb-1">{{ .title }}</h2>
+            {{- with .subtitle -}}
+            <p class="is-size-7 has-text-grey mb-4">{{ . }}</p>
+            {{- end -}}
+
+            {{- with .quote_zh -}}
+            <p class="vibe-quote" lang="zh-Hans">{{ . }}</p>
+            {{- end -}}
+          </div>
+        </div>
+        {{- end -}}
+
+      </div>
+    </section>
+
+  </div>
+</main>
+{{- end -}}

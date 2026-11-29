@@ -1,0 +1,229 @@
+{{- define "main" -}}
+
+{{- $slug := .Data.Term -}}
+{{- $poetsSection := site.GetPage "/poets" -}}
+{{- $dynastyPoets := slice -}}
+{{- if $poetsSection -}}
+  {{- $dynastyPoets = sort (where $poetsSection.Sections "Params.dynasty" $slug) "Title" "asc" -}}
+{{- end -}}
+{{- $dynastyPoems := where (where site.RegularPages "Section" "poets") "Params.dynasty" $slug -}}
+{{- $displayTitle := .Title | default (printf "%s Dynasty Poetry" (humanize $slug)) -}}
+
+{{/* CollectionPage 结构化数据 */}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "{{ $displayTitle }}",
+  "description": "{{ .Description | default (printf "Classical Chinese poetry from the %s Dynasty in English translation." (humanize $slug)) }}",
+  "url": "{{ .Permalink }}",
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": {{ len $dynastyPoems }},
+    "itemListElement": [
+      {{- range $idx, $poet := first 8 $dynastyPoets -}}
+      {{- if gt $idx 0 }},{{ end }}
+      {
+        "@type": "ListItem",
+        "position": {{ add $idx 1 }},
+        "url": "{{ $poet.Permalink }}",
+        "name": "Poetry of {{ $poet.Title }}"
+      }
+      {{- end -}}
+    ]
+  }
+}
+</script>
+
+
+<main class="section pt-5 pb-6">
+  <div class="container">
+
+    {{/* 2. 朝代头部导读与封面图 */}}
+    <header class="columns is-variable is-7 is-vcentered mb-6">
+      <div class="column {{ if .Params.image }}is-9{{ else }}is-12{{ end }}">
+        <h1 class="title is-2 serif mb-2">
+          {{ $displayTitle }}
+          {{- with .Params.title_zh -}}
+          <span class="is-size-4 has-text-weight-normal has-text-grey" lang="zh-Hans">（{{ . }}）</span>
+          {{- end -}}
+        </h1>
+        {{- with .Params.years -}}
+        <p class="subtitle is-6 has-text-bamboo has-text-weight-semibold mb-4">
+          {{ . }} · {{ len $dynastyPoets }} Poets · {{ len $dynastyPoems }} Translated Poems
+        </p>
+        {{- end -}}
+
+        <div class="content has-text-grey-dark" style="line-height: 1.8;">
+          {{- if .Content -}}
+            {{ .Content }}
+          {{- else -}}
+            <p>Explore curated English translations, historical context, and literary analysis of classical Chinese poetry written during the <strong>{{ humanize $slug }} Dynasty</strong>.</p>
+          {{- end -}}
+        </div>
+      </div>
+
+      {{- with .Params.image -}}
+      <div class="column is-3 has-text-centered">
+        <figure class="image is-inline-block" style="max-width: 240px;">
+          <img src="{{ . }}" alt="{{ $displayTitle }}" style="border-radius: 6px; box-shadow: 0 6px 20px rgba(0,0,0,0.08);">
+        </figure>
+      </div>
+      {{- end -}}
+    </header>
+
+    {{/* 3. 朝代分期时间轴（如初唐、盛唐、中唐、晚唐） */}}
+    {{- with .Params.timeline -}}
+    <section class="mb-6">
+      <div class="columns is-multiline">
+        {{- range . -}}
+        <div class="column is-3-desktop is-6-tablet">
+          <div class="box has-text-centered h-100" style="background-color: #f8faf9; border: 1px solid #e6ece8; border-top: 3px solid #4a6741; box-shadow: none;">
+            <p class="title is-5 serif has-text-dark mb-1">{{ .period }}</p>
+            <p class="is-size-7 is-uppercase has-text-bamboo has-text-weight-bold" style="letter-spacing: 1px;">{{ .era }}</p>
+          </div>
+        </div>
+        {{- end -}}
+      </div>
+    </section>
+    {{- end -}}
+
+    {{/* 4. 代表风格与核心诗人卡片 */}}
+    {{- with .Params.vibe_masters -}}
+    <section class="mb-6">
+      <div class="columns is-multiline">
+        {{- range . -}}
+          {{- $vibeTitle := .vibe -}}
+          {{- $poetPage := site.GetPage (printf "/poets/%s" .slug) -}}
+          {{- if $poetPage -}}
+          <div class="column is-3-desktop is-6-tablet">
+            <a href="{{ $poetPage.RelPermalink }}" class="box has-text-centered is-block h-100" style="border: 1px solid #e6ece8; box-shadow: none; transition: all 0.2s;">
+              <p class="title is-5 serif has-text-dark mb-1">{{ $vibeTitle }}</p>
+              <p class="is-size-7 has-text-bamboo has-text-weight-semibold">
+                {{ $poetPage.Title }}
+                {{- with $poetPage.Params.title_zh }} <span lang="zh-Hans">（{{ . }}）</span>{{ end }} →
+              </p>
+            </a>
+          </div>
+          {{- end -}}
+        {{- end -}}
+      </div>
+    </section>
+    {{- end -}}
+
+    {{/* 5. 必读经典 (Must-read Classics：优先读 Front Matter 指定的精选诗，不足 6 首自动用有配图的本朝诗歌补齐) */}}
+    {{- $classicPages := slice -}}
+    {{- range .Params.featured_poems -}}
+      {{- with site.GetPage . -}}
+        {{- $classicPages = $classicPages | append . -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if lt (len $classicPages) 6 -}}
+      {{- $illustrated := where $dynastyPoems "Params.image" "!=" nil -}}
+      {{- range $illustrated -}}
+        {{- if lt (len $classicPages) 6 -}}
+          {{- if not (in $classicPages .) -}}
+            {{- $classicPages = $classicPages | append . -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{- if gt (len $classicPages) 0 -}}
+    <section class="mb-6">
+      <h2 class="title is-4 serif mb-4" style="border-left: 4px solid #4a6741; padding-left: 0.85rem;">
+        Must-Read Classics
+      </h2>
+      <div class="columns is-multiline">
+        {{- range first 6 $classicPages -}}
+        {{- $pUrl := .RelPermalink -}}
+        {{- $pTitle := .Title -}}
+        {{- $pZh := .Params.title_zh -}}
+        {{- $pPoet := cond (ne .Parent nil) .Parent.Title (humanize (.Params.poet | default "")) -}}
+        <div class="column is-4-desktop is-6-tablet">
+          <a href="{{ $pUrl }}" class="box is-block h-100 p-0" style="border: 1px solid #e6ece8; box-shadow: none; overflow: hidden;">
+            {{- with .Params.image -}}
+            <figure class="image is-16by9 mb-0">
+              <img src="{{ . }}" alt="{{ $pTitle }}" loading="lazy" style="object-fit: cover;">
+            </figure>
+            {{- end -}}
+            <div class="p-4">
+              <h3 class="title is-6 serif has-text-bamboo mb-1">{{ $pTitle }}</h3>
+              <p class="is-size-7 has-text-grey mb-0">
+                {{- if $pPoet -}}{{ $pPoet }}{{- end -}}
+                {{- with $pZh }} · <span lang="zh-Hans">{{ . }}</span>{{- end -}}
+              </p>
+            </div>
+          </a>
+        </div>
+        {{- end -}}
+      </div>
+    </section>
+    {{- end -}}
+
+    {{/* 6. 本朝诗人名录与代表作 (动态生成全部诗人，零遗漏) */}}
+    {{- if gt (len $dynastyPoets) 0 -}}
+    <section class="pt-5 mb-6" style="border-top: 1px solid #e6ece8;">
+      <div class="is-flex is-justify-content-space-between is-align-items-baseline is-flex-wrap-wrap mb-4">
+        <h2 class="title is-4 serif mb-1">The Masters' Directory ({{ len $dynastyPoets }} Poets)</h2>
+        <a href="{{ "/poets/" | relURL }}" class="is-size-7 has-text-bamboo has-text-weight-semibold">View All Dynasties →</a>
+      </div>
+
+      <div class="columns is-multiline">
+        {{- range $dynastyPoets -}}
+        {{- $poetUrl := .RelPermalink -}}
+        {{- $poetTitle := .Title -}}
+        {{- $poetZh := .Params.title_zh -}}
+        {{- $avatar := .Params.portrait | default .Params.image -}}
+        {{- $poems := .RegularPages -}}
+        <div class="column is-4-desktop is-6-tablet">
+          <div class="box h-100 p-4" style="border: 1px solid #e6ece8; box-shadow: none;">
+            <div class="is-flex is-align-items-start">
+              {{- if $avatar -}}
+              <figure class="image is-48x48 mr-3 mb-0" style="flex-shrink: 0;">
+                <img src="{{ $avatar }}" alt="{{ $poetTitle }}" class="is-rounded" loading="lazy" style="width: 48px; height: 48px; object-fit: cover;">
+              </figure>
+              {{- else -}}
+              <div class="mr-3 has-text-centered has-text-weight-bold serif" style="width: 48px; height: 48px; line-height: 48px; border-radius: 50%; background-color: #eef3ef; color: #4a6741; flex-shrink: 0;">
+                {{ upper (substr $poetTitle 0 1) }}
+              </div>
+              {{- end -}}
+
+              <div style="min-width: 0; flex: 1;">
+                <h3 class="title is-5 serif mb-1">
+                  <a href="{{ $poetUrl }}" class="has-text-dark">{{ $poetTitle }}</a>
+                  {{- with $poetZh -}}
+                  <span class="is-size-7 has-text-grey has-text-weight-normal" lang="zh-Hans"> {{ . }}</span>
+                  {{- end -}}
+                </h3>
+
+                {{- if gt (len $poems) 0 -}}
+                <ul class="is-size-7 mb-0" style="line-height: 1.75;">
+                  {{- range first 3 $poems -}}
+                  <li style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                    <a href="{{ .RelPermalink }}" class="has-text-grey-dark">• {{ .Title }}</a>
+                  </li>
+                  {{- end -}}
+                </ul>
+                {{- else if .Params.epithet -}}
+                <p class="is-size-7 has-text-grey mb-0">{{ .Params.epithet }}</p>
+                {{- end -}}
+              </div>
+            </div>
+          </div>
+        </div>
+        {{- end -}}
+      </div>
+    </section>
+    {{- end -}}
+
+    {{/* 7. 底部历史补充说明 */}}
+    {{- with .Params.historical_note -}}
+    <section class="box" style="background-color: #f8faf9; border: 1px solid #e6ece8; box-shadow: none;">
+      <p class="is-size-7 has-text-grey-dark mb-0" style="line-height: 1.8;">{{ . }}</p>
+    </section>
+    {{- end -}}
+
+  </div>
+</main>
+{{- end -}}

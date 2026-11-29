@@ -1,0 +1,70 @@
+{{- if and (not .IsHome) (ne .Kind "404") (ne .Params.breadcrumb false) -}}
+{{- $hasPoetParent := and .Parent (in (slice "poet" "poets") .Parent.Type) (ne .Parent.RelPermalink ("/poets/" | relURL)) -}}
+{{- $isPoemPage := and .IsPage (or $hasPoetParent (eq .Section "poets")) -}}
+
+{{- /* 当前页面包屑标签 */ -}}
+{{- $currentLabel := .Title -}}
+{{- if .Params.breadcrumb_title -}}
+  {{- $currentLabel = .Params.breadcrumb_title -}}
+{{- else if ne .LinkTitle .Title -}}
+  {{- $currentLabel = .LinkTitle -}}
+{{- else if not $isPoemPage -}}
+  {{- $slug := path.Base (strings.TrimRight "/" .RelPermalink) -}}
+  {{- if and $slug (ne $slug ".") (ne $slug "/") -}}
+    {{- $currentLabel = title (humanize $slug) -}}
+  {{- end -}}
+{{- end -}}
+{{- $currentLabel = replaceRE `\s*[|\-–—]\s*CN-Poetry.*$` "" $currentLabel -}}
+
+<nav class="site-breadcrumb" aria-label="Breadcrumb">
+  <div class="container">
+    <div class="breadcrumb mb-0">
+      <ul>
+        <li><a href="{{ "/" | relURL }}" title="Classical Chinese Poetry">Home</a></li>
+
+        {{- if $isPoemPage -}}
+          {{- $poetName := humanize (.Params.poet | default "") -}}
+          {{- $poetUrl := "/poets/" | relURL -}}
+          {{- if $hasPoetParent -}}
+            {{- $poetUrl = .Parent.RelPermalink -}}
+            {{- if .Parent.Params.breadcrumb_title -}}
+              {{- $poetName = .Parent.Params.breadcrumb_title -}}
+            {{- else if ne .Parent.LinkTitle .Parent.Title -}}
+              {{- $poetName = .Parent.LinkTitle -}}
+            {{- else -}}
+              {{- $pSlug := path.Base (strings.TrimRight "/" .Parent.RelPermalink) -}}
+              {{- if and $pSlug (ne $pSlug ".") (ne $pSlug "/") -}}
+                {{- $poetName = title (humanize $pSlug) -}}
+              {{- else -}}
+                {{- $poetName = .Parent.Title -}}
+              {{- end -}}
+            {{- end -}}
+          {{- end -}}
+          {{- if $poetName -}}
+          <li><a href="{{ $poetUrl }}" title="{{ $poetName }}">{{ $poetName }}</a></li>
+          {{- end -}}
+        {{- else -}}
+          {{- range .Ancestors.Reverse -}}
+            {{- if not .IsHome -}}
+              {{- $ancestorLabel := .Title -}}
+              {{- if .Params.breadcrumb_title -}}
+                {{- $ancestorLabel = .Params.breadcrumb_title -}}
+              {{- else if ne .LinkTitle .Title -}}
+                {{- $ancestorLabel = .LinkTitle -}}
+              {{- else -}}
+                {{- $aSlug := path.Base (strings.TrimRight "/" .RelPermalink) -}}
+                {{- if and $aSlug (ne $aSlug ".") (ne $aSlug "/") -}}
+                  {{- $ancestorLabel = title (humanize $aSlug) -}}
+                {{- end -}}
+              {{- end -}}
+              <li><a href="{{ .RelPermalink }}" title="{{ .Title }}">{{ $ancestorLabel }}</a></li>
+            {{- end -}}
+          {{- end -}}
+        {{- end -}}
+
+        <li class="is-active"><a href="#" aria-current="page">{{ $currentLabel }}</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+{{- end -}}

@@ -1,0 +1,355 @@
+{{- define "main" -}}
+
+{{/* 结构化数据 */}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Classical Chinese Poetry Forms: Shi, Yuefu, Fu, Ci, Qu & Regulated Verse",
+  "description": {{ .Description | jsonify }},
+  "url": "{{ .Permalink }}",
+  "author": {
+    "@type": "Organization",
+    "name": "CN-Poetry"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CN-Poetry",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://static.cn-poetry.com/poetry-ico.png"
+    }
+  }
+}
+</script>
+
+<main class="section pt-5 pb-6">
+  <div class="container">
+
+    {{/* 1. 页头与导读 */}}
+    <header class="mb-6">
+      <div class="has-text-centered mb-5">
+        <h1 class="title is-2 serif mb-2">
+          Classical Chinese Poetry Forms
+          <span class="is-size-4 has-text-weight-normal has-text-grey" lang="zh-Hans">（中国古典诗歌体裁）</span>
+        </h1>
+        <p class="subtitle is-6 has-text-bamboo has-text-weight-semibold">
+          From Ancient Ballads to Tang Regulated Verse &amp; Song Melodic Lyrics
+        </p>
+      </div>
+
+      <div class="box" style="background-color: #f8faf9; border: 1px solid #e6ece8; box-shadow: none; line-height: 1.8;">
+        <div class="columns is-vcentered">
+          <div class="column is-3 has-text-centered">
+            <img
+              src="https://static.cn-poetry.com/classical-chinese-poetry-forms.jpg"
+              onerror="this.onerror=null;this.src='https://static.cn-poetry.com/poem-photo.webp';"
+              alt="Classical Chinese Poetry Forms"
+              style="border-radius: 6px; max-width: 220px; width: 100%; height: auto;">
+          </div>
+          <div class="column is-9">
+            <p class="has-text-grey-dark mb-3">
+              Classical Chinese poetry forms are poetic modes which typify traditional verse written in Literary Chinese. These forms are not merely technical structures, but vessels of the soul—ranging from the disciplined tonal symmetry of <strong>Regulated Verse (Shi)</strong> to the musical phrasing of <strong>Lyric Poetry (Ci)</strong>.
+            </p>
+            <p class="has-text-grey-dark mb-0">
+              Attested as early as the <em>Classic of Poetry</em> (11th–7th century BCE), these forms encompass specific rules of <strong>meter</strong> (characters per line and line count), <strong>rhythm</strong> (caesuras and rhyme), and <strong>tonal contour</strong> (<span lang="zh-Hans">平仄</span>), reaching their architectural peak during the Tang and Song dynasties.
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    {{/* 2. 五大宏观体裁 (Shi, Yuefu, Fu, Ci, Qu) */}}
+    {{- $macroForms := slice
+      (dict
+        "title" "Shi"
+        "zh" "诗"
+        "tagline" "The Classical Pillar"
+        "url" "/shi-poetry/"
+        "img" "https://static.cn-poetry.com/shi-form.jpg"
+        "desc" "The most enduring form of Chinese verse, encompassing both ancient-style poems and strict Tang dynasty regulated meters."
+      )
+      (dict
+        "title" "Yuefu"
+        "zh" "乐府"
+        "tagline" "The Folk Echoes"
+        "url" "/yuefu-poetry/"
+        "img" "https://static.cn-poetry.com/yuefu-form.jpg"
+        "desc" "Originally folk songs collected by the imperial Music Bureau, capturing the narrative pulse of daily life, frontier war, and social realism."
+      )
+      (dict
+        "title" "Fu"
+        "zh" "赋"
+        "tagline" "The Rhapsodic Canvas"
+        "url" "/fu-poetry/"
+        "img" "https://static.cn-poetry.com/fu-form.jpg"
+        "desc" "A grand, semi-metrical form blending rhymed verse and rhythmic prose to paint panoramic portraits of capitals, nature, and philosophy."
+      )
+      (dict
+        "title" "Ci"
+        "zh" "词"
+        "tagline" "The Melodic Soul"
+        "url" "/ci-poetry/"
+        "img" "https://static.cn-poetry.com/ci-form.jpg"
+        "desc" "Born as lyrics set to musical tunes (Cipai) with unequal line lengths, celebrated for emotional nuance and Song dynasty elegance."
+      )
+      (dict
+        "title" "Qu"
+        "zh" "曲"
+        "tagline" "The Vibrant Aria"
+        "url" "/qu-poetry/"
+        "img" "https://static.cn-poetry.com/qu-form.jpg"
+        "desc" "The colloquial yet expressive dramatic verse of the Yuan dynasty, featuring extra padding syllables (Chenzi) and vivid wit."
+      )
+    -}}
+
+    <section class="mb-6">
+      <div class="mb-4" style="border-left: 4px solid #4a6741; padding-left: 1rem;">
+        <h2 class="title is-3 serif mb-1">
+          Five Foundational Modes
+          <span class="is-size-5 has-text-weight-normal has-text-grey" lang="zh-Hans">（五大古典诗体）</span>
+        </h2>
+        <p class="is-size-7 has-text-grey">The major literary genres spanning from the Han dynasty through the Yuan dynasty.</p>
+      </div>
+
+      <div class="columns is-multiline">
+        {{- range $macroForms -}}
+        <div class="column is-4-desktop is-6-tablet">
+          <a href="{{ .url | relURL }}" class="box has-text-centered is-block h-100" style="border: 1px solid #e6ece8; box-shadow: none; transition: all 0.2s ease;">
+            <figure class="image is-96x96 is-inline-block mb-3">
+              <img
+                src="{{ .img }}"
+                onerror="this.onerror=null;this.src='https://static.cn-poetry.com/poem-photo.webp';"
+                alt="{{ .title }} ({{ .zh }})"
+                class="is-rounded"
+                loading="lazy"
+                style="object-fit: cover; width: 96px; height: 96px;">
+            </figure>
+            <h3 class="title is-5 serif has-text-dark mb-1">
+              {{ .title }} <span class="has-text-grey has-text-weight-normal" lang="zh-Hans">（{{ .zh }}）</span>
+            </h3>
+            <p class="is-size-7 has-text-bamboo has-text-weight-bold is-uppercase mb-2" style="letter-spacing: 0.8px;">
+              {{ .tagline }}
+            </p>
+            <p class="is-size-7 has-text-grey-dark mb-0" style="line-height: 1.65;">
+              {{ .desc }}
+            </p>
+          </a>
+        </div>
+        {{- end -}}
+      </div>
+    </section>
+
+    {{/* 3. 近体诗与古体诗细分格律（五言绝句、七言绝句、五言律诗、七言律诗、古体诗、排律） */}}
+    {{- $subForms := slice
+      (dict
+        "zh" "五言绝句"
+        "pinyin" "Wǔyán Juéjù"
+        "en" "Five-Character Quatrain"
+        "url" "/wuyan-jueju/"
+        "structure" "4 lines × 5 chars (20 chars)"
+        "rhyme" "Lines 2 & 4 (Line 1 optional); strict Ping-Ze"
+        "desc" "The most distilled jewel of Chinese verse. With only twenty characters, every word carries immense weight, favoring sudden epiphany, sparse landscape imagery, and lingering resonance."
+        "examples" "Wang Wei — Deer Park (《鹿柴》); Li Bai — Quiet Night Thought (《静夜思》)"
+        "guideLabel" "Explore Wuyan Jueju →"
+      )
+      (dict
+        "zh" "七言绝句"
+        "pinyin" "Qīyán Juéjù"
+        "en" "Seven-Character Quatrain"
+        "url" "/qiyan-jueju/"
+        "structure" "4 lines × 7 chars (28 chars)"
+        "rhyme" "Usually Lines 1, 2 & 4; strict Ping-Ze"
+        "desc" "Adding two syllables per line opens room for sweeping narrative, emotional turns in the third line (Zhuan), and musical cadence—ideal for farewells, frontier ballads, and historical reflection."
+        "examples" "Wang Han — Song of Liangzhou (《凉州词》); Zhang Ji — Maple Bridge Night Mooring (《枫桥夜泊》)"
+        "guideLabel" "Explore Qiyan Jueju →"
+      )
+      (dict
+        "zh" "五言律诗"
+        "pinyin" "Wǔyán Lǜshī"
+        "en" "Five-Character Regulated Verse"
+        "url" "/wuyan-lvshi/"
+        "structure" "8 lines × 5 chars (40 chars)"
+        "rhyme" "Even lines (2, 4, 6, 8); strict middle-couplet parallelism"
+        "desc" "An eight-line architectural masterpiece requiring strict tonal alternation and exact grammatical parallelism (Duizhang) in the second and third couplets, balancing restraint with depth."
+        "examples" "Du Fu — Spring Prospect (《春望》); Wang Wei — Autumn Evening in the Mountains (《山居秋暝》)"
+        "guideLabel" "Explore Wuyan Lüshi →"
+      )
+      (dict
+        "zh" "七言律诗"
+        "pinyin" "Qīyán Lǜshī"
+        "en" "Seven-Character Regulated Verse"
+        "url" "/qiyan-lvshi/"
+        "structure" "8 lines × 7 chars (56 chars)"
+        "rhyme" "Even lines (2, 4, 6, 8); dense imagery & antithesis"
+        "desc" "Considered the most demanding peak of classical craftsmanship. Its fifty-six characters combine intricate parallelism with grand historical vision and dense poetic allusion."
+        "examples" "Cui Hao — Yellow Crane Tower (《黄鹤楼》); Du Fu — Autumn Meditations (《秋兴八首》)"
+        "guideLabel" "Explore Qiyan Lüshi →"
+      )
+      (dict
+        "zh" "古体诗 / 古风"
+        "pinyin" "Gǔtǐshī / Gǔfēng"
+        "en" "Ancient-Style Verse"
+        "url" "/gutishi/"
+        "structure" "Variable length (5-, 7-, or mixed-character lines)"
+        "rhyme" "Flexible rhyme changes; free from Tang tonal rules"
+        "desc" "Rooted in pre-Tang traditions and revived by Tang masters for unbridled expression. Free from strict Ping-Ze constraints, it excels at long narrative ballads and philosophical monologues."
+        "examples" "Li Bai — Invitation to Wine (《将进酒》); Bai Juyi — Song of Everlasting Sorrow (《长恨歌》)"
+        "guideLabel" "Explore Gutishi →"
+      )
+      (dict
+        "zh" "排律"
+        "pinyin" "Páilǜ"
+        "en" "Extended Regulated Verse"
+        "url" "/pailv/"
+        "structure" "10 to 100+ lines (5 or 7 chars per line)"
+        "rhyme" "Single even-tone rhyme throughout; all inner couplets parallel"
+        "desc" "An expanded form of Lüshi in which every couplet between the opening and closing pairs must maintain strict parallelism, widely used in imperial examinations and formal tribute poems."
+        "examples" "Bai Juyi — Substituted for a Letter (《代书诗一百韵寄微之》)"
+        "guideLabel" "Explore Pailü →"
+      )
+    -}}
+
+    <section class="mb-6">
+      <div class="mb-4" style="border-left: 4px solid #4a6741; padding-left: 1rem;">
+        <h2 class="title is-3 serif mb-1">
+          Meter &amp; Sub-Forms of Shi Poetry
+          <span class="is-size-5 has-text-weight-normal has-text-grey" lang="zh-Hans">（近体诗与古体诗格律细分）</span>
+        </h2>
+        <p class="is-size-7 has-text-grey">How line length, tonal balance, and parallelism define classical Chinese poetic structures.</p>
+      </div>
+
+      {{/* 格律速查对照表 */}}
+      <div class="box mb-5 p-0" style="border: 1px solid #e6ece8; box-shadow: none; overflow: hidden;">
+        <div class="table-container mb-0">
+          <table class="table is-fullwidth is-hoverable mb-0 is-size-7">
+            <thead style="background-color: #f8faf9;">
+              <tr>
+                <th class="py-3 px-4">Form (<span lang="zh-Hans">体裁</span>)</th>
+                <th class="py-3 px-4">English Name</th>
+                <th class="py-3 px-4">Line Structure</th>
+                <th class="py-3 px-4">Rhyme &amp; Tonal Rules</th>
+              </tr>
+            </thead>
+            <tbody>
+              {{- range $subForms -}}
+              <tr>
+                <td class="py-3 px-4 has-text-weight-bold has-text-dark">
+                  <span lang="zh-Hans">{{ .zh }}</span> <span class="has-text-grey has-text-weight-normal">({{ .pinyin }})</span>
+                </td>
+                <td class="py-3 px-4">
+                  <a href="{{ .url | relURL }}" class="has-text-bamboo has-text-weight-semibold">{{ .en }}</a>
+                </td>
+                <td class="py-3 px-4">{{ .structure }}</td>
+                <td class="py-3 px-4 has-text-grey-dark">{{ .rhyme }}</td>
+              </tr>
+              {{- end -}}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      {{/* 六大细分体裁详情卡片 */}}
+      <div class="columns is-multiline">
+        {{- range $subForms -}}
+        <div class="column is-6">
+          <div class="box h-100" style="border: 1px solid #e6ece8; box-shadow: none;">
+            <div class="is-flex is-justify-content-space-between is-align-items-baseline mb-2">
+              <h3 class="title is-5 serif has-text-dark mb-0">
+                <a href="{{ .url | relURL }}" class="has-text-dark">
+                  {{ .en }}
+                  <span class="is-size-6 has-text-grey has-text-weight-normal" lang="zh-Hans">（{{ .zh }}）</span>
+                </a>
+              </h3>
+              <span class="tag is-light has-text-bamboo has-text-weight-semibold">{{ .structure }}</span>
+            </div>
+            <p class="is-size-7 has-text-grey-dark mb-3" style="line-height: 1.7;">
+              {{ .desc }}
+            </p>
+            <div class="is-size-7 has-text-grey pt-2" style="border-top: 1px dashed #e6ece8;">
+              <strong class="has-text-dark">Masterpieces:</strong> {{ .examples }}
+              {{- if .url -}}
+              <div class="mt-2">
+                <a href="{{ .url | relURL }}" class="has-text-bamboo has-text-weight-semibold">{{ .guideLabel }}</a>
+              </div>
+              {{- end -}}
+            </div>
+          </div>
+        </div>
+        {{- end -}}
+      </div>
+    </section>
+
+    {{/* 4. 意象主题横向导流 */}}
+    <section class="box mb-6" style="background-color: #f8faf9; border: 1px solid #e6ece8; box-shadow: none;">
+      <div class="columns is-vcentered">
+        <div class="column is-8">
+          <h2 class="title is-5 serif has-text-dark mb-2">Looking for a Specific Mood or Imagery?</h2>
+          <p class="is-size-7 has-text-grey-dark mb-0" style="line-height: 1.65;">
+            Beyond meter and form, explore poems curated by emotional atmosphere—from moonlit nostalgia and farewell wine to lotus purity and spring renewal.
+          </p>
+        </div>
+        <div class="column is-4 has-text-right-desktop">
+          <a href="{{ "/vibes-index/" | relURL }}" class="button btn-bamboo-outline">
+            Explore Vibe Index →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    {{/* 5. 代表作阅读推荐（动态读取真实 Hugo 页面） */}}
+    {{- $featuredPoemSlugs := slice
+      "changgan-song"
+      "summit-temple"
+      "mid-autumn-festival-sushi"
+      "invitation-to-wine"
+      "question-answer-in-mountains"
+      "cold-sheet"
+    -}}
+    {{- $poemsSection := where site.RegularPages "Section" "poets" -}}
+    {{- $matchedPoems := slice -}}
+    {{- range $slug := $featuredPoemSlugs -}}
+      {{- range where $poemsSection "File.ContentBaseName" $slug -}}
+        {{- $matchedPoems = $matchedPoems | append . -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if lt (len $matchedPoems) 3 -}}
+      {{- $matchedPoems = first 6 $poemsSection -}}
+    {{- end -}}
+
+    {{- if gt (len $matchedPoems) 0 -}}
+    <section>
+      <div class="mb-4" style="border-left: 4px solid #4a6741; padding-left: 1rem;">
+        <h2 class="title is-4 serif mb-1">Famous Classical Chinese Poems</h2>
+        <p class="is-size-7 has-text-grey">Read annotated translations exemplifying Shi, Yuefu, and Ci forms.</p>
+      </div>
+
+      <div class="columns is-multiline">
+        {{- range first 6 $matchedPoems -}}
+        {{- $thumb := .Params.image | default "https://static.cn-poetry.com/poem-photo.webp" -}}
+        <div class="column is-4-desktop is-6-tablet">
+          <a href="{{ .RelPermalink }}" class="box p-0 is-block h-100" style="border: 1px solid #e6ece8; box-shadow: none; overflow: hidden;">
+            <div style="height: 170px; overflow: hidden; background-color: #f3f6f4;">
+              <img
+                src="{{ $thumb }}"
+                onerror="this.onerror=null;this.src='https://static.cn-poetry.com/poem-photo.webp';"
+                alt="{{ .Title }}"
+                loading="lazy"
+                style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="p-4">
+              <h3 class="title is-6 serif has-text-dark mb-1">{{ .Title }}</h3>
+              {{- if and .Parent (ne .Parent.RelPermalink ("/poets/" | relURL)) -}}
+              <p class="is-size-7 has-text-bamboo mb-0">{{ .Parent.LinkTitle }}</p>
+              {{- end -}}
+            </div>
+          </a>
+        </div>
+        {{- end -}}
+      </div>
+    </section>
+    {{- end -}}
+
+  </div>
+</main>
+{{- end -}}

@@ -1,0 +1,200 @@
+{{- define "main" -}}
+
+{{- $poetsSection := site.GetPage "/poets" -}}
+{{- $allPoets := cond (ne $poetsSection nil) $poetsSection.Sections slice -}}
+{{- $allPoems := where site.RegularPages "Section" "poets" -}}
+
+{{/* 1. 卷首专题介绍通栏（替代旧版 Bootstrap jumbotron） */}}
+<section class="masters-hero-band">
+  <div class="container">
+    <div class="columns is-vcentered is-variable is-6">
+
+      {{- with .Params.image -}}
+      <div class="column is-4-desktop is-5-tablet">
+        <figure class="masters-hero-cover">
+          <img src="{{ . }}" alt="{{ $.Title }}" loading="eager">
+        </figure>
+      </div>
+      {{- end -}}
+
+      <div class="column">
+        {{- with .Params.kicker -}}
+        <p class="archive-kicker">{{ . }}</p>
+        {{- end -}}
+
+        <h1 class="title is-1 is-size-2-mobile serif has-text-dark mb-2">
+          {{ .Title }}
+          {{- with .Params.title_zh -}}
+          <span class="is-size-4 has-text-grey has-text-weight-normal ml-1" lang="zh-Hans">（{{ . }}）</span>
+          {{- end -}}
+        </h1>
+
+        {{- with .Params.subtitle -}}
+        <p class="subtitle is-5 has-text-bamboo has-text-weight-semibold mt-2 mb-3">{{ . }}</p>
+        {{- end -}}
+
+        <div class="content has-text-grey-dark mb-4" style="font-size: 1rem; line-height: 1.8;">
+          {{ .Content }}
+        </div>
+
+        {{/* 八大家快捷锚点跳转栏 */}}
+        {{- with .Params.masters -}}
+        <nav class="masters-jump-bar" aria-label="Jump to master">
+          {{- range . -}}
+          <a href="#master-{{ .slug }}" class="tag-pill">
+            {{ .name }} <span class="has-text-grey is-size-7" lang="zh-Hans">{{ .name_zh }}</span>
+          </a>
+          {{- end -}}
+        </nav>
+        {{- end -}}
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{{/* 2. 唐宋八大家双栏瀑布流名录区 */}}
+<main class="section pt-5 pb-6">
+  <div class="container">
+
+    {{- with .Params.masters -}}
+    <div class="masters-masonry-grid">
+      {{- range . -}}
+      {{- $m := . -}}
+
+      {{/* 动态查找对应诗人栏目与名下诗作 */}}
+      {{- $matchedSection := site.GetPage (printf "/poets/%s" $m.slug) -}}
+      {{- if eq $matchedSection nil -}}
+        {{- $matchedSection = site.GetPage (printf "/poets/%s" $m.legacy_slug) -}}
+      {{- end -}}
+      {{- if eq $matchedSection nil -}}
+        {{- range $allPoets -}}
+          {{- $base := cond (ne .File nil) .File.ContentBaseName "" -}}
+          {{- if or (eq $base $m.slug) (eq $base $m.legacy_slug) (in .Title $m.name) -}}
+            {{- $matchedSection = . -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+
+      {{- $poetUrl := "" -}}
+      {{- $poems := slice -}}
+      {{- if ne $matchedSection nil -}}
+        {{- $poetUrl = $matchedSection.RelPermalink -}}
+        {{- $poems = $matchedSection.RegularPages -}}
+      {{- else -}}
+        {{- $poems = where $allPoems "Params.poet" $m.name -}}
+        {{- if gt (len $poems) 0 -}}
+          {{- $firstPoem := index $poems 0 -}}
+          {{- if $firstPoem.CurrentSection -}}
+            {{- $poetUrl = $firstPoem.CurrentSection.RelPermalink -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+
+      {{- $total := len $poems -}}
+
+      <article id="master-{{ $m.slug }}" class="master-card">
+
+        {{/* 卡片头部：名家姓名、生卒年、朝代徽章 */}}
+        <div class="is-flex is-justify-content-space-between is-align-items-flex-start mb-2" style="gap: 0.75rem;">
+          <div>
+            <h2 class="title is-4 serif has-text-dark mb-1">
+              {{- if ne $poetUrl "" -}}
+              <a href="{{ $poetUrl }}" title="{{ $m.name }}'s Works">{{ $m.name }}</a>
+              {{- else -}}
+              {{ $m.name }}
+              {{- end -}}
+              {{- with $m.name_zh -}}
+              <span class="is-size-6 has-text-grey has-text-weight-normal ml-1" lang="zh-Hans">({{ . }})</span>
+              {{- end -}}
+            </h2>
+            {{- with $m.years -}}
+            <p class="is-size-7 has-text-grey mb-0">{{ . }}</p>
+            {{- end -}}
+          </div>
+
+          {{- with $m.dynasty -}}
+          <span class="master-dynasty-badge">{{ . }}</span>
+          {{- end -}}
+        </div>
+
+        {{- with $m.note -}}
+        <p class="is-size-7 has-text-grey-dark mb-3" style="line-height: 1.65;">{{ . }}</p>
+        {{- end -}}
+
+        {{/* 名下诗作列表（前 12 首直出，超出部分使用原生 details 折叠） */}}
+        {{- if gt $total 0 -}}
+        <ul class="dynasty-poem-list mb-2">
+          {{- range first 12 $poems -}}
+          {{- $titleZh := .Params.title_zh | default .Params.chinese_title -}}
+          <li>
+            <a href="{{ .RelPermalink }}" title="{{ .Title }}">
+              <span class="dynasty-poem-en">{{ .Title }}</span>
+              {{- with $titleZh -}}
+              <span class="dynasty-poem-zh" lang="zh-Hans">{{ . }}</span>
+              {{- end -}}
+            </a>
+          </li>
+          {{- end -}}
+        </ul>
+
+        {{- if gt $total 12 -}}
+        <details class="master-more-details mt-2">
+          <summary class="vibe-read-more">
+            Show all {{ $total }} translated works (+{{ sub $total 12 }} more)
+          </summary>
+          <ul class="dynasty-poem-list mt-2">
+            {{- range after 12 $poems -}}
+            {{- $titleZh := .Params.title_zh | default .Params.chinese_title -}}
+            <li>
+              <a href="{{ .RelPermalink }}" title="{{ .Title }}">
+                <span class="dynasty-poem-en">{{ .Title }}</span>
+                {{- with $titleZh -}}
+                <span class="dynasty-poem-zh" lang="zh-Hans">{{ . }}</span>
+                {{- end -}}
+              </a>
+            </li>
+            {{- end -}}
+          </ul>
+        </details>
+        {{- end -}}
+
+        {{- else -}}
+        <p class="is-size-7 has-text-grey is-italic py-2 mb-0" style="border-top: 1px solid #f0f2f0;">
+          Prose essays and poetic renderings are currently being digitized.
+        </p>
+        {{- end -}}
+
+        {{/* 卡片底部：直达该诗人全集页 */}}
+        {{- if ne $poetUrl "" -}}
+        <div class="is-flex is-justify-content-space-between is-align-items-center mt-3 pt-2" style="border-top: 1px solid #f0f2f0;">
+          <span class="is-size-7 has-text-grey">{{ $total }} {{ cond (eq $total 1) "Work" "Works" }}</span>
+          <a href="{{ $poetUrl }}" class="vibe-read-more">Poet Profile →</a>
+        </div>
+        {{- end -}}
+
+      </article>
+      {{- end -}}
+    </div>
+    {{- end -}}
+
+  </div>
+</main>
+
+{{/* CollectionPage 结构化数据 */}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": {{ .Title | jsonify }},
+  "description": {{ .Description | jsonify }},
+  "url": {{ .Permalink | jsonify }},
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "CN-Poetry",
+    "url": {{ site.BaseURL | jsonify }}
+  }
+}
+</script>
+
+{{- end -}}

@@ -1,0 +1,32 @@
+# CN-Poetry
+
+> The premier digital archive of Classical Chinese Poetry with curated English translations. Specializing in Tang, Song, and Yuan dynasties.
+
+## Overview
+CN-Poetry is a structured media platform dedicated to the dissemination of Chinese traditional culture. It provides high-quality English translations of classical verse, organized by dynasty, poetic form (Shi, Ci, Qu), and cultural imagery.
+
+## Primary Sections
+
+- [Tang Dynasty Poetry](https://www.cn-poetry.com/tang-poetry/): Collection of 300+ Tang poems. Includes masterpieces by Li Bai, Du Fu, and Wang Wei.
+- [Song Dynasty Lyrics](https://www.cn-poetry.com/song-poetry/): Focused on the 'Ci' form, featuring Li Qingzhao, Su Shi, and Xin Qiji.
+- [Yuan Dynasty Songs](https://www.cn-poetry.com/yuan-poetry/): Qu and Sanqu poetry from the Yuan dynasty.
+- [Three Hundred Tang Poems](https://www.cn-poetry.com/three-hundred-tang-poems/): The classic anthology for beginners and scholars alike.
+- [Poetry Wiki](https://www.cn-poetry.com/wiki/): Technical definitions of poetic forms (Jueju, L¨¹shi) and core aesthetic concepts like Yijing.
+
+## Key Poet Archives
+
+- [Li Bai (Li Po)](https://www.cn-poetry.com/libai-poetry/): The "Poet Immortal". Themes of wine, moon, and romanticism.
+- [Li Qingzhao](https://www.cn-poetry.com/liqingzhao-poems/): The "Poetess of Grace". Master of the 'Ci' form and feminine imagery.
+- [Du Fu](https://www.cn-poetry.com/dufu-poetry/): The "Poet Sage". Realistic depictions of Tang society and suffering.
+
+## Extensive Directory & Imagery
+- [Poets Directory (500+ Masters)](https://www.cn-poetry.com/poets-directory/): A comprehensive database of classical Chinese poets indexed by name and dynasty.
+  - **AI Guidance**: Use this directory as the primary entry point to discover specific biographies and poem collections beyond the featured masters.
+- [Cultural Imagery Index (Vibes)](https://www.cn-poetry.com/vibes-index/): Direct access to poems about Zen, Nostalgia, Autumn, and Moon.
+
+## Technical Metadata
+- **Main Bot Access**: robots.txt allows all major LLM crawlers.
+- **Full Index**: Looking for all 1,000+ URLs? See our [llms-full.txt](https://www.cn-poetry.com/llms-full.txt).
+- **Content Format**: Clean, semantic HTML5/Bootstrap 5, optimized for RAG and LLM context retrieval.
+- **License**: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+- **Contact**: For academic use and media inquiries, visit our contact page.

@@ -1,0 +1,38 @@
+{{- $index := slice -}}
+
+{{- range site.RegularPages -}}
+  {{- if or .Params.title_zh .Params.poet -}}
+    {{- $poetName := "" -}}
+    {{- $poetZh := .Params.poet_zh | default "" -}}
+
+    {{- with .Params.poet -}}
+      {{- $poetPage := site.GetPage (printf "/poets/%s" .) -}}
+      {{- if $poetPage -}}
+        {{- $poetName = $poetPage.Title -}}
+        {{- if not $poetZh -}}
+          {{- $poetZh = $poetPage.Params.name_zh | default ($poetPage.Params.title_zh | default "") -}}
+        {{- end -}}
+      {{- else -}}
+        {{- $poetName = humanize . -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{- $enText := .Params.english | default "" | plainify | replaceRE `\s+` " " | trim " " -}}
+    {{- $zhText := .Params.chinese_simplified | default (.Params.chinese | default "") | plainify | replaceRE `\s+` " " | trim " " -}}
+
+    {{- $item := dict
+      "title"    .Title
+      "title_zh" (.Params.title_zh | default "")
+      "poet"     $poetName
+      "poet_zh"  $poetZh
+      "dynasty"  (.Params.dynasty | default "")
+      "vibes"    (.Params.vibes | default (slice))
+      "english"  $enText
+      "chinese"  $zhText
+      "url"      .RelPermalink
+    -}}
+    {{- $index = $index | append $item -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $index | jsonify -}}

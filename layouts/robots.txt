@@ -1,0 +1,18 @@
+User-agent: *
+Disallow: /api/
+Disallow: /poetry-2022/
+Disallow: /data/
+Disallow: /lib/
+Disallow: /plug/
+Disallow: /css4/
+Disallow: /search.html
+Disallow: /404.html
+Allow: /llms.txt
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: CCBot
+Crawl-delay: 5
+
+Sitemap: https://www.cn-poetry.com/sitemap.xml

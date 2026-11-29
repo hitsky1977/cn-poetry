@@ -1,0 +1,66 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="columns is-variable is-6">
+      <div class="column is-5">
+        <div class="is-size-5 has-text-weight-bold has-text-dark mb-3">CN-POETRY</div>
+        <p class="is-size-6 mb-3">
+          An open-access digital library dedicated to the preservation and English translation of Classical Chinese Poetry. We strive to capture the 'Vibe' of ancient China for a modern global audience.
+        </p>
+      </div>
+
+      <div class="column is-4">
+        <h6 class="is-size-7 has-text-weight-bold is-uppercase mb-3" style="letter-spacing: 0.8px;">The Great Masters</h6>
+        <ul style="list-style: none; margin: 0; padding: 0; font-size: 0.95rem;">
+          <li class="mb-2"><a href="{{ "/li-bai/" | relURL }}">The Immortal (Li Bai)</a></li>
+          <li class="mb-2"><a href="{{ "/du-fu/" | relURL }}">The Sage (Du Fu)</a></li>
+          <li class="mb-2"><a href="{{ "/wang-wei/" | relURL }}">The Painter (Wang Wei)</a></li>
+          <li><a href="{{ "/li-shangyin/" | relURL }}">Misty Romance (Li Shangyin)</a></li>
+        </ul>
+      </div>
+
+      <div class="column is-3">
+        <h6 class="is-size-7 has-text-weight-bold is-uppercase mb-3" style="letter-spacing: 0.8px;">Trust &amp; Transparency</h6>
+        <ul style="list-style: none; margin: 0; padding: 0; font-size: 0.95rem;">
+          <li class="mb-2"><a href="{{ "/translation-methodology/" | relURL }}">Translation Methodology</a></li>
+          <li class="mb-2"><a href="{{ "/copyright-use/" | relURL }}">Copyright &amp; Fair Use</a></li>
+          <li class="mb-2"><a href="{{ "/contact-scholars/" | relURL }}">Contact Our Scholars</a></li>
+          <li><a href="{{ "/privacy-policy/" | relURL }}">Privacy &amp; Trust</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <hr style="background-color: #e2e5e2; height: 1px; margin: 2rem 0 1.25rem;">
+
+    <div class="columns is-vcentered is-size-7">
+      <div class="column is-8">
+        <p class="mb-1">
+          © 2024 - {{ now.Format "2006" }} <a href="{{ "/" | relURL }}" class="has-text-weight-semibold">CN-Poetry.com</a> | <strong>Chinese Poems in English</strong>
+        </p>
+        <p class="has-text-grey">Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)</p>
+      </div>
+      <div class="column is-4 has-text-right-tablet">
+        <span class="tag is-light has-text-bamboo has-text-weight-semibold" style="border: 1px solid #d5ddd6;">
+          CURATED DIGITAL ARCHIVE
+        </span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" title="Go to top" class="back-to-top" aria-label="Back to top">
+  <span class="arrow">↑</span>
+  <span class="text">TOP</span>
+</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const btn = document.getElementById('backToTop');
+  if (!btn) return;
+  window.addEventListener('scroll', function() {
+    btn.style.display = (window.scrollY > 320) ? 'flex' : 'none';
+  }, { passive: true });
+  btn.addEventListener('click', function() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>

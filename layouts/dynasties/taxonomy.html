@@ -1,0 +1,215 @@
+{{- define "main" -}}
+
+{{- $poetsSection := site.GetPage "/poets" -}}
+{{- $allPoets := cond (ne $poetsSection nil) $poetsSection.Sections slice -}}
+{{- $allPoems := where site.RegularPages "Section" "poets" -}}
+
+{{- $dynasties := slice
+  (dict "slug" "pre-qin" "name" "Pre-Qin & Shijing" "zh" "先秦诗经" "years" "1046–221 BC" "desc" "Foundational folk songs, ceremonial odes, and early lyricism from the Book of Songs (Shijing) and Songs of Chu.")
+  (dict "slug" "han" "name" "Han Dynasty" "zh" "汉诗" "years" "202 BC–220 AD" "desc" "Narrative Yuefu folk ballads, frontier laments, and the rise of five-character classical verse.")
+  (dict "slug" "six-dynasties" "name" "Six Dynasties" "zh" "六朝诗" "years" "220–589 AD" "desc" "Jian'an literary vigor, Tao Yuanming's pastoral seclusion, and early landscape aesthetics.")
+  (dict "slug" "tang" "name" "Tang Dynasty" "zh" "唐诗" "years" "618–907 AD" "desc" "The Golden Age of Classical Chinese Shi (诗), spanning high romanticism, social realism, and Zen tranquility.")
+  (dict "slug" "five-dynasties" "name" "Five Dynasties" "zh" "五代词" "years" "907–960 AD" "desc" "Intimate courtly lyricism and poignant elegies marking the early flowering of the Ci poetic form.")
+  (dict "slug" "song" "name" "Song Dynasty" "zh" "宋诗词" "years" "960–1279 AD" "desc" "The Golden Age of Ci (词) lyrics—balancing delicate melancholy (Wanyue) with heroic patriotism (Haofang).")
+  (dict "slug" "yuan" "name" "Yuan Dynasty" "zh" "元曲" "years" "1271–1368 AD" "desc" "Expressive Sanqu dramatic songs and vivid autumn imagery crafted by reclusive literati.")
+  (dict "slug" "ming" "name" "Ming Dynasty" "zh" "明诗" "years" "1368–1644 AD" "desc" "Literati refinement, theatrical verse, and neoclassical revivals of High Tang sensibilities.")
+  (dict "slug" "qing" "name" "Qing Dynasty" "zh" "清诗词" "years" "1644–1912 AD" "desc" "Late imperial synthesis blending scholarly erudition with deeply personal lyricism.")
+-}}
+
+{{/* 筛选出站内实际有内容的朝代，供统计与跳转栏复用 */}}
+{{- $activeDynasties := slice -}}
+{{- range $dynasties -}}
+  {{- $dPoets := where $allPoets "Params.dynasty" .slug -}}
+  {{- $dPoems := where $allPoems "Params.dynasty" .slug -}}
+  {{- if or (gt (len $dPoets) 0) (gt (len $dPoems) 0) -}}
+    {{- $activeDynasties = $activeDynasties | append (merge . (dict "poets" $dPoets "poems" $dPoems)) -}}
+  {{- end -}}
+{{- end -}}
+
+<main class="section pt-4 pb-6">
+  <div class="container">
+
+    {{/* 1. 卷首标题与导读区（承接原 /chinese-poetry/ 核心文学介绍） */}}
+    <header class="mb-5">
+      <div class="has-text-centered mb-4">
+        <p class="archive-kicker">Chronological Archive</p>
+        <h1 class="title is-1 is-size-2-mobile serif has-text-dark mb-2">
+          Classical Chinese Poetry by Dynasty
+          <span class="is-size-4 has-text-grey has-text-weight-normal" lang="zh-Hans">（历代诗歌总览）</span>
+        </h1>
+        <p class="subtitle is-5 has-text-bamboo has-text-weight-semibold mt-2">
+          Trace the Evolution of Classical Chinese Verse Across Two Millennia
+        </p>
+      </div>
+
+      <div class="directory-manifesto mb-4">
+        <p class="mb-3">
+          Welcome to a curated digital archive of <strong>Classical Chinese Poetry</strong> in English, where thousands of years of literary heritage are translated and decoded for the modern world. From the foundational verses of the <em>Classic of Poetry (Shijing)</em> to the golden age of
+          <a href="{{ "/dynasties/tang/" | relURL }}" class="classical-link">Tang Dynasty poetry</a>, this tradition offers a profound window into Eastern philosophy, nature, and historical resilience.
+        </p>
+        <p class="mb-0">
+          Unlike Western poetic traditions, ancient Chinese verses evolved through distinct melodic forms—from the regulated <em class="has-text-dark">Shi</em> (<span lang="zh-Hans">诗</span>) of wandering sages and vivid <em class="has-text-dark">Yuefu</em> (<span lang="zh-Hans">乐府</span>) folk ballads to the musical
+          <a href="{{ "/dynasties/song/" | relURL }}" class="classical-link">Ci (<span lang="zh-Hans">词</span>) lyrics of the Song Dynasty</a>. Browse chronologically below, or explore poems by emotional resonance in our
+          <a href="{{ "/vibes-index/" | relURL }}" class="classical-link">Vibes Index</a>.
+        </p>
+      </div>
+
+      {{/* 朝代快捷锚点跳转栏 */}}
+      {{- if gt (len $activeDynasties) 0 -}}
+      <nav class="dynasty-jump-bar" aria-label="Jump to dynasty">
+        {{- range $activeDynasties -}}
+        <a href="#dynasty-{{ .slug }}" class="tag-pill">
+          {{ .name }} <span class="has-text-grey is-size-7" lang="zh-Hans">{{ .zh }}</span>
+        </a>
+        {{- end -}}
+      </nav>
+      {{- end -}}
+    </header>
+
+    {{/* 2. 历代诗歌卡片矩阵（含朝代简介 + 4首代表作直达链接） */}}
+    <section class="mb-6" aria-labelledby="dynasties-heading">
+      <h2 id="dynasties-heading" class="is-sr-only">Collections by Dynasty</h2>
+
+      <div class="columns is-multiline">
+        {{- range $activeDynasties -}}
+        <div id="dynasty-{{ .slug }}" class="column is-6">
+          <article class="dynasty-card is-archive-card is-flex is-flex-direction-column">
+
+            {{/* 卡片顶部：朝代名 + 年代跨度 */}}
+            <div class="is-flex is-justify-content-space-between is-align-items-baseline mb-2">
+              <h3 class="title is-4 serif mb-0">
+                <a href="{{ printf "/dynasties/%s/" .slug | relURL }}">
+                  {{ .name }}
+                  <span class="is-size-6 has-text-grey has-text-weight-normal" lang="zh-Hans">（{{ .zh }}）</span>
+                </a>
+              </h3>
+              <span class="is-size-7 has-text-grey is-flex-shrink-0 ml-2">{{ .years }}</span>
+            </div>
+
+            {{/* 朝代文学概述 */}}
+            <p class="is-size-7 has-text-grey-dark mb-3" style="line-height: 1.65;">{{ .desc }}</p>
+
+            {{/* 该朝代代表诗作列表（最多展示 4 首） */}}
+            {{- if gt (len .poems) 0 -}}
+            <ul class="dynasty-poem-list mb-3">
+              {{- range first 4 .poems -}}
+              {{- $titleZh := .Params.title_zh | default .Params.chinese_title -}}
+              <li>
+                <a href="{{ .RelPermalink }}" title="{{ .Title }}">
+                  <span class="dynasty-poem-en">{{ .Title }}</span>
+                  {{- with $titleZh -}}
+                  <span class="dynasty-poem-zh" lang="zh-Hans">{{ . }}</span>
+                  {{- end -}}
+                </a>
+              </li>
+              {{- end -}}
+            </ul>
+            {{- end -}}
+
+            {{/* 卡片底部：统计信息 + 进入该朝代合集链接 */}}
+            <div class="is-flex is-justify-content-space-between is-align-items-center mt-auto pt-2" style="border-top: 1px solid #f0f2f0;">
+              <span class="is-size-7 has-text-grey">
+                {{ len .poets }} Poets · {{ len .poems }} Poems
+              </span>
+              <a href="{{ printf "/dynasties/%s/" .slug | relURL }}" class="vibe-read-more">
+                Explore {{ .name }} →
+              </a>
+            </div>
+
+          </article>
+        </div>
+        {{- end -}}
+      </div>
+    </section>
+
+    {{/* 3. 跨朝代经典名篇图集（承接原 /chinese-poetry/ Featured Masterpieces 6 图集） */}}
+    {{- $featuredSpecs := slice
+      (dict "slug" "drinking-wine" "fallback_img" "https://static.cn-poetry.com/drinking-wine.webp" "dynasty_label" "Six Dynasties")
+      (dict "slug" "watching-reapers" "fallback_img" "https://static.cn-poetry.com/watching-reapers.webp" "dynasty_label" "Tang")
+      (dict "slug" "autumn-thoughts" "fallback_img" "https://static.cn-poetry.com/autumn-thoughts.webp" "dynasty_label" "Yuan")
+      (dict "slug" "written-for-chenliang" "fallback_img" "https://static.cn-poetry.com/written-for-chenliang.webp" "dynasty_label" "Song")
+      (dict "slug" "reminiscence-liqingzhao" "fallback_img" "https://static.cn-poetry.com/reminiscence-poem.webp" "dynasty_label" "Song")
+      (dict "slug" "looking-blue-sea" "fallback_img" "https://static.cn-poetry.com/looking-blue-sea.webp" "dynasty_label" "Han")
+    -}}
+
+    {{- $resolvedFeatured := slice -}}
+    {{- range $featuredSpecs -}}
+      {{- $spec := . -}}
+      {{- range $allPoems -}}
+        {{- if or (and .File (eq .File.ContentBaseName $spec.slug)) (eq .Slug $spec.slug) -}}
+          {{- $resolvedFeatured = $resolvedFeatured | append (dict "page" . "fallback_img" $spec.fallback_img "dynasty_label" $spec.dynasty_label) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{- if gt (len $resolvedFeatured) 0 -}}
+    <section class="pt-4" aria-labelledby="featured-masterpieces-heading">
+      <div class="is-flex is-justify-content-space-between is-align-items-baseline mb-4 pb-2" style="border-bottom: 1px solid var(--border-light);">
+        <h2 id="featured-masterpieces-heading" class="title is-4 serif has-text-dark mb-0">
+          Iconic Masterpieces Across the Dynasties
+        </h2>
+        <a href="{{ "/poets/" | relURL }}" class="vibe-read-more">All Poets →</a>
+      </div>
+
+      <div class="columns is-multiline">
+        {{- range $resolvedFeatured -}}
+        {{- $p := .page -}}
+        {{- $coverImg := $p.Params.image | default ($p.Params.featured_image | default .fallback_img) -}}
+        {{- $titleZh := $p.Params.title_zh | default $p.Params.chinese_title -}}
+        {{- $poetName := $p.Params.poet | default $p.CurrentSection.Title -}}
+        <div class="column is-4-desktop is-6-tablet">
+          <article class="famous-poem-card">
+            <a href="{{ $p.RelPermalink }}" class="famous-poem-thumb" title="{{ $p.Title }}">
+              <img src="{{ $coverImg }}" alt="{{ $p.Title }}" loading="lazy">
+            </a>
+            <div class="famous-poem-body">
+              <h3 class="title is-6 serif famous-poem-title mb-1">
+                <a href="{{ $p.RelPermalink }}" title="{{ $p.Title }}">
+                  {{ $p.Title }}
+                  {{- with $titleZh -}}
+                  <span class="has-text-weight-normal has-text-grey is-size-7 ml-1" lang="zh-Hans">({{ . }})</span>
+                  {{- end -}}
+                </a>
+              </h3>
+              <div class="is-flex is-justify-content-space-between is-align-items-center famous-poem-meta">
+                <span class="famous-poem-sub">{{ $poetName }}</span>
+                <span class="famous-poem-dynasty">{{ .dynasty_label }}</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        {{- end -}}
+      </div>
+    </section>
+    {{- end -}}
+
+  </div>
+</main>
+
+{{/* CollectionPage 结构化数据（继承原 /chinese-poetry/ Schema） */}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": {{ (.Title | default "Classical Chinese Poetry by Dynasty") | jsonify }},
+  "description": {{ (.Description | default "Explore a curated library of Classical Chinese poetry translated into English across Pre-Qin, Han, Tang, Song, Yuan, Ming, and Qing dynasties.") | jsonify }},
+  "url": {{ .Permalink | jsonify }},
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "CN-Poetry",
+    "url": {{ site.BaseURL | jsonify }}
+  },
+  "hasPart": [
+    {{- range $idx, $d := $activeDynasties -}}
+    {{- if gt $idx 0 }},{{ end }}
+    {
+      "@type": "CollectionPage",
+      "name": {{ printf "%s (%s)" $d.name $d.zh | jsonify }},
+      "url": {{ printf "/dynasties/%s/" $d.slug | absURL | jsonify }}
+    }
+    {{- end -}}
+  ]
+}
+</script>
+
+{{- end -}}

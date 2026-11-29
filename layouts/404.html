@@ -1,0 +1,86 @@
+{{- define "main" -}}
+
+<main class="section error-404-section">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-7-desktop is-6-widescreen has-text-centered">
+
+        {{/* 1. 卷佚印记与 404 编号 */}}
+        <div class="error-404-seal mb-4" aria-hidden="true">
+          <span lang="zh-Hans">卷佚</span> · 404
+        </div>
+
+        <h1 class="title is-1 is-size-2-mobile serif has-text-dark mb-4">
+          This Verse Has Wandered Into the Mist
+        </h1>
+
+        {{/* 2. 古典意境引句 */}}
+        <blockquote class="error-404-quote mb-4">
+          <p class="is-size-5 has-text-bamboo mb-1" lang="zh-Hans">“只在此山中，云深不知处。”</p>
+          <p class="is-size-7 has-text-grey mb-0">
+            — Jia Dao (<span lang="zh-Hans">贾岛</span>), <em>Seeking the Hermit and Not Finding Him</em>
+          </p>
+        </blockquote>
+
+        <p class="has-text-grey-dark mb-5 error-404-desc">
+          The scroll or poem you are looking for may have been moved, renamed, or lost along the mountain path. Search our archive below or return to a curated collection.
+        </p>
+
+        {{/* 3. 复用全站搜索框，引导访客直接检索 */}}
+        <form action="{{ "/search.html" | relURL }}" method="get" class="home-search-form mb-5" role="search">
+          <div class="home-search-box">
+            <input type="search"
+                   name="q"
+                   class="home-search-input"
+                   placeholder="Search by poem title, poet (e.g., Li Bai), or vibe..."
+                   aria-label="Search classical Chinese poems">
+            <button type="submit" class="home-search-btn" aria-label="Search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+        </form>
+
+        {{/* 4. 核心回流按钮组 */}}
+        <div class="buttons is-centered mb-5">
+          <a href="{{ "/" | relURL }}" class="button btn-bamboo">
+            Return to Homepage
+          </a>
+          <a href="{{ "/poets/" | relURL }}" class="button btn-bamboo-outline">
+            Browse All Poets
+          </a>
+          <a href="{{ "/vibes-index/" | relURL }}" class="button btn-bamboo-outline">
+            Explore Vibes Index
+          </a>
+        </div>
+
+        {{/* 5. 动态聚合 Vibes Index 心境标签 */}}
+        {{- $vibePages := where site.RegularPages "Section" "vibes-index" -}}
+        <div class="error-404-vibes pt-4">
+          <p class="is-size-7 has-text-weight-semibold has-text-grey is-uppercase mb-3" style="letter-spacing: 1px;">
+            Or Wander by Poetic Mood
+          </p>
+          <div>
+            {{- if gt (len $vibePages) 0 -}}
+              {{- range first 6 $vibePages -}}
+              <a href="{{ .RelPermalink }}" class="tag-pill">
+                {{ .Params.breadcrumb_title | default .Title }}
+              </a>
+              {{- end -}}
+            {{- else -}}
+              <a href="{{ "/vibes-index/poems-about-moon/" | relURL }}" class="tag-pill">Moon &amp; Solitude</a>
+              <a href="{{ "/vibes-index/chinese-poems-homesickness/" | relURL }}" class="tag-pill">Homesickness &amp; Exile</a>
+              <a href="{{ "/vibes-index/nature-zen-poems/" | relURL }}" class="tag-pill">Nature &amp; Zen Retreat</a>
+              <a href="{{ "/vibes-index/friendship-farewell-poems/" | relURL }}" class="tag-pill">Friendship &amp; Farewell</a>
+            {{- end -}}
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+{{- end -}}

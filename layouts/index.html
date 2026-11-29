@@ -1,0 +1,440 @@
+{{- define "main" -}}
+
+{{- $allPoems := where site.RegularPages "Section" "poets" -}}
+{{- $tangPoems := first 6 (where $allPoems "Params.dynasty" "tang") -}}
+{{- $songPoems := first 6 (where $allPoems "Params.dynasty" "song") -}}
+
+{{/* 精选名篇：优先读取 _index.md 中的 featured_poems，未配置时自动取前 6 首带配图的诗歌 */}}
+{{- $featuredPoems := slice -}}
+{{- with .Params.featured_poems -}}
+  {{- range . -}}
+    {{- $p := site.GetPage (printf "/poets/%s" .) -}}
+    {{- if $p -}}
+      {{- $featuredPoems = $featuredPoems | append $p -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if eq (len $featuredPoems) 0 -}}
+  {{- $featuredPoems = first 6 (where $allPoems "Params.image" "!=" nil) -}}
+{{- end -}}
+
+{{/* 1. 顶部 Hero 区域与站内搜索 */}}
+<header class="home-hero" id="top">
+  <div class="container has-text-centered">
+    <img src="https://static.cn-poetry.com/poetry-ico.webp"
+         width="128"
+         height="113"
+         alt="Chinese Poetry in English"
+         title="Chinese Poetry in English"
+         class="home-hero-emblem mb-3"
+         loading="eager"
+         fetchpriority="high">
+
+    <h1 class="title is-1 is-size-2-mobile serif has-text-dark mb-3">
+      {{ .Params.hero_title | default "Classical Chinese Poetry" }}
+    </h1>
+
+    <p class="subtitle is-8 has-text-grey-dark has-text-weight-normal mb-3">
+      {{ .Params.hero_subtitle | default "Famous Chinese Poetry in English: A Journey through Tang and Song Dynasties" }}
+    </p>
+
+    <p class="home-hero-desc has-text-grey mb-5">
+      While Chinese poetry spans thousands of years, its heart resides in the
+      <a href="{{ "/dynasties/tang/" | relURL }}" class="has-text-bamboo has-text-weight-semibold">Classical masterpieces</a>
+      of the Tang and Song Dynasties. At <strong>CN-Poetry</strong>, we curate the finest English translations to help a global audience capture these timeless vibes.
+    </p>
+
+    <form action="{{ "/search.html" | relURL }}"
+          method="get"
+          class="home-search-form"
+          rel="nofollow"
+          onsubmit="setTimeout(() => { this.reset(); }, 100);">
+      <div class="home-search-box">
+        <input type="text"
+               name="q"
+               class="home-search-input"
+               placeholder="Try searching 'Moon', 'Li Bai', or 'Zen'..."
+               aria-label="Search Chinese poems, poets, or imagery"
+               required>
+        <button type="submit" class="home-search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </div>
+    </form>
+  </div>
+</header>
+
+<main id="main-content">
+
+  {{/* 2. 六大心境 / 意象快捷入口 (#Tag Pills) */}}
+  <section class="section pt-5 pb-3" aria-label="Poetry Moods and Vibes">
+    <div class="container">
+   {{- $moodPills := slice
+        (dict "tag" "#Zen"       "slug" "chinese-poem-lotus-flower"  "title" "Zen & Purity in Chinese Poetry")
+        (dict "tag" "#Farewell"  "slug" "chinese-farewell-poems"     "title" "Friendship & Farewell Poems")
+        (dict "tag" "#Romance"   "slug" "chinese-love-poems"         "title" "Romantic Chinese Poems")
+        (dict "tag" "#Moon"      "slug" "poems-about-moon"           "title" "Chinese Poems About the Moon")
+        (dict "tag" "#Nostalgia" "slug" "chinese-poems-homesickness" "title" "Poems About Homesickness")
+        (dict "tag" "#Death"     "slug" "chinese-poems-about-death"  "title" "Philosophical Poems About Life & Death")
+      -}}
+      <div class="columns is-multiline is-mobile is-variable is-3">
+        {{- range $moodPills -}}
+        {{- $vibePage := site.GetPage (printf "/vibes-index/%s" .slug) -}}
+        {{- $vibeHref := cond (ne $vibePage nil) $vibePage.RelPermalink (printf "/%s/" .slug | relURL) -}}
+        <div class="column is-2-desktop is-4-tablet is-6-mobile">
+          <a href="{{ $vibeHref }}" class="vibe-pill-card serif" title="{{ .title }}">
+            {{ .tag }}
+          </a>
+        </div>
+        {{- end -}}
+      </div>
+    </div>
+  </section>
+
+  {{/* 3. 唐宋双壁：Classical Chinese Poetry */}}
+  <section class="section pt-4 pb-4">
+    <div class="container">
+      <div class="is-flex is-justify-content-space-between is-align-items-baseline mb-4">
+        <h2 class="title is-4 serif mb-0">Classical Chinese Poetry</h2>
+        <a href="{{ "/vibes-index/" | relURL }}" class="is-size-7 has-text-bamboo has-text-weight-semibold">Browse by Vibes →</a>
+      </div>
+
+      <div class="columns is-variable is-5">
+        {{/* 左侧：唐诗 */}}
+        <div class="column is-6">
+          <article class="dynasty-card">
+            <h3 class="title is-5 serif mb-2">
+              <a href="{{ "/dynasties/tang/" | relURL }}" title="Tang Dynasty Poems">Tang Poetry</a>
+            </h3>
+            <p class="has-text-grey-dark mb-4" style="line-height: 1.7;">
+              Tang poetry refers to poetry written in or around the time of or in the characteristic style of China's Tang dynasty, often considered the Golden Age of Chinese poetry.
+            </p>
+            <ul class="dynasty-poem-list">
+              {{- range $tangPoems -}}
+              <li>
+                <a href="{{ .RelPermalink }}" title="{{ .Title }}">
+                  <span class="dynasty-poem-en">{{ .Title }}</span>
+                  {{- with .Params.title_zh -}}
+                  <span class="dynasty-poem-zh" lang="zh-Hans">{{ . }}</span>
+                  {{- end -}}
+                </a>
+              </li>
+              {{- end -}}
+            </ul>
+          </article>
+        </div>
+
+        {{/* 右侧：宋词 / 宋诗 */}}
+        <div class="column is-6">
+          <article class="dynasty-card">
+            <h3 class="title is-5 serif mb-2">
+              <a href="{{ "/dynasties/song/" | relURL }}" title="Song Dynasty Poetry">Song Poetry</a>
+            </h3>
+            <p class="has-text-grey-dark mb-4" style="line-height: 1.7;">
+              Song poetry refers to Classical Chinese Poetry typical of the Song dynasty of China, featuring masters such as
+              {{- $sushi := site.GetPage "/poets/su-shi" -}}
+              {{- $ouyang := site.GetPage "/poets/ouyang-xiu" -}}
+              {{- $luyou := site.GetPage "/poets/lu-you" -}}
+              <a href="{{ if $sushi }}{{ $sushi.RelPermalink }}{{ else }}{{ "/su-shi/" | relURL }}{{ end }}"><em>Su Shi</em></a>,
+              <a href="{{ if $ouyang }}{{ $ouyang.RelPermalink }}{{ else }}{{ "/ouyang-xiu/" | relURL }}{{ end }}"><em>Ouyang Xiu</em></a>, and
+              <a href="{{ if $luyou }}{{ $luyou.RelPermalink }}{{ else }}{{ "/lu-you/" | relURL }}{{ end }}"><em>Lu You</em></a>.
+            </p>
+            <ul class="dynasty-poem-list">
+              {{- range $songPoems -}}
+              <li>
+                <a href="{{ .RelPermalink }}" title="{{ .Title }}">
+                  <span class="dynasty-poem-en">{{ .Title }}</span>
+                  {{- with .Params.title_zh -}}
+                  <span class="dynasty-poem-zh" lang="zh-Hans">{{ . }}</span>
+                  {{- end -}}
+                </a>
+              </li>
+              {{- end -}}
+            </ul>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+{{/* 4. 经典名篇图集：Famous Chinese Poems (方案2：上图下文信息卡片) */}}
+{{- if gt (len $featuredPoems) 0 -}}
+<section class="section pt-4 pb-4">
+  <div class="container">
+    <h2 class="title is-4 serif mb-4">Famous Chinese Poems</h2>
+    <div class="columns is-multiline is-variable is-4">
+      {{- range $featuredPoems -}}
+      <div class="column is-4-desktop is-6-tablet">
+        <article class="famous-poem-card">
+          <a href="{{ .RelPermalink }}" title="{{ .Title }}" class="famous-poem-thumb">
+            <img src="{{ .Params.image }}"
+                 alt="{{ .Title }}{{ with .Params.title_zh }} ({{ . }}){{ end }}"
+                 loading="lazy"
+                 decoding="async">
+          </a>
+          <div class="famous-poem-body">
+            <h3 class="title is-6 serif mb-1 famous-poem-title">
+              <a href="{{ .RelPermalink }}" title="{{ .Title }}">{{ .Title }}</a>
+            </h3>
+            <div class="famous-poem-meta is-flex is-justify-content-space-between is-align-items-center">
+              <span class="famous-poem-sub">
+                {{- with .Params.title_zh -}}
+                <span class="has-text-bamboo has-text-weight-medium" lang="zh-Hans">{{ . }}</span>
+                {{- end -}}
+                {{- if and .Params.title_zh .Params.poet }} · {{ end -}}
+                {{- with .Params.poet -}}
+                <span>{{ . }}</span>
+                {{- end -}}
+              </span>
+              {{- with .Params.dynasty -}}
+              <span class="famous-poem-dynasty">{{ . | title }}</span>
+              {{- end -}}
+            </div>
+          </div>
+        </article>
+      </div>
+      {{- end -}}
+    </div>
+  </div>
+</section>
+{{- end -}}
+
+  {{/* 5. 每日一诗聚焦：Poem of the Day Spotlight */}}
+  {{- $spot := .Params.spotlight | default (dict
+    "quote" "The moon rises from the Tianshan Mountains,\nLost in a vast ocean of clouds."
+    "author" "Li Bai"
+    "poem_title" "The Moon over the Mountain Pass"
+    "poem_path" "li-bai/moon-fortified-pass"
+    "fallback_url" "/libai-poetry/moon-fortified-pass.html"
+    "image" "https://static.cn-poetry.com/daily-spotlight.webp"
+  ) -}}
+  {{- $spotPage := site.GetPage (printf "/poets/%s" ($spot.poem_path | default "")) -}}
+  {{- $spotUrl := cond (ne $spotPage nil) $spotPage.RelPermalink ($spot.fallback_url | relURL) -}}
+
+  <section class="section pt-3 pb-4" aria-label="Poem of the Day">
+    <div class="container">
+      <div class="spotlight-card">
+        <div class="columns is-gapless is-vcentered">
+          <div class="column is-5-desktop">
+            <div class="spotlight-media">
+              <img src="{{ $spot.image }}"
+                   alt="{{ $spot.poem_title }} - {{ $spot.author }}"
+                   loading="lazy"
+                   decoding="async">
+            </div>
+          </div>
+          <div class="column is-7-desktop">
+            <div class="spotlight-body">
+              <p class="spotlight-kicker serif mb-3">— Poem of the Day —</p>
+              <blockquote class="spotlight-quote serif is-italic mb-4">
+                "{{ replace $spot.quote "\n" "<br>" | safeHTML }}"
+              </blockquote>
+              <p class="is-size-6 has-text-grey mb-4">
+                — {{ $spot.author }}, <cite class="has-text-dark">{{ $spot.poem_title }}</cite>
+              </p>
+              <div>
+                <a href="{{ $spotUrl }}" class="button btn-bamboo-outline is-rounded px-5">
+                  Read Full Poem
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {{/* 6. 十二位代表诗人：Best Known Chinese Poets */}}
+  <section class="section pt-4 pb-4">
+    <div class="container">
+      <h2 class="title is-4 serif mb-4">Best Known Chinese Poets</h2>
+
+      {{- $featuredPoets := slice
+        (dict "slug" "bai-juyi"     "name" "Bai Juyi"         "img" "https://static.cn-poetry.com/baijuyi.webp")
+        (dict "slug" "cen-shen"     "name" "Cen Shen"         "img" "https://static.cn-poetry.com/censhen.webp")
+        (dict "slug" "du-fu"        "name" "Du Fu"            "img" "https://static.cn-poetry.com/dufu.webp")
+        (dict "slug" "du-mu"        "name" "Du Mu"            "img" "https://static.cn-poetry.com/dumu.webp")
+        (dict "slug" "gao-shi"      "name" "Gao Shi"          "img" "https://static.cn-poetry.com/gaoshi.webp")
+        (dict "slug" "han-yu"       "name" "Han Yu"           "img" "https://static.cn-poetry.com/hanyu.webp")
+        (dict "slug" "li-bai"       "name" "Li Bai (Li Po)"   "img" "https://static.cn-poetry.com/libai.webp")
+        (dict "slug" "li-shangyin"  "name" "Li Shangyin"      "img" "https://static.cn-poetry.com/lishangyin.webp")
+        (dict "slug" "lu-you"       "name" "Lu You"           "img" "https://static.cn-poetry.com/luyou.webp")
+        (dict "slug" "li-qingzhao"  "name" "Li Qingzhao"      "img" "https://static.cn-poetry.com/liqingzhao.webp")
+        (dict "slug" "liu-yong"     "name" "Liu Yong"         "img" "https://static.cn-poetry.com/liuyong.webp")
+        (dict "slug" "ouyang-xiu"   "name" "Ouyang Xiu"       "img" "https://static.cn-poetry.com/ouyangxiu.webp")
+      -}}
+
+      <div class="columns is-multiline is-mobile is-variable is-4">
+        {{- range $featuredPoets -}}
+        {{- $poetPage := site.GetPage (printf "/poets/%s" .slug) -}}
+        {{- $poetUrl := cond (ne $poetPage nil) $poetPage.RelPermalink (printf "/%s/" .slug | relURL) -}}
+        <div class="column is-3-desktop is-4-tablet is-6-mobile">
+          <a href="{{ $poetUrl }}" class="poet-avatar-card" title="{{ .name }}">
+            <img src="{{ .img }}"
+                 width="96"
+                 height="96"
+                 alt="{{ .name }}"
+                 title="{{ .name }}"
+                 class="poet-avatar-img mb-3"
+                 loading="lazy"
+                 decoding="async">
+            <h3 class="title is-6 mb-0">{{ .name }}</h3>
+          </a>
+        </div>
+        {{- end -}}
+      </div>
+
+      <div class="has-text-centered mt-4">
+        <a href="{{ "/poets/" | relURL }}" class="button is-dark is-outlined is-rounded px-5">
+          Explore All 500+ Poets →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  {{/* 7. 古典诗词常见问答：FAQ Section */}}
+  {{- $faqs := .Params.faqs | default (slice
+    (dict
+      "q" "What are the 5 types of Chinese poetry?"
+      "a_html" `Including <em><a href="/poetic-forms/">shi</a></em> 诗 (poetry, verse), <em><a href="/poetic-forms/">yuefu</a></em> 乐府 (Music Bureau verse), <em><a href="/poetic-forms/">fu</a></em> 赋 (rhapsody, rhymed prose), <em><a href="/poetic-forms/">ci</a></em> 词 (song, lyric), and <em><a href="/poetic-forms/">qu</a></em> 曲 (aria), each with its own formal, stylistic, and performative conventions.`
+      "a_text" "Including shi 诗 (poetry, verse), yuefu 乐府 (Music Bureau verse), fu 赋 (rhapsody, rhymed prose), ci 词 (song, lyric), and qu 曲 (aria), each with its own formal, stylistic, and performative conventions."
+    )
+    (dict
+      "q" "Who was the first Chinese poet?"
+      "a_html" `<em>Qu Yuan</em> (屈原, c. 340 BC – 278 BC, poet &amp; statesman) is regarded as the first author of verse in China to have his name associated with his work, since prior to that time poetic works were largely anonymous.`
+      "a_text" "Qu Yuan (屈原, c. 340 BC – 278 BC, poet & statesman) is regarded as the first author of verse in China to have his name associated with his work."
+    )
+    (dict
+      "q" "Who was the best poet in the Tang Dynasty?"
+      "a_html" `The two most famous poets of the period were <em><a href="/li-bai/">Li Bai</a></em> and <em><a href="/du-fu/">Du Fu</a></em>. The Qing dynasty anthology <em>Three Hundred Tang Poems</em> has made Tang poetry familiar to readers worldwide.`
+      "a_text" "The two most famous poets of the period were Li Bai and Du Fu. The Qing dynasty anthology Three Hundred Tang Poems has made Tang poetry familiar to readers worldwide."
+    )
+    (dict
+      "q" "Who is the greatest poet of the Tang Dynasty?"
+      "a_html" `Undoubtedly, the greatest of the Tang Dynasty poets—and the greatest poet in the classical Chinese tradition—is <em><a href="/du-fu/">Du Fu</a></em>, who lived during the eighth century AD.`
+      "a_text" "Undoubtedly, the greatest of the Tang Dynasty poets—and the greatest poet in the classical Chinese tradition—is Du Fu, who lived during the eighth century AD."
+    )
+    (dict
+      "q" "Which Tang Dynasty narrative poem is most famous?"
+      "a_html" `<em>Chang Hen Ge</em> (<em>Song of Everlasting Sorrow</em>, 长恨歌) is a literary masterpiece by <em><a href="/bai-juyi/">Bai Juyi</a></em>, retelling the tragic romance between Emperor Xuanzong of Tang and Yang Guifei.`
+      "a_text" "Chang Hen Ge (Song of Everlasting Sorrow, 长恨歌) is a literary masterpiece by Bai Juyi, retelling the tragic romance between Emperor Xuanzong of Tang and Yang Guifei."
+    )
+    (dict
+      "q" "Who is China's greatest woman poet?"
+      "a_html" `<em><a href="/li-qingzhao/">Li Qingzhao</a></em>, born into a scholarly family during the Song Dynasty, is celebrated as China’s greatest woman poet and a supreme master of the <em>ci</em> lyric form.`
+      "a_text" "Li Qingzhao, born into a scholarly family during the Song Dynasty, is celebrated as China’s greatest woman poet and a supreme master of the ci lyric form."
+    )
+    (dict
+      "q" "What is the longest poem in ancient China?"
+      "a_html" `<em>Li Sao</em> (<em>Encountering Sorrow</em>) is the most magnificent elegiac poem in ancient Chinese literature and the finest monument to Qu Yuan's romantic imagination and integrity.`
+      "a_text" "Li Sao (Encountering Sorrow) is the most magnificent elegiac poem in ancient Chinese literature and the finest monument to Qu Yuan's romantic imagination and integrity."
+    )
+    (dict
+      "q" "What is the oldest collection of Chinese poetry?"
+      "a_html" `The earliest Chinese poetry begins with the <em>Shijing</em> (<em>Book of Songs</em>), an anthology of 305 poems dating from the 11th to 7th centuries BC, drawn from all ranks of early Chinese society.`
+      "a_text" "The earliest Chinese poetry begins with the Shijing (Book of Songs), an anthology of 305 poems dating from the 11th to 7th centuries BC."
+    )
+  ) -}}
+
+  <section class="section pt-4 pb-4" aria-label="Frequently Asked Questions">
+    <div class="container">
+      <div class="columns is-multiline is-variable is-4">
+        {{- range $faqs -}}
+        <div class="column is-6-desktop is-12-tablet">
+          <article class="faq-card">
+            <h3 class="title is-5 serif mb-3">{{ .q }}</h3>
+            <p class="is-size-6 has-text-grey-dark mb-0" style="line-height: 1.75;">
+              {{ .a_html | safeHTML }}
+            </p>
+          </article>
+        </div>
+        {{- end -}}
+      </div>
+    </div>
+  </section>
+
+  {{/* 8. 底部站点文化宣言：The Essence of Classical Chinese Poetry */}}
+  <section class="section pt-3 pb-6" id="cultural-portal">
+    <div class="container">
+      <article class="manifesto-box">
+        <h2 class="title is-5 serif has-text-dark mb-3">The Essence of Classical Chinese Poetry</h2>
+        <p class="mb-3">
+          <strong>Classical Chinese Poetry</strong> reached its artistic peak during the
+          <a href="{{ "/dynasties/tang/" | relURL }}" class="has-text-bamboo">Tang</a> and
+          <a href="{{ "/dynasties/song/" | relURL }}" class="has-text-bamboo">Song</a> Dynasties.
+          At <strong>CN-Poetry.com</strong>, we bridge the linguistic gap by providing curated
+          <strong>English translations</strong> that preserve the "Vibe" of the original verses.
+        </p>
+        <p class="mb-2">The soul of these poems lies in three core pillars:</p>
+        <ul class="manifesto-list mb-3">
+          <li><strong>Conciseness &amp; Structure</strong>: From the four-line Jueju to the intricate Ci lyrics, every character carries the weight of history.</li>
+          <li><strong>Metaphorical Imagery</strong>: Themes of the Celestial Moon, Misty Mountains, and Zen (Chan) Tranquility transcend time, offering a meditative escape for the modern soul.</li>
+          <li>
+            <strong>Emotional Resonance</strong>: Whether it is the wild romanticism of
+            <a href="{{ "/li-bai/" | relURL }}" class="has-text-bamboo">Li Bai</a>, the tragic realism of
+            <a href="{{ "/du-fu/" | relURL }}" class="has-text-bamboo">Du Fu</a>, or the ethereal solitude of
+            <a href="{{ "/wang-wei/" | relURL }}" class="has-text-bamboo">Wang Wei</a>,
+            these works define universal human sentiments like nostalgia, bittersweet parting, and spiritual freedom.
+          </li>
+        </ul>
+        <p class="mb-0">
+          By exploring our <a href="{{ "/poets/" | relURL }}" class="has-text-bamboo has-text-weight-semibold">Poets Directory</a>, you aren't just reading translated text—you are engaging with a philosophical tradition rooted in Taoism, Confucianism, and Buddhism.
+        </p>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+{{/* 9. 结构化数据：WebSite 搜索 + ItemList + FAQPage */}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "url": {{ site.BaseURL | jsonify }},
+      "name": {{ site.Title | jsonify }},
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "{{ site.BaseURL }}search.html?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "CN-Poetry: Poetry Categories",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "url": "{{ site.BaseURL }}dynasties/tang/", "name": "Tang Dynasty Poetry"},
+        {"@type": "ListItem", "position": 2, "url": "{{ site.BaseURL }}dynasties/song/", "name": "Song Dynasty Lyrics"},
+        {"@type": "ListItem", "position": 3, "url": "{{ site.BaseURL }}vibes-index/", "name": "Vibes of Chinese Poetry"},
+        {"@type": "ListItem", "position": 4, "url": "{{ site.BaseURL }}poets/", "name": "Classical Chinese Poets"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {{- range $idx, $item := $faqs -}}
+        {{- if gt $idx 0 }},{{ end }}
+        {
+          "@type": "Question",
+          "name": {{ $item.q | jsonify }},
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": {{ ($item.a_text | default ($item.a_html | plainify)) | jsonify }}
+          }
+        }
+        {{- end -}}
+      ]
+    }
+  ]
+}
+</script>
+
+{{- end -}}

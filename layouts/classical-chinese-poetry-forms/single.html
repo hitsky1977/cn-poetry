@@ -1,0 +1,224 @@
+{{- define "main" -}}
+
+{{/* Article 结构化数据 */}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ .Title | jsonify }},
+  "description": {{ .Description | jsonify }},
+  "url": "{{ .Permalink }}",
+  "author": {
+    "@type": "Organization",
+    "name": "CN-Poetry"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CN-Poetry",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://static.cn-poetry.com/poetry-ico.png"
+    }
+  }
+}
+</script>
+
+<main class="section pt-5 pb-6">
+  <div class="container">
+    <div class="columns is-variable is-7">
+
+      {{/* 左侧主体内容区 */}}
+      <div class="column is-8">
+
+        {{/* 页头 */}}
+        <header class="mb-5">
+          <h1 class="title is-2 serif has-text-dark mb-2">
+            {{ .Title }}
+            {{- with .Params.title_zh -}}
+            <span class="is-size-4 has-text-weight-normal has-text-grey" lang="zh-Hans">（{{ . }}）</span>
+            {{- end -}}
+          </h1>
+          {{- with .Params.subtitle -}}
+          <p class="subtitle is-6 has-text-bamboo has-text-weight-semibold mb-0">
+            {{ . }}
+          </p>
+          {{- end -}}
+        </header>
+
+        {{/* 顶部图文概览卡片 */}}
+        {{- if or .Params.image .Params.lead -}}
+        <div class="box mb-5" style="background-color: #f8faf9; border: 1px solid #e6ece8; box-shadow: none; line-height: 1.8;">
+          <div class="columns is-vcentered">
+            {{- with .Params.image -}}
+            <div class="column is-4 has-text-centered">
+              <img
+                src="{{ . }}"
+                onerror="this.onerror=null;this.src='https://static.cn-poetry.com/poem-photo.webp';"
+                alt="{{ $.Title }}"
+                style="border-radius: 6px; max-width: 220px; width: 100%; height: auto;">
+            </div>
+            {{- end -}}
+            <div class="column">
+              {{- with .Params.lead -}}
+              <p class="has-text-grey-dark mb-0">{{ . | markdownify }}</p>
+              {{- end -}}
+            </div>
+          </div>
+        </div>
+        {{- end -}}
+
+        {{/* 正文与历史演变表格 (.Content) */}}
+        <article class="analysis-content mb-6">
+          {{ .Content }}
+        </article>
+
+        {{/* 历史演变阶段表（支持通过 Front Matter 结构化配置，便于统一风格） */}}
+        {{- with .Params.evolution_table -}}
+        <section class="mb-6">
+          <h2 class="title is-4 serif mb-3">Historical Evolution</h2>
+          <div class="box p-0" style="border: 1px solid #e6ece8; box-shadow: none; overflow: hidden;">
+            <div class="table-container mb-0">
+              <table class="table is-fullwidth is-hoverable mb-0 is-size-7">
+                <thead style="background-color: #f8faf9;">
+                  <tr>
+                    <th class="py-3 px-4">Period</th>
+                    <th class="py-3 px-4">Form</th>
+                    <th class="py-3 px-4">Key Characteristics</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {{- range . -}}
+                  <tr>
+                    <td class="py-3 px-4 has-text-weight-bold has-text-dark">{{ .period }}</td>
+                    <td class="py-3 px-4 has-text-bamboo has-text-weight-semibold">{{ .form }}</td>
+                    <td class="py-3 px-4 has-text-grey-dark">{{ .characteristics }}</td>
+                  </tr>
+                  {{- end -}}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+        {{- end -}}
+
+        {{/* 同栏目其他体裁横向切换 */}}
+        {{- $siblingForms := where .Parent.Pages "RelPermalink" "ne" .RelPermalink -}}
+        {{- if gt (len $siblingForms) 0 -}}
+        <section class="box mb-6" style="background-color: #f8faf9; border: 1px solid #e6ece8; box-shadow: none;">
+          <h2 class="title is-5 serif has-text-dark mb-3">Explore Other Classical Forms</h2>
+          <div class="is-flex is-flex-wrap-wrap" style="gap: 0.5rem;">
+            {{- range $siblingForms -}}
+            <a href="{{ .RelPermalink }}" class="button is-small btn-bamboo-outline">
+              {{ .LinkTitle }}{{ with .Params.title_zh }} ({{ . }}){{ end }} →
+            </a>
+            {{- end -}}
+            <a href="{{ .Parent.RelPermalink }}" class="button is-small is-light">
+              All Poetry Forms
+            </a>
+          </div>
+        </section>
+        {{- end -}}
+
+        {{/* 代表作推荐（动态读取站内真实诗歌页，替换旧版 .html 死链） */}}
+        {{- $poemsSection := where site.RegularPages "Section" "poets" -}}
+        {{- $matchedPoems := slice -}}
+        {{- range $slug := (.Params.featured_poems | default (slice)) -}}
+          {{- range where $poemsSection "File.ContentBaseName" $slug -}}
+            {{- $matchedPoems = $matchedPoems | append . -}}
+          {{- end -}}
+        {{- end -}}
+        {{- if lt (len $matchedPoems) 3 -}}
+          {{- $matchedPoems = first 6 $poemsSection -}}
+        {{- end -}}
+
+        {{- if gt (len $matchedPoems) 0 -}}
+        <section>
+          <div class="mb-4" style="border-left: 4px solid #4a6741; padding-left: 1rem;">
+            <h2 class="title is-4 serif mb-1">Representative Masterpieces</h2>
+            <p class="is-size-7 has-text-grey">Read bilingual translations showcasing this poetic tradition.</p>
+          </div>
+
+          <div class="columns is-multiline">
+            {{- range first 6 $matchedPoems -}}
+            {{- $thumb := .Params.image | default "https://static.cn-poetry.com/poem-photo.webp" -}}
+            <div class="column is-6-desktop is-6-tablet">
+              <a href="{{ .RelPermalink }}" class="box p-0 is-block h-100" style="border: 1px solid #e6ece8; box-shadow: none; overflow: hidden;">
+                <div style="height: 150px; overflow: hidden; background-color: #f3f6f4;">
+                  <img
+                    src="{{ $thumb }}"
+                    onerror="this.onerror=null;this.src='https://static.cn-poetry.com/poem-photo.webp';"
+                    alt="{{ .Title }}"
+                    loading="lazy"
+                    style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="p-3">
+                  <h3 class="title is-6 serif has-text-dark mb-1">{{ .Title }}</h3>
+                  {{- if and .Parent (ne .Parent.RelPermalink ("/poets/" | relURL)) -}}
+                  <p class="is-size-7 has-text-bamboo mb-0">{{ .Parent.LinkTitle }}</p>
+                  {{- end -}}
+                </div>
+              </a>
+            </div>
+            {{- end -}}
+          </div>
+        </section>
+        {{- end -}}
+
+      </div>
+
+      {{/* 右侧辅助栏 */}}
+      <aside class="column is-4">
+        <form action="{{ "/search/" | relURL }}" method="get" class="sidebar-search-form">
+          <input type="text" name="q" placeholder="Search poet, form, or imagery..." required aria-label="Search poems">
+          <button type="submit" aria-label="Submit search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4a6741" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+        </form>
+
+        {{- $macroSlugs := slice "shi-poetry" "yuefu-poetry" "fu-poetry" "ci-poetry" "qu-poetry" -}}
+        <div class="sidebar-heading" style="margin-top: 0;">Classical Poetry Forms</div>
+        <ul class="sidebar-list">
+          <li><a href="{{ "/classical-chinese-poetry-forms/" | relURL }}">Overview: All Forms &amp; Meters</a></li>
+          {{- range $slug := $macroSlugs -}}
+            {{- range where $.Parent.Pages "File.ContentBaseName" $slug -}}
+            <li>
+              <a href="{{ .RelPermalink }}" {{ if eq .RelPermalink $.RelPermalink }}class="has-text-bamboo has-text-weight-bold"{{ end }}>
+                {{ .LinkTitle }}{{ with .Params.title_zh }} ({{ . }}){{ end }}
+              </a>
+            </li>
+            {{- end -}}
+          {{- end -}}
+        </ul>
+
+        {{- $subSlugs := slice "wuyan-jueju" "qiyan-jueju" "wuyan-lvshi" "qiyan-lvshi" "gutishi" "pailv" -}}
+        <div class="sidebar-heading">Meter &amp; Regulated Sub-Forms</div>
+        <ul class="sidebar-list">
+          {{- range $slug := $subSlugs -}}
+            {{- range where $.Parent.Pages "File.ContentBaseName" $slug -}}
+            <li>
+              <a href="{{ .RelPermalink }}" {{ if eq .RelPermalink $.RelPermalink }}class="has-text-bamboo has-text-weight-bold"{{ end }}>
+                {{ .LinkTitle }}{{ with .Params.title_zh }} ({{ . }}){{ end }}
+              </a>
+            </li>
+            {{- end -}}
+          {{- end -}}
+        </ul>
+
+        <div class="sticky-sidebar-card">
+          <h6 class="is-size-6 has-text-weight-bold serif has-text-dark mb-2">Explore by Mood</h6>
+          <p class="is-size-7 has-text-grey mb-4" style="line-height: 1.65;">
+            Discover classical poems curated by imagery and atmosphere—from moonlit solitude to farewell wine.
+          </p>
+          <a href="{{ "/vibes-index/" | relURL }}" class="button is-small is-fullwidth btn-bamboo-outline">
+            Browse Vibe Index →
+          </a>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</main>
+{{- end -}}
