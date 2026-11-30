@@ -1,10 +1,12 @@
 # ===== wiki 迁移到 tales 子站 =====
+# 注意：/wiki/* 通配符规则已移至文件末尾。
+# Cloudflare Pages 的 _redirects 解析器在遇到第一条动态规则（* 或 :占位符）后，
+# 会把其后所有规则都计入 100 条动态额度并静默丢弃超限部分，因此动态规则必须放在所有静态规则之后。
 /wiki/                  https://tales.cn-poetry.com/               301
 /wiki/jueju.html        https://tales.cn-poetry.com/jueju/         301
 /wiki/lvshi.html        https://tales.cn-poetry.com/lvshi/         301
 /wiki/yongwushi.html    https://tales.cn-poetry.com/yongwushi/     301
 /wiki/yijing.html       https://tales.cn-poetry.com/yijing/        301
-/wiki/*                 https://tales.cn-poetry.com/               301
 
 # ===== 旧分页 index_N.html -> 诗人主页 =====
 /baijuyi-poems/index_2.html /bai-juyi/      301
@@ -13,7 +15,7 @@
 /dufu-poetry/index_4.html /du-fu/        301
 /libai-poetry/index_2.html /li-bai/       301
 /libai-poetry/index_3.html /li-bai/       301
-/liqingzhao-poems/index_2.html /li-qingzhao/   301
+/liqingzhao-poems/index_2.html  /li-qingzhao/   301
 /lishangyin-poetry/index_2.html  /li-shangyin/  301
 /nalanxingde-poems/index_2.html  /nalan-xingde/  301
 /ouyangxiu-poems/index_2.html /ouyang-xiu/    301
@@ -59,3 +61,6 @@
 {{ end -}}
 {{ end -}}
 {{ end -}}
+
+# ===== 动态规则（含 * 通配符）必须保持在文件最末尾，见文件头说明 =====
+/wiki/*                 https://tales.cn-poetry.com/               301
