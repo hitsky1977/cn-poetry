@@ -35,8 +35,13 @@ enableGitInfo = true
       # 允许 Markdown 正文中保留 <span lang="zh-Hans"> 等语义标签
       unsafe = true
 
+# RSS 策略：只保留首页一份整站订阅源（/index.xml），
+# section/taxonomy/term 只输出 HTML，不再为每个诗人/朝代目录生成 index.xml。
 [outputs]
   home = ["HTML", "RSS", "JSON", "REDIRECTS"]
+  section = ["HTML"]
+  taxonomy = ["HTML"]
+  term = ["HTML"]
 
 [outputFormats.JSON]
   mediaType = "application/json"
