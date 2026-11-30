@@ -58,3 +58,7 @@ enableGitInfo = true
 
 [build]
   writeStats = true
+
+[services]
+  [services.googleAnalytics]
+    id = "G-P1SYHX19MR"
