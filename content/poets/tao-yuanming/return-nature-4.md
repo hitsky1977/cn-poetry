@@ -5,7 +5,7 @@ poet: "tao-yuanming"
 dynasty: "six-dynasties"
 aliases:
   - "/tao-yuanming-poems/return-nature-4.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   Having long left hills and streams, how
   I love to roam in woody place!

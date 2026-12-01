@@ -5,7 +5,7 @@ poet: "tao-yuanming"
 dynasty: "six-dynasties"
 aliases:
   - "/tao-yuanming-poems/miscellaneous-poems-1.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   A man is rootless in his day,
   Floating like dust along the way.

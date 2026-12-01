@@ -5,7 +5,7 @@ poet: "tao-yuanming"
 dynasty: "six-dynasties"
 aliases:
   - "/tao-yuanming-poems/return-nature-5.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   Melancholy, I come back, staff in hand,
   Going alone the rugged bushy way.

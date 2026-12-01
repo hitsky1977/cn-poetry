@@ -5,7 +5,7 @@ poet: "tao-yuanming"
 dynasty: "six-dynasties"
 aliases:
   - "/tao-yuanming-poems/return-nature-2.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   In countryside few care about the State,
   Nor Wheels nor hooves are heard in the deep gloom.

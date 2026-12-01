@@ -5,7 +5,7 @@ poet: "tao-yuanming"
 dynasty: "six-dynasties"
 aliases:
   - "/tao-yuanming-poems/returning-live-south-1.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   When young, I'd not enjoyed the common pleasures,
   My nature's basic love was for the hills.

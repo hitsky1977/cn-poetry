@@ -5,7 +5,7 @@ poet: "tao-yuanming"
 dynasty: "six-dynasties"
 aliases:
   - "/tao-yuanming-poems/letter-to-sons.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   My dear sons Yan,Si,Bin,Yi and Tong:
   Life is endowed by the heaven and earth,which is doomed to end with death.Since the ancient times,no sage has been exempted.Zixia once said,"Death and life are the decree of the heaven;wealth and rank depend upon the will of the heaven."The Confucian disciples heard the teaching from Confucius.Were they saying this to mean that fortune and adversity are not to be strained and that longevity and premature death are not to be intentionally sought after?

@@ -5,7 +5,7 @@ poet: "tao-yuanming"
 dynasty: "six-dynasties"
 aliases:
   - "/tao-yuanming-poems/my-contemplation.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   When the old crops have been consumed and the new crops have not been reaped,as a farmer in a famine year,I have many hard days in store.Without any hope for the harvest,I can barely make both ends meet.For ten days running,I have been hungry and weak.As the year draws to its close,I write this poem to vent my woeful thoughts.If I do not write them down,how can my heirs get to know!
   I tasted shortage early in my youth

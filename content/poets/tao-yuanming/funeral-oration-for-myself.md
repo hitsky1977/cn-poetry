@@ -5,7 +5,7 @@ poet: "tao-yuanming"
 dynasty: "six-dynasties"
 aliases:
   - "/tao-yuanming-poems/funeral-oration-for-myself.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   It is September of the year Dingmao.The days are cold;the nights are long.In the autumn wind,everything turns bleak.The wild geese are flying southward;the grass is withering and the leaves are falling.I am about to stop my earthly sojourn and return to my eternal underground residence.Filled with sorrow and grief,my kith and kin will pay tribute to my wandering soul,with delicious food and clear wine as sacrifice.They can no longer look at my face and listen to my voice.Alas!What a great woe that is tormenting them!
 

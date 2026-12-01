@@ -5,7 +5,7 @@ poet: "tao-yuanming"
 dynasty: "six-dynasties"
 aliases:
   - "/tao-yuanming-poems/memory-of-my-cousin.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   On this day of August 19th of the seventh year of Yixi in the Jin Dynasty,my cousin Jingyuan is to be buried and lie for ever under the earth.The thought of our contact in the past makes me sadder for your eternal departure.The sorrow tears my heart apart and the grief fills my eyes with tears.I am here to see you off with fruits and melons from the garden and the newly brewed wine.Alas!What a great woe that is tormenting me!
   Oh,my dear cousin!You were a man of integrity and tolerant bearing You were filial to the parents from early childhood and friendly to others by nature.You had a pure heart and few desires,neither stubborn nor eccentric.You gave priority to others in every case,practising philan-thropy when you had money.You never cared about personal gains and losses,never following the customs of the mundane world.You always carried a mild expression on your face and spoke in an earnest tone.You drew the greatest pleasure from making good friends and was devoted to writing.As the remote immortal lands roused your inspiration,you left the mundane world and lived in seclusion in the deep mountains,listening to the roaring torrents of the falls and wandering in the dim deep forests.
