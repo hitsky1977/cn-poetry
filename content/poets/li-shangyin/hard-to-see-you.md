@@ -3,6 +3,7 @@ title: "Hard to see you"
 title_zh: "无题之三-相见时难别亦难"
 poet: "li-shangyin"
 dynasty: "tang"
+index_show: true
 aliases:
   - "/lishangyin-poetry/hard-to-see-you.html"
 image: "https://static.cn-poetry.com/hard-to-see-you.webp"

@@ -3,6 +3,7 @@ title: "On Qiantang Lake in Spring"
 title_zh: "钱塘湖春行"
 poet: "bai-juyi"
 dynasty: "tang"
+index_show: true
 aliases:
   - "/baijuyi-poems/qiantang-lake-in-spring.html"
 image: "https://static.cn-poetry.com/qiantang-lake-in-spring.webp"

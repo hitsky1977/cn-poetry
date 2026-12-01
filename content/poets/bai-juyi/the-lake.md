@@ -3,6 +3,7 @@ title: "On the Lake"
 title_zh: "池上"
 poet: "bai-juyi"
 dynasty: "tang"
+index_show: true
 aliases:
   - "/baijuyi-poems/the-lake.html"
 image: "https://static.cn-poetry.com/the-lake.webp"

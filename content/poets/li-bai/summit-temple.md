@@ -3,6 +3,7 @@ title: "The Summit Temple"
 title_zh: "夜宿山寺"
 poet: "li-bai"
 dynasty: "tang"
+index_show: true
 aliases:
   - "/libai-poetry/summit-temple.html"
 image: "https://static.cn-poetry.com/summit-temple.webp"

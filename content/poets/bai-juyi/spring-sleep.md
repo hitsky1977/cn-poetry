@@ -5,7 +5,7 @@ poet: "bai-juyi"
 dynasty: "tang"
 aliases:
   - "/baijuyi-poems/spring-sleep.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   The pillow's low, the quilt is warm, the body smooth and peaceful,
   Sun shines on the door of the room, the curtain not yet open.

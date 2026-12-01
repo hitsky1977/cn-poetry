@@ -3,6 +3,7 @@ title: "A View of Taishan"
 title_zh: "望岳"
 poet: "du-fu"
 dynasty: "tang"
+index_show: true
 aliases:
   - "/dufu-poetry/taishan-view.html"
 image: "https://static.cn-poetry.com/taishan-view.webp"

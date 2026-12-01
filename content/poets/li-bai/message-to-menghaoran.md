@@ -3,6 +3,7 @@ title: "A Message to Meng Haoran"
 title_zh: "赠孟浩然"
 poet: "li-bai"
 dynasty: "tang"
+index_show: true
 aliases:
   - "/libai-poetry/message-to-menghaoran.html"
 image: "https://static.cn-poetry.com/message-to-menghaoran.webp"

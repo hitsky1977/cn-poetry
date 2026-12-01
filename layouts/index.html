@@ -4,16 +4,8 @@
 {{- $tangPoems := first 6 (where $allPoems "Params.dynasty" "tang") -}}
 {{- $songPoems := first 6 (where $allPoems "Params.dynasty" "song") -}}
 
-{{/* 精选名篇：优先读取 _index.md 中的 featured_poems，未配置时自动取前 6 首带配图的诗歌 */}}
-{{- $featuredPoems := slice -}}
-{{- with .Params.featured_poems -}}
-  {{- range . -}}
-    {{- $p := site.GetPage (printf "/poets/%s" .) -}}
-    {{- if $p -}}
-      {{- $featuredPoems = $featuredPoems | append $p -}}
-    {{- end -}}
-  {{- end -}}
-{{- end -}}
+{{/* 精选名篇：读取各诗歌 Frontmatter 中标记了 index_show: true 的作品（严格只调用 6 条），未标记时自动取前 6 首带配图的诗歌兜底 */}}
+{{- $featuredPoems := first 6 (where $allPoems "Params.index_show" true) -}}
 {{- if eq (len $featuredPoems) 0 -}}
   {{- $featuredPoems = first 6 (where $allPoems "Params.image" "!=" nil) -}}
 {{- end -}}
@@ -72,7 +64,7 @@
   {{/* 2. 六大心境 / 意象快捷入口 (#Tag Pills) */}}
   <section class="section pt-5 pb-3" aria-label="Poetry Moods and Vibes">
     <div class="container">
-   {{- $moodPills := slice
+      {{- $moodPills := slice
         (dict "tag" "#Zen"       "slug" "chinese-poem-lotus-flower"  "title" "Zen & Purity in Chinese Poetry")
         (dict "tag" "#Farewell"  "slug" "chinese-farewell-poems"     "title" "Friendship & Farewell Poems")
         (dict "tag" "#Romance"   "slug" "chinese-love-poems"         "title" "Romantic Chinese Poems")
@@ -160,47 +152,47 @@
     </div>
   </section>
 
-{{/* 4. 经典名篇图集：Famous Chinese Poems (方案2：上图下文信息卡片) */}}
-{{- if gt (len $featuredPoems) 0 -}}
-<section class="section pt-4 pb-4">
-  <div class="container">
-    <h2 class="title is-4 serif mb-4">Famous Chinese Poems</h2>
-    <div class="columns is-multiline is-variable is-4">
-      {{- range $featuredPoems -}}
-      <div class="column is-4-desktop is-6-tablet">
-        <article class="famous-poem-card">
-          <a href="{{ .RelPermalink }}" title="{{ .Title }}" class="famous-poem-thumb">
-            <img src="{{ .Params.image }}"
-                 alt="{{ .Title }}{{ with .Params.title_zh }} ({{ . }}){{ end }}"
-                 loading="lazy"
-                 decoding="async">
-          </a>
-          <div class="famous-poem-body">
-            <h3 class="title is-6 serif mb-1 famous-poem-title">
-              <a href="{{ .RelPermalink }}" title="{{ .Title }}">{{ .Title }}</a>
-            </h3>
-            <div class="famous-poem-meta is-flex is-justify-content-space-between is-align-items-center">
-              <span class="famous-poem-sub">
-                {{- with .Params.title_zh -}}
-                <span class="has-text-bamboo has-text-weight-medium" lang="zh-Hans">{{ . }}</span>
+  {{/* 4. 经典名篇图集：Famous Chinese Poems (方案2：上图下文信息卡片) */}}
+  {{- if gt (len $featuredPoems) 0 -}}
+  <section class="section pt-4 pb-4">
+    <div class="container">
+      <h2 class="title is-4 serif mb-4">Famous Chinese Poems</h2>
+      <div class="columns is-multiline is-variable is-4">
+        {{- range $featuredPoems -}}
+        <div class="column is-4-desktop is-6-tablet">
+          <article class="famous-poem-card">
+            <a href="{{ .RelPermalink }}" title="{{ .Title }}" class="famous-poem-thumb">
+              <img src="{{ .Params.image }}"
+                   alt="{{ .Title }}{{ with .Params.title_zh }} ({{ . }}){{ end }}"
+                   loading="lazy"
+                   decoding="async">
+            </a>
+            <div class="famous-poem-body">
+              <h3 class="title is-6 serif mb-1 famous-poem-title">
+                <a href="{{ .RelPermalink }}" title="{{ .Title }}">{{ .Title }}</a>
+              </h3>
+              <div class="famous-poem-meta is-flex is-justify-content-space-between is-align-items-center">
+                <span class="famous-poem-sub">
+                  {{- with .Params.title_zh -}}
+                  <span class="has-text-bamboo has-text-weight-medium" lang="zh-Hans">{{ . }}</span>
+                  {{- end -}}
+                  {{- if and .Params.title_zh .Params.poet }} · {{ end -}}
+                  {{- with .Params.poet -}}
+                  <span>{{ . }}</span>
+                  {{- end -}}
+                </span>
+                {{- with .Params.dynasty -}}
+                <span class="famous-poem-dynasty">{{ . | title }}</span>
                 {{- end -}}
-                {{- if and .Params.title_zh .Params.poet }} · {{ end -}}
-                {{- with .Params.poet -}}
-                <span>{{ . }}</span>
-                {{- end -}}
-              </span>
-              {{- with .Params.dynasty -}}
-              <span class="famous-poem-dynasty">{{ . | title }}</span>
-              {{- end -}}
+              </div>
             </div>
-          </div>
-        </article>
+          </article>
+        </div>
+        {{- end -}}
       </div>
-      {{- end -}}
     </div>
-  </div>
-</section>
-{{- end -}}
+  </section>
+  {{- end -}}
 
   {{/* 5. 每日一诗聚焦：Poem of the Day Spotlight */}}
   {{- $spot := .Params.spotlight | default (dict

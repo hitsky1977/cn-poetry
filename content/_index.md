@@ -8,15 +8,6 @@ keywords:
   - "chinese poems translated"
 og_image: "https://static.cn-poetry.com/poetry-ico.png"
 
-# 可选：指定首页 Famous Chinese Poems 展示的 6 首诗（对应 content/poets/ 下的相对路径）
-featured_poems:
-  - "li-bai/summit-temple"
-  - "su-shi/mid-autumn-festival"
-  - "li-bai/invitation-to-wine"
-  - "li-bai/question-answer-in-mountains"
-  - "li-qingzhao/cold-sheet"
-  - "he-zhizhang/coming-home"
-
 # 可选：随时轮换每日一诗
 spotlight:
   quote: |

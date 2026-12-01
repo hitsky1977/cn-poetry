@@ -3,6 +3,7 @@ title: "Cold sheet"
 title_zh: "一剪梅·红藕香残玉簟秋"
 poet: "li-qingzhao"
 dynasty: "song"
+index_show: true
 aliases:
   - "/liqingzhao-poems/cold-sheet.html"
 image: "https://static.cn-poetry.com/cold-sheet.webp"
