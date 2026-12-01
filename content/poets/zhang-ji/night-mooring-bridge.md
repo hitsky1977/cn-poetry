@@ -1,6 +1,10 @@
 ---
 title: "A Night-mooring Near Maple Bridge"
 title_zh: "枫桥夜泊"
+translation_titles:
+  - "Mooring by Maple Bridge at Night"
+  - "A Night Mooring by Maple Bridge"
+  - "Night Mooring by Maple Bridge"
 poet: "zhang-ji"
 dynasty: "tang"
 aliases:
