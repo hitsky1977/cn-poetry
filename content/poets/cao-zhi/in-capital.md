@@ -3,6 +3,7 @@ title: "In the Capital"
 title_zh: "名都篇"
 poet: "cao-zhi"
 dynasty: "six-dynasties"
+form: "5-char Ancient Verse"
 aliases:
   - "/caozhi-poems/in-capital.html"
 image: "https://static.cn-poetry.com/in-capital.jpg"
@@ -74,4 +75,18 @@ chinese_traditional: |
 
 ## Meaning & Analysis
 
-This poem chiefly depicts the games and feasting of the youths of the capital, reflecting the lifestyle of the idle aristocrats of that era.
+### The Splendid Young Men of Luoyang in Cao Zhi's "In the Capital"
+
+*Míngdū piān* (**名都篇**) — "Ballad of the Famous City" — is one of Cao Zhi's yuefu poems of the Jian'an period, written when the poet was still a young favorite at his father Cao Cao's court. The "famous city" and the *Jīngluò* (**京洛**) of the opening line are Luoyang, the eastern capital and the poem's whole stage. On its surface the poem is a dazzling catalog of aristocratic pleasure — gold-hilted swords, cockfights, hunts, and banquets — the very lifestyle of the capital's idle young nobles. Read in the context of Cao Zhi's life, it is also something more: the self-portrait of a poet who would soon lose everything, painted at the moment he had everything.
+
+#### Cockfights and the Hunt
+
+The poem's energies are physical from the start. *Dòu jī dōngjiāo dào, zǒumǎ chángqiū jiān* (**斗鸡东郊道，走马长楸间**) — cockfights on the eastern-suburb road, galloping among the tall catalpa avenues. Then the hunt, rendered at full speed: two hares bolt across the path, and the rider — *lǎn gōng jié míngdí* (**揽弓捷鸣镝**) — seizes his bow with its whistling arrows and drives up Southern Mount. *Zuǒ wǎn yīn yòu fā, yī zòng liǎng qín lián* (**左挽因右发，一纵两禽连**) — drawing with the left hand, releasing with the right, one shot brings down both; not yet done showing his skill, he reaches up and *yǎng shǒu jiē fēiyuān* (**仰手接飞鸢**), plucks a flying kite from the sky. The sequence became the era's definitive image of aristocratic prowess: skill, audience, and applause (*guānzhě xián chēng shàn*, **观者咸称善**, the watchers all cry well done).
+
+#### The Banquet at the Pingle Lodge
+
+After the hunt, the poem settles into abundance. *Guīlái yàn Pínglè, měijiǔ dǒu shíqiān* (**归来宴平乐，美酒斗十千**) — home to banquet at Pingle Lodge, where fine wine costs ten thousand cash a measure. The table is spread with the era's most extravagant delicacies — minced carp and roe-sauced shrimp, chilled turtle and roast bear's paw — companions shouting to companions, ranks of seats filling the long mat, then games of kicking ball and *jūrǎng* (**踘壤**), hand-skill contests of every kind. Pingle Lodge (*Pínglè guǎn*, **平乐观**) was a real pleasure palace outside Luoyang, and Cao Zhi names it exactly: this is documentary splendor, the everyday festival of the sons of the great.
+
+#### The Sun Runs Toward the Southwest
+
+The poem's last quatrain pivots, quietly, to time. *Báirì xīnán chí, guāngjǐng bù kě pān* (**白日西南驰，光景不可攀**) — the white sun gallops toward the southwest; its radiance cannot be grasped. The verb *chí* (**驰**, to gallop) is the hunt's own verb, now applied to the sun: the same speed that carried the hunter up the mountain carries the day away. The revelers scatter to the city like clouds dissolving, promising to return at dawn — but the poem's final image, readers have long noted, undercuts the promise. The games will be played again, the sun will gallop again, and somewhere between the two sits the poem's real subject: youth at its height, already watching itself pass. It is this note — splendor shadowed by impermanence — that made the poem one of Cao Zhi's most quoted, and a fitting companion to the anxious exile laments his later years would produce.
