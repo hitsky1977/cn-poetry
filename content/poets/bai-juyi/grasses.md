@@ -1,6 +1,10 @@
 ---
 title: "Grasses"
 title_zh: "赋得古原草送别"
+translation_titles:
+  - "Farewell on the Ancient Plain"
+  - "Grasses on an Ancient Plain"
+  - "Grass"
 poet: "bai-juyi"
 dynasty: "tang"
 aliases:
