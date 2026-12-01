@@ -1,6 +1,10 @@
 ---
 title: "Early Departure from Baidi City"
-title_zh: "早发白帝城（下江陵）"
+title_zh: "早发白帝城（下江陵）"
+translation_titles:
+  - "Leaving White Emperor Town at Dawn"
+  - "Down to Jiangling"
+  - "Leaving Jiangling"
 poet: "li-bai"
 dynasty: "tang"
 aliases:
