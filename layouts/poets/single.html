@@ -15,6 +15,11 @@
         {{/* 诗题页头 */}}
         <header class="poem-header">
           <h1 class="title is-3 serif has-text-bamboo mb-3">{{ .Title }}</h1>
+          {{- with .Params.translation_titles -}}
+          <p class="is-size-6 has-text-grey mb-3" style="line-height: 1.6;">
+            <span class="has-text-weight-semibold">Also known as:</span> {{ delimit . " | " }}
+          </p>
+          {{- end -}}
           <div class="is-flex is-align-items-center is-flex-wrap-wrap" style="gap: 0.75rem;">
             {{- if $poetName -}}
             <span class="has-text-grey is-italic">

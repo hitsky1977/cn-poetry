@@ -1,6 +1,10 @@
 ---
 title: "Thoughts in the Silent Night"
 title_zh: "静夜思"
+translation_titles:
+  - "Quiet Night Thought"
+  - "Night Thoughts"
+  - "In the Quiet Night"
 poet: "li-bai"
 dynasty: "tang"
 aliases:
