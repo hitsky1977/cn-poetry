@@ -3,9 +3,10 @@ title: "Spring View in Hangzhou"
 title_zh: "杭州春望"
 poet: "bai-juyi"
 dynasty: "tang"
+form: "7-char Regulated"
 aliases:
   - "/baijuyi-poems/spring-view-hangzhou.html"
-image: "https://static.cn-poetry.com/poem-photo.jpg"
+# image: "https://static.cn-poetry.com/poem-photo.jpg"
 english: |
   Viewed from the Seaside Tower morning clouds look bright;
   Along the riverbank I tread on fine sand white.
@@ -29,4 +30,18 @@ chinese_traditional: |
 
 ## Meaning & Analysis
 
-This poem depicts the beautiful spring scenery of Hangzhou, blending the natural landscape of West Lake, local customs, and historical sites into a vibrant and poetic picture of Jiangnan in spring. The poet uses the word "gaze" throughout the poem, emphasizing the broad perspective of looking far and wide from a high vantage point, while also expressing deep admiration for Hangzhou. This is not only a tribute to its beauty but also a reflection of the poet’s joy in witnessing the prosperity of a flourishing era.
+### One City in a Single Sweeping Gaze in Bai Juyi's "Spring View in Hangzhou"
+
+During his term as prefect of Hangzhou (822–824), Bai Juyi fell so deeply in love with the city that he later donated his salary to its welfare and had his own poems bound into albums for the local temples. *Hángzhōu chūnwàng* (**杭州春望**) — gazing on spring in Hangzhou — is his most complete portrait of the place: a regulated verse in which natural scenery, local industry, and historical memory are composed into a single panoramic frame. The poem is built, as its title promises, on the act of *wàng* (**望**), looking far and wide — and what the gaze gathers is the vitality of a flourishing Jiangnan in spring.
+
+#### The Towers, the Tide, and the Legends
+
+The opening couplets move from dawn to the city's living legends. *Wànghǎi lóu míng zhào shǔ xiá, hùjiāng dī bái tà qíng shā* (**望海楼明照曙霞，护江堤白踏晴沙**) — the Seaside Tower gleams in the morning rosy clouds; the riverbank dike, dazzling white, is trod under clear skies. Then the middle couplets bind sound and season to history: *tāo shēng yè rù Wǔyuán miào* (**涛声夜入伍员庙**), the night tide rolls into the temple of Wu Zixu, the loyal general worshipped where the Qiantang bore stills; and *liǔ sè chūn cáng Sūxiǎo jiā* (**柳色春藏苏小家**), the willow green of spring hides the bower of Su Xiao, the celebrated courtesan of the Southern dynasties. Bai lets two centuries of Hangzhou legend — Wu Zixu's shrine, Su Xiao's house — settle naturally into the scenery, as though the city's memory were itself a part of its spring.
+
+#### Silk, Wine, and Pear Blossoms
+
+The sixth line turns from monuments to commerce, and the poem's color scheme brightens. *Hóngxiù zhī líng kuā shìdì, qīng qí gū jiǔ chèn líhuā* (**红袖织绫夸柿蒂，青旗沽酒趁梨花**) — red-sleeved weavers display their persimmon-calyx patterned silk; blue-bannered wine shops do their trade amid the pear blossoms. *Shìdì líng* (**柿蒂绫**) was a famous Hangzhou brocade, and Bai, who spent his tenure dredging the lake and building dikes, here records with equal pride the city's crafts and its customs: weavers, wine sellers, and spring flowers woven into one economy of pleasure. The couplet's symmetry — red sleeves against blue flags, silk against wine — gives the regulated verse its picture-postcard finish.
+
+#### The Green Girdle Road
+
+The closing couplet lifts the whole panorama into a single image of affectionate wit. *Shuí kāi hú sì xīnán lù, cǎolǜ qún yāo yīdào xié* (**谁开湖寺西南路，草绿裙腰一道斜**) — who opened the southwest road by the lakeside temple? A streak of grassy green slants like a silk girdle around a waist. The "temple" is Jingci Temple on the western shore, and the road winding toward it becomes, in Bai's simile, the sash on West Lake's skirt — the lake itself a woman in green. It is an ending of pure delight: the prefect who had spent years engineering the lake's dikes and channels signs off with a poet's image, letting the city's new geography wear the dress of spring.

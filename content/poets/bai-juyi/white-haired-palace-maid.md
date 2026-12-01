@@ -3,9 +3,10 @@ title: "The White-haired Palace Maid"
 title_zh: "上阳白发人"
 poet: "bai-juyi"
 dynasty: "tang"
+form: "5-char Ancient Verse"
 aliases:
   - "/baijuyi-poems/white-haired-palace-maid.html"
-image: "https://static.cn-poetry.com/poem-photo.jpg"
+# image: "https://static.cn-poetry.com/poem-photo.jpg"
 english: |
   The Shangyang Palace maid,
   Her hair grows white, her rosy cheeks grow dark and fade.
@@ -93,4 +94,22 @@ chinese_traditional: |
 
 ## Meaning & Analysis
 
-"The White-haired Palace Maid" is one of Bai Juyi's long narrative poems, depicting the tragic life of an aging palace maid in Shangyang Palace. Written during Bai Juyi's exile in Jiangzhou, the poem reflects his sympathy for the weak and powerless, exposing the helplessness and sorrow of women under the authority of feudal emperors. Through the detailed depiction of the maid's life experiences, Bai reveals the oppression and destruction of humanity in feudal society.
+### Forty-four Years Behind One Gate in Bai Juyi's "The White-haired Palace Maid"
+
+The first poem in Bai Juyi's *New Yuefu* (*Xīn yuèfǔ*, **新乐府**) sequence of fifty ballads, *Shàngyáng báifà rén* (**上阳白发人**) is also its most devastating. Written in 809, when Bai was a Left Remonstrator in Chang'an, it belongs to the years of his most sustained social criticism. The Shangyang Palace — *Shàngyáng gōng* (**上阳宫**) — in Luoyang had become by Tang times a place of confinement for palace women no longer wanted or never chosen; Emperor Xuanzong's late years had filled it with selected beauties. Bai takes one such woman and lets her life tell the system's story: chosen at sixteen, abandoned at once, forgotten until sixty.
+
+#### Sixteen In, Sixty Still There
+
+The poem opens with arithmetic that reads like a verdict. *Yī bì shàngyáng duōshao chūn* (**一闭上阳多少春**) — once the gate closed, how many springs passed? *Rù shí shíliù jīn liùshí* (**入时十六今六十**) — she entered at sixteen; today she is sixty. Of the hundred beauties selected with her, *língluò nián shēn cán cǐ shēn* (**零落年深残此身**), all have scattered and faded over the years; this ruined body alone remains. Bai's ballad style — simple, repetitive, almost chanted — gives the facts the weight of testimony. The detail that she was forbidden even to weep when taken from her family (*bù jiào kū*, **不教哭**) establishes the poem's moral frame at once: this is a system that polices grief itself.
+
+#### A Jealous Glance Decides a Life
+
+The middle of the poem explains, in five lines, how a life was redirected. She entered believed to be favored — face like lotus (*liǎn shì fúróng*, **脸似芙蓉**), bosom like jade — but before the emperor ever saw her, *bèi Yángfēi yáo cèmù* (**被杨妃遥侧目**), Lady Yang glanced at her sideways from afar. Jealousy transferred her to Shangyang Palace, and *yīshēng suì xiàng kōngfáng sù* (**一生遂向空房宿**), her whole life was given to sleeping in an empty room. One sideways look — from a woman who would herself die at Mawei within years — fixed forty-four years of solitude. Bai places the blame precisely: not on Yang Guifei alone, but on a court where such disposal was routine.
+
+#### Counting the Moon
+
+The poem's most quietly annihilating passage is the counting. Autumn nights without sleep; dim lamplight throwing her shadow on the wall; spring days so long that evening never comes; orioles singing a song she has grown to hate, paired swallows she is now too old to envy. And then the moon: *wéi xiàng shēngōng wàng míngyuè, dōngxi sìwǔ bǎi huí yuán* (**唯向深宫望明月，东西四五百回圆**) — only toward the deep palace sky she watches the bright moon, four or five hundred times it has waxed and waned. The poem does not say the word loneliness; it says *sìwǔbǎi* (**四五百**, four or five hundred) — the number a prisoner of years would keep when all other counting has failed.
+
+#### The Outdated Dress and the Title
+
+Bai closes with bitter irony doubled. The court, discovering she has outlasted everyone, grants her at a distance the hollow title *shàngshū hào* (**尚书号**) — a secretary's rank — and she still wears the fashion of the Tianbao era (*Tiānbǎo mònián shìshì zhuāng*, **天宝末年时世妆**), small-toed shoes, narrow gown, eyebrows drawn long and thin in the style of sixty years before. Outsiders would laugh at the sight; the reader is invited to weep. The final couplet names the poem's lineage: *jūn bù jiàn xīshí Lǚ Xiàng měirén fù, yòu bù jiàn jīnrì shàngyáng báifà gē* (**君不见昔时吕向美人赋，又不见今日上阳白发歌**) — have you not seen Lü Xiang's "Rhapsody on a Beauty" of old? Have you not seen today's "Song of the White-haired Shangyang Maid"? Emperor Xuanzong had once commissioned that very rhapsody out of pity for aging palace women; Bai's poem exists because pity, unaccompanied by change, becomes the subject of the next generation's satire.

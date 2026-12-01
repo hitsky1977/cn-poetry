@@ -3,9 +3,10 @@ title: "On Reading Zhang Ji's Old Lyric Poems"
 title_zh: "读张籍古乐府"
 poet: "bai-juyi"
 dynasty: "tang"
+form: "5-char Ancient Verse"
 aliases:
   - "/baijuyi-poems/reading-zhangji-poems.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   Noble Zhang, what has become of you?
   You worked at your poetry through thirty springs.
@@ -93,4 +94,18 @@ chinese_traditional: |
 
 ## Meaning & Analysis
 
-It was written in 815, when the poet was 43. It shows him standing up for his ideals in spite of all that he has gone through. It shows us what he still cares about. And whtat he thinks about poets, their fate, and the fate of their work. He is still an idealist.
+### A Defense of Poetry and a Poet in Bai Juyi's "On Reading Zhang Ji's Old Lyric Poems"
+
+Among Bai Juyi's long poems of literary advocacy, *Dú Zhāngjí gǔ yuèfǔ* (**读张籍古乐府**) is both a critical manifesto and a portrait of a neglected master. Zhang Ji, slightly older than Bai and a central figure in their shared circle with Yuan Zhen, had spent some thirty years writing *yuèfǔ* (**乐府**) — old-style ballads meant to observe society and move its conscience — yet remained a minor, poor, half-blind official on the western side of the capital. Bai wrote this poem around 815, when he himself was forty-three and already weathered by court politics. What looks like a book review is really a stand: for what poetry should do, and for the kind of poet the age refuses to reward.
+
+#### What Zhang Ji's Poems Do
+
+The body of the poem answers its own opening question — *Zhāng jūn héwéi zhě? Yèwén sānshí chūn* (**张君何为者？业文三十春**) — by reviewing four of Zhang's ballads in turn. The poems on seeking immortality admonish the dissolute; the *Dǒnggōng* poem (**董公诗**) warns greedy and violent officials; the *shāngnǚ* poem (**商女诗**) moves even the hard-hearted; the *Qínqí* poem (**勤齐诗**) encourages the unkind to grow humane. Bai then generalizes the achievement: *shàng kě bì jiàohuà, shū zhī jì wànmín* (**上可裨教化，舒之济万民**) — spread out, such poems aid public instruction and benefit the myriad people; rolled up, *xià kě lǐ qíngxìng* (**下可理情性**), they order one's own nature. This is the classical Confucian program of poetry restored, with Bai's signature extension that art must work on both the state and the single reader.
+
+#### The Fate of a Poet's Work
+
+Midway through, the poem's tone darkens. *Shí wú cǎishī guān, wěiqì rú ní chén* (**时无采诗官，委弃如泥尘**) — in an age with no official ballad-collectors, the work is cast aside like mud and dust. Bai fears that after Zhang's death his poems will be lost, and he voices two wishes: that the collection be preserved in the imperial library (*zhōngmìshū*, **中秘书**), and that it be performed in the inner music bureau so that even the sovereign might hear it. The lines *yán zhě zhì zhī miáo, xíng zhě wén zhī gēn* (**言者志之苗，行者文之根**) — words are the shoots of intention, conduct is the root of writing — state Bai's lifelong creed that a poet's character and a poet's work are one plant, a doctrine he shared with Han Yu's circle and that underwrites the whole poem.
+
+#### Why Does No One Knock on His Door?
+
+The final movement turns from the work to the man, and the poem ends not in praise but in protest. *Rúhé yù wǔshí, guān xiǎo shēn jiàn pín. Bìng yǎn jiē xī zhù, wúrén xíng dào mén* (**如何欲五十，官小身贱贫。病眼街西住，无人行到门**) — almost fifty, a petty official, poor and lowly, sore-eyed, living on the western street, and no one comes to his door. The last line lands with deliberate flatness: a writer who could teach emperors and reform wives sits unread in a shabby lane. Bai, still an idealist at forty-three, closes the poem by letting the injustice speak itself. Later history answered his two wishes generously — Zhang Ji's ballads survive, and this very poem is part of the reason why.
