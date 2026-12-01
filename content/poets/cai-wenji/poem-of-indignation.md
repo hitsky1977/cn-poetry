@@ -5,7 +5,7 @@ poet: "cai-wenji"
 dynasty: "six-dynasties"
 aliases:
   - "/caiwenji-poems/poem-of-indignation.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   When the House of Han had lost its sway,
   Dong Zhuo compelled the king to obey.
@@ -102,7 +102,7 @@ english: |
   Thought of my dear sons would never cease;
   My heart would never rest in tranquil peace.
 
-  All my family members were g gone forever,
+  All my family members were gone forever,
   With no distant relatives whatsoever.
   The city site was overgrown with reeds;
   The courts and yards were rampant with weeds.
@@ -144,6 +144,22 @@ chinese_traditional: |
 
 ## Meaning & Analysis
 
-During the disorders at the end of the Han Dynasty,she was captured and detained by the Southern Huns for 12 years,giving birth to two sons with Prince Zuoxian.She was ransomed by CaoCao because he was on good terms with Cai Yong who had no other heirs.
+### A Captive's Testament at the End of the Han in Cai Yan's "A Poem of Indignation"
 
-Later she was married to Dong Si from her native place.
+The five-character *Bēifèn shī* (**悲愤诗**) — "Poem of Grief and Indignation" — is the work on which Cai Yan's (蔡琰) reputation most securely rests. Where the authorship of the *Eighteen Songs of a Nomad Flute* is debated, this long autobiographical narrative is accepted by most scholars as genuinely hers: the first extended first-person account in Chinese literature of a woman's experience of war. In the chaos of the late Han she was taken captive in 195, when the armies of the warlord Dong Zhuo and their Hu and Qiang auxiliaries swept through the central plains; she spent twelve years among the Southern Xiongnu, bore two sons to a Xiongnu prince, and was ransomed back by Cao Cao — who had been a friend of her father, the great scholar Cai Yong, and wanted an heir to continue the family line. The poem tells the whole of it, from massacre to homecoming, without ornament.
+
+#### The Road of Captives
+
+The opening movement is a chronicle of annihilation. *Mǎ biān xuán nán tóu, mǎ hòu zài fùnǚ* (**马边悬男头，马后载妇女**) — men's heads hung at the horses' flanks, women loaded behind the horses. The captives, *suǒ lüè yǒu wàn jì* (**所略有万计**), number in the tens of thousands, forbidden to gather, beaten at a captor's whim, told *wǒ cáo bù huó rǔ* (**我曹不活汝**, we will not spare your lives). The question the section ends on — *bǐ cāng zhě hé gū, nǎi zāo cǐ èhuò* (**彼苍者何辜，乃遭此厄祸**) — what guilt have we, that Heaven should send this calamity? — is the poem's refrain: an indictment of Heaven itself, in a tradition that rarely dared to address it so.
+
+#### Twelve Years at the Edge of the World
+
+The middle movements slow to endurance. The borderlands are another world — *biānhuāng yǔ huá yì* (**边荒与华异**), the frontier wilderness unlike the central plains, where frost and snow cover the ground and the steppe wind blows through every season. And then the summons home arrives, and with it the cruelest choice in the poem: *jǐ dé zì jiě miǎn, dāng fù qì érzi* (**己得自解免，当复弃儿子**) — she is freed, and must now abandon her sons. The children's questions — *Ā mǔ cháng réncè, jīn hé gèng bù cí? Wǒ shàng wèi chéngrén, nàihé bù gù sī* (**阿母常仁恻，今何更不慈？我尚未成人，奈何不顾思**) — Mother, you have always been kind; why are you unkind now? We are not yet grown; how can you not think of us? — are rendered in direct speech, the earliest extended use of a child's voice in Chinese verse. The poet's answer is silence; the section ends with the cart departing and the horses themselves lingering (*mǎ wéi lì chíchú, chē wéi bù zhuǎn zhé*, **马为立踟蹰，车为不转辙**).
+
+#### Home as a Second Ruin
+
+What she returns to is no homecoming. *Chéngguō wéi shānlín, tíngyǔ shēng jīng ài* (**城郭为山林，庭宇生荆艾**) — the city walls have become wilderness, the courtyards are choked with thorns; nameless bones lie uncovered, and wolves howl outside the door. The family is gone, and no relatives remain. In one of the poem's starkest lines she stands alone against this desolation: *qióng qióng duì gū jǐng* (**茕茕对孤景**) — utterly alone, facing her solitary shadow. The captive survived the frontier and the parting; what nearly kills her is the home she came back for.
+
+#### Indignation Without End
+
+The final movement records a second marriage, to Dong Si of her native place, undertaken in fear rather than hope. *Liúlí chéng bǐjiàn, cháng kǒng fù juānfèi* (**流离成鄙贱，常恐复捐废**) — made cheap by her wandering, she dreads being cast aside anew. The poem closes with its most desolate arithmetic: *rénshēng jǐhé shí, huáiyōu zhōng niánsuì* (**人生几何时，怀忧终年岁**) — human life lasts how long? Yet she will carry grief to the end of her years. The title's two words balance each other to the end: the *fèn* (indignation) of a woman who has seen the collapse of an age, and the *bēi* (grief) that no homecoming, no marriage, and no survival can discharge.
