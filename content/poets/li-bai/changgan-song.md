@@ -1,6 +1,9 @@
 ---
 title: "A Song of Changgan"
 title_zh: "长干行"
+translation_titles:
+  - "The River-Merchant's Wife: A Letter"
+  - "Ballad of Changgan"
 poet: "li-bai"
 dynasty: "tang"
 aliases:
