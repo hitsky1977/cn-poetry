@@ -5,7 +5,7 @@ poet: "li-qingzhao"
 dynasty: "song"
 aliases:
   - "/liqingzhao-poems/quatrain-for-emperors-chamber.html"
-image: "https://static.cn-poetry.com/poem-photo.jpg"
+# image: "https://static.cn-poetry.com/poem-photo.jpg"
 english: |
   No need for gold-threaded beddings,
   still less a jade bed for a good rest.

@@ -5,6 +5,18 @@
 {{- $featured := where $poems "Params.featured" true -}}
 {{- $dates := .Params.dates | default .Params.lifespan -}}
 
+{{/* 筛选有专属配图的诗歌（排除空值及 poem-photo. 默认占位图），排在前面 */}}
+{{- $orderedPoems := slice -}}
+{{- range $poems -}}
+  {{- if and .Params.image (not (strings.Contains .Params.image "poem-photo.")) -}}
+    {{- $orderedPoems = $orderedPoems | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- range $poems -}}
+  {{- if not (and .Params.image (not (strings.Contains .Params.image "poem-photo."))) -}}
+    {{- $orderedPoems = $orderedPoems | append . -}}
+  {{- end -}}
+{{- end -}}
 
 <main class="section pt-5 pb-6">
   <div class="container">
@@ -50,7 +62,7 @@
     {{/* 3. 按诗歌数量自动分流作品展示 */}}
     {{- if ge $count 15 -}}
       {{/* 档位一：大师级（15首及以上）—— 4首精选卡片 + 完整双栏目录 */}}
-      {{- $hits := cond (gt (len $featured) 0) (first 4 $featured) (first 4 $poems) -}}
+      {{- $hits := cond (gt (len $featured) 0) (first 4 $featured) (first 4 $orderedPoems) -}}
       <section class="mb-6">
         <h2 class="title is-4 serif mb-2">The Greatest Hits</h2>
         <p class="is-size-7 has-text-grey mb-4">Start your journey with {{ .Title }}'s most renowned masterpieces.</p>
@@ -60,9 +72,9 @@
           {{- $poemTitle := .Title -}}
           <div class="column is-6">
             <article class="box h-100" style="box-shadow: none; border: 1px solid #e6ece8;">
-              {{- with .Params.image -}}
+              {{- if and .Params.image (not (strings.Contains .Params.image "poem-photo.")) -}}
               <figure class="image is-16by9 mb-3">
-                <a href="{{ $poemUrl }}"><img src="{{ . }}" alt="{{ $poemTitle }} - {{ $.Title }}" loading="lazy" style="object-fit: cover; border-radius: 3px;"></a>
+                <a href="{{ $poemUrl }}"><img src="{{ .Params.image }}" alt="{{ $poemTitle }} - {{ $.Title }}" loading="lazy" style="object-fit: cover; border-radius: 3px;"></a>
               </figure>
               {{- end -}}
               <h3 class="title is-5 serif mb-1"><a href="{{ $poemUrl }}" class="has-text-dark">{{ $poemTitle }}</a></h3>
@@ -76,7 +88,6 @@
                 {{- end -}}
               </div>
               {{- end -}}
-              
             </article>
           </div>
           {{- end -}}
@@ -102,7 +113,7 @@
 
     {{- else if ge $count 5 -}}
       {{/* 档位二：名家级（5–14首）—— 2首精选卡片 + 剩余诗歌双栏列表（不重复） */}}
-      {{- $top2 := cond (gt (len $featured) 0) (first 2 $featured) (first 2 $poems) -}}
+      {{- $top2 := cond (gt (len $featured) 0) (first 2 $featured) (first 2 $orderedPoems) -}}
       <section class="mb-6">
         <h2 class="title is-4 serif mb-4">Selected Masterpieces</h2>
         <div class="columns is-multiline">
@@ -111,9 +122,9 @@
           {{- $poemTitle := .Title -}}
           <div class="column is-6">
             <article class="box h-100" style="box-shadow: none; border: 1px solid #e6ece8;">
-              {{- with .Params.image -}}
+              {{- if and .Params.image (not (strings.Contains .Params.image "poem-photo.")) -}}
               <figure class="image is-16by9 mb-3">
-                <a href="{{ $poemUrl }}"><img src="{{ . }}" alt="{{ $poemTitle }} - {{ $.Title }}" loading="lazy" style="object-fit: cover; border-radius: 3px;"></a>
+                <a href="{{ $poemUrl }}"><img src="{{ .Params.image }}" alt="{{ $poemTitle }} - {{ $.Title }}" loading="lazy" style="object-fit: cover; border-radius: 3px;"></a>
               </figure>
               {{- end -}}
               <h3 class="title is-5 serif mb-1"><a href="{{ $poemUrl }}" class="has-text-dark">{{ $poemTitle }}</a></h3>
@@ -151,14 +162,14 @@
       <section>
         <h2 class="title is-4 serif mb-4">Collected Works</h2>
         <div class="columns is-multiline">
-          {{- range $poems -}}
+          {{- range $orderedPoems -}}
           {{- $poemUrl := .RelPermalink -}}
           {{- $poemTitle := .Title -}}
           <div class="column is-6">
             <article class="box h-100" style="box-shadow: none; border: 1px solid #e6ece8;">
-              {{- with .Params.image -}}
+              {{- if and .Params.image (not (strings.Contains .Params.image "poem-photo.")) -}}
               <figure class="image is-16by9 mb-3">
-                <a href="{{ $poemUrl }}"><img src="{{ . }}" alt="{{ $poemTitle }} - {{ $.Title }}" loading="lazy" style="object-fit: cover; border-radius: 3px;"></a>
+                <a href="{{ $poemUrl }}"><img src="{{ .Params.image }}" alt="{{ $poemTitle }} - {{ $.Title }}" loading="lazy" style="object-fit: cover; border-radius: 3px;"></a>
               </figure>
               {{- end -}}
               <h3 class="title is-5 serif mb-1"><a href="{{ $poemUrl }}" class="has-text-dark">{{ $poemTitle }}</a></h3>

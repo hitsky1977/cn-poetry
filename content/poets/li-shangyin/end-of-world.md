@@ -5,7 +5,7 @@ poet: "li-shangyin"
 dynasty: "tang"
 aliases:
   - "/lishangyin-poetry/end-of-world.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   Spring sees me at the world's end,
   And the sun again tips to the land.
