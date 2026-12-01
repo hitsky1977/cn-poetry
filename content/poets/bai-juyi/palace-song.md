@@ -18,8 +18,8 @@ chinese_simplified: |
   泪湿罗巾梦不成，夜深前殿按歌声。
   红颜未老恩先断，斜倚薰笼坐到明。
 chinese_traditional: |
-  淚濕羅巾夢不成， 夜深前殿按歌聲。
-  紅顏未老恩先斷， 斜倚薰籠坐到明。
+  淚濕羅巾夢不成，夜深前殿按歌聲。
+  紅顏未老恩先斷，斜倚薰籠坐到明。
 legacy_tags:
   - "Melancholy"
   - "Isolation"
