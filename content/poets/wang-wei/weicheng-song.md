@@ -1,6 +1,10 @@
 ---
 title: "A Song at Weicheng"
 title_zh: "渭城曲"
+translation_titles:
+  - "Seeing Yuan Er Off to Anxi"
+  - "A Song of Wei City"
+  - "Parting at Yangguan"
 poet: "wang-wei"
 dynasty: "tang"
 aliases:
@@ -18,8 +22,8 @@ chinese_simplified: |
   渭城朝雨浥轻尘，客舍青青柳色新。
   劝君更尽一杯酒，西出阳关无故人。
 chinese_traditional: |
-  渭城朝雨浥輕塵， 客舍青青柳色新。
-  勸君更盡一杯酒， 西出陽關無故人。
+  渭城朝雨浥輕塵，客舍青青柳色新。
+  勸君更盡一杯酒，西出陽關無故人。
 legacy_tags:
   - "Jueju"
   - "Farewell"
