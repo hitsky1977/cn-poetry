@@ -1,6 +1,11 @@
 ---
 title: "Lovesickness"
 title_zh: "相思"
+translation_titles:
+  - "One-Hearted"
+  - "Love Seeds"
+  - "Red Beans"
+  - "Mutual Longing"
 poet: "wang-wei"
 dynasty: "tang"
 aliases:
@@ -19,8 +24,6 @@ english: |
 chinese_simplified: |
   红豆生南国，春来发几枝?
   愿君多采撷，此物最相思。
-  紅豆生南國， 春來發幾枝。
-  願君多采擷， 此物最相思。
 chinese_traditional: |
   紅豆生南國，春來發幾枝。
   願君多采擷，此物最相思。
