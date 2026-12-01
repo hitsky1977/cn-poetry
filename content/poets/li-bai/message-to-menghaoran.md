@@ -1,6 +1,10 @@
 ---
 title: "A Message to Meng Haoran"
 title_zh: "赠孟浩然"
+translation_titles:
+  - "To Meng Haoran"
+  - "Presented to Meng Haoran"
+  - "For Meng Haoran"
 poet: "li-bai"
 dynasty: "tang"
 index_show: true
