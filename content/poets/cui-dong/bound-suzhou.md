@@ -5,7 +5,7 @@ poet: "cui-dong"
 dynasty: "tang"
 aliases:
   - "/cuidong-poems/bound-suzhou.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   Where mist-chilled waters stretch their endless sheen,
   Fine crops line roads that wind through leagues unseen.

@@ -5,7 +5,7 @@ poet: "cui-dong"
 dynasty: "tang"
 aliases:
   - "/cuidong-poems/reflections-judges-yang.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   Long have I roved through cloud-wrapped woods,
   Thus grown a man of idle moods.

@@ -5,7 +5,7 @@ poet: "cui-dong"
 dynasty: "tang"
 aliases:
   - "/cuidong-poems/joyful-meeting.html"
-image: "https://static.cn-poetry.com/poem-photo.jpg"
+# image: "https://static.cn-poetry.com/poem-photo.jpg"
 english: |
   From war-torn riverside towns we fled,
   Now meeting—joy and shock both spread.

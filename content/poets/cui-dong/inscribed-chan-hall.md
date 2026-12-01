@@ -5,7 +5,7 @@ poet: "cui-dong"
 dynasty: "tang"
 aliases:
   - "/cuidong-poems/inscribed-chan-hall.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   What fills a monk’s day, you ask?
   Sweeping floors, lighting incense—such his task.
