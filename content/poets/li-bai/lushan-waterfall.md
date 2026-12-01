@@ -1,6 +1,10 @@
 ---
 title: "The Waterfall at Lu Shan"
 title_zh: "望庐山瀑布"
+translation_titles:
+  - "Viewing the Waterfall at Mount Lu"
+  - "The Cataract on Mount Lu"
+  - "The Waterfall in Mount Lu"
 poet: "li-bai"
 dynasty: "tang"
 aliases:
