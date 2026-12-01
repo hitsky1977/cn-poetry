@@ -5,7 +5,7 @@ poet: "su-shi"
 dynasty: "song"
 aliases:
   - "/su-shi-poems/lantern-festival-at-mizhou.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   On Lantern Festival by riverside at night,
   The moon frost-white

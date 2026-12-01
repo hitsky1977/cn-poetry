@@ -5,7 +5,7 @@ poet: "su-shi"
 dynasty: "song"
 aliases:
   - "/su-shi-poems/farewell-gate-of-suzhou.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   A pale face with hair grey,
   When can I go home without care?

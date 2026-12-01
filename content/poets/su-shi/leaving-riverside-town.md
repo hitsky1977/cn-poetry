@@ -5,7 +5,7 @@ poet: "su-shi"
 dynasty: "song"
 aliases:
   - "/su-shi-poems/leaving-riverside-town.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   The crescent moon veiled by cloud light
   I wake from wine when my boat sets sail at midnight.

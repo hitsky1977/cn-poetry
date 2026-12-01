@@ -5,7 +5,7 @@ poet: "su-shi"
 dynasty: "song"
 aliases:
   - "/su-shi-poems/for-sunjuyuan.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   I long remember when web a de goodbye
   On Northeast Tower high,

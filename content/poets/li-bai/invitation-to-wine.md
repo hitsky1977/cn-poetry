@@ -1,6 +1,9 @@
 ---
 title: "Invitation to Wine"
 title_zh: "将进酒"
+translation_titles:
+  - "Bring in the Wine"
+  - "Bringing in the Wine"
 poet: "li-bai"
 dynasty: "tang"
 aliases:

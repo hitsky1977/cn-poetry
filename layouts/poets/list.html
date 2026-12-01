@@ -166,7 +166,7 @@
               <p class="is-size-7 has-text-grey mb-3" lang="zh-Hans">- {{ . }}</p>
               {{- end -}}
               {{- with .Params.english -}}
-              <div class="is-size-7 serif has-text-grey-dark">
+              <div class="is-size-6 serif has-text-grey-dark">
                 {{- range split (trim . "\n\r ") "\n" -}}
                   {{- if ne (trim . " \r") "" -}}<p class="mb-1">{{ . }}</p>{{- end -}}
                 {{- end -}}

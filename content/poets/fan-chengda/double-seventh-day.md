@@ -5,7 +5,7 @@ poet: "fan-chengda"
 dynasty: "song"
 aliases:
   - "/fanchengda-poems/double-seventh-day.html"
-image: "https://static.cn-poetry.com/poem-photo.jpg"
+# image: "https://static.cn-poetry.com/poem-photo.jpg"
 english: |
   The two stars in the sky
   Don't till or weave, o why?

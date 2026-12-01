@@ -5,7 +5,7 @@ poet: "fan-chengda"
 dynasty: "song"
 aliases:
   - "/fanchengda-poems/wagon-flies.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   Wagon flies,horse runs,
   you ride the autumn to go the east of Eden.
