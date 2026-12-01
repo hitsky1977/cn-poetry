@@ -5,7 +5,7 @@ poet: "cen-shen"
 dynasty: "tang"
 aliases:
   - "/censhen-poetry/drinking-friends-night.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   The crescent moon rises and hangs on city wall;
   The rising moon on city wall shines over all.
