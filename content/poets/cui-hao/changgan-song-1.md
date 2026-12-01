@@ -5,7 +5,7 @@ poet: "cui-hao"
 dynasty: "tang"
 aliases:
   - "/cuihao-poetry/changgan-song-1.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 form: "Yuefu"
 anthologies:
   - "three-hundred-tang-poems"
