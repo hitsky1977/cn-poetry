@@ -1,6 +1,10 @@
 ---
 title: "A Spring View"
 title_zh: "春望"
+translation_titles:
+  - "Spring View"
+  - "Spring Scene"
+  - "Gazing in Spring"
 poet: "du-fu"
 dynasty: "tang"
 aliases:

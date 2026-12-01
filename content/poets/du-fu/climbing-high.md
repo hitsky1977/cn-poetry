@@ -1,6 +1,9 @@
 ---
 title: "A Long Climb ( Climbing High )"
 title_zh: "登高"
+translation_titles:
+  - "On the Height"
+  - "Ascending the Heights"
 poet: "du-fu"
 dynasty: "tang"
 aliases:
