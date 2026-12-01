@@ -5,7 +5,7 @@ poet: "wang-wei"
 dynasty: "tang"
 aliases:
   - "/wangwei-poems/deer-enclosure.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   Autumn hills gather the day's last gleam;
   Birds chase after their flock, a fleeting dream.

@@ -1,6 +1,10 @@
 ---
 title: "Deer-park Hermitage"
 title_zh: "鹿柴"
+translation_titles:
+  - "Deer Park"
+  - "Deer Enclosure"
+  - "Deer Fence"
 poet: "wang-wei"
 dynasty: "tang"
 aliases:
