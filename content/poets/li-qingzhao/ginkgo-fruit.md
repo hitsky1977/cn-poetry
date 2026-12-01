@@ -5,7 +5,7 @@ poet: "li-qingzhao"
 dynasty: "song"
 aliases:
   - "/liqingzhao-poems/ginkgo-fruit.html"
-image: "https://static.cn-poetry.com/poem-photo.jpg"
+# image: "https://static.cn-poetry.com/poem-photo.jpg"
 english: |
   So blessed is she with elegant grace,
   So humbled for oranges the mundane.

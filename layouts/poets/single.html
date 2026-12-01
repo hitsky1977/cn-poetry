@@ -250,9 +250,12 @@
         </ul>
         {{- end -}}
 
-        {{/* 动态读取同诗人下的其他诗歌 */}}
+        {{- $currentRel := .RelPermalink -}}
+
+        {{/* 动态读取同诗人下的其他诗歌（排除当前页） */}}
+        {{- $moreByPoet := slice -}}
         {{- if $hasPoetParent -}}
-          {{- $moreByPoet := where .Parent.Pages "RelPermalink" "ne" .RelPermalink -}}
+          {{- $moreByPoet = where .Parent.RegularPages "RelPermalink" "ne" $currentRel -}}
           {{- if gt (len $moreByPoet) 0 -}}
           <div class="sidebar-heading">More by {{ $poetName }}</div>
           <ul class="sidebar-list">
@@ -263,8 +266,11 @@
           {{- end -}}
         {{- end -}}
 
-        {{/* 全站诗歌推荐 */}}
-        {{- $otherPoems := where (where site.RegularPages "Section" "poets") "RelPermalink" "ne" .RelPermalink -}}
+        {{/* 全站诗歌推荐（排除当前页与上方已展示的同诗人诗作） */}}
+        {{- $otherPoems := where (where site.RegularPages "Section" "poets") "RelPermalink" "ne" $currentRel -}}
+        {{- if gt (len $moreByPoet) 0 -}}
+          {{- $otherPoems = $otherPoems | complement (first 6 $moreByPoet) -}}
+        {{- end -}}
         {{- if gt (len $otherPoems) 0 -}}
         <div class="sidebar-heading">Trending Now</div>
         <ul class="sidebar-list">
