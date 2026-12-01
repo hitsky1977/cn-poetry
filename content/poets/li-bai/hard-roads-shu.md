@@ -1,6 +1,10 @@
 ---
 title: "Hard Roads in Shu"
 title_zh: "蜀道难"
+translation_titles:
+  - "Hard Is the Way to Shu"
+  - "The Road to Shu Is Hard"
+  - "The Difficult Road to Shu"
 poet: "li-bai"
 dynasty: "tang"
 aliases:
