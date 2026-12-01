@@ -3,9 +3,10 @@ title: "Women are Plowing"
 title_zh: "女耕田行"
 poet: "dai-shulun"
 dynasty: "tang"
+form: "7-char Ancient Verse"
 aliases:
   - "/daishulun-poems/women-plowing.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   Swallows feed their young in the nest, bamboo shoots are growing,
   Which of the two of us will plant the new crops
@@ -49,6 +50,18 @@ chinese_traditional: |
 
 ## Meaning & Analysis
 
-Through the voice of two women, the poet, Dai Shulun, considers the value of a woman at work in the field.
+### Two Sisters, One Knife, One Field in Dai Shulun's "Women are Plowing"
 
-Dai Shulun was an eastern poet, hailing from the province of Jiangsu. He was a prolific poet, but most have his poems have not survived.
+*Nǚ gēngtián xíng* (**女耕田行**) is one of the most moving social-narrative poems of the mid-Tang — a yuefu ballad in which two unmarried sisters take up the plow themselves when every man and every ox has been taken from them. Dai Shulun (戴叔伦, 732–789), a native of Jintan in the lower Yangzi and a transitional figure between the Dali style and the mid-Tang, wrote prolifically, though most of his poems have been lost; this one survives as his masterpiece. The poem lets the women narrate their own catastrophe, and its force comes from the plainness with which catastrophe is itemized.
+
+#### The Household Ledger of Loss
+
+The middle of the poem recites, in the elder sister's voice, how the family came to this field. The father is absent (the poem never says how); the mother is old; the elder brother has been conscripted and is unmarried, so there is no sister-in-law to help; last year's epidemic emptied the cattle pen. The inventory of disaster ends with its cruelest economy: *jié juàn mǎi dūshì zhōng* (**截绢买刀都市中**) — they cut up their silk to buy a knife in the market town. Silk was a woman's treasure — trousseau goods, portable wealth, the family's last reserve — and the sisters traded the family's last softness for the steel that would let them impersonate oxen. The knife, in this poem, is the exact measure of everything they have lost.
+
+#### Hiding Their Faces from the Road
+
+The poem's most piercing stanza addresses shame. *Tóujīn yǎnmiàn wèi rén shí, yǐ dāo dài niú shéi yǔ tóng* (**头巾掩面畏人识，以刀代牛谁与同**) — a scarf over the head, fearing to be recognized; taking a knife for an ox — who shares this with us? Field labor was men's work; women who did it were exposed to the gaze and the gossip of the road, and the sisters' first purchase after the knife is concealment. Then the poem turns to their discipline: *bù jiàn lùrén wéi jiàn tǔ* (**不见路人唯见土**) — they see no passersby; they see only the soil. The line dignifies them utterly: the shame the world assigns them is answered by a concentration so complete that the world disappears.
+
+#### The Pheasant and the Neighbors' Flowers
+
+The final stanzas widen the frame. At noon the men come home from hired work along the southern ridge — the normal world, with wages and meals, passing above the sisters' abnormal labor — and a pheasant startles from the field, an image that echoes the old ballad of the pheasant crying at dawn, the song of those marriage forgot. The poem ends in flowers: the east and west neighbors' blossoms have all opened and fallen; the two sisters, who had no spring, *gòng xī yú fāng lèi mǎn yī* (**共惜余芳泪满衣**) — together cherish the last remaining fragrance, tears soaking their clothes. It is the poem's one lyrical moment, and it is devastating: women whose girlhood was traded for a field knife, standing at the edge of other people's spring, weeping for the fragrance they were never allowed to have. The poem asks its era — and asks still — to reckon the cost of conscription, epidemic, and poverty on those it never counted: the value of a woman at work in the field, measured in silk, steel, and stolen springs.
