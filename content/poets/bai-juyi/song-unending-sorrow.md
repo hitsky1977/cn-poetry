@@ -1,6 +1,10 @@
 ---
 title: "A Song of Unending Sorrow"
 title_zh: "长恨歌"
+translation_titles:
+  - "Song of Everlasting Sorrow"
+  - "The Song of Everlasting Regret"
+  - "Song of Everlasting Regret"
 poet: "bai-juyi"
 dynasty: "tang"
 aliases:
