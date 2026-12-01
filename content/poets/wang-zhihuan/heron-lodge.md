@@ -1,6 +1,11 @@
 ---
 title: "At Heron Lodge ( Climbing Stork Tower )"
 title_zh: "登鹳雀楼"
+translation_titles:
+  - "Climbing Stork Tower"
+  - "At Heron Lodge"
+  - "On the Stork Tower"
+  - "Ascending Stork Tower"
 poet: "wang-zhihuan"
 dynasty: "tang"
 aliases:
