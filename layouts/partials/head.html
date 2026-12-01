@@ -23,7 +23,8 @@
     {{- $pageTitle = printf "%s - Poems, Biography & Complete Anthology" .Title -}}
   {{- end -}}
 {{- else if not .IsHome -}}
-  {{- $pageTitle = .Title -}}
+  {{/* vibes 主题页等：subtitle 是完整描述性短语，优先用作 HTML title（SEO 更友好），无 subtitle 时回落到 title */}}
+  {{- $pageTitle = .Params.subtitle | default .Title -}}
 {{- end -}}
 
 <title>{{ $pageTitle }}</title>
