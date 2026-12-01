@@ -1,6 +1,9 @@
 ---
 title: "A Spring Morning"
 title_zh: "春晓"
+translation_titles:
+  - "Spring Dawn"
+  - "Spring Morning"
 poet: "meng-haoran"
 dynasty: "tang"
 aliases:
@@ -21,8 +24,8 @@ chinese_simplified: |
   春眠不觉晓，处处闻啼鸟。
   夜来风雨声，花落知多少。
 chinese_traditional: |
-  春眠不覺曉， 處處聞啼鳥。
-  夜來風雨聲， 花落知多少。
+  春眠不覺曉，處處聞啼鳥。
+  夜來風雨聲，花落知多少。
 legacy_tags:
   - "Spring Poetry"
   - "Impermanence"
