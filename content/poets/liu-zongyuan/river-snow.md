@@ -1,6 +1,10 @@
 ---
 title: "River-snow"
 title_zh: "江雪"
+translation_titles:
+  - "River Snow"
+  - "Fishing in Snow"
+  - "Snow on the River"
 poet: "liu-zongyuan"
 dynasty: "tang"
 aliases:
