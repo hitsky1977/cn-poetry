@@ -1,6 +1,10 @@
 ---
 title: "In a Retreat Among Bamboos"
 title_zh: "竹里馆"
+translation_titles:
+  - "Bamboo Lodge"
+  - "In a Bamboo Grove"
+  - "The Bamboo Hut"
 poet: "wang-wei"
 dynasty: "tang"
 aliases:
