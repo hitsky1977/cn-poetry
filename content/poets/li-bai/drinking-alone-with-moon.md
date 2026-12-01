@@ -1,6 +1,9 @@
 ---
 title: "Drinking Alone With the Moon"
 title_zh: "月下独酌"
+translation_titles:
+  - "Drinking Alone by Moonlight"
+  - "Drinking Alone Under the Moon"
 poet: "li-bai"
 dynasty: "tang"
 aliases:
