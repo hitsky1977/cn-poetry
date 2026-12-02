@@ -5,7 +5,7 @@ poet: "gao-shi"
 dynasty: "tang"
 aliases:
   - "/gaoshi-poetry/written-new-years-night.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   In the cold of the tavern lamplight, unslept, alone am I;
   This heart of mine, in sojourn, turned sad, O why? I sigh.

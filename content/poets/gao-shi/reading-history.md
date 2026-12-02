@@ -5,7 +5,7 @@ poet: "gao-shi"
 dynasty: "tang"
 aliases:
   - "/gaoshi-poetry/reading-history.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   The envoy gave a silken gown
   To one on whom he looked down,
