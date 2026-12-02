@@ -5,7 +5,7 @@ poet: "geng-wei"
 dynasty: "tang"
 aliases:
   - "/gengwei-poems/amid-autumn-rains.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   Layered clouds loom dull and deep,
   Silent rains in threads hang steep.

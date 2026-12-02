@@ -5,7 +5,7 @@ poet: "geng-wei"
 dynasty: "tang"
 aliases:
   - "/gengwei-poems/summer-message.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   Sun-glaze floats on wild waters clear,
   Grass-green melts into skies austere.
