@@ -3,10 +3,10 @@ title: "A Drawing of a Horse by General Cao at Secretary Wei Feng's House"
 title_zh: "韦讽录事宅观曹将军画马图"
 poet: "du-fu"
 dynasty: "tang"
+form: "7-char Ancient"
 aliases:
   - "/dufu-poetry/drawing-horse-by-general-cao.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
-form: "7-char Ancient"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 anthologies:
   - "three-hundred-tang-poems"
 english: |
@@ -85,6 +85,18 @@ chinese_traditional: |
 
 ## Meaning & Analysis
 
-Seven-character-ancient-verse
+### Nine Horses, One Dynasty in Du Fu's "A Drawing of a Horse by General Cao"
 
-This poem was composed in 767 AD (the second year of the Dali era of Emperor Daizong of the Tang Dynasty), during Du Fu's stay at his thatched cottage in Chengdu. Through the depiction of Cao Ba's painting Nine Horses, the poet praises Cao Ba's exceptional artistic skill while also expressing nostalgia for the grandeur of the High Tang era and lamenting the decline of the times. Cao Ba was a renowned painter during the High Tang period, celebrated for his depictions of horses, and had once enjoyed the favor of Emperor Xuanzong. Du Fu uses this painting as a starting point, employing the imagery of majestic horses to symbolize the rise and fall of the Tang dynasty, conveying profound historical reflection.
+Composed in 767, the second year of the Dali era, during Du Fu's years at the Chengdu thatched cottage, *Wéi fěng lùshì zhái guān Cáo jiāngjūn huàmǎtú* (**韦讽录事宅观曹将军画马图**) is a poem about a painting that becomes a poem about an age. The painter is Cao Ba (曹霸), the celebrated horse-painter of the High Tang, favored by Emperor Xuanzong; the painting, viewed at the house of the secretary Wei Feng, shows nine horses. Du Fu praises the artist's miraculous hand — and then lets the painted horses carry him back to the vanished cavalcades of Xuanzong's reign, and forward to the emperor's tomb. The horses are the dynasty; the poem knows it from the first line.
+
+#### The Painter and the Emperor's White Horse
+
+The opening movement establishes Cao Ba's rank. *Guóchū yǐlái huà ānmǎ, shénmiào dú shǔ Jiāngdūwáng* (**国初已来画鞍马，神妙独数江都王**) — since the dynasty's founding, of all who painted saddled horses, the divine touch belonged to Prince Jiangdu alone. *Jiāngdūwáng* (**江都王**) is Li Xu, the early-Tang prince-painter; for thirty years General Cao has been the name the world turns to for true *chénghuáng* (**乘黄**), the legendary swift steed. The poem then recalls his supreme commission: he painted the late emperor's *Zhàoyèbái* (**照夜白**), the luminous white horse — for ten days thunder seemed to fly over Dragon Lake as he worked — and the palace sent a pink-agate plate, carried down through the ranks of ladies-in-waiting, while nobles and great houses chased him with fine silks, begging a stroke of his brush to lend their screens luster. Fame at the summit of the world: the painter and the dynasty at their shared noon.
+
+#### The Nine Horses
+
+The middle movement contemplates the painting itself. Two horses stand out — one could face ten thousand in battle, the silk seeming to open into a whole desert of windblown sand around them; the other seven are nearly their equals, moving through a cold sky of mist and snow. Frost hooves stamp between the tall catalpas; grooms and stablemen stand drawn up in rows beside them. *Kělián jiǔ mǎ zhēng shénjùn* (**可怜九马争神骏**) — ah, the nine horses, each vying in spirit and speed, *gùshì qīnggāo qì shēnwěn* (**顾视清高气深稳**), glancing about with a high, clear, settled pride. And who, the poet asks, truly loves such things with a whole heart? *Hòu yǒu Wéi Fěng qián Zhīdùn* (**后有韦讽前支遁**) — behind us Wei Feng, before us Zhidun, the Jin-dynasty monk whose love of horses was legendary. Connoisseurship is a thin lineage; the painting has found its rightful keeper.
+
+#### The Thirty Thousand Horses and the Tomb
+
+The final movement makes the turn that gives the poem its immortality. *Yìxī xúnxìng Xīnfēng gōng, cuìhuá fú tiān lái xiàng dōng* (**忆昔巡幸新丰宫，翠华拂天来向东**) — I remember when the late emperor went to his palace at Xinfeng, his kingfisher-feathered banners brushing the sky as he came from the east: *téngxiāng lěiluò sānwàn pǐ* (**腾骧磊落三万匹**), thirty thousand horses prancing and galloping, every one of them built, in bone and sinew, exactly like the horses in this painting. The painting is not an image of horses; it is an image of the empire at full strength. Then the elegy, in two classical allusions folded into a single breath: the emperor has gone to pay his final tribute to the River God (as King Mu of old, offering his treasure at the river's source, never returned); he will shoot crocodiles by the streams no more (as Emperor Wu of Han, who hunted the great reptiles in his prime). The last couplet lands at the tomb itself: *jūn bù jiàn Jīnsù duī qián sōngbǎi lǐ, lóngméi qù jìn niǎo hūfēng* (**君不见金粟堆前松柏里，龙媒去尽鸟呼风**) — have you not seen, before the Golden Millet Mound, there among pines and cypresses, the dragon-steeds all gone, and only a bird crying to the wind? The golden age has passed into its mound; the horses live on in silk and verse; and a poet in a thatched cottage, thirty-four lines from a friend's front room, has written the dynasty's most majestic epitaph.

@@ -5,7 +5,7 @@ poet: "du-fu"
 dynasty: "tang"
 aliases:
   - "/dufu-poetry/baidi-city.html"
-image: "https://static.cn-poetry.com/poem-photo.jpg"
+# image: "https://static.cn-poetry.com/poem-photo.jpg"
 english: |
   From Baidi’s walls, clouds surge through open gates;
   Below its heights, a rain like overturned bowls pours.

@@ -5,7 +5,7 @@ poet: "du-fu"
 dynasty: "tang"
 aliases:
   - "/dufu-poetry/minister-wei.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   The rich of hunger never die;
   The poor of their misfortune sigh.

@@ -3,9 +3,10 @@ title: "Many People Come to Visit and Bring Wine After I Fell Off My Horse, Drun
 title_zh: "醉为马坠，诸公携酒相看"
 poet: "du-fu"
 dynasty: "tang"
+form: "7-char Ancient"
 aliases:
   - "/dufu-poetry/my-horse-drunk.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   I, Du Fu, the duke's elderly guest,
   Finished my wine, drunkenly sang, and waved a golden halberd.
@@ -69,6 +70,22 @@ chinese_traditional: |
 
 ## Meaning & Analysis
 
-This poem dates from around 766.
+### A Drunken Fall, a Friend's Feast, and the Shadows of Old Age in Du Fu's "Zui Wei Ma Zhui, Zhu Gong Xie Jiu Xiang Kan" (醉为马坠，诸公携酒相看)
 
-Qutang gorge is the westernmost of the Three Gorges.
+Written around 766 during the poet's residence in Kuizhou, this long narrative in the *gexing* (歌行) manner recounts a small disaster and the warmth that followed it. Du Fu, in his mid-fifties and living in relative security as a guest of the local military governor, drank too freely, remembered his youth, and fell from his horse. When his friends heard of the accident, they came bearing wine. The poem moves through three distinct phases: the exultant ride, the humiliating fall, and the consoling feast.
+
+#### A Drunken Ride Through Memory
+
+The poem opens with the poet as *zhuhou lao binke* (诸侯老宾客), the elderly retainer of a regional lord, singing wildly after wine with a golden halberd in hand. As he mounts, intoxication dissolves time: *qi ma hu yi shao nian shi, san ti beng luo Qutang shi* (骑马忽忆少年时，散蹄迸落瞿塘石) — "mounted on horseback, I suddenly recalled my youth, when my flying hooves kicked stones flying down the Qutang gorge." The ride that follows is rendered in exaggerated, vertiginous imagery: Baidicheng's walls beyond water and cloud, a dive of *ba qian chi* (八千尺) — eight thousand feet — battlements flashing past like lightning, villages streaming beneath him. This is an old man reliving the daredevil horsemanship of his twenty-year-old self, when he wrote of falconry and hunting with the aristocratic youths of Luoyang.
+
+#### The Pride Before the Fall
+
+The fall is prepared by a line of self-assessment: *xiang lai hao shou jing wan ren, zi yi hong yan neng qi she* (向来皓首惊万人，自倚红颜能骑射) — "though my white head startles the crowds, I trusted the riding and archery of my rosy-cheeked youth." The horse is a magnificent creature, sweat red as blood, breath jetting like jade — *zhu han can dan you pen yu* (朱汗骖驔犹喷玉). But the same reckless speed undoes him: *bu yu yi jue zhong sun shang* (不虞一蹶终损伤), an unexpected stumble leaves him injured. The incident provokes a hard-won maxim that hangs over the whole poem: *ren sheng kuai yi duo suo ru* (人生快意多所辱) — "in human life, moments of sheer delight often end in humiliation."
+
+#### Friends, Wine, and the Joke About Death
+
+The second half turns from disaster to consolation, and the tone from self-reproach to wry gratitude. Ashamed, the poet struggles up with a bramble staff — *zhang li qiang qi yi tong pu* (杖藜强起依僮仆) — yet the visit dissolves his embarrassment: *yu jin hai cheng kai kou xiao* (语尽还成开口笑), "when our talk was spent, we ended up laughing." The friends sweep a seat by the clear stream's bend, and wine and meat pile up like mountains while *ai si dong hao zhu* (哀丝动豪竹) — plaintive strings and bold bamboo pipe — sound the feast's opening notes. The gathering ends with a striking gesture: the friends *gong zhi xi ri bu xiang dai* (共指西日不相贷), point together at the western sun that grants no man more time, and empty their cups in a noisy toast. The closing twist is characteristic Du Fu dark humor: why hurry your horses to ask after me — *jun bu jian Xi Kang yang sheng zao sha lu* (君不见嵇康养生遭杀戮), "have you forgotten Xi Kang, who cultivated long life yet was put to death?" The man who studied the preservation of life was executed; the poet who fell from a horse has only his dignity bruised. Better to drink.
+
+#### Mortality and Fellowship in the Kuizhou Years
+
+This poem belongs to Du Fu's remarkably productive Kuizhou period (766–768), when the aging poet, nearly deaf and ailing, nonetheless wrote some of his most lively and self-scrutinizing verse. Read against the solemnity of the contemporaneous autumn meditations, its humor about drunken injury feels almost defiant. The famous line about the sun not lending anyone time deepens the drinking bouts that populate this period — wine here is neither escape nor indulgence alone, but the currency of fellowship among aging men who know exactly what the western sun means. The fall itself becomes a miniature of the poet's life: reckless ascent, public tumble, and recovery in the company of friends.
