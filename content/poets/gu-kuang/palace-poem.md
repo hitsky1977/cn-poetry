@@ -5,7 +5,7 @@ poet: "gu-kuang"
 dynasty: "tang"
 aliases:
   - "/gukuang-poems/palace-poem.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 form: "7-char Quatrain"
 anthologies:
   - "three-hundred-tang-poems"
