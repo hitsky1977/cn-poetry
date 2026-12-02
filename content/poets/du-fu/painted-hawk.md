@@ -5,7 +5,7 @@ poet: "du-fu"
 dynasty: "tang"
 aliases:
   - "/dufu-poetry/painted-hawk.html"
-image: "https://static.cn-poetry.com/poem-photo.jpg"
+# image: "https://static.cn-poetry.com/poem-photo.jpg"
 english: |
   Upon white silk there rise the winds of frost—
   How vividly this painted hawk is drawn!

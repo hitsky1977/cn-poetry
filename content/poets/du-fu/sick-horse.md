@@ -5,7 +5,7 @@ poet: "du-fu"
 dynasty: "tang"
 aliases:
   - "/dufu-poetry/sick-horse.html"
-image: "https://static.cn-poetry.com/poem-photo.jpg"
+# image: "https://static.cn-poetry.com/poem-photo.jpg"
 english: |
   I've ridden you for long, my horse,
   On the cold frontier deep in snow.

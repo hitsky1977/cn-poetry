@@ -5,7 +5,7 @@ poet: "du-fu"
 dynasty: "tang"
 aliases:
   - "/dufu-poetry/staying-generals-headquarters.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 form: "7-char Regulated"
 anthologies:
   - "three-hundred-tang-poems"
@@ -30,8 +30,24 @@ chinese_traditional: |
   已忍伶俜十年事，強移棲息一枝安。
 ---
 
-## Meaning & Analysis
+## Meaning & Analysis"
 
-Seven-character-regular-verse
+### One Safe Night in a Military Compound in Du Fu's "Su Fu" (宿府)
 
-This poem was composed in the second year of the Guangde era of Emperor Daizong of the Tang Dynasty (764 AD). At the time, Du Fu served as an advisor in Yan Wu's military headquarters, but due to internal suspicion and exclusion, as well as his complicated feelings toward Yan Wu, Du Fu felt oppressed and embarrassed. Although he had secured an official position with Yan Wu's help, he remained unable to escape his difficult circumstances and inner loneliness. The poem reveals his dissatisfaction with his current situation and his sense of helplessness about the future, showcasing his loneliness amidst adversity.
+Composed in 764, the second year of the Guangde era, this regulated verse dates from Du Fu's months as an advisor in the headquarters of Yan Wu, the military governor of Chengdu. Yan Wu had been an old friend and gave the poet a measure of shelter after the years of wandering; yet service under a mercurial patron brought its own humiliations, and the poem's famous ending weighs that shelter honestly — a single night's safety, bought at the cost of independence. It is one of the most searching portraits of dependent exile in all of Chinese poetry.
+
+#### A Cold Courtyard, a Dying Candle
+
+The opening couplet fixes the scene with almost theatrical precision: *qing qiu mu fu jing wu han, du su jiang cheng la ju can* (清秋幕府井梧寒，独宿江城蜡炬残) — "in clear autumn, the courtyard wutong by the well of the headquarters compound is cold; alone I lodge in the river city, my candle burnt low." Every detail conspires toward isolation: the season's clarity without warmth, the official compound that is not home, the guttering *la ju* (蜡炬) whose flame mirrors the speaker's own depletion. The poet lies awake in a borrowed bed, watching the light fail.
+
+#### The Bugle's Monologue, the Unshared Moon
+
+The second couplet supplies the poem's two great counterpoints of sound and light: *yong ye jiao sheng bei zi yu, zhong tian yue se hao shui kan* (永夜角声悲自语，中天月色好谁看) — "all night long the bugle's note, mournful, speaks to itself; the moon at mid-heaven is beautiful — but who is there to look at it?" The bugle's call is *zi yu* (自语), a soliloquy, because there is no one to answer it; the moon is *hao* (beautiful, fine) and precisely for that reason unbearable, since beauty requires a witness. Two words carry the whole couplet: "self" and "who."
+
+#### Letters Cut Off, the Road Closed
+
+The third couplet widens the isolation into the condition of the age: *feng chen ren ran yin shu jue, guan sai xiao tiao xing lu nan* (风尘荏苒音书绝，关塞萧条行路难) — "the years drift by in wind-blown dust; letters from home have ceased; the passes lie in desolate ruin, and the road is hard." Time (*ren ran* 荏苒), war (*feng chen* 风尘), severed communication, and closed frontiers — the four facts of the exile's life since the rebellion began are enumerated without ornament. The poet is not merely alone tonight; he is unreachable, and so is everyone he loves.
+
+#### Ten Years of Endurance, One Small Perch
+
+The final couplet delivers the poem's famous, bitter consolation: *yi ren ling ping shi nian shi, qiang yi qi xi yi zhi an* (已忍伶俜十年事，强移栖息一枝安) — "I have already endured ten years of loneliness and peril; forcing myself to settle, I find a single branch to rest on, safe for a time." The bird-on-a-branch image is deliberately small: after a decade of catastrophe, what Yan Wu's patronage offers is not restoration but a perch. The word *qiang* (强, forced, strained) does the moral work — this peace is accepted with clenched teeth, not gratitude. And *an* (安, safe, at peace) is qualified by its own tentativeness: safety measured in single nights. The poem closes on that unheroic, deeply honest accommodation, and it is this refusal to pretend that has kept the ending alive for readers ever since.
