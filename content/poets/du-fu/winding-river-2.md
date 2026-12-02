@@ -5,7 +5,7 @@ poet: "du-fu"
 dynasty: "tang"
 aliases:
   - "/dufu-poetry/winding-river-2.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   Back from the court from day to day, I pawn spring gown
   To get drunk by the riverside where I go down.
