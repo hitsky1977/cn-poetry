@@ -5,7 +5,7 @@ poet: "jiang-kui"
 dynasty: "song"
 aliases:
   - "/jiangkui-poems/yangzhou-tune.html"
-image: "https://static.cn-poetry.com/yangzhou-tune.webp"
+image: "https://static.cn-poetry.com/jiang-kui/yangzhou-tune.webp"
 english: |
   On Winter Solstice in 1127,I passed Yangzhou.It turned fine after one night of snow.I saw the fieldsovergrown with wild wheat and weeds.When I entered the ruined town,I looked around and was grieved to see green water cold and to hear sad horns blow at dusk.I felt sad and dreary to compare the present desolation with the past glory and composed the following tune which reveals the grief of a ruined country,as says my old uncle-in-law.
   In the famous town east of River Huai
