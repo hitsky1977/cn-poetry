@@ -6,7 +6,7 @@ dynasty: "song"
 form: "Ci"
 aliases:
 - "/jiangkui-poems/dim-scent.html"
-# image: "https://static.cn-poetry.com/poem-photo.webp"
+image: "https://static.cn-poetry.com/jiang-kui/dim-scent.webp"
 english: |
   Aged moonlight, how many times
   have you shone on me, beside the plum blossoms?
