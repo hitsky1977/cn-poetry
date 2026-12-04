@@ -5,7 +5,7 @@ poet: "li-bai"
 dynasty: "tang"
 aliases:
   - "/libai-poetry/drank-alone-cold-night.html"
-image: "https://static.cn-poetry.com/poem-photo.jpg"
+# image: "https://static.cn-poetry.com/poem-photo.jpg"
 english: |
   It snowed on southern shore last night;
   You drank alone with keen delight.
