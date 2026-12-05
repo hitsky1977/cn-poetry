@@ -3,10 +3,12 @@ title: "Song of My Proud Son"
 title_zh: "骄儿诗"
 poet: "li-shangyin"
 dynasty: "tang"
-form: "Five-character Ancient Verse"
+form: "5-char Ancient"
 aliases:
 - "/lishangyin-poetry/song-my-proud-son.html"
 # image: "https://static.cn-poetry.com/poem-photo.jpg"
+translator: "Xu Yuanchong"
+translation_source: "Selected Poems of Li Shangyin"
 english: |
   I am proud of my son,
   He is second to none.
@@ -120,7 +122,7 @@ chinese_simplified: |
 chinese_traditional: |
   袞師我驕兒，美秀乃無匹。
   文葆未周晬，固已知六七。
-  四歲知姓名，眼不視梨慄。
+  四歲知姓名，眼不視梨栗。
   交朋頗窺觀，謂是丹穴物。
   前朝尚器貌，流品方第一。
   不然神仙姿，不爾燕鶴骨。
@@ -130,7 +132,7 @@ chinese_traditional: |
   門有長者來，造次請先出。
   客前問所須，含意不吐實。
   歸來學客面，闈敗秉爺笏。
-  或謔張飛胡，或笑鄧艾喫。
+  或謔張飛胡，或笑鄧艾吃。
   豪鷹毛崱屴，猛馬氣佶傈。
   截得青篔筜，騎走恣唐突。
   忽復學參軍，按聲喚蒼鶻。
@@ -143,7 +145,7 @@ chinese_traditional: |
   曲躬牽窗網，衉唾拭琴漆。
   有時看臨書，挺立不動膝。
   古錦請裁衣，玉軸亦欲乞。
-  請爺書春勝，春胜宜春日。
+  請爺書春勝，春勝宜春日。
   芭蕉斜卷箋，辛夷低過筆。
   爺昔好讀書，懇苦自著述。
   憔悴欲四十，無肉畏蚤蝨。
@@ -166,7 +168,7 @@ legacy_tags:
 
 ### Toddler Mischief and Frontier Dreams in Li Shangyin's "Jiao Er Shi" (骄儿诗)
 
-Composed around 849 as Late Tang poet Li Shangyin (c. 813–858) neared forty, stalled in minor provincial posts after years of political factionalism, "Jiao Er Shi" (骄儿诗), "Poem for My Proud Son," stands among classical Chinese poetry's most vivid portraits of childhood. Cast in seventy-two lines of five-character ancient verse (*wu yan gu shi*, 五言古诗), the poem rides thirty-six clipped entering-tone (*ru sheng*, 入声) rhymes whose brisk, percussive stops match a four-year-old's darting motion. Addressed to his young son Gunshi (衮师), the piece sets aside Li Shangyin's characteristically veiled, ornate symbolism in favor of domestic realism. Beneath its affectionate catalogue of nursery antics, torn clasps, and spilled ink lies an unsparing self-reckoning: a weary scholar urging his child to trade bookish drudgery for martial statecraft on a troubled frontier.
+Composed around 849 as Late Tang poet Li Shangyin (c. 813–858) neared forty, stalled in minor provincial posts after years of political factionalism, "Jiao Er Shi" (骄儿诗)—"Song of My Proud Son"—stands among classical Chinese poetry's most vivid portraits of childhood. Cast in seventy-two lines of five-character ancient verse (*wu yan gu shi*, 五言古诗), the poem rides thirty-six clipped entering-tone (*ru sheng*, 入声) rhymes whose brisk, percussive stops match a four-year-old's darting motion. Addressed to his young son Gunshi (衮师), the piece sets aside Li Shangyin's characteristically veiled, ornate symbolism in favor of domestic realism. Beneath its affectionate catalogue of nursery antics, torn clasps, and spilled ink lies an unsparing self-reckoning: a weary scholar urging his child to trade bookish drudgery for martial statecraft on a troubled frontier.
 
 #### Early Brilliance and the Phoenix Chick
 
@@ -174,7 +176,7 @@ The opening lines introduce the boy with unapologetic paternal delight, groundin
 
 #### Hallway Games, Guest Mimicry, and Bamboo Steeds
 
-Moving into spring sunlight, the poem tracks Gunshi tearing through the courtyard with cousins like a boiling cauldron before turning his sharp eye on adult visitors: *gui lai xue ke mian, wei bai bing ye hu. huo xue zhang fei hu, huo xiao deng ai chi. jie de qing yun dang, qi zou zi tang tu.* (归来学客面，闱败秉爷笏。或谑张飞胡，或笑邓艾吃。截得青篔筜，骑走恣唐突。) — "Returning inside, he mimics the guests' faces, snatching up his father's court tablet in the inner rooms—now mocking Zhang Fei's beard, now laughing at Deng Ai's stammer; cutting a green bamboo pole, he rides it at full gallop in reckless charge." Having greeted elders with diplomatic reserve in the parlor, the boy retreats to stage merciless parodies with *bing ye hu* (秉爷笏, clutching his father's ivory ceremonial tablet), caricaturing callers as bearded generals or stammering strategists. Moments later he mounts *qing yun dang* (青篔筜, a freshly cut green bamboo cane), darting from Tang *can jun* (参军, comic adjutant) skits to bowing devoutly before a gauze lantern.
+Moving into spring sunlight, the poem tracks Gunshi tearing through the courtyard with cousins like a boiling cauldron before turning his sharp eye on adult visitors: *gui lai xue ke mian, wei bai bing ye hu. huo xue zhang fei hu, huo xiao deng ai chi. jie de qing yun dang, qi zou zi tang tu.* (归来学客面，闱败秉爷笏。或谑张飞胡，或笑邓艾吃。截得青篔筜，骑走恣唐突。) — "Returning inside, he mimics the guests' faces, snatching up his father's court tablet in the inner rooms—now mocking Zhang Fei's beard, now laughing at Deng Ai's stammer; cutting a green bamboo pole, he rides it at full gallop in reckless charge." Having greeted elders with diplomatic reserve in the parlor, the boy retreats to stage merciless parodies with *bing ye hu* (秉爷笏, clutching his father's ivory ceremonial tablet), caricaturing callers as bearded generals or stammering strategists. Moments later he mounts *qing yun dang* (青篔筜, a freshly cut green bamboo cane), darting from Tang *can jun* (参军, comic adjutant skits where the clown calls out to his foil *cang hu*, 苍鹘) to bowing devoutly before a gauze lantern.
 
 #### Broken Locks, Spilled Ink, and Magnolia-Bud Brushes
 
@@ -182,4 +184,8 @@ As the domestic catalogue deepens, toddler mayhem gives way to sudden, absorbed 
 
 #### Fleeing the Bookcase for the Tiger's Den
 
-In the closing eighteen lines, warm humor pivots sharply into bitter biographical warning as Li Shangyin measures his own wasted scholarship against borderland crisis: *er shen wu xue ye, du shu qiu jia yi. er dang suo zhang da, tan chu ru hu ku. dang wei wan hu hou, wu shou yi jing zhi!* (儿慎勿学爷，读书求甲乙。儿当速长大，探雏入虎窟。当为万户侯，勿守一经帙！) — "Son, take care never to imitate your father, studying books to chase examination grades! You must grow up swiftly and enter the tiger's den to seize its cubs—become a marquis of ten thousand households, never a keeper of a single scroll-case!" Describing himself nearing forty as *wu rou wei zao shi* (无肉畏蚤虱, so emaciated from bookish toil that fleas and lice bite straight to the bone), the poet rejects *du shu qiu jia yi* (读书求甲乙, grinding over civil-service rankings). Citing lingering northwestern Tang-Tibetan unrest, he urges Gunshi to master military classics and *tan chu ru hu ku* (探雏入虎窟, enter the tiger's lair)—turning paternal affection into a fierce wish that his son achieve the decisive public agency denied to him.
+In the closing eighteen lines, warm humor pivots sharply into bitter biographical warning as Li Shangyin measures his own wasted scholarship against borderland crisis: *er shen wu xue ye, du shu qiu jia yi. er dang su zhang da, tan chu ru hu ku. dang wei wan hu hou, wu shou yi jing zhi!* (儿慎勿学爷，读书求甲乙。儿当速长大，探雏入虎窟。当为万户侯，勿守一经帙！) — "Son, take care never to imitate your father, studying books to chase examination grades! You must grow up swiftly and enter the tiger's den to seize its cubs—become a marquis of ten thousand households, never a keeper of a single scroll-case!" Describing himself nearing forty as *wu rou wei zao shi* (无肉畏蚤虱, so emaciated from bookish toil that fleas and lice bite straight to the bone), the poet rejects *du shu qiu jia yi* (读书求甲乙, grinding over civil-service rankings). Citing lingering northwestern border unrest and pointing instead to classical military strategy—Tian Rangju's *Sima Fa* (司马法) and Zhang Liang's *Huangshi Shu* (黄石术)—he urges Gunshi to *tan chu ru hu ku* (探雏入虎窟, enter the tiger's lair), turning paternal affection into a fierce wish that his son achieve the decisive public agency denied to him.
+
+### Translation Notes: Xu Yuanchong
+
+This English version is by the renowned Chinese translator Xu Yuanchong (1921–2021), collected in his *Selected Poems of Li Shangyin*. Mirroring the rapid-fire energy of Li Shangyin's seventy-two-line pentasyllabic ancient verse, Xu pairs brisk, rhyming couplets (*son / none*, *Heaven / seven*, *brave / grave*) with nimble diction to preserve the poem's playful domestic humor and its abrupt, impassioned turn toward frontier heroism.
