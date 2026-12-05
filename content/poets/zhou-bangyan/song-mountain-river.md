@@ -3,8 +3,9 @@ title: "Tune: Song of Mountain Pass and River"
 title_zh: "关河令·秋阴时晴渐向暝"
 poet: "zhou-bangyan"
 dynasty: "song"
+form: "Ci Lyric"
 aliases:
-  - "/zhoubangyan-poems/song-mountain-river.html"
+- "/zhoubangyan-poems/song-mountain-river.html"
 image: "https://static.cn-poetry.com/song-mountain-river.webp"
 english: |
   Autumn’s now cloudy and now fine,
@@ -16,7 +17,7 @@ english: |
 
   No one is left deep in the silent night,
   But lonely candle sheds on lonely walls its light.
-  Awake from wine and autumn song,
+  Now sobered up from wine alone,
   How can I pass this endless night so long?
 chinese_simplified: |
   秋阴时晴渐向暝，变一庭凄冷。
@@ -29,24 +30,23 @@ chinese_traditional: |
   更深人去寂靜，但照壁孤燈相映。
   酒已都醒，如何消夜永！
 legacy_tags:
-  - "Melancholy"
-  - "Nostalgia"
-  - "Ci Lyrics"
-  - "Parting"
+- "Autumn Dusk"
+- "Solitary Lamp"
+- "Sleepless Night"
+- "Autumn Chill"
+- "Homesickness"
 ---
 
 ## Meaning & Analysis
 
-### The Chronotope of Dusk: Meteorological Instability, Acoustic Metrics, and the Pictorial Void in Zhou Bangyan's "Guan He Ling"
+### Dusk Chill and Sleepless Lamplight in Zhou Bangyan's "Guan He Ling" (关河令·秋阴时晴渐向暝)
 
-#### The Meteorological Slip: Courtyard Confinement and Atmospheric Decay
+Composed by Northern Song master Zhou Bangyan (1056–1121)—revered as the great synthesizer of *ci* prosody whose style earned the epithet "pure and authentic" (*qingzhen*, 清真)—"Guan He Ling" (关河令·秋阴时晴渐向暝), "Tune: Song of Mountain Pass and River," distills a solitary autumn night into forty-three spare, understated syllables. Set to an alternate title for the tune *Qing Shang Yuan* (清商怨), the lyric threads six oblique-tone rhymes (*leng*, 冷; *ying*, 影; *jing*, 静; *ying*, 映; *xing*, 醒; *yong*, 永) across its two stanzas, their tight, clipped vowels lending the cadence a muted, inward catch. Rather than staging dramatic farewells at a mountain pass, Zhou Bangyan tracks a quiet shift in time and space—from an overcast courtyard at dusk to a lamp-lit room at midnight—letting sobriety and sleeplessness carry the full weight of homesick longing.
 
-Zhou Bangyan’s *Guan He Ling* (关河令·秋阴时晴渐向暝)—a crystalline example of the Northern Song Dynasty’s late institutionalization of the short lyric form (*Xiaoling*)—opens by tracking an unstable, shifting atmospheric transition: **Qiu yin shi qing jian xiang ming, bian yi ting qi leng.** (秋阴时晴渐向暝。变一庭凄冷。). The "autumn overcast occasionally clearing, gradually tilting toward dusk" establishes a state of environmental flux. Time is not static; it slips fluidly through the lens of changing light. This large-scale meteorological decay instantly collapses onto a highly confined, domestic space: the entire courtyard is transformed into an architecture of bleak cold (*yi ting qi leng*). Through a structuralist framework, the courtyard acts as a psychological container. The dropping temperature and failing light serve as physical vectors that externalize the subject's internal isolation, trapping the body within the silent gears of seasonal decline.
+#### Upper Stanza: Gathering Twilight and Cloud-Hidden Geese
 
-#### The Acoustic Metric: The Winter Cicada as a Temporal Archive
+The upper stanza captures the slow cooling of an autumn evening outdoors, moving from shifting skies to unfulfilled expectation: *qiu yin shi qing jian xiang ming, bian yi ting qi leng. zhu ting han sheng, yun shen wu yan ying.* (秋阴时晴渐向暝，变一庭凄冷。伫听寒声，云深无雁影。) — "Autumn skies, now overcast and now clearing, gradually darken toward dusk, turning the whole courtyard bleak and chill. I stand still listening to cold sounds in the wind; deep within the clouds there is no shadow of wild geese." Beginning with *qiu yin shi qing* (秋阴时晴, fickle cloud cover yielding to *jian xiang ming* 渐向暝, gathering twilight), the lyric pivots on *bian* (变, "transforms") as chill settles across *yi ting qi leng* (一庭凄冷, an entire enclosed courtyard). Standing motionless through *zhu ting* (伫听, lingering to listen), the speaker strains toward *han sheng* (寒声, rustling leaves and chilly gusts) and looks skyward, only to find *yun shen wu yan ying* (云深无雁影, thick clouds obscuring even the migrating geese expected to carry letters from home).
 
-The internal movement of the lyric shifts focus from optical decay to a state of suspended, agonizing auditory hyper-awareness: **Zhu ting han chan, tong zhi ji du qiu.** (伫听寒蝉，通知几度秋。). Standing motionless for an extended duration (*zhu ting*), the protagonist’s consciousness is entirely colonized by the fragile, dying scratch of the "winter cicada" (*hanchan*). Within the semiotics of classical aesthetics, the cicada’s voice operates as an environmental clock. Zhou Bangyan notes that this sound "reports or tallies how many autumns have passed." This is a profound moment of mnemonic tracking. The insect’s crying is not merely a seasonal symptom; it is an archival record of time's irreversible erosion. Wounding the speaker with the knowledge of his own aging, the acoustic frequency of the pond transforms the immediate present into an unsettling confrontation with historical transience.
+#### Lower Stanza: A Solitary Lamp and Sobering Midnight Hours
 
-#### The Deflected Horizon: The Flat Scroll of the Exterior World
-
-The structural pivot of the lyric performs a sudden vertical ascent, attempting to break out of the confined courtyard through geographic expansion: **Ping gao mu duan, yao shan ru hua, yi lv xin chou.** (凭高目断，遥山如画，一缕新愁。). Leaning against a high vantage point, the speaker strains his vision until it reaches the absolute limits of the horizon (*mu duan*). Yet, the vast outer world offers zero narrative solace or emotional escape. The distant mountains are registered as **如画 (ru hua)**—resembling a static, flat painting. Through a psychoanalytic critique, this pictorial reduction exposes the cruelty of nature. The landscape is frozen, artificial, and un-feeling; it refuses to respond to human suffering. Confronted by this immense pictorial void, the outward gaze bounces back to the interior self, condensing the vastness of the frontier into a singular, localized materialization of grief: "a single thread of new sorrow" (*yi lv xin chou*). The poem stands as a masterpiece of emotional containment, proving that the ultimate toll of geographic displacement is measured not by grand theatrical gestures, but captured within the quiet, devastating narrowing of the spatial field.
+After a silent leap from dusk to the dead of night, the lower stanza retreats indoors, stripping away every distraction until only wakefulness remains: *geng shen ren qu ji jing, dan zhao bi gu deng xiang ying. jiu yi du xing, ru he xiao ye yong!* (更深人去寂静，但照壁孤灯相映。酒已都醒，如何消夜永！) — "The night watch deepens and everyone has gone, leaving utter stillness; only a solitary lamp shines against the wall, light and plaster reflecting one another. The wine has now completely worn off—how am I to pass this endless night?" Opening with *geng shen ren qu* (更深人去, late night watches after company has departed), the lines narrow visual focus through *dan* (但, "only") onto *zhao bi gu deng xiang ying* (照壁孤灯相映, a lone lamp casting its faint glow against a bare wall as silent companion). Finally, *jiu yi du xing* (酒已都醒, the sobering end of wine's brief numbness) leaves the speaker stranded before *ru he xiao ye yong* (如何消夜永, a helpless cry over enduring the hours till dawn).
