@@ -45,6 +45,22 @@
               {{- end -}}
             {{- end -}}
           </div>
+
+          {{/* 译者与出处署名（无对应字段时自动隐藏，兜底保持原样） */}}
+          {{- $translator := $.Params.translator -}}
+          {{- $source := $.Params.translation_source -}}
+          {{- if or $translator $source -}}
+          <footer class="mt-4 pt-3 is-size-7 has-text-grey has-text-right" style="border-top: 1px solid #eee;">
+            —
+            {{- if and $translator $source }}
+              Translated by <span class="has-text-grey-dark">{{ $translator }}</span>, <em>{{ $source }}</em>
+            {{- else if $translator }}
+              Translated by <span class="has-text-grey-dark">{{ $translator }}</span>
+            {{- else if $source }}
+              From <em>{{ $source }}</em>
+            {{- end -}}
+          </footer>
+          {{- end -}}
         </article>
         {{- end -}}
 
@@ -191,26 +207,25 @@
           </a>
         </div> -->
 
-        {{/* 阅读指南模块 */}}
-        <section class="poetry-guide-box">
-          <h4 class="is-size-7 is-uppercase has-text-bamboo has-text-weight-bold mb-4" style="letter-spacing: 1px;">
-            Reader's Companion
-          </h4>
-          <div class="columns">
-            <div class="column is-6">
-              <h5 class="is-size-6 has-text-weight-bold serif mb-1">The Essence of the Verse</h5>
-              <p class="is-size-7 has-text-grey-dark mb-0">
-                Classical Chinese poetry thrives on <strong>Concision</strong> and <strong>Ambiguity</strong>. Without tense or number, the words create a timeless space where the reader becomes the co-creator of the poem's meaning.
-              </p>
-            </div>
-            <div class="column is-6">
-              <h5 class="is-size-6 has-text-weight-bold serif mb-1">Reading Between the Lines</h5>
-              <p class="is-size-7 has-text-grey-dark mb-0">
-                Look for <strong>Contrasts</strong>: light and shadow, movement and stillness. Don't just translate the words; feel the <em>Yijing</em> (artistic conception) that lingers long after the last character.
-              </p>
-            </div>
+       {{/* 精简版阅读指南引导条 */}}
+        <aside class="poetry-guide-box is-flex is-justify-content-space-between is-align-items-center is-flex-wrap-wrap" style="gap: 1rem;">
+          <div>
+            <p class="is-uppercase has-text-bamboo has-text-weight-bold mb-1" style="letter-spacing: 1px;">
+              Reader's Companion
+            </p>
+            <p class="has-text-grey-dark mb-0">
+              {{- with .Params.form -}}
+              This piece is composed as a <strong>{{ . }}</strong>. New to Chinese verse?
+              {{- else -}}
+              New to classical Chinese verse?
+              {{- end }}
+              Learn how form, imagery, and <em>Yijing</em> (意境) shape the original lines.
+            </p>
           </div>
-        </section>
+          <a href="{{ "/how-to-read-chinese-poetry/" | relURL }}" class="button is-small btn-bamboo-outline">
+  Reading Guide →
+</a>
+        </aside>
 
       </div>
 
