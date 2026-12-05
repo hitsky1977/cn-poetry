@@ -4,8 +4,11 @@ title_zh: "永遇乐·彭城夜宿燕子楼"
 poet: "su-shi"
 dynasty: "song"
 aliases:
-  - "/su-shi-poems/pavilion-of-swallows.html"
+- "/su-shi-poems/pavilion-of-swallows.html"
 image: "https://static.cn-poetry.com/pavilion-of-swallows.webp"
+form: "Ci"
+translator: "Xu Yuanchong"
+translation_source: "Selected Poems of Su Shi"
 english: |
   I lodged at the Pavilion of Swallows in Pengcheng,dreamed of the fair lady Panpan,and wrote the following poem.
   The bright moonlight is like frost white,
@@ -52,30 +55,29 @@ chinese_traditional: |
   天涯倦客，山中歸路，望斷故園心眼。
   燕子樓空，佳人何在，空鎖樓中燕。
   古今如夢，何曾夢覺，但有舊歡新怨。
-  異時對，黃樓夜景，爲餘浩嘆。
+  異時對，黃樓夜景，為余浩嘆。
 legacy_tags:
-  - "Melancholy"
-  - "Nostalgia"
-  - "Ci Lyrics"
-  - "Philosophical Style"
+- "Xuzhou"
+- "Dream"
+- "Nostalgia"
+- "Historical Reflection"
+- "Northern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Architecture of Haunting: Sensory Realism, Historical Transience, and the Symmetrical Dream Loop in Su Shi's "Yong Yu Le"
+### Moonlit Stillness, the Empty Pavilion, and Historical Reflection in Su Shi's "Yong Yu Le: Pengcheng Ye Su Yanzi Lou" (永遇乐·彭城夜宿燕子楼)
 
-#### The Pristine Vacuum: Nocturnal Geography and Unwitnessed Luxury
+Composed in the autumn of 1078 while Northern Song poet Su Shi (1037–1101) was serving as prefect of Pengcheng (modern Xuzhou, Jiangsu), "Yong Yu Le: Pengcheng Ye Su Yanzi Lou" (永遇乐·彭城夜宿燕子楼)—"Joy of Eternal Union: Lodging at the Pavilion of Swallows in Pengcheng"—records a nocturnal stay at a historic Tang-dynasty pavilion and a dream of the faithful courtesan Guan Panpan. Written to the double-stanza *Yong Yu Le* (永遇乐) tune pattern of 104 characters, the lyric sustains eight crisp oblique-tone rhymes across both stanzas (*xian*, 限; *jian*, 见; *duan*, 断; *bian*, 遍; *yan*, 眼; *yan*, 燕; *yuan*, 怨; *tan*, 叹). Those clipped falling-tone endings punctuate a meditative movement that opens in serene nocturnal observation, breaks at the sound of a falling leaf, and widens into a reflection on time, memory, and mortality.
 
-Su Shi’s *Yong Yu Le* (永遇乐·彭城夜宿燕子楼)—composed during his governorship of Pengcheng (Xuzhou) while sleeping in the legendary Yanzi Tower (Swallow Tower)—opens by establishing a state of absolute, sterile environmental purity: **Ming yue ru shuang, hao feng ru水, qing jing wu xian.** (明月如霜，好风如水，清景无限。). The moon is transuted into frost and the wind into water, creating a highly tactile, cold, and fluid atmosphere. This boundless clarity instantly transitions into micro-sensory tracking: **Qu gang tiao yu, yuan he xie lu, ji mo ren jian.** (曲港跳鱼，圆荷泻露，寂寞无人见。). The sound of a fish breaking the water's surface in the winding harbor and the optical flash of dew spilling from round lotus leaves are documented with precision. Through a structuralist framework, this is a landscape operating as a pristine vacuum. Nature performs its beautiful, delicate micro-movements in absolute solitude; its luxury is explicitly **无人见 (witnessed by no one)**, establishing a profound state of cosmic alienation where the human observer feels like a phantom intruder.
+#### Upper Stanza: Moonlit Stillness and a Shattered Dream
 
-#### The Acoustic Fracture: The Drum, the Leaf, and Mnemonic Disorientation
+After a brief prose preface noting his overnight stay at Swallow Pavilion (*peng cheng ye su yan zi lou, meng pan pan, yin zuo ci ci*, 彭城夜宿燕子楼，梦盼盼，因作此词), the upper stanza sketches a crystal-clear autumn night whose quiet is abruptly broken: *ming yue ru shuang, hao feng ru shui, qing jing wu xian. qu gang tiao yu, yuan he xie lu, ji mo wu ren jian. dan ru san gu, keng ran yi ye, an an meng yun jing duan. ye mang mang, chong xun wu chu, jue lai xiao yuan xing bian.* (明月如霜，好风如水，清景无限。曲港跳鱼，圆荷泻露，寂寞无人见。紞如三鼓，铿然一叶，黯黯梦云惊断。夜茫茫，重寻无处，觉来小园行遍。) — "Bright moonlight is like frost, a gentle breeze like water, the clear scene boundless. In a winding cove a fish leaps; from round lotus leaves dew spills—quietly, with no one to see. Deep beats the third night watch, crisp snaps a single falling leaf, and dimly my dream of clouds is startled awake. Boundless is the night, nowhere can it be found again; waking, I pace across the whole small garden." Pairing cool visual clarity (*qing jing wu xian*, 清景无限—written as *qing jing*, 清境, "serene realm," in some Song editions) with tiny sounds in solitude (*qu gang tiao yu, yuan he xie lu*, 曲港跳鱼，圆荷泻露), Su Shi builds an atmosphere of deep stillness. The dull boom of the midnight drum (*dan ru san gu*, 紞如三鼓) and the sharp clink of a single falling leaf (*keng ran yi ye*, 铿然一叶) shatter his *meng yun* (梦云, dream of an ethereal encounter, alluding to Song Yu's *Gaotang Rhapsody*), leaving the waking poet pacing the empty garden (*xiao yuan xing bian*, 小园行遍).
 
-The structural pivot of the first stanza executes a violent disruption of the subject's psychology through a sudden auditory shock: **Dan ru san gu, keng ran yi ye, an an meng duan.** (紞如三鼓，铿然一叶，黯黯梦断。). The deep, mechanical rumble of the midnight drum (the third watch) is symmetrically answered by the sharp, metallic clang (*keng ran*) of a single falling leaf. This acoustic pairing instantly shatters his dream state (*meng duan*). Waking into absolute darkness, Su Shi details a state of profound spatial and mnemonic disorientation: **Ye mang mang, zhong xun wu chu, jue lai xiao yuan xing bian.** (夜茫茫，重寻无处，觉来小园行遍。). The night is boundless and blind. Unable to locate the coordinates of his lost dream, the poet physically paces through every corner of the small garden. This kinetic restlessness transforms the physical garden into a labyrinth of longing, where the waking body searches vainly for the lost sovereignty of the subconscious mind.
+#### Lower Stanza: Homesickness, the Empty Pavilion, and Future Sighs
 
-#### The Double Void: The Empty Cage of the Courtesan
+In the lower stanza, personal restlessness expands from homesickness into a broader meditation on history and impermanence: *tian ya juan ke, shan zhong gui lu, wang duan gu yuan xin yan. yan zi lou kong, jia ren he zai, kong suo lou zhong yan. gu jin ru meng, he ceng meng jue, dan you jiu huan xin yuan. yi shi dui, huang lou ye jing, wei yu hao tan.* (天涯倦客，山中归路，望断故园心眼。燕子楼空，佳人何在，空锁楼中燕。古今如梦，何曾梦觉，但有旧欢新怨。异时对，黄楼夜景，为余浩叹。) — "A weary traveler at the edge of the sky, looking toward the mountain road home, strains eyes and heart in vain toward his native garden. Swallow Pavilion stands empty—where is the fair lady now? Nothing is locked inside save nesting swallows. Past and present alike are a dream; when has anyone ever truly awakened, with only old joys and new regrets? In days to come, facing the night scene of the Yellow Tower, someone will sigh deeply for me." Opening with *tian ya juan ke* (天涯倦客, a travel-worn sojourner longing for his Sichuan home), Su Shi turns to the pavilion itself, recalling Guan Panpan—the Tang official Zhang Yin's devoted concubine who lived alone in this tower for over a decade after his death, as celebrated in Bai Juyi's poems. Observing that *yan zi lou kong* (燕子楼空) now shelters only real birds (*kong suo lou zhong yan*, 空锁楼中燕), he widens the reflection to *gu jin ru meng* (古今如梦, all of past and present as a shared dream) and closes by imagining future visitors standing before *huang lou* (黄楼, the Yellow Tower Su Shi had recently built on Xuzhou's eastern wall after curbing the 1077 Yellow River flood), sighing over his memory just as he sighs over Panpan's.
 
-The second stanza elevates the lyric from personal insomniac complaint to a monumental meditation on cultural topography and gendered history: **Yan zi lou kong, jia ren he zai, kong suo lou zhong yan.** (燕子楼空，佳人何在，空锁楼中燕。). Su Shi summons the ghost of **关盼盼 (Guan Panpan)**—the famous Tang Dynasty courtesan who spent two decades locked in this very tower in a state of voluntary, melancholic isolation out of loyalty to her deceased lover. The phrase **空 (kong)** operates through a crushing, symmetrical duplication: the tower is physically empty of its historical beauty, yet the architecture continues to vainly "lock up" the literal swallows nesting in its eaves. Through a materialist critique, the physical structure acts as an institutional cage that outlives the human flesh it was built to contain, highlighting the brutal indifference of stone and wood against the transience of human emotion.
+### Translation Notes: Xu Yuanchong
 
-#### The Infinite Symmetrical Dream Loop: The Futility of Awakening
-
-The masterpiece achieves its immortal, devastating philosophical climax by formulating an absolute axiom regarding human history and existential time: **Gu jin ru meng, he ceng meng jue, dan you jiu huan xin yuan.** (古今如梦，何曾梦觉，但有旧欢新怨。). Su Shi expands his lens to collapse all of past and present into a singular, perpetual illusion—"Past and present are like a dream." He then poses his most terrifying question: "When has humanity ever truly awoken from this dream?" There is no baseline waking reality; existence is merely a succession of dreams nesting within dreams, where the only historical constants are the endless, cyclical recycling of old joys and new resentments (*jiu huan xin yuan*). The poem concludes by projecting an extraordinary futuristic symmetry: **Yi shi dui, Huang lou ye jing, wei yu hao tan.** (异时对，黄楼夜景，为余浩叹。). Just as Su Shi stands at the Yanzi Tower sighing for Guan Panpan, he foresees a future traveler standing at his own architectural monument (the Yellow Tower), weeping for Su Shi. The lyric stands as a monumental manual of existential fatalism, proving that humanity is permanently trapped inside an architectural mirror-hall of history, where every generation is fated to inherit and replay the exact same sighs of the dead.
+This English version is by Chinese translator and scholar Xu Yuanchong (1921–2021) from his *Selected Poems of Su Shi*. Xu preserves the introductory prose note and mirrors the alternating line lengths of the *Yong Yu Le* lyric pattern through varied English meter and end rhymes (*white / clean / scene / leap / leaves / perceives*). To make the classical imagery clear without footnotes, he translates *meng yun* (梦云) directly as "dream of the Cloud" and captures the pun on *yan* (燕, both Guan Panpan's Swallow Pavilion and the literal birds) in "The Pavilion of Swallows is empty. Where / Is the lady so fair? / In the Pavilion only swallows' nest is locked."
