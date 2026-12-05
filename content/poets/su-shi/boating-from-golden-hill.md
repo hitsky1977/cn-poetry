@@ -4,8 +4,11 @@ title_zh: "自金山放船至焦山"
 poet: "su-shi"
 dynasty: "song"
 aliases:
-  - "/su-shi-poems/boating-from-golden-hill.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+- "/su-shi-poems/boating-from-golden-hill.html"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
+form: "Seven-character Ancient Verse"
+translator: "Xu Yuanchong"
+translation_source: "Selected Poems of Su Shi"
 english: |
   How gaudy does the Temple of Golden Hill glare!
   To Huainan spread its beating drum and ringing bell.
@@ -22,12 +25,12 @@ english: |
   Although I have not been dismissed from office thrice, Yet I know there are seven things I cannot bear.
   Soon I will resign for I am not free from vice, I wish to live in thatched temple free from care.
 chinese_simplified: |
-  金山楼观何耽眈，撞钟击鼓闻淮南。
+  金山楼观何耽耽，撞钟击鼓闻淮南。
   焦山何有有修竹，采薪汲水僧两三。
   云霾浪打人迹绝，时有沙户祈春蚕。
   我来金山更留宿，而此不到心怀惭。
   同游兴尽决独往，赋命穷薄轻江潭。
-  清晨无风浪自溺，中流歌啸倚半酣。
+  清晨无风浪自涌，中流歌啸倚半酣。
   老僧下山惊客至，迎笑喜作巴人谈。
   自言久客忘乡井，只有弥勒为同龛。
   困眠得就纸帐暖，饱食未厌山蔬甘。
@@ -40,50 +43,43 @@ chinese_traditional: |
   雲霾浪打人跡絕，時有沙戶祈春蠶。
   我來金山更留宿，而此不到心懷慚。
   同遊興盡決獨往，賦命窮薄輕江潭。
-  清晨無風浪自溺，中流歌嘯倚半酣。
+  清晨無風浪自湧，中流歌嘯倚半酣。
   老僧下山驚客至，迎笑喜作巴人談。
-  自言久客忘鄉井，只有彌勒爲同龕。
+  自言久客忘鄉井，只有彌勒為同龕。
   困眠得就紙帳暖，飽食未厭山蔬甘。
   山林飢臥古亦有，無田不退寧非貪？
   展禽雖未三見黜，叔夜自知七不堪。
-  行當投劾謝簪組，爲我佳處留茅庵。
+  行當投劾謝簪組，為我佳處留茅庵。
 legacy_tags:
-  - "Gushi"
-  - "River"
-  - "Boat"
-  - "Nature"
-  - "Friendship"
-  - "Reclusion"
+- "Su Shi"
+- "Yangtze River"
+- "Reclusion"
+- "Buddhism"
+- "Northern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Floating Dwelling: Sonic Geography, Aquatic Domesticity, and the Agrarian Declaration of the Boat in Su Shi's "Boating from the Golden Hill to the Hermit's Hill"
+### Temple Bells, River Crossing, and Monastic Simplicity in Su Shi's "Zi Jin Shan Fang Chuan Zhi Jiao Shan" (自金山放船至焦山)
 
-#### The Sonic Geography: Bell and Drum as Territorial Markers of the Southern Shore
+Written in the spring of 1074 while Northern Song poet Su Shi (1037–1101) was traveling through Zhenjiang on official relief duties, "Zi Jin Shan Fang Chuan Zhi Jiao Shan" (自金山放船至焦山)—"Boating from the Golden Hill to the Hermit's Hill"—records an early-morning crossing from bustling Jinshan Temple to secluded Jiaoshan Island in the Yangtze River. Cast as a twenty-four-line seven-character ancient verse (*qi yan gu shi*, 七言古诗), the poem sustains a single level-tone rhyme throughout (*nan*, 南; *san*, 三; *can*, 蚕; *can*, 惭; *tan*, 潭; *han*, 酣; *tan*, 谈; *kan*, 龛; *gan*, 甘; *tan*, 贪; *kan*, 堪; *an*, 庵), whose resonant nasal endings carry the unhurried flow of the river journey and the candid exchange between official and recluse.
 
-Su Shi’s *Zi Jin Shan Fang Chuan Zhi Jiao Shan* (自金山放船至焦山) initiates its acoustic regime with a monumental percussion: **Jin Shan lou guan He Dan dan, zhuang zhong ji gu wen Huai nan.** (金山楼观何耽耽，撞钟击鼓闻淮南。). The *Jin Shan* (金山—Golden Hill, the promontory near Zhenjiang crowned by the Jinshan Temple) is visually dominated by the *lou guan* (楼观—towering structures, multistoried pavilions). The reduplicative *dan dan* (耽耽—looming, massive, deeply settled) describes not merely height but gravitational density, an architectural weight that presses upon the river. The second line delivers the sonic consequence: *zhuang zhong ji gu* (撞钟击鼓—striking the bell, beating the drum) is the ritual percussion of the Buddhist temple, and its range is *wen Huai nan* (闻淮南—heard south of the Huai). The Huai River is the classical boundary between north and south China, and the claim that the sound reaches "south of the Huai" transforms a local temple into an acoustic empire. The *sonic geography* of the poem is therefore established: the river is not merely water but a sound channel, and the boat that departs from Jinshan is departing from a zone of intense sonic sovereignty into a zone of natural silence.
+#### Couplets 1–3: Grandeur at Jinshan and Quiet Seclusion at Jiaoshan
 
-#### The Aquatic Domesticity: The Boat as Mobile House and the Wu People's Spatial Engineering
+The opening three couplets set up a sharp contrast between two neighboring river islands: *jin shan lou guan he dan dan, zhuang zhong ji gu wen huai nan. jiao shan he you you xiu zhu, cai xin ji shui seng liang san. yun mai lang da ren ji jue, shi you sha hu qi chun can.* (金山楼观何耽眈，撞钟击鼓闻淮南。焦山何有有修竹，采薪汲水僧两三。云霾浪打人迹绝，时有沙户祈春蚕。) — "How imposing rise the towers and halls of Golden Hill, whose bells and drums resound all the way north of the Huai! What does Jiaoshan possess? Only tall bamboo, and two or three monks gathering firewood and drawing water. Wrapped in cloud-mist and beaten by waves, it lies cut off from footprints, save when sandbank villagers come to pray for spring silkworms." Towering *lou guan* (楼观, multistoried temple pavilions) and booming bells at *jin shan* (金山, Golden Hill) give way on *jiao shan* (焦山, named after Eastern Han recluse Jiao Xian) to *xiu zhu* (修竹, slender bamboo) and a handful of monks. Buffeted by mist and surf, the island sees few visitors other than local *sha hu* (沙户, river-sand dwellers) praying for a good silkworm season (*qi chun can*, 祈春蚕).
 
-The poem’s second movement delivers a material anthropology of the vessel: **Wu ren zhi zhou ru zhi wu, xuan chuang jian xi qian zhi kuan.** (吴人治舟如治屋，轩窗槛席前知宽。). The *Wu ren* (吴人—the people of Wu, the Jiangnan inhabitants) are identified as a civilization that constructs boats with the same architectural logic as houses. The *zhi zhou ru zhi wu* (治舟如治屋—to build a boat as if building a house) is a structural claim: the vessel is not a temporary conveyance but a permanent dwelling. The *xuan chuang* (轩窗—lofty windows, the elevated apertures of a salon) and *jian xi* (槛席—railing and mat, the balustrade and the seating surface) are the domestic furnishings of the boat. The phrase *qian zhi kuan* (前知宽—known beforehand to be spacious) introduces a temporal paradox: the boat's width is anticipated before boarding, suggesting that the Wu boat is famous for its spatial generosity. This is the *aquatic domesticity* of the poem: the journey from Jinshan to Jiaoshan is not a passage but a relocation of the living room. The poet does not leave his house; he floats it upon the river, and the river becomes an extension of the domestic floor.
+#### Couplets 4–6: Setting Out Alone Across Morning Waves
 
-#### The Meteorological Violence: Fog, Waves, and the Anthropological Margin of the Sand Dwellers
+Unwilling to miss Jiaoshan after spending the night at Jinshan, Su Shi sets off by boat at dawn: *wo lai jin shan geng liu su, er ci bu dao xin huai can. tong you xing jin jue du wang, fu ming qiong bao qing jiang tan. qing chen wu feng lang zi yong, zhong liu ge xiao yi ban han.* (我来金山更留宿，而此不到心怀惭。同游兴尽决独往，赋命穷薄轻江潭。清晨无风浪自涌，中流歌啸倚半酣。) — "Having come to Golden Hill and stayed the night, I would feel ashamed not to reach this place too. When my companions have had enough of sightseeing, I decide to go alone; born to a lean, unlucky destiny, I make light of the deep river pools. At clear dawn without a breath of wind, waves swell of their own accord; in midstream I sing and whistle, buoyed by half-tipsy ease." With *tong you xing jin* (同游兴尽, his traveling companions ready to turn back), the poet laughs off his own modest career fortunes (*fu ming qiong bao*, 赋命穷薄) to brave the deep currents (*jiang tan*, 江潭). Even without wind, *lang zi yong* (浪自涌, groundswells lift the boat) as he chants aloud in *zhong liu* (中流, mid-channel) in the glow of morning wine (*ban han*, 半酣).
 
-The third movement introduces the river's hostile ecology: **Yun mai lang da ren ji jue, shi you sha hu qi chun can.** (云霾浪打人迹绝，时有沙户祈春蚕。). The *yun mai* (云霾—cloud haze, atmospheric fog) and *lang da* (浪打—wave beating, surf assault) are the meteorological agents that clear the river of human presence. The *ren ji jue* (人迹绝—human traces cut off, footprints annihilated) is the result: the river is not a highway but a wilderness, a space that becomes uninhabitable when the weather turns. Yet the second line delivers the marginal persistence: *sha hu* (沙户—sand dwellers, the settlers on the river's shifting banks) are the population that remains, and their activity is *qi chun can* (祈春蚕—praying for the spring silkworms, the ritual supplication for the sericultural season). The sand dwellers are not merely poor; they are climatically exposed, living in the very zone that the storm has cleared of all other humans. Their prayer is the *anthropological margin* of the poem: a glimpse of a life that persists in the interstices of the river's violence, a population that the boat passenger observes as an ethnographic curiosity. The poet, floating in his house-boat, watches the sand dwellers pray on the bank, and the distance between them is the distance between mobile domesticity and fixed vulnerability.
+#### Couplets 7–9: A Fellow Sichuan Monk and Contented Poverty
 
-#### The Visual Expansion: The Sea as Terminal Horizon and the Avian-Olfactory Village
+Upon landing, Su Shi finds an unexpected kinship with Jiaoshan's resident monk: *lao seng xia shan jing ke zhi, ying xiao xi zuo ba ren tan. zi yan jiu ke wang xiang jing, zhi you mi le wei tong kan. kun mian de jiu zhi zhang nuan, bao shi wei yan shan shu gan.* (老僧下山惊客至，迎笑喜作巴人谈。自言久客忘乡井，只有弥勒为同龛。困眠得就纸帐暖，饱食未厌山蔬甘。) — "An old monk comes down the hill, startled that a guest has arrived, and greets me with a laugh, delighted to speak in our native Sichuan accent. He says that after living away so long he has forgotten his home village, sharing his shrine only with Maitreya. When sleepy, he curls up inside a warm paper bed-curtain; when hungry, he never tires of sweet wild mountain greens." Hearing the visitor speak *ba ren tan* (巴人谈, the dialect of their shared Sichuan homeland), the monk smiles over his simple existence—sharing a niche with *mi le* (弥勒, Maitreya Buddha), sleeping under a modest *zhi zhang* (纸帐, paper curtain), and savoring *shan shu gan* (山蔬甘, crisp wild herbs).
 
-The fourth movement delivers the cognitive consequence of the journey: **Ping sheng suo you jin dao hai, yan jie shi jue tian di kuan.** (平生所游今到海，眼界始觉天地宽。). The *ping sheng suo you* (平生所游—all the places traveled in a lifetime) finds its terminal point at the *hai* (海—sea, the oceanic mouth of the Yangtze). The *yan jie shi jue* (眼界始觉—the visual boundary only now perceives) introduces a belated recognition: the poet has been traveling all his life, but only now, at the river's mouth, does he understand the width of the world. The subsequent couplet intensifies this sensory expansion: *jiu ju shan ze zhi yu niao, sui chao ru pu wen ji quan* (久居山泽知鱼鸟，随潮入浦闻鸡犬—long dwelling in mountains and marshes, one knows fish and birds; following the tide into the inlet, one hears chickens and dogs). The *zhi* (to know) is not intellectual but ecological, a knowledge gained through cohabitation. The *wen ji quan* (to hear chickens and dogs) is the acoustic signature of the village, the domestic soundscape that penetrates even the tidal inlet. The poet's journey has expanded his sensory register from the temple bells of Jinshan to the village poultry of the river's mouth, and this expansion is the true cargo of the boat.
+#### Couplets 10–12: Self-Reflection and the Wish to Retire
 
-#### The Social Choreography: Song, Fish Leap, and the Avian Dispersal of the Feast
+Inspired by the monk's freedom from worldly attachment, Su Shi turns to examine his own lingering ties to office: *shan lin ji wo gu yi you, wu tian bu tui ning fei tan? zhan qin sui wei san jian chu, shu ye zi zhi qi bu kan. xing dang tou he xie zan zu, wei wo jia chu liu mao an.* (山林饥卧古亦有，无田不退宁非贪？展禽虽未三见黜，叔夜自知七不堪。行当投劾谢簪组，为我佳处留茅庵。) — "Men going hungry in mountain forests existed even in ancient times—yet if one clings to office simply because one owns no farmland, is that not greed? Though like Liu Xiahui I have not yet been dismissed three times, like Ji Kang I know full well my seven intolerances for official life. Soon I shall submit my resignation and lay aside hatpin and seal-cord; save a thatched hut in your finest spot for me!" Questioning the common excuse of delaying retirement until one buys an estate (*wu tian bu tui*, 无田不退—appearing as *wu tian bu gui*, 无田不归, in some editions), Su Shi pairs two famous classical figures: *zhan qin* (展禽, Liu Xiahui of Spring and Autumn Lu, dismissed three times yet unbothered by rank) and *shu ye* (叔夜, the courtesy name of Jin-dynasty poet Ji Kang, who listed seven reasons he could not endure bureaucratic routine). In the closing couplet, he promises to shed *zan zu* (簪组, official hairpin and ribbon) and return to a quiet *mao an* (茅庵, thatched hermitage) on the island.
 
-The fifth movement documents the boat's social life: **Wu ge qi shi yu tiao an, gu chui zuo hou ou fei san.** (吴歌起时鱼跳岸，鼓吹作后鸥飞散。). The *Wu ge* (吴歌—the song of Wu, the folk music of the Jiangnan region) is the acoustic trigger, and its effect is *yu tiao an* (鱼跳岸—fish leaping onto the bank). The music is so powerful that it causes the fish to exit the water, a zoological response to acoustic energy. The *gu chui* (鼓吹—drum and wind, the military-ceremonial music) follows, and its effect is *ou fei san* (鸥飞散—gulls flying away, scattered). The gulls, unlike the fish, flee the sound. This is the *social choreography* of the boat: the music attracts some creatures and repels others, and the poet's feast is surrounded by a dynamic ecology of animal responses. The fish leap toward the sound; the gulls fly away from it. The boat is a stage, and the river is the audience, and the audience is divided between those who wish to join and those who wish to escape.
+### Translation Notes: Xu Yuanchong
 
-##### The Anti-Bureaucratic Declaration: The Monk's Scorn and the Agrarian Conversion
-
-The sixth movement delivers the political manifesto: **Shan seng xi bo mo xiang xiao, you ke ai shan bu ai guan.** (山僧洗钵莫相笑，有客爱山不爱官。). The *shan seng* (山僧—mountain monk, the Jiaoshan monk washing his bowl) is the witness to the poet's declaration. The *xi bo* (洗钵—washing the alms bowl, the ritual cleansing of the Buddhist mendicant) is the act of monastic poverty, and the poet asks the monk not to laugh at the secular visitor's attachment to the mountain. The *you ke ai shan bu ai guan* (有客爱山不爱官—there is a guest who loves mountains but does not love office) is the anti-bureaucratic declaration. The poet, who has held high office and suffered exile for it, now claims that the mountain is the superior object of affection. The monk, who has renounced the world, is asked not to mock the poet's partial renunciation. The *anti-bureaucratic declaration* is therefore a negotiation between two modes of withdrawal: the monk's total renunciation and the poet's selective rejection of the official career. The mountain is the shared ground, and the boat is the vehicle that has transported the poet from the world of bells to the world of bowls.
-
-#### The Agrarian Conversion: The Floating Cup, the Rabbit Coat, and the Yangxian Purchase
-
-The poem's terminal movement delivers the economic and existential verdict: **Fu bei di chu mi tu qiu, mai tian Yang xian wu jiang lao.** (浮杯底处觅菟裘，买田阳羡吾将老。). The *fu bei* (浮杯—floating cup, the drifting vessel, the boat as an unstable platform) is the present condition, and the *di chu* (底处—where, at what place) introduces a spatial search. The *tu qiu* (菟裘—the rabbit coat, the place name from the *Zuo Zhuan* that became the classical signifier of retirement) is the object of the search. The poet is looking for a place to retire while still floating on the river. The second line delivers the concrete plan: *mai tian Yang xian* (买田阳羡—buying land in Yangxian, the region near modern Yixing in Jiangsu) and *wu jiang lao* (吾将老—I will grow old there). The *agrarian conversion* is therefore complete: the poet who has traveled by boat, observed the sand dwellers, listened to the Wu songs, and declared his hatred of office, now commits to the purchase of land. The boat is not merely a vehicle; it is a real estate office, a floating platform from which the poet surveys the Jiangnan landscape and selects his retirement plot. The poem ends with the poet still on the water, but his mind is already on the land, signing the contract for his final withdrawal from the administrative world. The final lines—<*er zi yuan shi shou que ma, e yi e shi shi geng hao. cong gong yi jue shi nian chi, gong bi he you yi jin bao* (二子缘诗瘦却马，恶衣恶食诗更好。从公已觉十年迟，拱璧何由易今抱。)—deliver the poetic economy: the two companions have grown thin from poetry, their horses have shrunk, their clothes and food are poor, but their poetry is better for it. The poet regrets that he has followed the official path for ten years too long, and no *gong bi* (arch-shaped jade, the supreme ritual treasure) can exchange for the present embrace of the mountain and the river. The poem is therefore a double declaration: of agrarian intent and of poetic value, both purchased at the price of bureaucratic delay.
+This English version is by Chinese translator and scholar Xu Yuanchong (1921–2021) from his *Selected Poems of Su Shi*. Xu renders the twenty-four-line ancient verse in brisk, alternating-rhyme quatrains (`abab cdcd...`) that mirror the lively conversational tone of Su Shi's travelogue. He translates Jiaoshan as "Hermit's Hill" to bring out its historical association with Eastern Han recluse Jiao Xian, and converts the compressed allusions in lines twenty-one and twenty-two (*zhan qin* and *shu ye*) directly into their numerical motifs ("dismissed from office thrice" and "seven things I cannot bear") so English readers grasp the meaning immediately.
