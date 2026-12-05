@@ -4,8 +4,11 @@ title_zh: "菩萨蛮·人人尽说江南好"
 poet: "wei-zhuang"
 dynasty: "tang"
 aliases:
-  - "/weizhuang-poetry/buddhist-dancers.html"
+- "/weizhuang-poetry/buddhist-dancers.html"
 image: "https://static.cn-poetry.com/buddhist-dancers.webp"
+form: "Ci Lyric"
+translator: "Xu Yuanchong"
+translation_source: "300 Song Lyrics"
 english: |
   All men will say the Southern land is fair,
   A wanderer is willing to spend his whole life there.
@@ -19,41 +22,45 @@ english: |
 chinese_simplified: |
   人人尽说江南好，游人只合江南老。
   春水碧于天，画船听雨眠。
+
   垆边人似月，皓腕凝霜雪。
   未老莫还乡，还乡须断肠。
 chinese_traditional: |
   人人盡說江南好，遊人只合江南老。
   春水碧於天，畫船聽雨眠。
+
   壚邊人似月，皓腕凝霜雪。
   未老莫還鄉，還鄉須斷腸。
 legacy_tags:
-  - "Ci"
-  - "Jiangnan"
-  - "Exile"
-  - "Longing"
-  - "Beauty"
+- "Wei Zhuang"
+- "Jiangnan"
+- "Exile"
+- "Longing"
+- "Late Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Jiangnan Compulsion: External Consensus, Exile Solidification, and the Prohibition of Return in Wei Zhuang's "Buddhist Dancers"
+### Gentle Waters and Lingering Homesickness in Wei Zhuang's "Pu Sa Man" (菩萨蛮·人人尽说江南好)
 
-#### The External Consensus: Public Opinion and the Coercion of the Exile
+Composed by Late Tang poet Wei Zhuang (courtesy name Duanji, c. 836–910)—a native of the Tang capital Chang'an who fled south during the upheaval of the Huang Chao Rebellion—this lyric is the second in his celebrated five-poem *Pu Sa Man* (菩萨蛮) cycle. Written to the forty-four-character double-stanza tune pattern *Pu Sa Man*, the piece changes rhymes four times across alternating oblique and level tones from the *Cilin Zhengyun* (词林正韵) manual: rising-tone *hao* (好) and *lao* (老), level-tone *tian* (天) and *mian* (眠), entering-tone *yue* (月) and *xue* (雪), and finally level-tone *xiang* (乡) and *chang* (肠). That musical progression carries the reader smoothly from sunlit praise of southern scenery to an unexpected undercurrent of exile grief.
 
-Wei Zhuang’s *Pu Sa Man* (菩萨蛮) initiates its spatial regime through a collective voice that overwhelms the individual: **Ren ren jin shuo Jiangnan hao.** (人人尽说江南好。). The reduplicative *ren ren* (人人—every person, each and every one) establishes a universal chorus, a public opinion that admits no dissent. The adverb *jin* (尽—all, completely, to the utmost) intensifies this unanimity: there is no one who does not say it, no counter-voice, no alternative geography. The poet does not himself declare Jiangnan good; he reports that others declare it. This is the *external consensus* as a form of coercion. The exile, displaced by the collapse of the Tang north, finds himself in a region where the local inhabitants—and perhaps fellow refugees—continuously affirm the superiority of their own space. The "good" (*hao*) is not a moral judgment but a territorial advertisement, a real estate slogan that the exile is forced to hear. The opening line is therefore not a celebration but a report of pressure: the poet is surrounded by voices that insist he is lucky to be here, and this insistence is the first wound of exile.
+#### Upper Stanza, First Couplet: Universal Praise and a Traveler's Destiny in Jiangnan
 
-#### The Exile Solidification: The "Traveler" and the Sentence of Aging
+The lyric opens in a conversational register, echoing the chorus of admiration surrounding the southern waterways: *ren ren jin shuo jiang nan hao, you ren zhi he jiang nan lao.* (人人尽说江南好，游人只合江南老。) — "Everyone says Jiangnan is fair; a traveler ought simply to grow old in Jiangnan." In line one, *ren ren jin shuo* (人人尽说, "everyone on every side declares") introduces *jiang nan hao* (江南好, the charm and abundance of the region south of the lower Yangtze). Line two turns that public praise inward onto the speaker's own condition: *you ren* (游人, a wanderer away from home) and *zhi he* (只合, "ought simply" or "is best suited to") pair with *jiang nan lao* (江南老, spending one's remaining years in the south)—a line that sounds like lighthearted contentment while quietly acknowledging his displacement from the north.
 
-The second line delivers the devastating verdict that follows from this consensus: **You ren zhi he Jiangnan lao.** (游人只合江南老。). The *you ren* (游人—traveler, wanderer, sojourner) is the poet's self-designation, a figure of pure transit who should eventually return home. Yet the modal *zhi he* (只合—only fitting, should only, destined merely to) transforms transit into sentence. The traveler is not permitted to return; he is only permitted to age here. The *Jiangnan lao* (江南老—to grow old in Jiangnan) is a life sentence, a spatial imprisonment disguised as a privilege. The word *zhi* (only) is the cruelest modifier: it eliminates all alternatives. The traveler cannot go north, cannot die at home, cannot be buried among his ancestors. He can only remain, and in remaining, he can only age. This is the *exile solidification*: the temporary refugee is converted into a permanent resident by the sheer weight of external opinion and the impossibility of return. The "good" of Jiangnan is revealed as a trap: it is so good that one is never allowed to leave.
+#### Upper Stanza, Second Couplet: Jade-Green Waters and Sleeping to Rain in a Painted Boat
 
-#### The Aqueous Inversion: Sky as Reference and Water as Surplus
+The second couplet distills the appeal of Jiangnan into two tranquil sensory impressions: *chun shui bi yu tian, hua chuan ting yu mian.* (春水碧于天，画船听雨眠。) — "Spring waters are greener than the sky; inside a painted boat, one lies listening to the rain." Line three captures the brightness of the southern canals through *chun shui bi yu tian* (春水碧于天, river waters glowing a richer jade-blue than the spring sky overhead). Line four shifts from sight to restful sound: reclining inside *hua chuan* (画船, a decorated pleasure boat), the traveler enjoys *ting yu mian* (听雨眠, dozing off to the soft patter of rain on the arched canopy), an image of unhurried waterborne ease.
 
-The next couplet performs a chromatic and acoustic seduction: **Chun shui bi yu tian, hua chuan ting yu mian.** (春水碧于天，画船听雨眠。). The *chun shui* (春水—spring water) is compared to the *tian* (天—sky), and the verdict is *bi yu* (碧于—more jade-green than, exceeding in blueness). This is an *aqueous inversion*: normally, the sky is the standard against which water is measured, and the water is found wanting. Here, the water surpasses the sky. The Jiangnan river has become more heavenly than heaven, a chromatic surplus that makes the natural order seem inverted. The second line introduces the acoustic refuge: *hua chuan* (画船—painted boat, decorated vessel) is the mobile home of the exile, and *ting yu mian* (听雨眠—listening to rain while sleeping) is the most exquisite sensory reduction. The exile does not watch the rain; he hears it, and he hears it while unconscious. The rain becomes a lullaby, a meteorological blanket that covers the sleeper. The painted boat is a womb, and the rain is the amniotic fluid. The couplet is a masterpiece of seduction: it makes exile seem like a privilege, a sensory luxury that the north cannot match. Yet the seduction is also a narcotic: the exile is being anesthetized by beauty, prepared to accept his life sentence.
+#### Lower Stanza, First Couplet: A Moon-Bright Wine-Seller with Frost-White Wrists
 
-#### The Lunar Commodity: The Wine-House Woman and the Spectacle of the Wrist
+Moving from river scenery to local life, the lower stanza sketches a vivid portrait of southern grace: *lu bian ren si yue, hao wan ning shuang xue.* (垆边人似月，皓腕凝霜雪。) — "The woman beside the wine-jar counter is radiant as the moon; her fair wrists look like congealed frost and snow." In line five, *lu bian ren* (垆边人, the young woman tending the earthen wine-stove in a riverside tavern) is compared to *yue* (月, a clear, luminous moon). Line six focuses on a single poised detail as she pours wine: *hao wan* (皓腕, pale, graceful wrists) likened to *ning shuang xue* (凝霜雪, pure frost and snow)—a clean, classical image of freshness and warmth.
 
-The third couplet introduces the human element of this seduction: **Lu bian ren si yue, hao wan ning shuang xue.** (垆边人似月，皓腕凝霜雪。). The *lu bian* (垆边—beside the wine-stove, by the tavern counter) is the commercial space of Jiangnan pleasure, the place where the exile's sorrows are supposed to be dissolved in alcohol. The *ren* (person, woman) is the tavern attendant, and her face is *si yue* (似月—like the moon). The moon is the classical signifier of beauty, but also of coldness, distance, and unattainability. The woman is beautiful but untouchable, a lunar commodity that shines upon the drinker without warming him. The second line delivers the tactile focus: *hao wan* (皓腕—white wrist, gleaming wrist) is the body part exposed when the woman pours wine, and *ning shuang xue* (凝霜雪—congealed frost and snow, solidified ice) describes its color and temperature. The wrist is not merely white; it is cold, frozen, a body part that has been cryogenically preserved. This is the *lunar commodity*: the Jiangnan beauty is a spectacle of cold perfection, a frost-covered object that the exile can admire but cannot possess. The tavern is not a home; it is a gallery, and the woman is the most beautiful exhibit in the museum of exile.
+#### Lower Stanza, Second Couplet: The Warning Against Returning Home Before Old Age
 
-#### The Prohibition of Return: The Age Threshold and the Trauma of the North
+In the closing couplet, the lyric drops its praise of southern pleasures to reveal the painful truth beneath them: *wei lao mo huan xiang, huan xiang xu duan chang.* (未老莫还乡，还乡须断肠。) — "Before growing old, do not return home; returning home is bound to break your heart." Linking the condition *wei lao* (未老, before old age softens sharp memories) with the urgent plea *mo huan xiang* (莫还乡, "do not go back to your native place"), line seven prepares the emotional turn of line eight: *huan xiang xu duan chang* (还乡须断肠, going home would surely bring heartbreak). After years of warfare and dynastic ruin in the north, returning only to find familiar towns devastated and old friends gone would be harder to endure than remaining a sojourner in Jiangnan.
 
-The poem’s terminal couplet delivers the devastating emotional verdict: **Wei lao mo huan xiang, huan xiang xu duan chang.** (未老莫还乡，还乡须断肠。). The negative imperative *mo* (莫—do not, must not) is a prohibition issued with parental severity. The condition *wei lao* (未老—not yet old) establishes an age threshold: youth and middle age must be spent in Jiangnan; only old age might permit return. Yet the second line reveals that even this conditional permission is a lie. The *huan xiang* (还乡—to return home, to go back to one's native place) is the most natural human desire, and the verb *xu* (须—must, will necessarily) introduces an inevitability. The result is *duan chang* (断肠—to break the intestines, to be heartbroken, to suffer visceral trauma). The return home is not a reunion; it is a catastrophe. The north, which the exile remembers as home, has been destroyed by war, and the home that exists in memory no longer exists in space. To return is to confront the corpse of one's own past. The prohibition is therefore an act of mercy disguised as cruelty: the poet is forbidden to go home because going home would kill him. The "good" of Jiangnan is the anesthesia that makes this prohibition bearable. The poem ends with the exile trapped in a paradise that is also a prison, surrounded by beauty that is also a sentence, and comforted by the knowledge that the door to the past is permanently sealed—for his own protection.
+### Translation Notes: Xu Yuanchong
+
+This English rendering is by translator Xu Yuanchong (1921–2021) from his bilingual anthology *300 Song Lyrics*. To mirror the four distinct rhyme shifts of the *Pu Sa Man* tune pattern, Xu organizes the English into four rhyming couplets (*fair / there*, *sky / lie*, *bright / white*, *part / heart*). Two clarifying touches assist English readers: in line four, he renders *hua chuan* (画船) as "painted ship," and in line five he translates *lu bian ren* (垆边人, literally "person beside the wine-stove") directly as "wine-shop waitress" to ground the tavern scene immediately.
