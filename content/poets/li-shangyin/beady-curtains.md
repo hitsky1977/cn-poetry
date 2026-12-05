@@ -1,24 +1,24 @@
 ---
-title: "Beady curtains covered my bedroom"
+title: "Beady Curtains Covered My Bedroom"
 title_zh: "重帏深下莫愁堂"
 poet: "li-shangyin"
 dynasty: "tang"
 aliases:
-  - "/lishangyin-poetry/beady-curtains.html"
+- "/lishangyin-poetry/beady-curtains.html"
 image: "https://static.cn-poetry.com/beady-curtains.webp"
 form: "7-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
 english: |
   Beady curtains covered my bedroom,
-  lied in bed,nothing i did but yearned you.
+  Lying in bed, nothing I did but yearn for you.
   It turned out encountering you is just a dream,
-  i'm just a damsel like the lonely dew on the tulip.
+  I'm just a damsel like the lonely dew on the tulip.
 
   Wind blew my secret garden hurriedly,
-  the more tragedy i had,the more sweetness i felt.
+  the more tragedy I had, the more sweetness I felt.
   I knew it's empty to think of your beauty badly,
-  but that's how i could catch the fragrance of you heavenly love.
+  but that's how I could catch the fragrance of your heavenly love.
 chinese_simplified: |
   重帏深下莫愁堂，卧后清宵细细长。
   神女生涯原是梦，小姑居处本无郎。
@@ -30,34 +30,30 @@ chinese_traditional: |
   風波不信菱枝弱，月露誰教桂葉香。
   直道相思了無益，未妨惆悵是清狂。
 legacy_tags:
-  - "Wulü"
-  - "Night"
-  - "Dream"
-  - "Love"
-  - "Resentment"
-  - "Solitude"
+- "Untitled"
+- "Longing"
+- "Solitude"
+- "Late Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Curtain Architecture: Spatial Isolation, Temporal Dilation, and the Ontology of the Unrequited in Li Shangyin's "Beady curtains covered my bedroom"
+### Lowered Curtains, Fleeting Dreams, and Steadfast Devotion in Li Shangyin's "Chong Wei Shen Xia Mo Chou Tang" (重帏深下莫愁堂)
 
-#### The Curtain Architecture: Spatial Isolation and the Irony of the Carefree Hall
+Composed by Late Tang poet Li Shangyin (c. 813–858)—traditionally transmitted under the title *Wu Ti* (无题, "Untitled," as the second piece in a four-poem sequence in the *Quan Tangshi* and the *Three Hundred Tang Poems*, and frequently indexed by its opening line)—"Chong Wei Shen Xia Mo Chou Tang" (重帏深下莫愁堂)—"Beady Curtains Covered My Bedroom"—blends boudoir longing with subtle reflection on political frustration and unrewarded fidelity. Written in the fifty-six-character seven-character regulated verse form (*qi yan lü shi*, 七言律诗), the poem rhymes on its first line and all even lines in the lower-level *yang* (下平七阳) rhyme group (*tang*, 堂; *chang*, 长; *lang*, 郎; *xiang*, 香; *kuang*, 狂), whose open nasal resonance sustains a lingering, elegiac cadence.
 
-Li Shangyin’s *Chong Wei Shen Xia Mo Chou Tang* (重帏深下莫愁堂) initiates its spatial regime with a layered textile enclosure: **Chong wei shen xia mo chou tang.** (重帏深下莫愁堂。). The *chong wei* (重帏—multiple curtains, layered drapes, beady curtains) are not mere decoration; they are a *spatial defense system*, a series of textile barriers that seal the interior from the exterior. The adverb *shen xia* (深下—deeply lowered, heavily dropped) describes the vertical operation of these curtains: they have been released to their maximum extent, creating a hermetic zone. The *mo chou tang* (莫愁堂—the Carefree Hall, the chamber of No-Sorrow) is the architectural irony that governs the poem. The name "Mo Chou" (莫愁—do not worry, be carefree) is a classical toponym associated with the legendary beauty Lu莫愁, a figure who became the patron saint of untroubled femininity. Yet the poet, by placing himself (or his female persona) within this hall and then lowering the curtains, performs a devastating nominal inversion: the Carefree Hall becomes the Sorrow Hall, the space of maximum enclosure becomes the space of maximum anxiety. The curtains are the physical proof that the inhabitant is not carefree; they are the textile manifestation of a defense that has failed. The deeper the curtains fall, the deeper the sorrow rises.
+#### Opening Couplet: Deeply Lowered Curtains and the Thread-Thin Night
 
-#### The Temporal Dilation: Post-Sleep Insomnia and the Micro-Topology of the Long Night
+The opening couplet encloses the speaker within a quiet inner chamber where time stretches painfully thin: *chong wei shen xia mo chou tang, wo hou qing xiao xi xi chang.* (重帏深下莫愁堂，卧后清宵细细长。) — "Layered curtains hang deeply lowered in the Hall of No Sorrow; after lying down, the clear night stretches out in fine, endless threads." Naming the chamber *mo chou tang* (莫愁堂, after Lu Mochou, the legendary Southern Dynasties beauty of Shicheng whose name means "Carefree") sets up an immediate poignant contrast with the speaker's sleepless distress behind *chong wei shen xia* (重帏深下, heavy drawn drapes). In the second line, the reduplicative adverb *xi xi* (细细, finely, thread by thread) gives the silent night (*qing xiao*, 清宵) a tangible, drawn-out weight.
 
-The second line delivers the temporal experience of this enclosed space: **Wo hou qing xiao xi xi chang.** (卧后清宵细细长。). The temporal anchor *wo hou* (卧后—after lying down, after going to bed) establishes a specific moment in the nocturnal cycle: the subject has attempted sleep and has either failed or awakened. The *qing xiao* (清宵—clear night, pure night) is the acoustic and thermal environment of the sleepless, a night so silent that its silence becomes audible. The reduplicative *xi xi* (细细—finely, minutely, in thin threads) transforms the adjective into a dimensional measurement. The night is not merely long; it is *thinly long*, a duration that has been stretched into microscopic filaments. This is the *temporal dilation* of insomnia: time does not pass in blocks but in threads, each moment a hair's breadth that must be traversed individually. The night is a textile that matches the curtains, a woven duration that traps the sleeper in its warp and weft. The subject is not awake by choice; the night has refused to end, and its refusal is experienced as a spatial expansion of the temporal. The Carefree Hall, already sealed by curtains, is now further sealed by an elongated night that will not release its prisoner.
+#### Second Couplet: The Goddess's Dream and the Young Maiden's Solitary Dwelling
 
-#### The Dream Ontology: The Goddess Career and the Revocation of Reality
+Turning from nocturnal stillness to mythological and folk-ballad emblems of separation, the second couplet pairs two celebrated literary allusions: *shen nü sheng ya yuan shi meng, xiao gu ju chu ben wu lang.* (神女生涯原是梦，小姑居处本无郎。) — "The Goddess's life was from the first a dream; the Young Maiden's dwelling has always been without a husband." The first line invokes the Goddess of Mount Wu from Song Yu's *Gaotang Fu* and *Shennü Fu*, whose brief tryst with the King of Chu occurred only in sleep (*yuan shi meng*, 原是梦), reducing past intimacy to a fleeting illusion. The second echoes the Southern Dynasties *yuefu* song *Qingxi Xiaogu Qu* ("The Young Maiden of Green Stream," whose lyrics note that "where the young maiden dwells, she lives alone without a husband"), underscoring a state of enduring solitude (*ben wu lang*, 本无郎).
 
-The second couplet introduces the poem’s mythological and existential core: **Shen nü sheng ya yuan shi meng, xiao gu ju chu ben wu lang.** (神女生涯原是梦，小姑居处本无郎。). The *shen nü* (神女—the divine woman, the goddess of Wu Mountain, the legendary figure from the "Rhapsody on the Gaotang Terrace" who appears to the king in a dream) is the archetype of the erotic apparition. Her *sheng ya* (生涯—career, life, existence) is declared *yuan shi meng* (原是梦—originally was a dream, fundamentally is a dream). The adverb *yuan* (原—originally, fundamentally, from the source) performs an ontological excavation: it strips the divine encounter of its historical or physical reality and reduces it to its oneiric essence. The goddess was never a body; she was always a hallucination. The second line shifts from the mythological to the domestic: *xiao gu* (小姑—the young aunt, the unmarried girl, the solitary female figure from folk song tradition) occupies a space that *ben wu lang* (本无郎—fundamentally has no man, originally lacks a husband). The *ben* (fundamentally, originally) echoes the *yuan* of the previous line, establishing a parallel structure of original absence. The goddess's career was always a dream; the young girl's residence was always without a man. Both are declarations of *primordial solitude*: the erotic encounter is revealed as a dream, and the domestic space is revealed as a permanent vacancy. The poem does not merely describe loneliness; it diagnoses it as the foundational condition of the female subject, whether divine or mortal.
+#### Third Couplet: Winds Over Fragile Water-Caltrop Stems and Moonlit Dew on Cassia Leaves
 
-#### The Natural Violence: Wind-Waves and the Weakness of the Water-Caltrop Branch
+In the third couplet, tightly balanced natural imagery shifts the focus toward vulnerability and unacknowledged worth: *feng bo bu xin ling zhi ruo, yue lu shui jiao gui ye xiang.* (风波不信菱枝弱，月露谁教桂叶香。) — "Wind and waves refuse to heed how frail the water-caltrop stems are; under moonlit dew, who taught the cassia leaves to breathe their fragrance?" Harsh *feng bo* (风波, storms and turbulence, a common Tang figure for factional strife and misfortune) batter delicate aquatic *ling zhi* (菱枝, water-caltrop stems) without mercy. By contrast, even in the chill of *yue lu* (月露, nocturnal moonlight and dew), *gui ye* (桂叶, osmanthus or cassia leaves, long associated with scholarly distinction and moral integrity) naturally emit their scent—a quiet affirmation of inner nobility despite adverse circumstance.
 
-The third couplet introduces a botanical allegory of external aggression: **Feng bo bu xin ling zhi ruo, yue lu shei jiao gui ye xiang.** (风波不信菱枝弱，月露谁教桂叶香。). The *feng bo* (风波—wind and waves, storm and surge) are not merely meteorological; they are the social and emotional turbulence that assaults the subject. The verb *bu xin* (不信—does not believe, refuses to acknowledge) introduces a personified natural violence. The storm does not merely damage the weak; it *refuses to believe* in the weakness, treating the fragility as a challenge rather than a fact deserving mercy. The *ling zhi* (菱枝—water-caltrop branch, the delicate stem of the aquatic plant) is the vegetal correlate of the female body: soft, submerged, and structurally vulnerable. The storm's refusal to acknowledge this weakness is the poem's most devastating political statement: the external world does not adjust its violence to the subject's capacity to endure. The second line performs a counter-movement: *yue lu* (月露—moon dew, the nocturnal moisture that nourishes) is the natural beneficence that should reward the *gui ye* (桂叶—cassia leaf, the fragrant foliage of the osmanthus). The cassia is traditionally associated with literary success and moral nobility; its fragrance is its intrinsic merit. Yet the interrogative *shei jiao* (谁教—who teaches, who instructs, who causes) introduces a devastating doubt. The moon dew does not naturally favor the cassia; someone—or no one—must teach it to do so. The line suggests that even natural beneficence requires an intermediary, a pedagogical agent that is absent. The cassia's fragrance is wasted because no one has instructed the dew to nourish it. This is the *natural violence* of the poem: the world is not merely indifferent; it is actively ignorant of the subject's merit, and the subject's intrinsic qualities (fragrance, delicacy) are meaningless without external recognition.
+#### Closing Couplet: Useless Longing Embraced as Pure Devotion
 
-#### The Rational Resignation and the Branding of Melancholy: The Economics of Useless Longing
-
-The poem’s terminal couplet delivers the emotional accounting: **Zhi dao xiang si liao wu yi, wei fang chou chang shi qing kuang.** (直道相思了无益，未妨惆怅是清狂。). The phrase *zhi dao* (直道—frankly speaking, to speak directly, to state the truth) introduces a moment of rational clarity. The poet (or the female persona) admits that *xiang si* (相思—mutual longing, love-sickness, the affliction of missing) is *liao wu yi* (了无益—completely without benefit, totally useless). This is a cost-benefit analysis applied to the emotional economy: the investment in longing yields no return. The *liao* (completely, utterly) is absolute; there is no residual value, no partial benefit. The longing is a failed transaction. Yet the final line performs a catastrophic emotional pivot: *wei fang* (未妨—it does not hinder, it does not prevent, it is no obstacle) introduces a concessive logic. Even though the longing is useless, the *chou chang* (惆怅—melancholy, sorrow, disconsolate mood) is *qing kuang* (清狂—pure madness, noble frenzy, a refined form of derangement). The poet re-brands the melancholy as a virtue, transforming the useless emotion into a prestigious identity. The *qing* (pure, clear, refined) is the crucial modifier: it elevates the madness from pathology to aesthetics. The poet does not cure the sorrow; she claims it as a style. This is the *economics of useless longing*: when the market for love collapses, the investor does not withdraw; she renames the loss as a form of capital. The Carefree Hall, sealed by curtains and elongated by night, becomes the mint in which sorrow is coined into identity. The poem ends not with consolation but with a declaration of bankruptcy so absolute that it becomes a new form of wealth.
+The final couplet resolves inner conflict not through detachment, but through lucid, unapologetic fidelity: *zhi dao xiang si liao wu yi, wei fang chou chang shi qing kuang.* (直道相思了无益，未妨惆怅是清狂。) — "Even knowing plainly that longing brings no gain at all, there is no harm in letting melancholy be pure, unworldly devotion." Conceding upfront that *xiang si liao wu yi* (相思了无益, yearning yields zero practical reward), Li Shangyin pivots on *wei fang* (未妨, "it does not hinder" or "there is no harm") to claim *chou chang* (惆怅, lingering sorrow) as *qing kuang* (清狂, "pure madness"—an expression drawn from the *Hanshu* biography of Prince He of Changyi, redefined here as refined, steadfast passion untouched by worldly calculation).

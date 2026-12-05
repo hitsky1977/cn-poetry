@@ -4,11 +4,13 @@ title_zh: "塞上曲"
 poet: "wang-changling"
 dynasty: "tang"
 aliases:
-  - "/wangchangling-poems/border-fortress.html"
+- "/wangchangling-poems/border-fortress.html"
 image: "https://static.cn-poetry.com/border-fortress.webp"
 form: "Yuefu"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   Cicadas complain of thin mulberry-trees
   In the Eighth-month chill at the frontier pass.
@@ -17,7 +19,7 @@ english: |
   And the bones of soldiers from You and from Bing
   Who have buried their lives in the dusty sand.
   ...Let never a cavalier stir you to envy
-  With boasts of his horse and his horsemanship
+  With boasts of his horse and his horsemanship.
 chinese_simplified: |
   蝉鸣空桑林，八月萧关道。
   出塞入塞寒，处处黄芦草。
@@ -26,32 +28,38 @@ chinese_simplified: |
 chinese_traditional: |
   蟬鳴空桑林，八月蕭關道。
   出塞入塞寒，處處黃蘆草。
-  從來幽並客，皆共塵沙老。
+  從來幽并客，皆共塵沙老。
   莫學遊俠兒，矜誇紫騮好。
 legacy_tags:
-  - "High Tang Biansai Shi"
-  - "Xiaoguan Pass"
-  - "Acoustic Alienation"
-  - "Deconstructed Prestige"
-  - "You-Bing Regionalism"
+- "Frontier"
+- "Yuefu"
+- "War"
+- "Autumn"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Sonic Sandbox of Death: Acoustic Desolation, Regional Liquidation, and the Dismantling of Martial Romance in Wang Changling's "Sai Shang Qu"
+### Autumn Chill at Xiaoguan Pass and the Cost of Frontier Glory in Wang Changling's "Sai Shang Qu" (塞上曲)
 
-#### The Acoustic Trap: Subverting the Pastoral Iconography
+Composed during the High Tang period by Wang Changling (c. 698–756)—one of the foremost masters of Tang frontier verse—*Sai Shang Qu* (塞上曲), "At a Border-fortress" (widely transmitted under the companion *yuefu* title *Sai Xia Qu*, 塞下曲, "Song Below the Frontier," as the opening piece of his four-poem sequence in the *Quan Tangshi* and *Yuefu Shiji*), adapts a traditional Han-dynasty ballad theme to depict the harsh realities of northwestern border service. Written in the forty-character five-character *yuefu* form (*wu yan yue fu*, 五言乐府), the poem sustains a single rising-tone rhyme in the *hao* (皓) group (*dao*, 道; *cao*, 草; *lao*, 老; *hao*, 好) across its even lines. The clipped, heavy cadence of those oblique-tone endings reinforces the stark, unsparing gravity of the poet's warning against romanticizing war.
 
-Wang Changling’s *Sai Shang Qu* (塞上曲)—belonging to his elite suite of frontier quatrains—opens with a brilliant, deeply unsettling subversion of traditional acoustic codes. The initial sensory movement—**chan ming kong sang lin, ba yue Xiao guan dao** (蝉鸣空桑林，八月萧关道)—deploys the cicada not as a peaceful marker of late-summer agricultural ease, but as a grinding psychological razor. Transported to the freezing, exposed limestone gates of Xiaoguan Pass right as the autumn wind bites, the insect's high-pitched, relentless wail echoes through a "barren" or "empty" mulberry forest (*kong sang lin*). The mulberry tree, the ultimate foundational symbol of Chinese domestic silk weaving and agrarian warmth, is stripped of its human utility. By pairing the weeping sound of dying insects with a cold, isolated military bottleneck, the poet constructs an architecture of acoustic entrapment, signaling to the arriving conscript that they have exited the ordered zone of civilization and entered a hostile ecosystem designed to consume them.
+#### Opening Couplet: Cicadas in Bare Mulberries Along the Xiaoguan Road
 
-#### The Topographic Blank: Reeds, Weeds, and the Democracy of Dust
+The opening couplet establishes both season and strategic geography with spare precision: *chan ming kong sang lin, ba yue xiao guan dao.* (蝉鸣空桑林，八月萧关道。) — "Cicadas cry in thinning mulberry woods; it is the eighth month along the road to Xiaoguan Pass." In the eighth lunar month—mid-autumn in the Chinese calendar—chill weather has already stripped the leaves from *kong sang lin* (空桑林, sparse mulberry groves), while shrill cicadas echo along *xiao guan dao* (萧关道, the mountain approach to Xiaoguan Pass in modern Guyuan, Ningxia, a vital defensive gateway on the northwestern frontier).
 
-The internal movement of the poem strips the landscape of all strategic significance, transforming a vital imperial highway into a featureless graveyard: **chu ru wan li ke, wei jian huang peng hao** (出入万里客，唯见黄蓬蒿). Whether entering or exiting the massive perimeter of the empire, the roaming subjects face a terrifying visual void. The only material reality left is the infinite expanse of yellow reeds and wild, untamed weeds (*huang peng hao*). Through the lens of spatial criticism, the word **唯 (wei)**, meaning "exclusively" or "nothing but," functions as a total erasure of dynastic architecture. The forts, the banners, and the administrative milestones of the Emperor are completely swallowed by nature's indifferent, pale vegetation. Human history is flattened out, forcing the individual traveler to look upon a landscape that has decoupled itself entirely from the political grandiosity of the capital.
+#### Second Couplet: Bitter Cold Beyond the Pass and Endless Yellow Reeds
 
-#### The Regional Vortex: Pulverizing the Elite Northern Flesh
+Widening outward across the border terrain, the second couplet captures the bleak monotony of garrison life: *chu sai ru sai han, chu chu huang lu cao.* (出塞入塞寒，处处黄芦草。) — "Going out beyond the pass or coming back inside, the cold bites equally; everywhere stretch only withered yellow reeds and grasses." Whether marching outward on campaign (*chu sai*, 出塞) or returning toward the interior (*ru sai*, 入塞), soldiers face the same relentless chill and barren horizon of *huang lu cao* (黄芦草, frost-yellowed reeds), stripping the borderlands of any heroic glamour.
 
-The poem achieves its profound, tragic depth by introducing a specific, highly charged geopolitical demographic into the desert soil: **you lai You Bing ke, jie zang sha chen tu** (由来幽并客，皆葬沙尘土). The regions of You and Bing (encompassing modern-day Hebei, Shanxi, and Inner Mongolia) held a mythic status within Tang military culture as the premier breeding grounds for the empire's most lethal, aggressive cavalry archers and iron-willed frontier mercenaries. Yet, Wang Changling states with chilling historical certainty that even these elite warriors—genetically and culturally hardened for violence—possess no immunity against the frontier vortex. The phrase **皆葬 (jie zang)** acts as an uncompromising equalizer. Their specialized martial training, proud lineages, and physical strength are systematically pulverized by the endless border skirmishes, reducing the finest flesh of the northern borders to anonymous, biological debris indistinguishable from the yellow sand.
+#### Third Couplet: Warriors of You and Bing Growing Old in Desert Dust
 
-#### The Deconstruction of Hubris: Dismantling the Cavalier Lure
+From stark landscape, the third couplet turns to the human toll exacted across generations: *cong lai you bing ke, jie gong chen sha lao.* (从来幽并客，皆共尘沙老。) — "From ancient times, gallant fighters from You and Bing have all grown old together amid the dust and sand." Invoking *you bing ke* (幽并客, valiant men from the northern provinces of Youzhou and Bingzhou—modern Hebei, Beijing, and Shanxi—celebrated since antiquity for martial skill and chivalric spirit), Wang Changling observes with quiet finality that even the hardiest northern warriors spend their lives worn down in windblown frontier dust (*jie gong chen sha lao*, 皆共尘沙老).
 
-The masterpiece culminates in an unprecedented, radically subversive closing command that aggressively targets the recruitment propaganda of the High Tang state: **mo xian qi bing jiang, du kua jun ma hao** (莫羡骑兵将，独夸骏马好). Within the metropolitan imaginary of Chang'an, the image of the dashing cavalry officer, masterfully controlling a roaring, imported Central Asian stallion, represented the absolute zenith of masculine romance, aristocratic advancement, and patriotic eroticism. Wang Changling violently tears down this aesthetic facade. He issues a direct psychological prohibition—**莫羡 (mo xian)**, "do not dare to envy." The spectacular display of equestrian skill and martial vanity is unmasked as a fatal trap, a decorative illusion used by the court to glamorize state-mandated slaughter. The poet leaves his audience with a fierce, protective warning, proving that the beautiful warhorse and the glittering armor are merely the ornate gilding on a systemic machine that leads exclusively to an early, untraceable grave.
+#### Closing Couplet: Rejecting the Bravado of Young Gallants
+
+The final couplet distills that hard-won insight into a direct, sobering admonition: *mo xue you xia er, jin kua zi liu hao.* (莫学游侠儿，矜夸紫骝好。) — "Do not imitate those young knights-errant who boast proudly of their fine bay steeds." Contrasting seasoned border veterans with *you xia er* (游侠儿, impulsive young bravos in the capital eager for martial fame) who strut and brag about their prized *zi liu* (紫骝, dark-bay warhorses), the poem closes by urging young men not to mistake equestrian display for the grim endurance of real frontier service.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner renders the pentasyllabic ballad lines into unrhymed, direct English verse, using an ellipsis before the seventh line (`...Let never a cavalier`) to sharpen the moral turn at the close. To convey the full weight of *jie gong chen sha lao* (皆共尘沙老) to English readers, he makes the implied fate explicit ("And the bones of soldiers from You and from Bing / Who have buried their lives in the dusty sand") while translating *you xia er* (游侠儿) as "cavalier."

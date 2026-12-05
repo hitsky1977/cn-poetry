@@ -4,11 +4,13 @@ title_zh: "风雨"
 poet: "li-shangyin"
 dynasty: "tang"
 aliases:
-  - "/lishangyin-poetry/wind-and-rain.html"
+- "/lishangyin-poetry/wind-and-rain.html"
 image: "https://static.cn-poetry.com/wind-and-rain.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   I ponder on the poem of The Precious Dagger.
   My road has wound through many years.
@@ -18,7 +20,6 @@ english: |
   But doomed to leave old friends behind me,
   I cry out from my heart for Xinfeng wine
   To melt away my thousand woes.
-  Poem translator: Kiang Kanghu
 chinese_simplified: |
   凄凉宝剑篇，羁泊欲穷年。
   黄叶仍风雨，青楼自管弦。
@@ -28,31 +29,36 @@ chinese_traditional: |
   淒涼寶劍篇，羈泊欲窮年。
   黃葉仍風雨，青樓自管絃。
   新知遭薄俗，舊好隔良緣。
-  心斷新豐酒，銷愁鬥幾千。
+  心斷新豐酒，銷愁斗幾千？
 legacy_tags:
-  - "Wulü"
-  - "Exile"
-  - "Despair"
-  - "Contrast"
-  - "Wine"
+- "Autumn"
+- "Solitude"
+- "Melancholy"
+- "Wine"
 ---
 
 ## Meaning & Analysis
 
-### The Metallurgy of Obscurity: The Sword Text, the Vegetal Assault, and the Hydromelancholic Accounting of the Exile in Li Shangyin's "Wind and Rain"
+### Unrecognized Talent, Autumn Storms, and Xinfeng Wine in Li Shangyin's "Feng Yu" (风雨)
 
-#### The Sword Text and the Chronological Bankruptcy of the Wandering Subject
+Composed during the Late Tang period by Li Shangyin (c. 813–858) amid years of political marginalization and drifting provincial appointments, *Feng Yu* (风雨)—"Wind and Rain"—distills a lifetime of frustrated ambition into forty spare syllables. Written in the five-character regulated verse form (*wu yan lü shi*, 五言律诗), the poem leaves its first line unrhymed and sustains a single lower-level *xian* (下平一先) rhyme across its even lines (*nian*, 年; *xian*, 弦; *yuan*, 缘; *qian*, 千). Against those steady, plaintive nasal endings, Li Shangyin sets the chill of an autumn storm against the careless gaiety of banquet halls, measuring his own isolation with unflinching candor.
 
-Li Shangyin's *Feng Yu* (风雨)—a late Tang *wulü* that functions as an autobiographical autopsy of bureaucratic failure—opens with a literary-historical citation that immediately collapses into personal catastrophe: **Qi liang bao jian pian, ji bo yu qiong nian.** (凄凉宝剑篇，羁泊欲穷年。). The "Sword Text" (*bao jian pian*) refers to the celebrated fu by Guo Zhen (or the associated Liu Kun tradition), a canonical work of martial ambition and unappreciated talent that has become a code for the unrecognized swordsman-scholar. The "desolate, chill" (*qi liang*) quality is not inherent to the text but projected onto it by the poet's own failed reading: the text that once inspired now only confirms the impossibility of its own fulfillment. The "wandering and mooring" (*ji bo*) is the kinetic condition of the exile, a body that neither rests nor arrives, and the "desiring to exhaust the year" (*yu qiong nian*) is a temporal death wish—the poet wishes to spend out the remainder of his life in this suspended state, as if the calendar itself were a debt to be discharged rather than a resource to be lived. The opening couplet thus establishes the poem's governing economy: the literary sword has been blunted by the bureaucracy, and the body is a vessel of negative time.
+#### Opening Couplet: The Song of the Precious Sword and Years of Wandering
 
-#### The Vegetal Assault and the Acoustic Insulation of the Pleasure Tower
+The opening couplet anchors personal disappointment in a pointed literary allusion: *qi liang bao jian pian, ji bo yu qiong nian.* (凄凉宝剑篇，羁泊欲穷年。) — "Desolate reads the 'Song of the Precious Sword,' as I drift far from home toward the end of the year." Here *bao jian pian* (宝剑篇) refers to the celebrated poem by Early Tang statesman Guo Zhen (656–713), whose verses on an unappreciated blade won Empress Wu Zetian's favor and launched an illustrious career. By calling that famous text *qi liang* (凄凉—also transmitted as *qi chuang*, 凄怆, "sorrowful"), Li Shangyin underscores the bitter gap between Guo Zhen's good fortune and his own endless wandering (*ji bo yu qiong nian*, 羁泊欲穷年).
 
-The second couplet executes one of the most devastating social contrasts in the Tang poetic corpus: **Huang ye reng feng yu, qing lou zi guan xian.** (黄叶仍风雨，青楼自管弦。). The "yellow leaves" (*huang ye*) are the poet's own chromatic signature—his body, his career, his hopes have all turned the color of autumnal decay. They "still" (*reng*) suffer the "wind and rain" (*feng yu*), a meteorological assault that is both literal and political: the weather strips the leaves, and the court strips the poet. The word "still" is a temporal accusation: the assault has been ongoing, repetitive, and without respite. Against this vegetal martyrdom, the "blue-green tower" (*qing lou*)—the pleasure house of the wealthy and the politically connected—"of itself" (*zi*) plays "pipes and strings" (*guan xian*). The *zi* (self, of itself) is the cruelest particle in the poem: it indicates that the pleasure tower's acoustic insulation is absolute, that its music requires no external justification and acknowledges no external suffering. The couplet establishes a dual acoustic regime: the wind and rain beat against the poet's body while the orchestra plays inside the tower, and the two soundscapes never intersect.
+#### Second Couplet: Yellow Leaves in the Storm and Music in Pleasure Halls
 
-#### The Thinness of New Knowledge and the Geological Obstruction of Old Friendship
+In the second couplet, stark parallel imagery sharpens the contrast between outward hardship and indifferent luxury: *huang ye reng feng yu, qing lou zi guan xian.* (黄叶仍风雨，青楼自管弦。) — "Withered yellow leaves still suffer wind and rain, while painted pleasure pavilions play pipes and strings on their own." Battered *huang ye* (黄叶, yellowing autumn leaves) mirror the poet's own beleaguered life under relentless *feng yu* (风雨, wind and rain), whereas *qing lou* (青楼, ornate mansions and entertainment houses) remain untouched behind the adverb *zi* (自, "on their own" or "indifferently"), celebrating without a glance at the storm outside.
 
-The third couplet scales the social catastrophe into an interpersonal geology: **Xin zhi zao bo su, jiu hao ge liang yuan.** (新知遭薄俗，旧好隔良缘。). The "new acquaintance" (*xin zhi*) is "assaulted by thin vulgarity" (*zao bo su*)—the *bo* (thin, mean, shallow) is a moral meteorology, a social climate that corrodes all fresh relationships before they can achieve depth. The "old friendship" (*jiu hao*) is "separated by good fate" (*ge liang yuan*), a paradoxical formulation in which the very quality of the bond (*liang yuan*, good affinity) becomes the mechanism of its obstruction. The better the friendship, the more its geographical or administrative distance hurts. The couplet thus establishes a social entropy: the poet cannot make new friends because the vulgarity of the world destroys them, and he cannot reach old friends because the excellence of their bond makes the separation unbearable. The exile is thus doubly isolated—not merely alone, but structurally prevented from forming or maintaining the relationships that would make solitude endurable.
+#### Third Couplet: Shallow New Acquaintances and Old Friends Kept Apart
 
-#### The Cardiac Rupture and the Hydromelancholic Accounting of the New Feng Wine
+Turning from physical weather to social isolation, the third couplet weighs present company against distant bonds: *xin zhi zao bo su, jiu hao ge liang yuan.* (新知遭薄俗，旧好隔良缘。) — "New acquaintances are tainted by shallow custom; old friends are cut off from any fortunate reunion." Newly met associates (*xin zhi*, 新知) prove fickle amid *bo su* (薄俗, callous, self-serving manners), while cherished *jiu hao* (旧好, longtime companions) are separated by distance and circumstance with no *liang yuan* (良缘, lucky occasion) to bring them together again.
 
-The poem achieves its terminal resolution through a devastating somatic and economic collapse: **Xin duan xin feng jiu, xiao chou you ji qian.** (心断新丰酒，销愁又几千。). The "heart broken" (*xin duan*) is not a metaphor but a physiological report: the organ has snapped under the cumulative pressure of exile, meteorological assault, social corrosion, and acoustic exclusion. The "New Feng wine" (*xin feng jiu*) refers to the famous wine of the Xinfeng district (near modern Xi'an), a topos of consolation in Tang poetry that here becomes a failed pharmaceutical. The poet's heart is already broken before the wine is poured; the hydromelancholic remedy cannot reach the organ it is meant to soothe. The closing question "how many thousands more?" (*you ji qian*) is an economic interrogation of grief: the poet has already spent untold sums on wine, and each purchase has failed to dissolve the sorrow. The poem stands as the definitive monument to the hydromelancholic bankruptcy of the Late Tang exile: the sword text is unreadable, the leaves are still beaten, the tower still plays, the friends are still absent, and the wine, the final liquid refuge, has become an accounting problem—a debt of sorrow that compounds faster than any wine can amortize.
+#### Closing Couplet: Heartbreak and the Price of Xinfeng Wine
+
+The closing couplet turns to wine for relief, only to find even that traditional solace out of reach: *xin duan xin feng jiu, xiao chou dou ji qian?* (心断新丰酒，消愁斗几千？) — "Heartbroken, I long for Xinfeng wine—yet to dispel such sorrow, how many thousands of cash does a single measure cost?" Alluding to *xin feng jiu* (新丰酒, the famed vintage of Xinfeng, celebrated in Cao Zhi's *Mingdu Pian* and Wang Wei's *Shaonian Xing* as costing ten thousand cash per *dou*, *dou shi qian*, 斗十千), the poet ends on a poignant rhetorical question (*dou ji qian*, 斗几千), suggesting that no amount of costly wine could purchase enough oblivion to dissolve his grief.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner renders the pentasyllabic regulated verse into unrhymed, conversational English lines, adding an ellipsis before the third line (`...Now yellow leaves`) to heighten the abrupt visual shift from memory to the autumn storm, and paraphrasing the rhetorical closing question (*xiao chou dou ji qian*, 消愁斗几千) freely as "To melt away my thousand woes."
