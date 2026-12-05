@@ -4,8 +4,9 @@ title_zh: "生查子·关山魂梦长"
 poet: "yan-jidao"
 dynasty: "song"
 aliases:
-  - "/yanjidao-poems/dream-blue-hill.html"
+- "/yanjidao-poems/dream-blue-hill.html"
 image: "https://static.cn-poetry.com/dream-blue-hill.webp"
+form: "Ci Lyric"
 english: |
   I always dreamed that blue hill,
   you haven't sent me letter for a long.
@@ -19,36 +20,41 @@ english: |
 chinese_simplified: |
   关山魂梦长，鱼雁音尘少。
   两鬓可怜青，只为相思老。
+
   归梦碧纱窗，说与人人道。
   真个别离难，不似相逢好。
 chinese_traditional: |
   關山魂夢長，魚雁音塵少。
-  兩鬢可憐青，只爲相思老。
+  兩鬢可憐青，只為相思老。
+
   歸夢碧紗窗，說與人人道。
   真箇別離難，不似相逢好。
 legacy_tags:
-  - "Parting"
-  - "Melancholy"
-  - "Ci Lyrics"
-  - "Loneliness"
+- "Yan Jidao"
+- "Boudoir Longing"
+- "Dream Reunion"
+- "Parting"
+- "Northern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Somatic Recoil: Borderland Dreams, Ghostly Haptics, and the Trauma of Homecoming in Yan Jidao's "Sheng Cha Zi"
+### Plainspoken Devotion and Dream Reunion in Yan Jidao's "Sheng Cha Zi" (生查子·关山魂梦长)
 
-#### The Frontier Abyss: Dislocated Dreams and the Failure of Flight
+Composed by Northern Song lyricist Yan Jidao (courtesy name Shuyuan, sobriquet Xiaoshan, c. 1038–1110)—the youngest son of chief minister Yan Shu and a master of the delicate *wanyue* (婉约, "graceful and restrained") tradition—"Sheng Cha Zi" (生查子·关山魂梦长) adopts the persona of a woman longing for an absent lover across vast distances. Written to the forty-character double-stanza tune pattern *Sheng Cha Zi* (生查子), the lyric binds the even-numbered lines of both stanzas onto four rising-tone rhymes (*shao*, 少; *lao*, 老; *dao*, 道; *hao*, 好) from Group Eight of the *Cilin Zhengyun* (词林正韵) rhyme manual. Eschewing ornate allusions in favor of intimate, conversational diction, Yan Jidao contrasts the waking ache of separation with the fleeting tenderness of a dream reunion.
 
-Yan Jidao’s *Sheng Cha Zi* (生查子·关山魂梦长)—a devastatingly sparse, psychological masterpiece of the late Northern Song Dynasty—opens by staging an absolute logistical and metaphysical separation: **Guan shan hun meng chang, sai yan yin shu shao.** (关山魂梦长，塞雁音书少。). The immense, fortified mountain passes of the frontier (*guanshan*) expand the geographical barrier between the lovers. To cross this void, the human soul must transform into a dream state (*hunmeng*), yet this subconscious journey is described as agonizingly long and exhausted by distance. This spatial displacement is immediately reinforced by the biological failure of the border geese (*saiyan*), which refuse to act as postal infrastructure, resulting in a total deficit of letters (*yinshu shao*). Communication is broken, leaving the mind stranded at the absolute margins of the navigable world.
+#### Upper Stanza, First Couplet: Distant Passes and Sparse Letters
 
-#### Somatic Erosion: The Rapid Blanching of Youth
+The opening lines establish the geographic gulf separating the speaker from her beloved: *guan shan hun meng chang, yu yan yin chen shao.* (关山魂梦长，鱼雁音尘少。) — "Across mountain passes, the journey of my dreaming soul is long; fish and wild geese bring few letters or tidings." In line one, *guan shan* (关山, strategic passes and mountain ranges) marks the physical barrier between them, forcing her *hun meng* (魂梦, wandering dream-spirit) to travel an exhausting distance every night. Line two pairs this spatial expanse with silence: invoking *yu yan* (鱼雁, fish and wild geese—the traditional literary emblems of letter-carriers), the speaker laments that *yin chen shao* (音尘少, correspondence and news from afar have grown painfully scarce).
 
-The first stanza shifts its focus from macro-geography to perform a brutal, physical audit of the aging body: **Liang bin ke lian qing, zhi wei xiang si lao.** (两鬓可怜青，只为相思老。). The hair on both temples (*liang bin*) was pitifully black, vibrant, and young (*ke lian qing*) when the separation began. Yet, this youthful tissue has been systematically ruined and turned grey (*lao*) exclusively due to the un-ceasing internal friction of long-distance longing (*xiangsi*). Yan Shu’s youngest son here avoids the decorative, courtly euphemisms of romance; he presents time and grief as aggressive physiological forces that actively consume human flesh, mapping the invisible trauma of the mind directly onto the visible blanching of the head.
+#### Upper Stanza, Second Couplet: Youthful Temples Worn Down by Longing
 
-#### The Paradox of Return: Internalized Anguish and Silent Enclosure
+Moving from distant roads to the speaker's own reflection, the second couplet captures the quiet toll of prolonged separation: *liang bin ke lian qing, zhi wei xiang si lao.* (两鬓可怜青，只为相思老。) — "The hair at both my temples was so lovely in its youthful black, yet it grows old solely for the sake of longing." In classical poetic usage, *ke lian* (可怜) carries the sense of "lovely" or "touchingly fair," while *qing* (青) denotes the glossy dark hair of youth. Rather than claiming her hair has already turned completely white, the couplet lingers on the poignant contrast between her prime of life and the premature aging brought on *zhi wei* (只为, "for no other reason than") ceaseless *xiang si* (相思, mutual yearning).
 
-The structural pivot of the second stanza performs a radical narrative leap, subverting the universal literary cliché of the happy ending by staging the physical reunion: **Gui lai shi zi lian, gu fen he ceng dao.** (归来始自怜，孤愤何曾道。). The protagonist finally achieves his domestic return (*guilai*), yet this geographic resolution brings zero therapeutic healing. Instead, it triggers an acute, retrospective wave of self-pity (*zi lian*). The "solitary rage and resentment" (*gu fen*) accumulated during his years of isolation was never spoken aloud or communicated (*he ceng dao*). Yan Jidao documents a profound state of trauma-induced silence. The historical suffering is so radical and deep that it resists verbalization; the returning exile stands as a mute phantom in his own home, permanently separated from his partner by the absolute un-shareability of his past pain.
+#### Lower Stanza, First Couplet: A Dream Reunion Beneath Green Silk Curtains
 
-#### The Ghostly Haptic: Clasping the Withered Frame of Intimacy
+The lower stanza pivots smoothly from waking solitude to the imagined comfort of sleep: *gui meng bi sha chuang, shuo yu ren ren dao.* (归梦碧纱窗，说与人人道。) — "In a dream of return beside the green silk-gauze window, I pour out my heart to my dear one." Here *gui meng* (归梦, a dream of the traveler coming home) brings the absent lover back to *bi sha chuang* (碧纱窗, a boudoir window screened with cool green silk). In line six, the colloquial Song-dynasty term of endearment *ren ren* (人人, literally "that person," an intimate way of referring to one's beloved) heightens the sense of immediate, unguarded presence as the speaker finally voices everything she has kept bottled up.
 
-The masterpiece terminates by executing a devastating, micro-sensory audit of human touch, dissolving the illusion of reunion into an absolute existential void: **Hai wo jiu shi shou, qi liang凭shui su.** (还握旧时手，凄凉凭谁诉。). The lovers physically re-clasp one another, touching the exact same hands they held before the exile (*jiu shi shou*). Yet, this haptic contact provides no warmth. The hands are present, but the historical intimacy has withered, contaminated by the intervening years of emotional devastation. The final rhetorical question—"To whom can this profound, icy desolation be told?" (*qi liang ping shui su*)—collapses the text into absolute communicative bankruptcy. The poem stands as an immortal monument to psychological realism, proving that when geopolitical and personal trauma reach a certain density, even the successful physical reclamation of the beloved cannot heal the broken self, leaving the body trapped in a perpetual winter of the soul.
+#### Lower Stanza, Second Couplet: Heartfelt Confessions on Parting and Meeting
+
+The closing couplet preserves the exact words spoken inside that dream, achieving emotional power through disarming simplicity: *zhen ge bie li nan, bu si xiang feng hao.* (真个别离难，不似相逢好。) — "Truly, parting is hard to bear—never so sweet as being together again." Using the vernacular intensifier *zhen ge* (真个, "truly" or "in earnest"), the speaker states a plain human truth: the misery of *bie li nan* (别离难, enduring separation) cannot compare with the simple joy of *xiang feng hao* (相逢好, being reunited). By ending the lyric inside the fragile warmth of the dream rather than waking the speaker back into her empty room, Yan Jidao leaves the reader with a lingering, bittersweet tenderness.
