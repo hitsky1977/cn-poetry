@@ -45,13 +45,10 @@ chinese_traditional: |
   幸對清風皓月，苔茵展、雲幕高張。
   江南好，千鍾美酒，一曲滿庭芳。
 legacy_tags:
-  - "Song Dynasty Poetry"
-  - "Ci Lyrics"
-  - "Exile Literature"
-  - "Philosophy of Disillusionment"
+  - "Detachment"
   - "Zhuangzi Allusion"
-  - "Spiritual Awakening"
-  - "Reclusion"
+  - "Exile Literature"
+  - "Northern Song"
 ---
 
 ## Meaning & Analysis
