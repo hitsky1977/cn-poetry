@@ -4,11 +4,13 @@ title_zh: "归嵩山作"
 poet: "wang-wei"
 dynasty: "tang"
 aliases:
-  - "/wangwei-poems/returning-songshan-mountain.html"
+- "/wangwei-poems/returning-songshan-mountain.html"
 image: "https://static.cn-poetry.com/returning-songshan-mountain.webp"
-form: "5-char Regulated"
+form: "Five-character Regulated Verse"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   The limpid river, past its bushes
   Running slowly as my chariot,
@@ -24,33 +26,40 @@ chinese_simplified: |
   荒城临古渡，落日满秋山。
   迢递嵩高下，归来且闭关。
 chinese_traditional: |
-  清川帶長薄， 車馬去閑閑。
-  流水如有意， 暮禽相與還。
-  荒城臨古渡， 落日滿秋山。
-  迢遞嵩高下， 歸來且閉關。
+  清川帶長薄，車馬去閑閑。
+  流水如有意，暮禽相與還。
+  荒城臨古渡，落日滿秋山。
+  迢遞嵩高下，歸來且閉關。
 legacy_tags:
-  - "Regulated Verse"
-  - "Return"
-  - "Stillness"
-  - "Ruins"
+- "Wang Wei"
+- "Mount Song"
+- "Seclusion"
+- "Autumn"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Topology of Withdrawal: Fluvial Intentionality, Avian Solidarity, and the Hermetic Closure in Wang Wei's "Returning to Songshan Mountain"
+### Unhurried Departure and Quiet Retreat in Wang Wei's "Gui Song Shan Zuo" (归嵩山作)
 
-#### The Littoral Passage: Kinetic Deceleration and the Unmooring from Bureaucratic Velocity
+Composed during the Kaiyuan era (713–741) when High Tang poet Wang Wei (c. 701–761) stepped back from office to live in seclusion near Mount Song (Songshan, in modern Dengfeng, Henan), "Gui Song Shan Zuo" (归嵩山作)—"Returning to Songshan Mountain"—records his journey from official life toward rural quietude. Cast as a forty-character five-character regulated verse (*wu yan lu shi*, 五言律诗), the poem rhymes on all four even-numbered lines in the level-tone Middle Chinese *shan* (删) rhyme group (*xian*, 闲; *huan*, 还; *shan*, 山; *guan*, 关). Those open, unhurried rhymes reinforce a steady sense of release as the traveler leaves behind court affairs and settles into the mountain foothills.
 
-Wang Wei's *Gui Songshan Zuo* (归嵩山作)—a pentasyllabic regulated verse chronicling the poet's withdrawal from official service—opens with a hydrological corridor that enforces its own tempo upon the retreating subject: **Qing chuan dai chang bo, che ma qu xian xian.** (清川带长薄，车马去闲闲。). The "clear river" (*qing chuan*) "girdles" (*dai*) the "long thickets" (*chang bo*), establishing a liquid, vegetal frame that replaces the architectural geometry of the capital. The reduplicative *xian xian* (闲闲) operates not as mere leisure but as a precise kinetic de-escalation—a systematic slowing of the carriage-and-horse apparatus that signals the subject's extraction from the accelerative regime of Tang bureaucratic time. The river functions as a naturalized escape route, its transparency offering a moral counter-image to the opaque calculus of court politics.
+#### First Couplet: A Clear Stream and an Unhurried Carriage
 
-#### The Intentional Landscape: Hydrological Consciousness and Ornithological Companionship
+The opening couplet sets the unhurried pace of the speaker's departure: *qing chuan dai chang bo, che ma qu xian xian.* (清川带长薄，车马去闲闲。) — "A clear river winds past long stretches of thickets; carriage and horses move onward at an unhurried pace." In line one, *qing chuan* (清川, a lucid stream) borders *chang bo* (长薄, long bands of riverside brush and grass, a classical phrase from the *Songs of Chu*). Line two turns from landscape to motion: *che ma* (车马, his carriage and horses) roll along *xian xian* (闲闲, calmly and without haste)—a reduplicative modifier that immediately signals relief from official urgency.
 
-The regulated verse's pivotal couplet executes a radical phenomenological reversal, endowing the non-human world with full agential status: **Liu shui ru you yi, mu qin xiang yu huan.** (流水如有意，暮禽相与还。). The "flowing water" (*liu shui*) is explicitly credited with *yi* (intentionality / 意); it does not merely accompany the traveler but appears to conspire in his withdrawal, recognizing the moral direction of the journey. The "evening birds" (*mu qin*) "return together" (*xiang yu huan*), forging a zoological solidarity that structurally mirrors the speaker's own trajectory. This couplet enacts a Taoist-Buddhist intersubjectivity: the landscape ceases to be passive scenery and becomes a co-subject that participates in the ontology of return. The allusive density to Tao Yuanming's ornithological iconography ("鸟倦飞而知还") is unmistakable, yet Wang Wei compresses the arch into a single, devastatingly quiet regulated couplet.
+#### Second Couplet: Sympathetic Waters and Returning Evening Birds
 
-#### The Archaeology of Decline: Ruins, Fords, and the Saturated Dusk
+In the second couplet, the surrounding natural world appears to share in the poet's homeward mood: *liu shui ru you yi, mu qin xiang yu huan.* (流水如有意，暮禽相与还。) — "The flowing water seems to carry a kindred intention, while evening birds fly back together alongside me." Observing *liu shui* (流水, the steady river current keeping pace beside his road), Wang Wei remarks *ru you yi* (如有意, as though it possessed human feeling and understanding). Line four pairs that companionship with *mu qin* (暮禽, birds returning to roost at dusk) who *xiang yu huan* (相与还, head homeward in company with the traveler)—a quiet echo of Tao Yuanming's famous line about birds growing weary of flight and knowing when to return.
 
-The neck couplet introduces a sudden, abrasive spatial shift from living nature to civilizational residue: **Huang cheng lin gu du, luo ri man qiu shan.** (荒城临古渡，落日满秋山。). The "desolate city" (*huang cheng*) and "ancient ford" (*gu du*) compose a diptych of archaeological decay—remnants of human settlement now evacuated of population and purpose. The "setting sun" (*luo ri*) does not merely illuminate but "fills" (*man*) the autumn mountains, performing a chromatic and thermal saturation that transforms the landscape into an enclosed, golden-hued chamber of terminal light. The autumnal specificity (*qiu shan*) introduces vegetal senescence as the temporal register most appropriate for political and spiritual renunciation. Through a materialist lens, the ruins are not melancholic souvenirs but objective evidence of imperial impermanence, authorizing the speaker's own withdrawal as a historically rational act.
+#### Third Couplet: Desolate Ramparts Above an Old Ferry at Sunset
 
-#### The Hermetic Contract: Vertical Distance and the Sealing of the Gate
+The third couplet broadens the view into an expansive, late-afternoon tableau: *huang cheng lin gu du, luo ri man qiu shan.* (荒城临古渡，落日满秋山。) — "A deserted city wall overlooks an ancient ferry crossing; the setting sun fills the autumn hills." In line five, *huang cheng* (荒城, weathered, overgrown ramparts) stand silently above *gu du* (古渡, an old river ford), evoking the quiet passage of human history without overt lament. Line six counters that stillness with warm, enveloping light: *luo ri* (落日, the sinking sun) does not merely touch the ridges but *man* (满, fills) *qiu shan* (秋山, the autumn mountains) with a deep, saturated glow.
 
-The poem executes its final structural descent by abandoning the horizontal journey for a vertical, hermetic terminus: **Tiao di Song gao xia, gui lai qie bi guan.** (迢递嵩高下，归来且闭关。). The "distant elevation" (*tiao di*) of Songshan imposes a final spatial hierarchy; the mountain is not merely a destination but a vertical tribunal before which the speaker prostrates himself. The phrase *gui lai* (归来) reclaims the Taoist archetype of return, while *qie bi guan* (且闭关) executes the ultimate gesture of militant seclusion—literally "for now, closing the barrier" or shutting the gate. This is not a passive retirement but an active, disciplinary withdrawal that seals the subject inside a monastic fortress, terminating all social traffic. The regulated verse thus completes its architectural arc: from the open riverine passage, through the intentional landscape and the ruin-field, into the hermetically sealed cell at the foot of the sacred mountain.
+#### Fourth Couplet: Reaching the Foot of Mount Song and Closing the Gate
+
+The closing couplet brings the journey to its destination and states the speaker's resolve: *tiao di song gao xia, gui lai qie bi guan.* (迢递嵩高下，归来且闭关。) — "In the far distance beneath towering Mount Song, having returned, I will close my gate for a time." Using *tiao di* (迢递, stretching far away) and *song gao* (嵩高, an ancient name for Mount Song drawn from the *Book of Songs*), line seven establishes the mountain's quiet presence on the horizon. In the final line, *gui lai* (归来, coming home to one's true inclination) leads into *qie bi guan* (且闭关, shutting the gate to outside visitors)—a term rooted in the *Book of Changes* and Chan Buddhist practice that conveys a calm, unforced retreat rather than a dramatic renunciation.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), translated with scholar Jiang Kanghu for their 1929 anthology *The Jade Mountain*. Bynner tracks the couplet structure of the Chinese regulated verse in crisp, unrhymed lines, linking the first two couplets into a single flowing sentence so that the river, carriage, and evening birds move together as "fellow voyagers." In the closing lines, he inserts an ellipsis before "Far away, beside Mount Song" to mark the poem's arrival at its destination and renders the classical retreat term *bi guan* (闭关) naturally as "close my door and be at peace."
