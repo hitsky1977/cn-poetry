@@ -3,8 +3,9 @@ title: "A Quatrain for the Emperor’s Chamber"
 title_zh: "皇帝阁春帖子"
 poet: "li-qingzhao"
 dynasty: "song"
+form: "Five-character Quatrain"
 aliases:
-  - "/liqingzhao-poems/quatrain-for-emperors-chamber.html"
+- "/liqingzhao-poems/quatrain-for-emperors-chamber.html"
 # image: "https://static.cn-poetry.com/poem-photo.jpg"
 english: |
   No need for gold-threaded beddings,
@@ -17,14 +18,24 @@ chinese_simplified: |
 chinese_traditional: |
   莫進黃金簟，新除玉局牀。
   春風送庭燎，不復用沈香。
+legacy_tags:
+- "Spring Postings"
+- "Imperial Admonition"
+- "Court Frugality"
+- "Southern Song"
+- "Li Chun Festival"
 ---
 
 ## Meaning & Analysis
 
-Li Qingzhao wrote this in 1143 when she settled in Lin’an ( today’s Hangzhou), the capital of Southern Song Dynasty.
+### Ceremonial Praise and Courteous Counsel in Li Qingzhao's "Huang Di Ge Chun Tie Zi" (皇帝阁春帖子)
 
-It’s Chinese tradition to post red scrolls of poems on the frames of doors and windows during the Chinese New Year celebration ( Spring Festival ). The tradition was much more sophisticated in the Song Dynasty where the gentry homes would post many poems on screens and hangings – a popular decoration to celebrate the first season of the year. The noted families would receive many couplets and quatrains from their followers and friends as a seasonal greetings, similar to Christmas cards in the west. The content is usually full of wishes and praising words.
+Composed by Song-dynasty master Li Qingzhao (1084–c. 1155) in 1143 after settling in the Southern Song temporary capital of Lin'an—just a year after the Shaoxing Peace Treaty ceded northern China to the Jurchen Jin—"Huang Di Ge Chun Tie Zi" (皇帝阁春帖子), "Spring Posting for the Emperor's Chamber," turns a festive court ritual into understated political counsel. Cast in twenty characters of five-character quatrain verse (*wu yan jue ju*, 五言绝句) with level-tone rhymes (*chuang*, 床; *xiang*, 香), the poem belongs to the Song palace custom of hanging seasonal verses on doors and screens at *Lichun* (立春, Beginning of Spring). While court poets routinely filled these scrolls with ornate flattery, Li Qingzhao revives the older Confucian practice of *gui jian* (规谏, moral admonition): she praises Emperor Gaozong's purported austerity in order to hold the throne to the discipline required of a dynasty still in exile.
 
-In this case, Yi’an wrote a quatrain for the Emperor’s chamber in the year 1143. It could also be just using the format to express her appreciation for the Emperor’s frugal living style.  The interesting feature here sees a light amusement, a witty satire for a greater purpose of  “ first make people laugh, and then make them think” ( Ig Nobel Prize).
+#### First Couplet: Refusing Golden Mats and Jade-Inlaid Couches
 
-It’s said in some version  that our poet was asked by a friend to write this poem so that they could offer it to the Emperor among other gifts. Being a celebrity poet, she might find it hard to turn down her friends if they asked for the favour.
+The opening couplet clears the imperial bedchamber of decadent tributes, framing restraint as an active decree rather than passive poverty: *mo jin huang jin dian, xin chu yu ju chuang.* (莫进黄金簟，新除玉局床。) — "Present no golden-woven sleeping mats; newly abolish the jade-inlaid palace couch." Opening with the brisk imperative *mo jin* (莫进, "do not offer as tribute"), Li Qingzhao targets *huang jin dian* (黄金簟, fine bamboo mats gleaming like gold—an emblem of regional extravagance sent to indulge previous emperors). Line two pairs that prohibition with *xin chu* (新除, "freshly eliminated" or "just swept away"), discarding *yu ju chuang* (玉局床, lavishly carved jade bedsteads linked in historical memory to defeated courts like Later Shu). By presenting imperial frugality as an accomplished policy, the couplet gently warns the Southern Song court against slipping back into the complacency that had cost the north.
+
+#### Second Couplet: Dawn Courtyard Torches Over Costly Agarwood Incense
+
+In the closing couplet, the focus shifts from private rest to public governance at daybreak, replacing heavy palace perfume with the open air of statecraft: *chun feng song ting liao, bu fu yong chen xiang.* (春风送庭燎，不复用沈香。) — "The spring breeze wafts the glow of courtyard torches, so there is no longer need to burn agarwood incense." Through *chun feng song* (春风送, a fresh seasonal wind carrying light across the palace grounds), Li Qingzhao introduces *ting liao* (庭燎, tall ceremonial torches lit before dawn when a diligent monarch rises early to receive ministers—a direct echo of a celebrated ode in the *Classic of Poetry*). That brisk, civic illumination renders *chen xiang* (沈香, imported agarwood incense notorious for perfuming Tang Xuanzong's pleasure pavilions) superfluous under the firm negation *bu fu yong* (不复用, "never again used"), sealing the quatrain with poised, diplomatic wit.

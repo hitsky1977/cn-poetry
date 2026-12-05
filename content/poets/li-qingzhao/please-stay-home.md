@@ -3,9 +3,10 @@ title: "Please Stay Home. I Hate to See You Go"
 title_zh: "青玉案·征鞍不见邯郸路"
 poet: "li-qingzhao"
 dynasty: "song"
+form: "Ci"
 aliases:
-  - "/liqingzhao-poems/please-stay-home.html"
-image: "https://static.cn-poetry.com/poem-photo.jpg"
+- "/liqingzhao-poems/please-stay-home.html"
+# image: "https://static.cn-poetry.com/poem-photo.jpg"
 english: |
   Please stay home. I hate to see you go.
   It’s so far away, off the beaten road,
@@ -34,8 +35,24 @@ chinese_traditional: |
   相逢各自傷遲暮，猶把新詩誦奇句。
   鹽絮家風人所許。
   如今憔悴，但餘雙淚，一似黃梅雨。
+legacy_tags:
+- "Qing Yu An"
+- "Brother Farewell"
+- "Family Heritage"
+- "Autumn Departure"
+- "Plum Rain Tears"
 ---
 
 ## Meaning & Analysis
 
-This could be a ci poem written by Yi’an upon her dear brother’s leaving home for a long trip assigned by the Royal Court. It could be after her husband’s death and both of them were living together in the South. We know that she had followed the Dowager’s team because her only brother Li Hang was there on official duties. From this ci, we could get a glimpse the good relationship and the family warmth. He was her last sibling in the world, and must also be good at poetry to be able sharing views with his sister far into the night over poetry, their family’s heritage.
+### Lamp-Lit Conversation and Shared Verse in Li Qingzhao's "Qing Yu An" (青玉案·征鞍不见邯郸路)
+
+Traditionally attributed to the Song-dynasty master Li Qingzhao (1084–c. 1155) during her later years of southern displacement after the fall of the Northern Song and the death of her husband Zhao Mingcheng, "Qing Yu An: Zheng An Bu Jian Han Dan Lu" (青玉案·征鞍不见邯郸路) is widely read as a parting lyric addressed to her younger brother Li Hang before an official journey. Cast in the sixty-seven-character double-stanza *ci* tune *Qing Yu An* (青玉案), the piece sustains eight oblique-tone rhymes across both halves (*lu*, 路; *qu*, 去; *du*, 度; *chu*, 处; *mu*, 暮; *ju*, 句; *xu*, 许; *yu*, 雨), pairing crisp four-character parallel phrases with longer conversational lines. Beneath a tender plea to delay departure lies a poignant double loss: brother and sister cling to their family's celebrated literary bond even as exile, aging, and war erode the world that nurtured it.
+
+#### Upper Stanza: Blocked Northern Roads and Lamp-Lit Intimacy
+
+The opening stanza contrasts an uncertain, wind-chilled road with the sheltered warmth of a quiet room shared by kin: *zheng an bu jian han dan lu. mo bian cong cong gui qu, qiu feng xiao tiao he yi du. ming chuang xiao zhuo, an deng qing hua, zui hao liu lian chu.* (征鞍不见邯郸路。莫便匆匆归去，秋风萧条何以度。明窗小酌，暗灯清话，最好留连处。) — "Saddled for travel, you can no longer see the road to Handan. Do not rush away so hurriedly—how will you endure the bleak autumn wind? Sipping wine by a bright window, conversing quietly beside a dim lamp: this is the finest place to linger." Opening with *zheng an bu jian han dan lu* (征鞍不见邯郸路, a traveler's saddle facing a cut-off northern highway toward their lost homeland), the speaker urges *mo bian cong cong gui qu* (莫便匆匆归去, pleading against a hasty departure into *qiu feng xiao tiao*, desolate autumn gusts). The parallel four-character pair *ming chuang xiao zhuo, an deng qing hua* (明窗小酌，暗灯清话, light drinking from afternoon by a sunlit casement into deep night under a low lamp) defines *zui hao liu lian chu* (最好留连处) as pure human companionship.
+
+#### Lower Stanza: Aging Temples, Literary Lineage, and Plum-Rain Tears
+
+In the second stanza, brief reunion gives way to mutual recognition of physical decline and enduring poetic pride: *xiang feng ge zi shang chi mu, you ba xin shi song qi ju. yan xu jia feng ren suo xu. ru jin qiao cui, dan yu shuang lei, yi si huang mei yu.* (相逢各自伤迟暮，犹把新诗诵奇句。盐絮家风人所许。如今憔悴，但馀双泪，一似黄梅雨。) — "Meeting again, each grieves at how late in life we have grown, yet still we take up new poems and chant striking lines. Our family's 'salt and willow-catkin' literary tradition wins everyone's praise. Now worn and haggard, nothing remains to me save two streams of tears, falling just like early-summer plum rains." Despite *xiang feng ge zi shang chi mu* (相逢各自伤迟暮, sorrow at seeing each other weathered by age), sibling camaraderie revives through *you ba xin shi song qi ju* (犹把新诗诵奇句, reciting fresh verses together) and *yan xu jia feng* (盐絮家风)—alluding to the Eastern Jin Xie clan's famed snow metaphors to honor their father Li Gefei's scholarly lineage. Yet the closing triplets *ru jin qiao cui, dan yu shuang lei, yi si huang mei yu* (如今憔悴，但馀双泪，一似黄梅雨) dissolve pride into unceasing tears.
