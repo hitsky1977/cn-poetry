@@ -3,17 +3,20 @@ title: "Spring in Painted Hall"
 title_zh: "画堂春·外湖莲子长参差"
 poet: "zhang-xian"
 dynasty: "song"
+form: "Ci Lyric"
 aliases:
-  - "/zhangxian-poems/painted-hall-spring.html"
+- "/zhangxian-poems/painted-hall-spring.html"
 image: "https://static.cn-poetry.com/painted-hall-spring.webp"
 english: |
-  The lotus blooms in outer lake grow high and low;
-  After the rain over green hills fly the gulls white.
-  The painted boats on rippling water slowly go;
-  Our shadows move on mirror bright.
-  Two maidens sing the song of peach leaf in voices low,
-  Clad in light clothes apricot-red.
-  They come back with green shadow fed.
+  In Outer Lake the lotus stems grow tall and low,
+  Where hills clear green after the rain, white gulls take flight.
+  Water and sky dissolve in ripples; painted oars move slow,
+  And human figures drift across a mirror bright.
+
+  Two maidens sing the Peach-Leaf Song in voices soft and low,
+  Dressed in light summer silks of deepened apricot-red.
+  They shield their faces with small lotus leaves from sunset's glow,
+  And carry home a share of emerald shade instead.
 chinese_simplified: |
   外湖莲子长参差，霁山青处鸥飞。
   水天溶漾画桡迟，人影鉴中移。
@@ -25,24 +28,23 @@ chinese_traditional: |
   桃葉淺聲雙唱，杏紅深色輕衣。
   小荷障面避斜暉，分得翠陰歸。
 legacy_tags:
-  - "Parting"
-  - "Melancholy"
-  - "Ci Lyrics"
-  - "Nostalgia"
+- "West Lake"
+- "Lotus Leaves"
+- "Summer Excursion"
+- "Painted Boat"
+- "Pastoral Leisure"
 ---
 
 ## Meaning & Analysis
 
-### The Chronology of Decay: Botanical Disarray, Temporal Acceleration, and the Somatic Archive of Aging in Zhang Xian's "Hua Tang Chun"
+### Painted Oars and Lotus Shade in Zhang Xian's "Hua Tang Chun" (画堂春·外湖莲子长参差)
 
-#### The Botanical Matrix: Outer Lake Spatiality and Playful Memory
+Composed by Northern Song poet Zhang Xian (990–1078)—a native of Wuxing celebrated for refining early *ci* lyricism with visual clarity and delicate motion—"Hua Tang Chun" (画堂春·外湖莲子长参差), "Spring in Painted Hall," captures a sunlit summer excursion across Hangzhou's West Lake. Cast in forty-seven characters to the tune *Hua Tang Chun* (画堂春), the double-stanza lyric threads seven buoyant level-tone rhymes (*ci*, 差; *fei*, 飞; *chi*, 迟; *yi*, 移; *yi*, 衣; *hui*, 晖; *gui*, 归) from the classical *zhi-wei* (支微) rhyme group through its opening line and even lines, giving the verse a gliding, unhurried cadence. Rather than brooding over parting or passing years, Zhang Xian builds a luminous scene—moving from rain-washed hills and mirrored waters in the upper stanza to singing boat-maidens shielding their faces with fresh lotus leaves in the lower.
 
-Zhang Xian’s *Hua Tang Chun* (画堂春·外湖莲子长参差)—a delicate, transition-era masterpiece of the early Northern Song Dynasty—opens by mapping a vivid, organic landscape across a specific geographic threshold: **Wai hu lian zi chang cen ci. Ji se dang qing yi.** (外湖莲子长参差。霁色荡轻漪。). The lotus seeds in the "outer lake" (*wai hu*) are growing unevenly, in varying and un-aligned lengths (*cen ci*), while the clear post-rain sky casts shimmering ripples across the gentle waves. This natural setting immediately scales down to an intimate, historical domestic courtyard: **Dong feng cui lv shang jie chi. Xi nong xiao jiao chi.** (东风吹绿上阶墀。戏弄小娇痴。). The east wind actively drives the vibrant green flora directly up the courtyard steps, framing a distant, phantom memory of teasing a young, charming, and innocent lover. Through a structuralist lens, the landscape operates as a psychological trigger; the messy, uneven growth of the summer lotus fields mirrors the chaotic, unstructured return of long-repressed romantic memories into the speaker's conscious mind.
+#### Upper Stanza: Rain-Cleared Hills and Reflections on Mirror-Bright Water
 
-#### The Velocity of Youth: The Ballistic Arrow and Emotional Fracture
+The upper stanza opens onto a wide, tranquil panorama of West Lake after a passing shower, letting color and reflection set an unhurried pace: *wai hu lian zi zhang cen ci, ji shan qing chu ou fei. shui tian rong yang hua rao chi, ren ying jian zhong yi.* (外湖莲子长参差，霁山青处鸥飞。水天溶漾画桡迟，人影鉴中移。) — "In the Outer Lake, lotus stems grow tall and low; where rain-cleared mountains turn lush green, white gulls take flight. Water and sky shimmer together as painted oars dip slowly, and human reflections glide across a mirror-bright surface." Beginning with *wai hu* (外湖, the broad main expanse of West Lake) and *zhang cen ci* (长参差, lotus stalks rising at varied, natural heights), line one anchors the foreground in organic abundance. Line two lifts the gaze toward *ji shan qing chu* (霁山青处, hillside ridges washed vivid emerald after rain), accented by *ou fei* (鸥飞, white gulls wheeling against green slopes). Below, *shui tian rong yang* (水天溶漾, sky and water blending in soft ripples) slows to the rhythm of *hua rao chi* (画桡迟, decorated oars trailing unhurriedly), while *ren ying jian zhong yi* (人影鉴中移, figures on deck sliding across water smooth as a bronze mirror, *jian* 鉴) turns boat travel into effortless motion.
 
-The structural pivot of the second stanza performs a sudden, violent temporal acceleration that disrupts the nostalgic indulgence of the past: **Bu dao shao hua ru jian. Bie li qing zai xiang si.** (不道韶华如箭。别离情在相思。). The text delivers a crushing, existential realization: no one warns the young that the prime of life and youthful beauty (*shao hua*) passes with the ballistic, irreversible speed of a flying arrow (*ru jian*). This sudden contraction of time instantly collapses into a permanent geopolitical and domestic crisis—the true cost of human transit is recorded exclusively within the continuous, unresolved trauma of separation (*bie li*) and mutual long-distance longing (*xiang si*). Space is deployed here as an administrative barrier; the imperial machinery that demands transit simultaneously flattens human intimacy, leaving the lovers stranded on separate shores of the calendar.
+#### Lower Stanza: Soft Duets and Lotus Leaves Shading the Setting Sun
 
-#### The Somatic Transmutation: From Ripple to Silver Fiber
-
-The masterpiece achieves its immortal, devastating climax by executing a brutal physical audit of the aging body, transforming a grand romantic lament into a visceral record of physiological decay: **Ru jin shuang bin yi cheng si. Hui shou que chou yi.** (如今双鬓已成丝。回首却愁伊。). The present reality is marked by a tragic somatic shift—the hair on both temples (*shuang bin*) has completely lost its youthful color, transuted by time into brittle, white threads of silk (*yi cheng si*). Through a brilliant textual echo, the "silk threads" of his hair mirror the "gentle ripples" (*yi*) of the lake from the opening line, showing how the physical environment has crawled onto and claimed the writer's own flesh. Looking backward across the timeline (*hui shou*), the speaker's final act is not self-pity, but a profound, outward deflection of anxiety: he "worries and sorrows for her" (*chou yi*), wondering if her body has been similarly broken by the same cruel, relentless arrows of time.
+Shifting from wide lake vistas to close-up human charm, the lower stanza pairs gentle music with an inventive summer gesture as afternoon light slants low: *tao ye qian sheng shuang chang, xing hong shen se qing yi. xiao he zhang mian bi xie hui, fen de cui yin gui.* (桃叶浅声双唱，杏红深色轻衣。小荷障面避斜晖，分得翠阴归。) — "Two maidens sing the 'Peach-Leaf Song' in soft, gentle voices, dressed in light garments of deep apricot-red. Holding small lotus leaves before their faces to ward off the slanting sun, they carry home a share of cool emerald shade." In line five, *tao ye qian sheng shuang chang* (桃叶浅声双唱) depicts two singers harmonizing softly on *Tao Ye Ge* (桃叶歌, the classic Six Dynasties love ballad), where *qian sheng* (浅声, "light" or tender tone) keeps their voices intimate across open water. Line six contrasts their *xing hong shen se qing yi* (杏红深色轻衣, airy summer silks dyed rich apricot-pink) against surrounding lake greens. Finally, *xiao he zhang mian bi xie hui* (小荷障面避斜晖, freshly plucked lotus leaves lifted like miniature parasols against sunset glare) leads into *fen de cui yin gui* (分得翠阴归), where *fen de* (分得, "claiming a share") transforms intangible coolness into a playful keepsake carried homeward at dusk.
