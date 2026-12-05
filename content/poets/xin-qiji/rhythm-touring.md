@@ -4,8 +4,9 @@ title_zh: "满江红·游南岩和范廓之韵"
 poet: "xin-qiji"
 dynasty: "song"
 aliases:
-  - "/xinqiji-poems/rhythm-touring.html"
+- "/xinqiji-poems/rhythm-touring.html"
 image: "https://static.cn-poetry.com/poem-photo.webp"
+form: "Ci Lyric"
 english: |
   Laughter rings through the tall cliffs, asking the thousands of zhang, who cut the emerald rocks? (Zhàng / 丈 measurement of land – roughly equivalent to 3.2 metres)
   [Scenery] remains, of autumn wind and white horse, from north village to southern outer wall. (Touring Nan Yan all over again today, the scenery remains the same)
@@ -22,6 +23,7 @@ chinese_simplified: |
   依旧是、西风白马，北村南郭。
   似整复斜僧屋乱，欲吞还吐林烟薄。
   觉人间、万事到秋来，都摇落。
+
   呼斗酒，同君酌。更小隐，寻幽约。
   且丁宁休负，北山猿鹤。
   有鹿从渠求鹿梦，非鱼定未知鱼乐。
@@ -31,38 +33,37 @@ chinese_traditional: |
   依舊是、西風白馬，北村南郭。
   似整復斜僧屋亂，欲吞還吐林煙薄。
   覺人間、萬事到秋來，都搖落。
-  呼鬥酒，同君酌。更小隱，尋幽約。
+
+  呼斗酒，同君酌。更小隱，尋幽約。
   且丁寧休負，北山猿鶴。
   有鹿從渠求鹿夢，非魚定未知魚樂。
   正仰看、飛鳥卻應人，回頭錯。
 legacy_tags:
-  - "Ci"
-  - "Landscape"
-  - "Autumn"
-  - "Loyalty"
-  - "Reclusion"
+- "Xin Qiji"
+- "Nan Yan"
+- "Autumn"
+- "Reclusion"
+- "Southern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Geological Interrogation of the Loyalist: Vertical Violence, Monastic Disorder, and the Alcoholic Topology of the Unredeemed Vow in Xin Qiji's "Whole River Red · The Rhythm of Touring Nan Yan and Fan Kuo"
+### Mountain Wit and Daoist Detachment in Xin Qiji's "Man Jiang Hong" (满江红·游南岩和范廓之韵)
 
-#### The Laughter of the Cliff and the Ontological Interrogation of the Sheer Face
+Composed during his years of retirement near Yanshan in northeastern Jiangxi, Xin Qiji's "Man Jiang Hong" (满江红·游南岩和范廓之韵) is a verse reply matching the exact rhyme scheme of a poem by his neighbor and fellow recluse Fan Kuozhi. Hiking to the cliffside temple of Nan Yan ("Southern Crag"), Xin Qiji (1140–1207) balances his lifelong reflection on thwarted ambition with humor, wine, and classical Daoist philosophy. Written to the ninety-three-character double-stanza tune pattern *Man Jiang Hong* (满江红), the lyric binds nine rhyme words onto short, crisp entering-tone (*ru sheng*, 入声) syllables from Group Seventeen of the *Cilin Zhengyun* (词林正韵) manual: *xue* (削), *guo* (郭), *bo* (薄), and *luo* (落) in the upper stanza, followed by *zhuo* (酌), *yue* (约), *he* (鹤), *le* (乐), and *cuo* (错) in the lower. That percussive cadence gives the lyric an energetic, conversational stride that shifts smoothly from autumn melancholy to lighthearted self-mockery.
 
-Xin Qiji's *Man Jiang Hong* (满江红)—a Southern Song *ci* composed during the poet's prolonged administrative exile in Fujian, a geological and political audit of the loyalist's incapacity to convert landscape into action—opens with a gesture of violent intimacy directed at the rock itself: **Xiao pai hong ya, wen qian zhang, cui yan shui xue.** (笑拍洪崖，问千丈、翠岩谁削。). The "laughing and clapping" (*xiao pai*) the "vast cliff" (*hong ya*) is a performative contradiction: the laughter is social, the clap is percussive, and the cliff is the indifferent recipient of a greeting it cannot return. The "asking" (*wen*) the "thousand-zhang" (*qian zhang*) "emerald crag" (*cui yan*) "who chiseled" (*shui xue*) is an ontological interrogation launched at the geological unconscious. The question is not rhetorical but judicial: the poet demands to know the architect of the vertical violence that has produced this landscape, and the silence of the cliff is the only answer. The opening line thus establishes a regime of geological interrogation: the loyalist, unable to interrogate the court that has exiled him, redirects his inquest toward the mineral world, which is equally silent and equally indifferent.
+#### Upper Stanza, Opening Lines: Clapping the Emerald Cliff and Surveying the Autumn Valley
 
-#### The Monastic Disorder and the Respiratory Topology of the Forest Smoke
+The lyric begins with an exuberant gesture toward the sheer rock face of Nan Yan: *xiao pai hong ya, wen "qian zhang cui yan shui xue?" yi jiu shi, xi feng bai ma, bei cun nan guo.* (笑拍洪崖，问“千丈翠岩谁削？”依旧是、西风白马，北村南郭。) — "Laughing, I slap the towering cliff and ask, 'Who carved these thousand fathoms of emerald crag?' Still the same as ever: autumn wind and a white horse, northern villages and southern outskirts." In line one, *hong ya* (洪崖) describes the massive precipice while playfully invoking Hongya Xiansheng, a legendary Daoist immortal, as the speaker slaps the stone in mock familiarity and marvels at *qian zhang cui yan* (千丈翠岩, sheer green cliffs rising a thousand measures high). Line two turns outward to the familiar rural landscape below: *xi feng bai ma* (西风白马, the brisk west wind and a white mount recalling past rides) stretches across *bei cun nan guo* (北村南郭, hamlets and town walls lying north and south of the mountain).
 
-The second stanza introduces a devastating inventory of the mountain's architectural and atmospheric pathology: **Yi jiu shi, xi feng bai ma, bei po nan he. Si zheng fu xie seng wu luan, yu tun huan tu lin yan bo.** (依旧是、西风白马，北坡南壑。似整复斜僧屋乱，欲吞还吐林烟薄。). The "still is" (*yi jiu shi*) introduces a temporal persistence: the "west wind" (*xi feng*) and "white horse" (*bai ma*) are not merely meteorological and equestrian images but the persistent conditions of the frontier, the same wind and the same military mobility that have defined the poet's entire career. The "north slope" (*bei po*) and "south ravine" (*nan he*) establish a cartographic totality, a landscape that has been surveyed and found unchanged. The "seemingly orderly yet again slanted" (*si zheng fu xie*) "monk's houses in chaos" (*seng wu luan*) is a masterful architectural diagnosis: the monastery is not a sanctuary of spiritual order but a structural shambles, its buildings arranged in a parody of military formation that has collapsed into disarray. The "desiring to swallow yet again spitting out" (*yu tun huan tu*) "forest smoke thin" (*lin yan bo*) transforms the mountain's atmospheric respiration into a pathological event: the crag inhales the smoke and exhales it, a geological breathing that is labored and incomplete. The stanza thus establishes a regime of landscape as pathology: the wind persists, the horse is ready, the slopes are surveyed, the monks are disordered, and the mountain breathes with difficulty.
+#### Upper Stanza, Closing Lines: Tilted Monastery Roofs, Thin Mist, and Autumn's Decline
 
-#### The Universal Defoliation and the Autumnal Judgment on Human Affairs
+The second half of the upper stanza narrows its gaze to the mountainside temple before drawing a sobering seasonal reflection: *si zheng fu xie seng wu luan, yu tun huan tu lin yan bo. jue ren jian, wan shi dao qiu lai, dou yao luo.* (似整复斜僧屋乱，欲吞还吐林烟薄。觉人间、万事到秋来，都摇落。) — "Seemingly aligned yet tilting askew, the monks' cottages sit in charming disarray; half-swallowing and half-releasing, the woodland mist hangs thin. One feels that in the human world, all affairs, once autumn arrives, are shaken down like falling leaves." Line three pairs two sharp parallel observations: *seng wu luan* (僧屋乱, monastery roofs built at uneven angles along the ledges) appear *si zheng fu xie* (似整复斜, orderly from one angle yet slanted from another), while *lin yan bo* (林烟薄, wisps of forest vapor) drift through the pines in a rhythm of *yu tun huan tu* (欲吞还吐, drawing inward and breathing back out). Line four echoes the famous autumn lament of ancient poet Song Yu with *yao luo* (摇落, leaves stripped bare by autumn winds), quietly linking seasonal decay to the fading of worldly plans and political hopes.
 
-The third line delivers the poem's devastating philosophical generalization: **Jue ren jian, wan shi dao qiu lai, dou yao luo.** (觉人间、万事到秋来，都摇落。). The "realizing" (*jue*) that "in the human world" (*ren jian*) "ten thousand affairs" (*wan shi*) "when autumn arrives" (*dao qiu lai*) are "all shaken and fallen" (*dou yao luo*) is a direct intertextual citation of Song Yu's *Jiubian* ("悲哉秋之为气也，萧瑟兮草木摇落而变衰"), but here the vegetal decay has been scaled to the entirety of human endeavor. The "shaken and fallen" is not merely a description of leaves but a verdict on the poet's own military and political career: the recovery of the north, the reconquest of the homeland, the fulfillment of the loyalist vow—all have been shaken loose by the autumnal wind of historical circumstance. The line thus establishes an autumnal metaphysics in which the season does not merely affect trees but operates as a universal solvent, dissolving all human projects with indifferent regularity.
+#### Lower Stanza, Opening Lines: Pouring Wine Together and Keeping Faith with Mountain Cranes
 
-#### The Alcoholic Expansion and the Kinetic Liberation of the Body
+At the turn into the lower stanza, Xin Qiji brushes away autumn gloom with wine and a pact of friendship: *hu dou jiu, tong jun zhuo. geng xiao yin, xun you yue. qie ding ning xiu fu, bei shan yuan he.* (呼斗酒，同君酌。更小隐，寻幽约。且丁宁休负，北山猿鹤。) — "Call for a measure of wine to drink together with you; let us seek out a quiet pact for modest seclusion. And let us earnestly remind each other not to betray the apes and cranes of North Mountain." Calling for *dou jiu* (斗酒, a generous flagon of wine) to share with Fan Kuozhi (*tong jun zhuo*, 同君酌), the speaker celebrates *xiao yin* (小隐, living quietly in rural retirement rather than deep wilderness) and *you yue* (幽约, their shared resolve to enjoy peaceful company). Line six reinforces that pledge through *bei shan yuan he* (北山猿鹤, the apes and cranes of North Mountain)—an allusion to Kong Zhigui's fifth-century satirical essay *Proclamation on North Mountain*, in which mountain wildlife reproaches a scholar who abandons hermitage to chase court office.
 
-The fourth stanza introduces a desperate pharmacological and kinetic regime: **Hu dou jiu, tong jun zhuo. Geng yin xiao, huan fei yue. Bian ci shen gui qu, ye xu mang jue.** (呼斗酒，同君酌。更吟啸，还飞跃。便此身归去，也须芒屩。). The "calling for a peck of wine" (*hu dou jiu*) to "drink with you" (*tong jun zhuo*) is a ritual of social bonding between the poet and Fan Kuo, the friend whose rhyme has triggered this response. The wine is not a luxury but a necessity, a liquid prosthetic that enables the continuation of the social encounter. The "furthermore chanting and whistling" (*geng yin xiao*) and "again leaping and flying" (*huan fei yue*) are kinetic gestures that simulate the freedom the poet does not possess: the chant is a vocal liberation, the whistle is an acoustic defiance, and the leap is a bodily fantasy of escape. The "even if this body returns" (*bian ci shen gui qu*) "also must wear straw sandals" (*ye xu mang jue*) introduces a devastating qualification: even in the fantasy of retirement, the poet cannot imagine himself in the soft shoes of the gentleman-recluse but only in the crude sandals of the itinerant monk or peasant. The stanza thus establishes a regime of simulated liberation: the wine is drunk, the body pretends to fly, and the retirement is imagined only as a further descent down the social ladder.
+#### Lower Stanza, Closing Lines: Deer Dreams, the Joy of Fish, and a Playful Glance Back
 
-#### The Hollow Merit and the Topological Refuge of the Drunken Country
-
-The poem achieves its terminal resolution through a devastating audit of military impossibility and a final retreat into the liquid state: **Wan li feng hou kong you gu, yi shen xu guo hun wu tuo. Suan nian lai, wei you zui xiang zhong, kan xing le.** (万里封侯空有骨，一身许国浑无托。算年来、惟有醉乡中，堪行乐。). The "ten thousand li" (*wan li*) "enfeoffment as marquis" (*feng hou*) is "empty having bones" (*kong you gu*): the poet possesses the skeletal structure of military ambition but lacks the flesh of political opportunity. The "entire body" (*yi shen*) that "pledged to the state" (*xu guo*) is "completely without support" (*hun wu tuo*): the vow has been made, but there is no institutional apparatus that can receive it. The "calculating" (*suan*) the "years" (*nian lai*) reveals that "only in the drunken country" (*wei you zui xiang zhong*) is there "worthiness of joy" (*kan xing le*). The "drunken country" is not a place but a neurological state, a liquid refuge that the poet has been forced to colonize because the terrestrial world has rejected his loyalty. The poem stands as the definitive monument to the Southern Song loyalist's geological audit: the cliff is clapped, the crag is questioned, the wind persists, the monks are disordered, the mountain breathes with difficulty, the autumn dissolves all affairs, the wine is called, the body pretends to leap, the marquisate is hollow, the state has no use for the vow, and the only remaining territory is the drunken country, where the loyalist can finally, if only chemically, experience the joy that the world has denied him.
+The closing lines affirm the contentment of retirement through two classical Daoist parables before ending on a moment of pure physical comedy: *you lu cong qu qiu lu meng, fei yu ding wei zhi yu le. zheng yang kan, fei niao que ying ren, hui tou cuo.* (有鹿从渠求鹿梦，非鱼定未知鱼乐。正仰看、飞鸟却应人，回头错。) — "If there are deer, let others chase the dream of a hidden deer; those who are not fish surely cannot know the joy of fish. Just as I gaze upward, a passing bird answers like a human voice—and I turn my head by mistake." Line seven sets two famous allusions side by side: *cong qu qiu lu meng* (从渠求鹿梦, letting ambitious men pursue the illusory "deer dream" from the *Liezi*, a parable for fleeting wealth and rank) is contrasted with *fei yu ding wei zhi yu le* (非鱼定未知鱼乐, Zhuangzi's reply to Huizi beside the Hao River that an outsider cannot comprehend a fish's carefree delight in the water). Just when the tone threatens to grow solemn, line eight undercuts it with lifelike humor: *zheng yang kan* (正仰看, tilting his head up toward the sky), the speaker hears *fei niao* (飞鸟, birds in flight) call out in tones that sound just like someone greeting him (*que ying ren*, 却应人), prompting an instinctive *hui tou cuo* (回头错, turning around only to find nobody there).

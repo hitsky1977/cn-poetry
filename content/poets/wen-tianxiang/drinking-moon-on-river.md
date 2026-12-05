@@ -4,8 +4,11 @@ title_zh: "酹江月·和友驿中言别"
 poet: "wen-tianxiang"
 dynasty: "song"
 aliases:
-  - "/wentianxiang-poems/drinking-moon-on-river.html"
+- "/wentianxiang-poems/drinking-moon-on-river.html"
 image: "https://static.cn-poetry.com/drinking-moon-on-river.webp"
+form: "Ci Lyric"
+translator: "Xu Yuanchong"
+translation_source: "300 Song Lyrics"
 english: |
   Immense is the universe.
   Could dragons be imprisoned in pools so small?
@@ -36,6 +39,7 @@ chinese_simplified: |
   风雨牢愁无著处，那更寒蛩四壁。
   横槊题诗，登楼作赋，万事空中雪。
   江流如此，方来还有英杰。
+
   堪笑一叶漂零，重来淮水，正凉风新发。
   镜里朱颜都变尽，只有丹心难灭。
   去去龙沙，江山回首，一线青如发。
@@ -45,30 +49,41 @@ chinese_traditional: |
   風雨牢愁無著處，那更寒蛩四壁。
   橫槊題詩，登樓作賦，萬事空中雪。
   江流如此，方來還有英傑。
+
   堪笑一葉漂零，重來淮水，正涼風新發。
   鏡裏朱顏都變盡，只有丹心難滅。
-  去去龍沙，江山回首，一線青如發。
+  去去龍沙，江山回首，一線青如髮。
   故人應念，杜鵑枝上殘月。
 legacy_tags:
-  - "Heroic Style"
-  - "Parting"
-  - "Melancholy"
-  - "Ci Lyrics"
-  - "Nostalgia"
+- "Wen Tianxiang"
+- "Patriotism"
+- "Farewell"
+- "Huai River"
+- "Southern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Intertextual Martyr: Sovereignty Loss, Spatial Confinement, and the Verbatim Echo of Empire in Wen Tianxiang's "Lei Jiang Yue"
+### Unyielding Loyalty on a Captive Journey North in Wen Tianxiang's "Lei Jiang Yue" (酹江月·和友驿中言别)
 
-#### The Draconic Entrapment: Cosmic Scale vs. the Prisoner Cage
+Composed in the autumn of 1279 following the fall of the Southern Song at Yashan, Wen Tianxiang's "Lei Jiang Yue" (酹江月·和友驿中言别) was written in reply to a parting poem by his close friend and fellow loyalist Deng Guangjian (courtesy name Zhongfu) at a courier station near the Huai River. While Deng was permitted to remain behind due to illness, Wen Tianxiang (1236–1283) was being escorted northward to the Yuan capital as a prisoner. Written to the hundred-character double-stanza tune pattern *Lei Jiang Yue* (酹江月, an alternate title for *Nian Nu Jiao* taken from the closing line of Su Shi's famous Red Cliff lyric), the piece binds eight rhyme words onto short, clipped entering-tone (*ru sheng*, 入声) syllables (*wu*, 物; *bi*, 壁; *xue*, 雪; *jie*, 杰; *fa*, 发; *mie*, 灭; *fa*, 发; *yue*, 月). That percussive cadence carries a voice that moves from prison grief to resolute historical faith.
 
-Wen Tianxiang’s *Lei Jiang Yue* (酹江月·和友驿中言别)—composed in a northern-bound courier station while being transported as a high-value political prisoner following the total collapse of the Southern Song Dynasty—opens by staging a violent tension between cosmic geography and physical incarceration: **Qian kun neng da, suan jiao long、yuan bu shi chi zhong wu. Feng yu lao chou wu zhe chu, na geng han qiong si bi. Heng liu ti.** (乾坤能大，算蛟龙、元不是池中物。风雨牢愁无著处，那更寒蛩四壁。横流涕。). The poet acknowledges the immense, unbound scale of the universe (*qian kun*), only to instantly contrast it with his own immediate, claustrophobic confinement. He identifies himself as a "dragon" (*jiao long*) that was never meant to be domesticated or trapped inside a small provincial pond (*chi zhong wu*). Yet, this fierce political identity is crushed by present material conditions: his profound prison anxieties (*lao chou*) have no place to escape amidst the storm, while the acoustic compression of crickets crying from all four stone walls (*han qiong si bi*) drives his body into a state of involuntary somatic collapse—tears flowing horizontally (*heng liu ti*) across his face as he lies bound in the dark.
+#### Upper Stanza, Opening Lines: A Flood Dragon Confined in a Narrow Post Station
 
-#### The Deflected Conquest: Tracing the Axis of National Ruin
+The lyric opens by contrasting cosmic breadth with the cramped reality of detention: *qian kun neng da, suan jiao long yuan bu shi chi zhong wu. feng yu lao chou wu zhe chu, na geng han qiong si bi.* (乾坤能大，算蛟龙元不是池中物。风雨牢愁无著处，那更寒蛩四壁。) — "How vast heaven and earth can be—surely a flood dragon was not meant to remain a creature of a shallow pond. Yet in wind and rain, my prison sorrow finds no outlet, compounded by cold crickets chirping from all four walls." In line one, *qian kun* (乾坤, heaven and earth) sets an expansive stage, while *jiao long yuan bu shi chi zhong wu* (蛟龙元不是池中物, echoing Zhou Yu's famous assessment of Liu Bei in *Records of the Three Kingdoms*) affirms a spirit too large for captivity. Line two pulls sharply inward: under autumn storms, *feng yu lao chou* (风雨牢愁, captive grief with nowhere to settle) is sharpened by *han qiong si bi* (寒蛩四壁, the insistent chirping of chill crickets around four bare station walls).
 
-The first stanza elevates this personal confinement into a sweeping, macro-political critique of the dynasty's military failure and rapid territorial liquidation: **Xi ri Xi ling, jin ri da jiang, he shi sheng xiang po. Dang shi tan xiao, sao qing yao fen, zhi gu shou jing guo.** (昔日西陵，今日大江，何事生相迫。当时谈笑，扫清妖氛，指顾收京国。). The poet maps an agonizing geographic trajectory—contrasting past secure bastions or previous fields of mobilization with his current status as a captive floating along the massive Yangtze River (*da jiang*), driven forward by the relentless logistical vectors of the invading Yuan forces. He summons a phantom memory of his past military leadership, where a simple, confident laugh (*tan xiao*) was supposed to sweep clean the corrupt alien forces (*sao qing yao fen*) and effortlessly reclaim the imperial capital cities (*shou jing guo*). This memory functions as a cruel counterfactual; the absolute ease of his imagined victory highlights the devastating reality of his current defeat, exposing the historical trauma of an intellectual who weaponized his entire life for a state machine that shattered in his hands.
+#### Upper Stanza, Closing Lines: Fleeting Heroic Deeds and an Unbroken River
 
-#### The Verbatim Mirror: Traumatic Citation and the Universal Law of Decay
+The second half of the upper stanza weighs human ambition against the steady flow of history: *heng shuo ti shi, deng lou zuo fu, wan shi kong zhong xue. jiang liu ru ci, fang lai hai you ying jie.* (横槊题诗，登楼作赋，万事空中雪。江流如此，方来还有英杰。) — "Composing poems with spear laid crosswise, climbing a tower to write a rhapsody—all such deeds vanish like snow in midair. Yet the great river still flows on like this, and future ages will bring forth new heroes." Line three pairs two classical emblems of martial and literary distinction: *heng shuo ti shi* (横槊题诗, recalling Cao Cao composing verse spear-in-hand above the Yangtze) and *deng lou zuo fu* (登楼作赋, recalling Han writer Wang Can's *Rhapsody on Climbing the Tower*), only to compare all worldly achievements to *kong zhong xue* (空中雪, snowflakes melting in the air). Rather than ending in despair, line four points to the enduring current—*jiang liu ru ci* (江流如此, the river rolling onward unchanged)—to assert that *fang lai hai you ying jie* (方来还有英杰, future generations will produce worthy successors).
 
-The true genius and devastating psychological realism of this masterpiece occurs in its second stanza, where Wen Tianxiang executes a radical, unprecedented act of literary appropriation by quoting the lower stanza of Su Shi’s foundational *Nian Nu Jiao* almost entirely verbatim: **Lou gao mo jin, pa jiang shan ru hua, yi shi duo shao hao jie.** (楼高莫近，怕见江山如画，一时多少豪杰。). By choosing to swallow Su Shi's text whole, Wen Tianxiang alters its entire cognitive function. For Su Shi, the landscape was a pleasant, sublime aesthetic object ("江山如画"); for the captured martyr, the beauty of the un-fallen earth is terrifying and painful to witness (**怕见 (afraid to see)**) because it stands as a material testament to lost sovereignty. The mountains and rivers remain pristine, while the dynastic house that ruled them has been utterly erased. By channeling Zhou Yu’s vanished youth ("雄姿英发") and the destruction of invading fleets ("强虏灰飞烟灭"), Wen Tianxiang re-submits his present historical tragedy to the universal, un-feeling laws of cosmic time. The lyric terminates with the iconic toast to the moon (*yi zun hai lei jiang yue*), converting a standard literary trope into a final, funerary ritual for his empire, proving that when historical agency is completely lost, the dying patriot can only wrap his personal trauma inside the immortal, ready-made syllables of the dead.
+#### Lower Stanza, Opening Lines: Drifting Across the Huai with an Unquenchable Heart
+
+At the turn into the lower stanza, Wen Tianxiang reflects on his captive journey north and his own weathered reflection: *kan xiao yi ye piao ling, chong lai huai shui, zheng liang feng xin fa. jing li zhu yan dou bian jin, zhi you dan xin nan mie.* (堪笑一叶漂零，重来淮水，正凉风新发。镜里朱颜都变尽，只有丹心难灭。) — "How laughable to drift like a single fallen leaf, returning to the Huai River just as the cool autumn wind rises anew. In the mirror, my youthful complexion has completely faded; only a loyal heart remains unquenchable." Opening with wry self-detachment—*kan xiao* (堪笑, "it is almost laughable")—he describes himself as *yi ye piao ling* (一叶漂零, a solitary leaf blown adrift) as he crosses *huai shui* (淮水, the Huai River, long the contested boundary between north and south) in the first chill of autumn (*liang feng xin fa*, 凉风新发). Line six sets physical decline against moral constancy: though *jing li zhu yan* (镜里朱颜, his youthful features in the mirror) have worn away, *dan xin nan mie* (丹心难灭, his crimson heart of loyalty cannot be extinguished).
+
+#### Lower Stanza, Closing Lines: Looking Back at a Hair-Thin Horizon and the Cuckoo's Moon
+
+The closing lines trace his departing path toward the northern frontier while leaving a parting image for his friend: *qu qu long sha, jiang shan hui shou, yi xian qing ru fa. gu ren ying nian, du juan zhi shang can yue.* (去去龙沙，江山回首，一线青如发。故人应念，杜鹃枝上残月。) — "Onward and onward toward the northern desert sands; looking back at our mountains and rivers, only a single green thread remains, thin as a strand of hair. My old friend will surely think of me beneath the waning moon above the cuckoo's branch." Driven steadily toward *long sha* (龙沙, a classical name for the northern desert regions), the speaker turns south to see the homeland shrink to *yi xian qing ru fa* (一线青如发, a faint green ridge as slender as a single hair). In the final line, he addresses Deng Guangjian (*gu ren*, 故人) through *du juan zhi shang can yue* (杜鹃枝上残月, a waning moon hanging over a branch where the cuckoo—legendary emblem of homesick exile—cries into the night), binding their separation to a quiet, enduring vigil.
+
+### Translation Notes: Xu Yuanchong
+
+This English rendering is by translator Xu Yuanchong (1921–2021) from his bilingual anthology *300 Song Lyrics*. To echo the brisk, emphatic cadence of the original's clipped entering-tone rhymes, Xu varies English line lengths and clusters crisp end-rhymes throughout both stanzas (*small / wall / All*, *I / Huai*, *heart / start*, *me / tree*). Two direct renderings preserve the lyric's central imagery for English readers: *dan xin* (丹心, literally "cinnabar heart") is translated clearly as "loyal heart," while the classical geographical term *long sha* (龙沙) is rendered as "northern desert."
