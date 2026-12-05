@@ -1,23 +1,24 @@
 ---
-title: "How much regret did i have in the last dream"
+title: "Butterfly Loves Flower: Last Night's Dream"
 title_zh: "蝶恋花·昨夜梦中多少恨"
 poet: "wang-guowei"
 dynasty: "qing"
 aliases:
-  - "/wangguowei-poems/last-dream.html"
+- "/wangguowei-poems/last-dream.html"
 image: "https://static.cn-poetry.com/poem-photo.webp"
+form: "Ci"
 english: |
-  How much regret did i have in the last dream?
-  tender voices of the carriage and horse,
-  we were so close.
-  Suddenly i found i pined for your love so crazy,
-  you walked to me and patted my head.
+  How much regret lingered in last night's dream?
+  Fine horses and scented carriages
+  Drew close, side by side.
+  Face to face, as though moved by how thin I had grown,
+  Before the whole crowd, you did not hesitate to lift the curtain and ask after me.
 
-  The thunder in the dream has died away,
-  sweet kiss of the wind and rain,
-  we were so immersed.
-  Suddenly i found the candle is gonna burn out,
-  only my yearning to you still sobbed before the dawn.
+  Along the path, the light thunder of wheels faded away;
+  Hard to follow within the dream,
+  Unbearable to trace once awake.
+  Candle tears have piled an inch high before the window—
+  In this human world, all that remains is a destiny of longing.
 chinese_simplified: |
   昨夜梦中多少恨，细马香车，两两行相近。
   对面似怜人瘦损，众中不惜搴帷问。
@@ -29,30 +30,23 @@ chinese_traditional: |
   陌上輕雷聽漸隱，夢裡難從，覺後那堪訊。
   蠟淚窗前堆一寸，人間只有相思分！
 legacy_tags:
-  - "Ci"
-  - "Love"
-  - "Parting"
-  - "Sorrow"
-  - "Time"
-  - "Nature"
+- "Wang Guowei"
+- "Die Lian Hua"
+- "Dream"
+- "Longing"
+- "Qing Dynasty"
 ---
 
 ## Meaning & Analysis
 
-### Flowers That Fall Before You Can Hold Them: Wang Guowei's Song of Returning Home
+### Fleeting Reunion and Dawn Candle Tears in Wang Guowei's "Die Lian Hua: Zuo Ye Meng Zhong Duo Shao Hen" (蝶恋花·昨夜梦中多少恨)
 
-#### Coming Back to a Garden Already Dying
+Composed by late-Qing scholar and lyric poet Wang Guowei (1877–1927) for his celebrated collection *Renjian Ci* (人间词), "Die Lian Hua: Zuo Ye Meng Zhong Duo Shao Hen" (蝶恋花·昨夜梦中多少恨)—"Butterfly Loves Flower: Last Night's Dream"—captures the bittersweet ache of a brief reunion in sleep followed by waking solitude. Written to the double-stanza *Die Lian Hua* (蝶恋花) tune pattern of sixty characters, the lyric carries a single oblique-tone rhyme throughout both stanzas (*hen*, 恨; *jin*, 近; *wen*, 问; *yin*, 隐; *xun*, 讯; *fen*, 分). Those clipped falling-tone endings create a breathless, urgent cadence that mirrors both the fleeting encounter inside the dream and the abruptness of waking at dawn.
 
-Wang Guowei's *Die Lian Hua: Yue Jin Tian Ya Li Bie Ku* (蝶恋花·阅尽天涯离别苦) is a *ci* poem in the "Die Lian Hua" tune pattern, written in the spring of 1905. The poet had spent years travelling and studying far from home. When he finally returned to his house in Haining, he found his wife, Lady Mo, weaker and more faded than he remembered. The poem opens with a hard truth: **Yue jin tian ya li bie ku, bu dao gui lai, ling luo hua ru xu.** (阅尽天涯离别苦，不道归来，零落花如许。) "I have tasted all the bitter partings the world can offer. I never thought that coming home, I would find the flowers fallen like this." The word "bu dao" (不道) means "never expected"—he was ready for the pain of leaving, not the pain of finding what he loved already broken.
+#### Upper Stanza: A Passing Encounter Amid Crowd and Carriages
 
-#### Silence Under the Blossoms
+The opening stanza sets the bittersweet mood immediately and reconstructs a vivid moment of unspoken tenderness: *zuo ye meng zhong duo shao hen, xi ma xiang che, liang liang xing xiang jin. dui mian si lian ren shou sun, zhong zhong bu xi qian wei wen.* (昨夜梦中多少恨，细马香车，两两行相近。对面似怜人瘦损，众中不惜搴帷问。) — "How much regret lingered in last night's dream? Fine horses and scented carriages drew close, side by side. Face to face, as though moved by how thin I had grown, before the whole crowd you did not hesitate to lift the curtain and ask after me." Rather than beginning with joy, the first line calls the dream one of *duo shao hen* (多少恨, deep regret), framing the memory from the vantage point of waking loss. As *xi ma xiang che* (细马香车, sleek steeds and fragrant carriages) pass close together, the beloved notices *ren shou sun* (人瘦损, how worn and thin the speaker has become) and acts with *bu xi qian wei wen* (不惜搴帷问, lifting the carriage curtain openly in front of onlookers to offer a concerned greeting)—a small, courageous gesture that makes the dream feel startlingly real.
 
-The next lines look back at the moment of parting and the moment of return, both filled with the same sadness: **Hua di xiang kan wu yi yu, lv chuang chun yu tian ju mo.** (花底相看无一语，绿窗春与天俱莫。) He remembers standing among the flowers with her, both too full of feeling to speak. Now he looks at the same green window, but the spring day has slipped into dusk. Some versions write "ju mu" (俱暮) instead of "ju mo" (俱莫)—both mean that the daylight, the spring, and their youth are all ending together. The silence is worse than tears. It is the silence of two people who know that time has already taken what words cannot bring back.
+#### Lower Stanza: Fading Wheels and an Inch of Melted Wax
 
-#### One Thread of Joy, a Thousand Threads of Old Pain
-
-In the second half of the poem, the poet tries to find comfort: **Dai ba xiang si deng xia su, yi lv xin huan, jiu hen qian qian lv.** (待把相思灯下诉，一缕新欢，旧恨千千缕。) He sits with her by the lamp, ready to speak all the love and longing of the years apart. But one small moment of happiness only opens the door to a thousand old sorrows. The happiness is thin as a single thread; the regret is thick as a knotted rope. This is the cruel arithmetic of love after long absence: the joy of reunion is real, but it is never enough to pay back the debt of time.
-
-#### The Two Things the World Can Never Keep
-
-The poem ends with two lines that have become famous across the Chinese-speaking world: **Zui shi ren jian liu bu zhu, zhu yan ci jing hua ci shu.** (最是人间留不住，朱颜辞镜花辞树。) "The thing the human world can never hold onto: the rosy face leaves the mirror, and the flower leaves the tree." The word "ci" (辞) means to take leave, to say goodbye. The face in the mirror turns away and walks away forever. The blossom on the branch lets go and does not look back. Wang Guowei is not only speaking of his wife's fading beauty. He is speaking of everything beautiful and alive—everything we try to keep, and everything that leaves us while we are still reaching for it.
+In the second stanza, the dream dissolves into distant sound and cold morning reality: *mo shang qing lei ting jian yin, meng li nan cong, jue hou na kan xun. la lei chuang qian dui yi cun, ren jian zhi you xiang si fen!* (陌上轻雷听渐隐，梦里难从，觉后那堪讯。蜡泪窗前堆一寸，人间只有相思分！) — "Along the path, the light thunder of wheels faded away; hard to follow within the dream, unbearable to trace once awake. Candle tears have piled an inch high before the window—in this human world, all that remains is a destiny of longing." Comparing rolling carriage wheels to *qing lei* (轻雷, soft distant thunder), Wang Guowei traces how sound slips away before the dreamer can follow (*meng li nan cong*, 梦里难从) and leaves nothing to inquire after upon waking (*jue hou na kan xun*, 觉后那堪讯). The closing couplet grounds that emotional emptiness in a concrete physical image: *la lei chuang qian dui yi cun* (蜡泪窗前堆一寸, melted candle wax—appearing as *zhu lei*, 烛泪, in some printed texts—heaped an inch thick beside the window after burning through the night), leading to the stark realization that *xiang si fen* (相思分, an allotted portion of yearning) is all life grants.
