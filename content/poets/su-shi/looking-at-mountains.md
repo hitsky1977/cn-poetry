@@ -4,8 +4,9 @@ title_zh: "江上看山"
 poet: "su-shi"
 dynasty: "song"
 aliases:
-  - "/su-shi-poems/looking-at-mountains.html"
+- "/su-shi-poems/looking-at-mountains.html"
 image: "https://static.cn-poetry.com/looking-at-mountains.webp"
+form: "Seven-character Ancient Verse"
 english: |
   From our boat the mountains run like horses,
   Galloping past, by hundreds, on both shores.
@@ -26,28 +27,23 @@ chinese_traditional: |
   仰看微徑斜繚繞，上有行人高飄渺。
   舟中舉手欲與言，孤帆南去如飛鳥。
 legacy_tags:
-  - "Song Dynasty Poetry"
-  - "Seven-Character Quatrain"
-  - "Landscape Poetry"
-  - "Spatial Kinetics"
-  - "Illusion and Reality"
-  - "Philosophy of Change"
-  - "Imagery: Mountains"
-  - "Journey Poetics"
+- "Landscape"
+- "River Travel"
+- "Mountains"
+- "Perspective"
+- "Northern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Parallax of Transit: Kinematics, Cognitive Overload, and the Fluidity of Form in Su Shi's "Watching Mountains from the River"
+### Relative Motion, Winding Trails, and a Vanishing Sail in Su Shi's "Jiang Shang Kan Shan" (江上看山)
 
-#### The Inversion of Motion: Kinetic Geography and the Galloping Landscape
+Composed by Northern Song poet Su Shi (1037–1101) while traveling southward by boat during his official postings in the 1070s, "Jiang Shang Kan Shan" (江上看山)—"Looking at Mountains from the River Boat"—turns a routine river passage into a vivid study of optical motion and shifting perspective. Written as an eight-line seven-character ancient verse (*qi yan gu shi*, 七言古诗), the poem divides neatly into two four-line movements marked by a deliberate rhyme shift: level-tone rhymes (*qun*, 群; *ben*, 奔) propel the opening quatrain with brisk energy as peaks rush past, before rising-tone rhymes (*rao*, 绕; *miao*, 渺; *niao*, 鸟) lighten the cadence in the second half as the gaze lifts toward high mountain trails and a departing sail.
 
-Su Shi’s *Jiang Shang Kan Shan* (江上看山)—composed while traveling by boat through highly dynamic river terrains—functions as a groundbreaking exploration of relative motion and visual parallax in classical literature. The poem opens with a startling optical inversion: **Chuan shang kàn shan ru zou ma, shu hu guo qu shu bai qun.** (船上看山如走马，倏忽过去数百群。). To the observer sitting within the moving vessel, the massive, stationary mountains lining the riverbanks are suddenly liberated from their geological stillness; they appear to race past like "galloping horses" (*zou ma*), flashing across the field of vision in endless, thunderous herds (*shu bai qun*). Through a phenomenological framework, Su Shi completely destabilizes the traditional fixity of landscape poetry. Space is violently translated into time and velocity. The mountains are objectified into a living, charging animal pack, demonstrating that what human logic classifies as static matter is completely re-engineered by the speed and trajectory of the observer.
+#### Couplets 1–2: Galloping Peaks and Shifting Contours
 
-#### Cognitive Friction: Anthropomorphic Urgency and the Infinite Stream
+The opening two couplets capture the illusion of stationary mountains surging past a moving vessel: *chuan shang kan shan ru zou ma, shu hu guo qu shu bai qun: qian shan cha ya hu bian tai, hou ling za ta ru jing ben.* (船上看山如走马，倏忽过去数百群：前山槎牙忽变态，后岭杂沓如惊奔。) — "From the boat, looking at the mountains is like watching galloping horses, hundreds of herds flashing past in an instant: peaks ahead, jagged and craggy, suddenly shift their shapes, while ridges behind crowd together as if fleeing in alarm." Comparing shoreline ranges to *zou ma* (走马, racing horses) flashing by *shu hu* (倏忽, in a blink), Su Shi animates the terrain through changing angles of sight. Ahead, *cha ya* (槎牙, jagged crags—also written as *cha ya*, 嵖岈 or 查牙, in some editions) twist into new silhouettes as the boat nears; behind, *za ta* (杂沓, crowded ridges) seem to scatter like startled herds.
 
-The internal movement of the quatrain tracks the intense mental processing required to absorb this rapidly shifting topography: **Qian shan kan ba hou shan mang, rong wo shang kan wu liu tun.** (前山看罢后山忙，容我上看无留屯。). The moment the human eye finishes processing the mountain ahead (*qian shan*), the mountain behind immediately grows "busy" or frantic (*mang*) to leap into view. Su Shi uses the anthropomorphic descriptor **忙 (mang)** to project an intense, competitive urgency onto the land itself. The scenery refuses to wait for human contemplation. This cinematic panning effect creates a state of cognitive friction; the environment flows with such unrelenting speed that it "allows no room for lingering or stagnation" (*wu liu tun*). The observer is denied the luxury of a fixed gaze or a permanent anchor, leaving the mind suspended within an infinite, rushing stream of emerging and dissolving forms.
+#### Couplets 3–4: High Winding Paths and a Lone Sail Like a Bird
 
-#### Song Dynasty Epistemology: The Relativism of the Moving Vessel
-
-Beneath its breathless, kinetic wit, the text represents a profound monument of Song Dynasty rationalism and epistemology. While High Tang poets like Wang Wei preferred a static, contemplative detachment—climbing a mountain peak to look down at an ordered world from an absolute vantage point—Su Shi asserts that truth is fundamentally relational and dependent on perspective. By capturing the visual illusions produced by a moving vessel, the poet mirrors the core Buddhist and Daoist insights into the illusory nature of empirical reality. The mountains are not moving, yet they gallop; the observer is sitting perfectly still, yet they are the engine of this cosmic race. The quatrain serves as a brilliant philosophical manifesto on transience, proving that our understanding of the universe is shaped entirely by the velocity of the vehicles we ride and the un-anchored nature of the human ego.
+In the second half, the speaker looks upward from the rushing banks to distant human figures on the slopes: *yang kan wei jing xie liao rao, shang you xing ren gao piao miao. zhou zhong ju shou yu yu yan, gu fan nan qu ru fei niao.* (仰看微径斜缭绕，上有行人高飘渺。舟中举手欲与言，孤帆南去如飞鸟。) — "Looking up, a faint trail winds slantingly around the slope, with travelers walking high above, remote and misty. From the boat I raise a hand, wanting to speak to them, as my lone sail glides south like a flying bird." Against the faint *wei jing* (微径, narrow mountain footpath), travelers appear *gao piao miao* (高飘渺, high and indistinct in the haze—sometimes written *piao miao*, 缥缈), seemingly suspended in stillness. A spontaneous impulse to wave (*ju shou yu yu yan*, 举手欲与言) dissolves immediately as *gu fan* (孤帆, the lone sail) sweeps south like a bird on the wind, leaving a brief, unspoken bond between river traveler and mountain wayfarer.
