@@ -4,11 +4,13 @@ title_zh: "酬程延秋夜即事见赠"
 poet: "han-hong"
 dynasty: "tang"
 aliases:
-  - "/hanhong-poems/harmonizing-chengqin.html"
+- "/hanhong-poems/harmonizing-chengqin.html"
 image: "https://static.cn-poetry.com/harmonizing-chengqin.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   While a cold wind is creeping under my mat,
   And the city's naked wall grows pale with the autumn moon,
@@ -18,11 +20,10 @@ english: |
   To bear me also far away,
   I have found your poem so beautiful
   That I forget the homing birds.
-  Poem translator: Kiang Kanghu
 chinese_simplified: |
   长簟迎风早，空城澹月华。
   星河秋一雁，砧杵夜千家。
-  节候看应晚，心期卧已赊。
+  节候看应晚，心期卧亦赊。
   向来吟秀句，不觉已鸣鸦。
 chinese_traditional: |
   長簟迎風早，空城澹月華。
@@ -30,29 +31,34 @@ chinese_traditional: |
   節候看應晚，心期臥亦賒。
   向來吟秀句，不覺已鳴鴉。
 legacy_tags:
-  - "Lüshi"
-  - "Autumn"
-  - "Night"
-  - "Friendship"
-  - "Solitude"
+- "Autumn"
+- "Friendship"
+- "Night"
+- "Mid Tang"
 ---
 
 ## Meaning & Analysis
 
-### A Night Spent Answering a Friend: Han Hong's Autumn Poem
+### Starlit Geese, Laundry Mallets, and Sleepless Friendship in Han Hong's "Chou Cheng Yan Qiu Ye Ji Shi Jian Zeng" (酬程延秋夜即事见赠)
 
-#### The City Cools Before Sleep Comes
+Composed during the Mid-Tang Dali era (766–779) by Han Hong (active c. 754–780s)—one of the celebrated "Ten Talents of the Dali Era" (*Dali Shi Caizi*, 大历十才子)—*Chou Cheng Yan Qiu Ye Ji Shi Jian Zeng* (酬程延秋夜即事见赠)—"Replying to Cheng Yan's Poem Written on an Autumn Night"—is a quiet masterpiece of nocturnal friendship. Cast in eight lines of five-character regulated verse (*wu yan lü shi*, 五言律诗) in the level-tone opening pattern without first-line rhyme, the poem rhymes cleanly across all four even lines in the lower-level *ma* (下平六麻) group (*hua*, 华; *jia*, 家; *she*, 赊; *ya*, 鸦), whose open, resonant vowels carry the stillness of an autumn night from evening chill to dawn.
 
-Han Hong's *Chou Cheng Yan Qiu Ye Ji Shi Jian Zeng* (酬程延秋夜即事见赠) is a five-character regulated verse (*lüshi*) written as a reply to his friend Cheng Yan, who had sent him a poem on an autumn night. The poem opens with a quiet, private feeling: **Chang dian ying feng zao, kong cheng dan yue hua.** (长簟迎风早，空城澹月华。) The long bamboo mat already feels the early autumn wind. The city is empty, and the moonlight drifts pale and soft over the walls. The word "dan" (澹) means the light is not bright or sharp; it is gentle, floating, almost sleepy. The poet is lying awake, feeling the season turn.
+#### First Couplet: Early Autumn Chill on the Bamboo Mat and Pale Moonlight
 
-#### One Bird, a Thousand Sounds
+The opening couplet establishes the physical setting through subtle tactile and visual cues: *chang dian ying feng zao, kong cheng dan yue hua.* (长簟迎风早，空城澹月华。) — "The long bamboo sleeping mat catches the early autumn breeze; over the quiet city washes pale, tranquil moonlight." Mentioning *chang dian* (长簟, a woven summer bamboo mat now grown cool) signals the seasonal shift before calendar autumn is far advanced, while *dan yue hua* (澹月华, serene, diluted moonlight—also recorded in early editions as *dan*, 淡) bathes the city walls in silvery calm.
 
-Then he looks up and listens, and the poem becomes famous for its perfect balance of sight and sound: **Xing he qiu yi yan, zhen chu ye qian jia.** (星河秋一雁，砧杵夜千家。) Across the starry river of the Milky Way, one lone wild goose flies south. In the dark, the sound of washing-stones rises from a thousand houses. The goose is a single, silent picture; the pounding stones are a chorus of hidden lives. Together they make the night feel both wide and close—one man watching the sky while the whole city works in the dark.
+#### Second Couplet: One Wild Goose in the Milky Way, a Thousand Fulling Blocks Below
 
-#### Time Passes, the Heart Stays Awake
+In the justly famous second couplet (*hanlian*, 颔联), Han Hong achieves extraordinary spatial and acoustic contrast through strict parallelism: *xing he qiu yi yan, zhen chu ye qian jia.* (星河秋一雁，砧杵夜千家。) — "Across the River of Stars flies a single autumn wild goose; beneath the night sky sound laundry mallets from a thousand homes." Juxtaposing the silent, solitary flight of *yi yan* (一雁) high against *xing he* (星河, the Milky Way) with the rhythmic, collective pounding of *zhen chu* (砧杵, stone anvils and wooden mallets used to full winter garments) across *qian jia* (千家), the couplet binds cosmic solitude to human domestic life.
 
-The middle lines turn inward: **Jie hou kan ying wan, xin qi wo yi she.** (节候看应晚，心期卧亦赊。) The season is moving forward; it must already be late in the night. Yet his heart is still waiting, and sleep keeps its distance. The word "xin qi" (心期) means the meeting of two hearts—he is thinking of his friend, and the thought is more alive than rest. The word "she" (赊) means far away or delayed. Sleep is a traveller who has not yet arrived.
+#### Third Couplet: The Advancing Season and Delayed Sleep
 
-#### Dawn Comes Before the Poem Ends
+Turning inward in the third couplet (*jinglian*, 颈联), the poet links the lateness of the season and night to his wakeful devotion to his friend: *jie hou kan ying wan, xin qi wo yi she.* (节候看应晚，心期卧亦赊。) — "Watching the seasonal signs, one sees autumn growing late; with my heart set on kindred fellowship, lying down to sleep is likewise delayed." Here *kan* (看, read in the level tone *kān* to preserve regulated meter) conveys quiet observation of the deepening season, while *xin qi* (心期, spiritual communion between friends) explains why sleep remains *she* (赊, distant or postponed—transmitted in some editions with the variant *yi*, 已, "already delayed").
 
-The final lines tell us why he stayed awake: **Xiang lai yin xiu ju, bu jue yi ming ya.** (向来吟秀句，不觉已鸣鸦。) He has been repeating Cheng Yan's beautiful lines, and before he knew it, the crows began to call at dawn. The poem is a gift of gratitude: a whole night given back to a friend, traded for a few perfect sentences. It is one of the most honest pictures in Tang poetry of what friendship means—staying awake not because you cannot sleep, but because someone else's words are worth more than sleep.
+#### Final Couplet: Chanting Fine Verses Until Dawn Crows Call
+
+The closing couplet reveals what has occupied the poet through the entire night, turning sleeplessness into the highest compliment: *xiang lai yin xiu ju, bu jue yi ming ya.* (向来吟秀句，不觉已鸣鸦。) — "All this while I have been chanting your exquisite lines, unaware that crows are already cawing at dawn." Moving seamlessly from *dan yue hua* (澹月华) at nightfall to *ming ya* (鸣鸦, morning crows) at daybreak without a single word of explicit praise, Han Hong lets the passage of an entire night attest to the power of his friend's verse.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner's title renders the recipient's name as "Cheng Qin" (originally Wade-Giles *Ch'eng Ch'in*), reflecting the well-known textual variant *Cheng Jin* (程近) preserved in the *Complete Tang Poems* (*Quan Tang Shi*) alongside *Cheng Yan* (程延). While condensing the third couplet into a free paraphrase, Bynner vividly captures the sensory contrast of the opening lines and the famous parallel images of the lone wild goose and the thousand washing mallets.
