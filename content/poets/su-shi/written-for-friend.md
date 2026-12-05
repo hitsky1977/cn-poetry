@@ -4,8 +4,11 @@ title_zh: "少年游·代人寄远"
 poet: "su-shi"
 dynasty: "song"
 aliases:
-  - "/su-shi-poems/written-for-friend.html"
+- "/su-shi-poems/written-for-friend.html"
 image: "https://static.cn-poetry.com/written-for-friend.webp"
+form: "Ci"
+translator: "Xu Yuanchong"
+translation_source: "Selected Poems of Su Shi"
 english: |
   Last year we bade adieu
   Outside the town;
@@ -31,28 +34,27 @@ chinese_traditional: |
   對酒捲簾邀明月，風露透窗紗。
   恰似姮娥憐雙燕，分明照、畫梁斜。
 legacy_tags:
-  - "Ci"
-  - "Epistolary Proxy"
-  - "Thermal Penetration"
-  - "Chronological Dread"
+- "Longing"
+- "Separation"
+- "Spring"
+- "Hangzhou"
+- "Northern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Epistolary Proxy: Gendered Ventriloquism, Thermal Penetration, and the Chronological Dread of Separation in Su Shi's "Shao Nian You: Written for a Friend"
+### Reversible Seasons, Cool Window Gauze, and Slanting Moonlight in Su Shi's "Shao Nian You: Dai Ren Ji Yuan" (少年游·代人寄远)
 
-#### The Aerodynamic Letter: Wind as Distance Medium and the Compression of Spatial Separation
+Composed in 1074 while Northern Song poet Su Shi (1037–1101) was passing through Runzhou (modern Zhenjiang, Jiangsu) after leaving his post in Hangzhou, "Shao Nian You: Dai Ren Ji Yuan" (少年游·代人寄远)—"Written for a Friend (Wandering Youth)" (often titled *Shao Nian You: Runzhou Zuo Dai Ren Ji Yuan*, 少年游·润州作代人寄远, "Written at Runzhou on Behalf of Another to Send Afar," in Song editions)—speaks in the intimate voice of a watcher left behind after a winter farewell. Written to the double-stanza *Shao Nian You* (少年游) tune pattern of fifty-two characters, the lyric sustains four soft level-tone rhymes in the *ma* (麻) group (*hua*, 花; *jia*, 家; *sha*, 纱; *xie*, 斜, pronounced *xia* in Middle Chinese). Those open, lingering vowels give the short lines an understated, songlike tenderness suited to the *wan yue* (婉约, delicate and restrained) lyric tradition.
 
-Su Shi’s *Shao Nian You* (少年游)—subtitled *Dai ren ji yuan* (代人寄远—written on behalf of another to a distant one)—initiates its spatial regime through a meteorological delivery system: **Zuo ye qiu feng lai wan li.** (昨夜秋风来万里。). The *qiu feng* (秋风—autumn wind) is not merely weather; it is an *aerodynamic letter*, a postal service that traverses the *wan li* (万里—ten thousand li, the extremity of distance) that separates the speaker from the absent traveler. The temporal marker *zuo ye* (昨夜—last night) establishes the immediacy of the delivery: the wind arrived overnight, compressing the geographic gap into a single nocturnal interval. The wind does not merely blow; it transports the thermal signature of the distant frontier, the bodily climate of the traveler, directly into the domestic enclosure. This is the *epistolary proxy* at the level of meteorology: the absent man cannot send a letter, so the wind sends his absence instead. The air itself becomes the medium of separation, a tangible, breathable distance that fills the room.
+#### Upper Stanza: Winter Snow and Late-Spring Willow Catkins
 
-#### The Thermal Penetration: Moonlight as Cold Weapon and the Failure of the Domestic Boundary
+The upper stanza marks the passage of an entire year through a reversible natural comparison: *qu nian xiang song, yu hang men wai, fei xue si yang hua. jin nian chun jin, yang hua si xue, you bu jian huan jia.* (去年相送，余杭门外，飞雪似杨花。今年春尽，杨花似雪，犹不见还家。) — "Last year we parted outside the gates of Yuhang, where flying snow looked like willow catkins. Now spring ends this year, and willow catkins look like snow—yet still you are nowhere seen returning home." Recalling a farewell outside *yu hang* (余杭, Hangzhou), Su Shi pairs *fei xue si yang hua* (飞雪似杨花, windblown winter snow resembling white willow down) with its mirror image *yang hua si xue* (杨花似雪, late-spring catkins drifting like snow). By inverting the simile across seasons, the stanza compresses twelve months of waiting into six crisp phrases, allowing the quiet observation *you bu jian huan jia* (犹不见还家) to carry the full weight of unfulfilled expectation without a single explicit word of complaint.
 
-The second line introduces a luminous invasion: **Yue shang ping wei, leng tou ren yi.** (月上屏帏，冷透人衣。). The moon (*yue*) does not merely shine; it mounts (*shang*) the *ping wei* (屏帏—screen and curtain, the textile architecture of the inner chamber). The screen is designed to partition space, to create the *guo* (inner quarters) as a protected zone. Yet the moonlight penetrates this boundary, transforming the domestic screen into a translucent membrane that offers no protection. The subsequent phrase *leng tou ren yi* (冷透人衣—cold penetrates through the clothing) is the poem’s masterpiece of *thermal penetration*. The cold is not a surface sensation; it is a depth charge, a thermal projectile that passes through fabric and skin to reach the bone. The *yi* (clothing) is the final defensive layer of the body, and its failure proves that the domestic enclosure has been completely compromised. The woman is not merely cold; she is structurally exposed, her body uninsulated against the meteorological reality of separation. The moon and the cold are the physical evidence of the man’s absence, a sensory proof that distance is not abstract but material.
+#### Lower Stanza: Window Gauze and Moonlight on Paired Swallows
 
-#### The Gendered Ventriloquism: Male Proxy and the Politics of Female Voice
+In the lower stanza, the focus narrows to a solitary chamber at night, ending with a poignant contrast between loneliness and companionship: *dui jiu juan lian yao ming yue, feng lu tou chuang sha. qia si heng e lian shuang yan, fen ming zhao, hua liang xie.* (对酒卷帘邀明月，风露透窗纱。恰似姮娥怜双燕，分明照、画梁斜。) — "Facing wine, I roll up the blind to invite the bright moon; night breeze and dew seep through the window gauze. It seems as though Heng'e takes pity on the paired swallows, shining her clear light slantwise across the painted beam." Raising the screen to drink with the moon, the speaker feels *feng lu tou chuang sha* (风露透窗纱, cool damp night air penetrating thin silk gauze)—a subtle tactile cue of deepening night and solitude. In the closing lines, *heng e* (姮娥, the solitary Moon Goddess—written as *chang e*, 嫦娥, in many later editions after the Han imperial taboo alteration) seems to look down with tender sympathy upon *shuang yan* (双燕, two swallows roosting side by side) along *hua liang xie* (画梁斜, the slanting painted roof beam), contrasting the birds' shared warmth with the human watcher's empty room.
 
-The subtitle *dai ren ji yuan* (代人寄远) transforms the entire poem into a performance of *gendered ventriloquism*. Su Shi, a male poet and bureaucrat, occupies the vocal position of a female speaker, projecting her longing for an absent male traveler. This is not mere literary convention; it is a structural appropriation of the female voice within the male-authored text. The poet becomes a *proxy*, a stand-in who speaks the emotions that the woman cannot herself articulate in the literary public sphere. The poem thus operates as a double ventriloquism: the woman speaks to the absent man, and the man speaks as the woman. The *epistolary proxy* is therefore triangulated: the male poet writes the female voice that addresses the male traveler. This triangular structure produces a complex gender politics. On one hand, it grants the woman a voice in the literary record; on the other hand, it subjects her voice to male authorship, filtering her emotions through the aesthetic and philosophical apparatus of the male literatus. The poem is a document of *speaking for*—a gesture of empathy that is simultaneously an act of possession.
+### Translation Notes: Xu Yuanchong
 
-#### The Chronological Dread: Return Calculus and the Biology of Waiting
-
-The lower stanza detonates the poem’s temporal anxiety: **Zheng ren he ri cheng gui ji.** (征人何日成归计。). The *zheng ren* (征人—traveler on campaign, frontier soldier) is the absent male, defined by his military-administrative displacement. The interrogative *he ri* (何日—what day, when) is not a casual inquiry but a *chronological dread*, a temporal panic that calculates the gap between present and future in the unit of days. The phrase *cheng gui ji* (成归计—to realize the plan of return) reveals that the return is not a spontaneous event but a bureaucratic calculation, a logistical plan that must be authorized by the state. The woman does not ask when he will return; she asks when he will succeed in making the return his plan. The poem’s terminal line delivers the biological verdict of this waiting: **Zhi kong bin si sheng hua fa.** (只恐鬓丝生华发。). The verb *zhi kong* (只恐—only fear, dread above all) is the affective apex of the poem. The *bin si* (鬓丝—temple hair, the hair at the side of the face) is the most socially visible index of aging, and *sheng hua fa* (生华发—to grow gray hair) is the biological clock made visible. The fear is not that he will not return; it is that he will return too late, that the waiting itself will have aged her beyond recognition. The chronological dread is therefore a *corporeal anxiety*: time is not merely passing; it is inscribing itself on the body, converting the emotional labor of waiting into the physical material of decay. The poem ends not with hope but with the terror of the biological deadline.
+This English version is by Chinese translator and scholar Xu Yuanchong (1921–2021) from his *Selected Poems of Su Shi*. Xu echoes the upper stanza's mirrored snow-and-catkin imagery through an interlaced rhyme pattern (`a b b c c a`: *adieu / town / down / dies / flies / you*) and carries a complementary scheme (`d e f f d e`) into the second stanza. To match the English title's framing as a message sent to an absent friend, he shifts the closing line of the first stanza from a watcher awaiting a return (*you bu jian huan jia*) to a distant speaker ("But I can't come back to see you"), while rendering *Heng'e* (姮娥) directly as "the Moon Goddess."
