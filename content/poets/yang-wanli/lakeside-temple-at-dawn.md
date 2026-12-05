@@ -4,10 +4,13 @@ title_zh: "晓出净慈寺送林子方"
 poet: "yang-wanli"
 dynasty: "song"
 aliases:
-  - "/yangwanli-poems/lakeside-temple-at-dawn.html"
+- "/yangwanli-poems/lakeside-temple-at-dawn.html"
 image: "https://static.cn-poetry.com/lakeside-temple-at-dawn.webp"
 vibes:
-  - "chinese-poem-lotus-flower"
+- "chinese-poem-lotus-flower"
+form: "Seven-character Quatrain"
+translator: "Xu Yuanchong"
+translation_source: "300 Song Poems"
 english: |
   The uncommon West Lake in the midst of sixth moon
   Displays a scenery to other months unknown.
@@ -20,27 +23,27 @@ chinese_traditional: |
   畢竟西湖六月中，風光不與四時同。
   接天蓮葉無窮碧，映日荷花別樣紅。
 legacy_tags:
-  - "Song Dynasty Poetry"
-  - "Seven-Character Quatrain (Qi Jue)"
-  - "Chengzhai Style"
-  - "West Lake Topography"
-  - "Summer Landscape"
-  - "Lotus Imagery"
-  - "Farewell Literature"
+- "Yang Wanli"
+- "West Lake"
+- "Lotus Blossoms"
+- "Farewell"
+- "Southern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Optical Sublime: Chromatic Expansion, Farewell Deflection, and the Dawn Geometry of the Lotus in Yang Wanli's "Leaving Jingci Temple at Dawn"
+### Dawn Colors Over West Lake in Yang Wanli's "Xiao Chu Jingci Si Song Lin Zifang" (晓出净慈寺送林子方)
 
-#### The Rhetorical Break: Deflecting Sentimental Grief Through Spatial Scale
+Composed in 1187 in the Southern Song capital of Lin'an (modern Hangzhou) by Yang Wanli (sobriquet Chengzhai, 1127–1206), "Xiao Chu Jingci Si Song Lin Zifang" (晓出净慈寺送林子方)—"The Lakeside Temple at Dawn"—is one of the finest examples of his unadorned, spontaneous *Chengzhai ti* (诚斋体, "Chengzhai style"). Although the title announces a farewell to his colleague Lin Zifang, who was leaving a court post to assume an administrative office in Fuzhou, the quatrain never mentions parting or sorrow. Stepping out of Jingci Temple on the southern shore of West Lake at daybreak, Yang Wanli instead celebrates the lake at the height of midsummer, expressing friendship through shared delight in a landscape neither man will forget. Cast as a twenty-eight-character seven-character quatrain (*qi yan jue ju*, 七言绝句), the poem anchors its first, second, and fourth lines on three open, resonant level-tone rhymes (*zhong*, 中; *tong*, 同; *hong*, 红) from the Middle Chinese *dong* (东) rhyme group, giving the verse an expansive cadence that matches its wide horizon.
 
-Yang Wanli’s *Xiao Chu Jingci Si Song Lin Zifang* (晓出净慈寺送林子方)—composed in the mid-summer of 1187 AD at the Southern Song capital of Lin'an (modern Hangzhou)—instantly subverts the entrenched elegiac traditions of classical farewell poetry: **Bi jing Xi hu liu yue zhong, feng guang bu yu si shi tong.** (毕竟西湖六月中，风光不与四时同。). Traditional parting texts routinely leverage autumn decay or weeping rain to mirror human separation. Yang Wanli violently discards this sentimental pathology. He opens with an emphatic, conversational colloquialism: **毕竟 (bi jing)**—meaning "after all" or "conclusively." By declaring that West Lake in mid-June possesses a visual reality entirely "unlike the other seasons" (*bu yu si shi tong*), the poet executes a brilliant psychological deflection. He substitutes the raw, overwhelming majesty of the summer landscape for the private sadness of his friend’s departure, using environmental scale to cushion the trauma of bureaucratic fracture.
+#### First Couplet: A Conversational Declaration of Midsummer Splendor
 
-#### The Chromatic Matrix: Geometric Expansion and Infinite Vectors
+The opening couplet sets the scene with the direct, unpretentious tone of spoken praise: *bi jing xi hu liu yue zhong, feng guang bu yu si shi tong.* (毕竟西湖六月中，风光不与四时同。) — "After all, it is West Lake in the middle of the sixth lunar month; its scenery is like no other time of the year." Opening with the colloquial emphatic *bi jing* (毕竟, "after all" or "when all is said and done"), the speaker sounds as though he is continuing an enthusiastic conversation with his departing friend as they walk out of the temple gate. Rather than referring to June, *liu yue zhong* (六月中, the middle of the sixth month on the traditional lunar calendar) marks the peak of midsummer heat in July, when lotus beds reach full bloom. Line two underlines that seasonal distinction—*feng guang bu yu si shi tong* (风光不与四时同, "its sights differ from all the other seasons")—clearing away conventional farewell melancholy in favor of immediate visual wonder.
 
-The second couplet delivers one of the most celebrated, optically explosive landscape canvases in Chinese history, coordinates space through absolute parallelism: **Jie tian lian ye wu qiong bi, ying ri he hua bie yang hong.** (接天莲叶无穷碧，映日荷花别样红。). The third line tracks a massive horizontal and vertical expansion: the lotus leaves are described as **接天 (jie tian)**—literally "splicing or grafting into the vault of heaven." The botanical canopy erases the shorelines, extending into an "infinite green" (*wu qiong bi*). This boundless jade grid is immediately slashed by a sudden, intense flash of dawn light in the final line: the emerging blossoms catch the first rays of the morning sun (*ying ri*), igniting into an "extraordinary, un-copiable crimson" (*bie yang hong*). Through a structuralist framework, this couplet operates as a supreme chromatic matrix. Yang Wanli forces an intense juxtaposition of emerald green and blood red, transforming a mundane lake view into an architectural monument of sheer light and color.
+#### Second Couplet: Endless Green Leaves and Sunlit Crimson Blossoms
 
-#### The Sovereignty of the Instant: The Birth of Chengzhai Style
+Having made his claim in plain speech, Yang Wanli backs it up in the closing couplet with a strictly parallel panorama of color and light: *jie tian lian ye wu qiong bi, ying ri he hua bie yang hong.* (接天莲叶无穷碧，映日荷花别样红。) — "Lotus leaves reaching the sky form an endless expanse of green; lotus blossoms catching the sun glow with an extraordinary red." Line three sweeps across the water in wide perspective: *lian ye* (莲叶, broad lotus pads) crowd the surface so densely that they appear to *jie tian* (接天, meet the distant horizon), stretching outward in *wu qiong bi* (无穷碧, boundless emerald green). Line four narrows the focus onto the flowers rising above that foliage: touched by the low rays of the newly risen sun (*ying ri*, 映日), *he hua* (荷花, lotus blossoms) take on *bie yang hong* (别样红, a distinct, heightened radiance). Through the crisp contrast of deep green and sunlit red, Yang Wanli captures a fleeting dawn spectacle while offering his departing friend a warm, uplifting send-off.
 
-Within the evolution of Song Dynasty verse, this quatrain stands as the definitive manual for the **Chengzhai Style (诚斋体)**—the poetic school founded by Yang Wanli characterized by its fresh colloquial language, spontaneous vitality, and sharp sensory observations. Prior to Yang, the dominant Jiangxi School (江西诗派) had paralyzed poetry with dense textual pedantry and heavy historical referencing. Yang Wanli breaks this academic stranglehold by returning directly to the un-mediated biological instant. The phrase **别样红 (bie yang hong)** captures this philosophical breakthrough: it registers a specific, transient optical phenomenon that can only be witnessed by physically leaving the temple gates at dawn. The poem stands as a triumphant declaration of artistic independence, proving that when the human heart is broken by parting, it can find absolute, sovereign healing by surrendering its gaze to the infinite, self-renewing vitality of the wild planet.
+### Translation Notes: Xu Yuanchong
+
+This English rendering is by translator Xu Yuanchong (1921–2021) from his bilingual anthology *300 Song Poems*. To mirror the brisk, open-ended rhythm of a seven-character quatrain, Xu employs a tight AABB rhyme scheme (*moon / unknown*, *sky / dye*) and regular meter. Two choices stand out alongside the Chinese text: in the opening line, he accurately translates *liu yue* (六月) as "sixth moon" to preserve the lunar-calendar sense of midsummer, while in the closing line he renders the evocative phrase *ying ri he hua bie yang hong* (映日荷花别样红, literally "sun-reflecting lotus flowers are uniquely red") through the active image of blossoms taking "from sunshine a new dye."
