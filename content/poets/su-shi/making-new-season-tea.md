@@ -4,8 +4,9 @@ title_zh: "汲江煎茶"
 poet: "su-shi"
 dynasty: "song"
 aliases:
-  - "/su-shi-poems/making-new-season-tea.html"
+- "/su-shi-poems/making-new-season-tea.html"
 image: "https://static.cn-poetry.com/making-new-season-tea.webp"
+form: "Seven-character Regulated Verse"
 english: |
   The best tea is boiled over a fresh fire
   With water fetched from a running stream.
@@ -15,10 +16,10 @@ english: |
   A stream share to the kettle the scoop feeds.
   Soon it boils to a cream top of snowy foam,
   Tea grounds rolling up an aroma rich and sweet.
-  Then I pour a thin stream of spring to my bowl,-
+  Then I pour a thin stream of spring to my bowl,
   A soothing sound like breeze down the pineries.
-  The ‘three-bowl limit’ cannot be My cup of tea
-  for the long night at this town, barren and bleak.
+  The ‘three-bowl limit’ cannot be my cup of tea
+  For the long night at this town, barren and bleak.
 chinese_simplified: |
   活水还须活火烹，自临钓石取深清。
   大瓢贮月归春瓮，小杓分江入夜瓶。
@@ -30,32 +31,31 @@ chinese_traditional: |
   雪乳已翻煎處腳，松風忽作瀉時聲。
   枯腸未易禁三碗，坐聽荒城長短更。
 legacy_tags:
-  - "Song Dynasty Poetry"
-  - "Seven-Character Regulated Verse"
-  - "Exile Literature"
-  - "Danzhou Exile"
-  - "Tea Culture"
-  - "Sensory Perception"
-  - "Imagery: Moon"
-  - "Mindfulness"
+- "Tea"
+- "Exile"
+- "Solitude"
+- "Moon"
+- "Northern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Alchemy of Stillness: Hydro-Cosmic Domesticity, Sensory Sharpening, and Frontier Sovereignty in Su Shi's "Drawing Water from the River to Brew Tea"
+### River Water, Pine-Wind Boil, and Midnight Vigil in Su Shi's "Ji Jiang Jian Cha" (汲江煎茶)
 
-#### The Materialist Rite: Unmediated Alignment with the Living Elements
+Composed in 1100 during the final year of Northern Song poet Su Shi's (1037–1101) exile in Danzhou on Hainan Island, "Ji Jiang Jian Cha" (汲江煎茶)—"Making New Season Tea by a Spring Stream" (literally "Drawing River Water to Brew Tea")—turns a solitary late-night tea session into a quiet assertion of inner composure. Written as a fifty-six-character seven-character regulated verse (*qi yan lv shi*, 七言律诗), the poem carries a bright level-tone rhyme in the *geng* (庚) rhyme group throughout (*peng*, 烹; *qing*, 清; *ping*, 瓶; *sheng*, 声; *geng*, 更), with the first line entering the rhyme scheme. Those open, ringing nasal endings echo both the pour of boiling water and the distant drumbeats marking the night watches.
 
-Su Shi’s *Ji Jiang Jian Cha* (汲江煎茶)—composed in 1100 AD during his final, most severe political exile in the primitive, remote tropical outpost of Danzhou (Hainan Island)—functions as the definitive monument of tea poetics in classical Chinese literature. The poem initiates its liturgical movement by establishing a rigorous, uncompromising law of material selection: **Huo shui hai xu huo huo peng, zi lin diao shi qu shen qing.** (活水还须活火烹，自临钓石取深清。). The declaration that "living water must be cooked by a living fire" goes far beyond a casual culinary tip; it is a profound epistemological stance. To secure the purest fluid, the elderly, disgraced statesman undergoes the physical labor of walking down to the riverbank, standing precariously on a fishing rock to draw water from the "deepest clarity" (*shen qing*) of the flowing stream. By engaging in this unmediated somatic labor, Su Shi bypasses the domestic help or institutional mediators of elite life, placing his traumatized consciousness into a direct, visceral alignment with the raw, active forces of the local ecosystem.
+#### First Couplet: Drawing Living Water for a Living Fire
 
-#### The Celestial Domestication: Geometric Scaling of the Macrocosm
+The opening couplet establishes the proper conditions for brewing fine tea through personal effort: *huo shui hai xu huo huo peng, zi lin diao shi qu shen qing.* (活水还须活火烹，自临钓石取深清。) — "Living water still requires a living fire to brew; I go down myself to the fishing rock to draw deep, clear current." In Song-dynasty tea lore, *huo shui* (活水, fresh flowing river water) paired with *huo huo* (活火, lively charcoal flames) brings out the purest flavor. By walking out to *diao shi* (钓石, a riverside fishing rock—appearing as *diao ji*, 钓矶, in some Song editions) to scoop water from *shen qing* (深清, the clear depths), Su Shi treats simplicity not as deprivation, but as an unhurried craft.
 
-The conceptual core of the text expands into a breathtaking display of spatial relativity, collapsing the boundless macrocosm into the humble utensils of a political exile: **Da piao zhu yue gui chun weng, xiao shao fen jiang ru ye ping.** (大瓢贮月归春瓮，小杓分江入夜瓶。). In this legendary parallel couplet, the act of drawing water becomes an act of cosmic capture. When the large wooden ladle dips into the dark river, it scoops up not just water, but the reflection of the moon, storing the celestial orb within the domestic spring vat (*chun weng*). When the small spoon ladles the current, it divides the massive Yangtze or local river, funneling the infinite stream into a ceramic night flask (*ye ping*). Through a structuralist framework, Su Shi executes a masterful downscaling of the universe. The untamable, wild elements of nature are domesticated, compartmentalized, and housed within micro-vessels, proving that even within a state-sanctioned exile at the edge of the known planet, the enlightened mind retains the sovereign power to hold the cosmos in its hands.
+#### Second Couplet: Scooping the Moon and Dividing the River
 
-#### Sensory Transposition: The Acoustic Symphony of the Micro-Ecosystem
+In the second couplet, strict parallelism scales the vast night landscape down into humble clay utensils: *da piao zhu yue gui chun weng, xiao shao fen jiang ru ye ping.* (大瓢贮月归春瓮，小杓分江入夜瓶。) — "A large gourd ladle stores the moon and brings it home into the spring jar; a small dipper divides the river and pours it into the night kettle." As the *da piao* (大瓢, large wooden ladle) lifts river water shimmering with moonlight into the *chun weng* (春瓮, storage urn), and the *xiao shao* (小杓, small ladle) transfers a portion into the *ye ping* (夜瓶, boiling ewer), the poet playfully gathers the celestial moon and the wide river inside his modest room.
 
-The internal movement of the rhapsody tracks the transformation of matter through heat, using vivid, kinetic metaphors that cross sensory boundaries: **Cha yu yi fan jian chu jiao, song feng hu zuo xie shi sheng.** (茶雨已翻煎处脚，松风忽作泻时声。). As the boiling water churns the tea leaves at the bottom of the pot, the poet observes a "tea rain" overturning the frothy dregs (*jian chu jiao*)—a visual transposition of atmospheric weather onto a micro-liquid surface. Then, the instant the hot fluid is poured into the cup, the acoustic property changes: a sudden "pine-forest wind" (*song feng*) sweeps through the room, generated entirely by the rushing sound of the pour. Su Shi does not merely drink tea; he orchestrates a multisensory wilderness within his room. The domestic kettle functions as a miniature weather system, transforming a mundane evening ritual into an immersive, natural symphony that obliterates the physical walls of his isolation.
+#### Third Couplet: Snowy Foam and the Sound of Pine Wind
 
-#### The Sovereignty of the Insomniac: Somatic Purity against Geopolitical Oblivion
+The third couplet shifts from spatial imagination to the vivid sights and sounds of the brew itself: *xue ru yi fan jian chu jiao, song feng hu zuo xie shi sheng.* (雪乳已翻煎处脚，松风忽作泻时声。) — "Snow-white froth already churns from the bubbling base of the boil; the soughing of pine wind suddenly rises in the sound of pouring." Here *xue ru* (雪乳, snowy milk-like foam) describes the pale froth surfacing at *jian chu jiao* (煎处脚, the bubbling bottom of the tea decoction—sometimes misquoted in later anthologies as *cha yu*, 茶雨, "tea rain"). Once the liquor is poured into the bowl, *song feng* (松风, wind sweeping through pines) captures the crisp, rushing hiss of the stream, linking indoor warmth to mountain woods.
 
-The masterpiece arrives at its magnificent, unconfined existential resolution by confronting the raw gravity of his political and geographical banishment: **Ku chang wei yi jin san wan, zuo ting huang cheng chang duan geng.** (枯肠未易禁三碗，坐听荒城长短更。). His "withered intestines" (*ku chang*)—a stark metonymy for his aging, impoverished, and physically depleted body—can scarcely handle the intense, bitter purification of three successive bowls of potent tea. Yet, he embraces this internal coldness. The poem concludes with the poet sitting wide awake in absolute silence, listening to the irregular, erratic beats of the night watches (*chang duan geng*) echoing across the "desolate, frontier walled city" (*huang cheng*) of Danzhou. Within the context of Song Dynasty statecraft, banishment to Hainan was viewed as a slow death sentence designed to induce despair and cognitive decay. By utilizing the tea ritual to sharpen his senses into a hyper-vigilant state of mindfulness, Su Shi turns insomnia into an act of supreme political defiance. He refuses the comfort of sleep or the numbing relief of self-pity, choosing instead to sit as an alert, unbending witness to his own exile, perfectly centered and sovereign within the fading night.
+#### Fourth Couplet: Three Bowls and the Frontier Night Watches
+
+The closing couplet brings the sensory ritual back to the poet's aging body and remote surroundings: *ku chang wei yi jin san wan, zuo ting huang cheng chang duan geng.* (枯肠未易禁三碗，坐听荒城长短更。) — "My spare, aging stomach cannot easily take three bowls; I sit listening to the long and short night watches of the desolate town." Alluding to Tang tea poet Lu Tong's (卢仝) famous lines on three bowls of tea scouring an empty stomach (*ku chang*, 枯肠), Su Shi notes with wry restraint that strong brew keeps him wide awake. Alone in *huang cheng* (荒城, the remote walled town of Danzhou), he listens calmly to *chang duan geng* (长短更, the irregular drumbeats of the night watches), turning sleeplessness into unruffled presence.
