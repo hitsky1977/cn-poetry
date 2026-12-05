@@ -4,14 +4,17 @@ title_zh: "惠崇春江晚景二首"
 poet: "su-shi"
 dynasty: "song"
 aliases:
-  - "/su-shi-poems/spring-evening-river-scenes.html"
+- "/su-shi-poems/spring-evening-river-scenes.html"
 image: "https://static.cn-poetry.com/spring-evening-river-scenes.webp"
+form: "Seven-character Quatrain"
+translator: "Xu Yuanchong"
+translation_source: "Selected Poems of Su Shi"
 english: |
   Ⅰ
   Behind bamboo two or three sprays of peach-tree grow,
-  When spring has warmed the stream,ducks are the first to know.
-  The land o'verrun by weeds and water studd'd with reeds,
-  It is time when globefish to swim upstream preceeds.
+  When spring has warmed the stream, ducks are the first to know.
+  The land o'errun by weeds and water studd'd with reeds,
+  It is time when globefish to swim upstream precedes.
   Ⅱ
   Returning wild geese from the flock would break away,
   North-going wayfarers are reluctant to go.
@@ -32,32 +35,27 @@ chinese_traditional: |
   兩兩歸鴻欲破羣，依依還似北歸人。
   遙知朔漠多風雪，更待江南半月春。
 legacy_tags:
-  - "Jueju"
-  - "Ekphrastic Transgression"
-  - "Thermal Hydrology"
-  - "Seasonal Precocity"
+- "Spring"
+- "Painting Inscription"
+- "Jiangnan"
+- "Wild Geese"
+- "Northern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Ekphrastic Transgression: Pictorial Overflow, Thermal Hydrology, and the Alimentary Futurity of Su Shi's "Spring River Scenes—Two Poems Written for Monk Huichong's Paintings"
+### Seasonal Signs, Painted Stillness, and Lingering Spring in Su Shi's "Hui Chong Chun Jiang Wan Jing Er Shou" (惠崇春江晚景二首)
 
-#### The Pictorial Overflow: Frame Transgression and the Space Beyond the Bamboo
+Composed around 1085 in Jiangnan, "Hui Chong Chun Jiang Wan Jing Er Shou" (惠崇春江晚景二首)—"River Scenes on a Spring Evening Written to Accompany Two Pictures Drawn by Monk Huichong" (titled *Hui Chong Chun Jiang Xiao Jing Er Shou*, 惠崇春江晓景二首, "Morning Scenes," in some Song editions)—responds to two river-and-shore paintings by the early Northern Song painter-monk Huichong (c. 965–1017). Written as a pair of twenty-eight-character seven-character quatrains (*qi yan jue ju*, 七言绝句), both poems enter the level-tone rhyme scheme in their opening lines: the first rhymes in the clear *zhi* (支) group (*zhi*, 枝; *zhi*, 知; *shi*, 时), while the second shifts to the resonant *zhen* (真) group (*qun*, 群; *ren*, 人; *chun*, 春). Rather than merely cataloguing painted shapes, Su Shi animates the silent silk by imagining warmth, taste, and distant weather just beyond the brush's reach.
 
-Su Shi’s diptych—<*Hui Chong Chun Jiang Wan Jing* (惠崇春江晚景)—initiates with an act of spatial insurrection against the painting itself: **Zhu wai tao hua san liang zhi.** (竹外桃花三两枝。). The prepositional phrase *zhu wai* (竹外—beyond the bamboo, outside the bamboo grove) is the poem’s first *ekphrastic transgression*. A painting by the monk Huichong would have depicted a finite visual field, a framed rectangle of river and shore. The poet, however, refuses to be imprisoned by the canvas. He locates the peach blossoms (*tao hua*) not within the central scene but at its edge, outside the bamboo screen that forms the painting’s implied boundary. The numerical specificity *san liang zhi* (三两枝—two or three branches) is equally crucial: it is not a grove, not a mass, but a minimal, almost countable emergence. The poet is not describing what the painter painted; he is describing what the painter *left out*, what exists just beyond the frame. This is the fundamental operation of the *ekphrastic* poem: it uses the painting as a point of departure, not as a territory of compliance. The word *wai* (outside) is a tiny preposition that blows a hole in the painting’s edge.
+#### Poem I: Warming Currents and Early-Spring River Fare
 
-#### The Thermal Prognosis: The Avian Body as Hydrological Sensor
+The first quatrain moves from visible riverbank blooms to the unseen seasonal changes stirring beneath the water: *zhu wai tao hua san liang zhi, chun jiang shui nuan ya xian zhi. lou hao man di lu ya duan, zheng shi he tun yu shang shi.* (竹外桃花三两枝，春江水暖鸭先知。蒌蒿满地芦芽短，正是河豚欲上时。) — "Beyond the bamboo, two or three sprays of peach blossom appear; when spring warms the river water, ducks are the first to know. Wormwood covers the ground and reed shoots are still short—just the season when pufferfish are about to swim upstream." Framing *san liang zhi* (三两枝, two or three sprays—appearing as *yi liang zhi*, 一两枝, in some anthologies) against evergreen bamboo, Su Shi turns visual observation into physical intuition in *chun jiang shui nuan ya xian zhi* (春江水暖鸭先知, swimming ducks sensing the gradual warmth of the current before people on shore). In the second couplet, sprouting *lou hao* (蒌蒿, riverbank wormwood) and *lu ya* (芦芽, young reed shoots) serve as seasonal cues for *he tun yu shang shi* (河豚欲上时, the annual upstream run of river pufferfish, traditionally cooked with those very spring greens), extending a quiet painting into the lived rhythm of Jiangnan spring.
 
-The second line of the first quatrain delivers the poem’s most famous epistemological event: **Chun jiang shui nuan ya xian zhi.** (春江水暖鸭先知。). The noun phrase *chun jiang shui nuan* (春江水暖—the spring river’s water warming) describes a thermal transition, a hydrological phase change from winter cold to spring warmth. Yet the verb *xian zhi* (先知—to know first, to know in advance) transforms this meteorological fact into a cognitive privilege. The duck (*ya*) is not merely swimming; it is performing a sensory function that humans cannot. The duck’s body, submerged in the water, acts as a biological thermometer, a *thermal sensor* that registers the incremental warming of the river through direct dermal contact. This is *thermal hydrology* operating through non-human embodiment: the animal knows before the human because the animal is *inside* the medium, while the human stands on the bank. The line is not merely an observation of nature; it is an epistemological statement about the limits of human perception and the distributed intelligence of the ecosystem. The duck’s "prior knowledge" is a form of non-linguistic prophecy, a somatic cognition that poetry can only record, never replicate.
+#### Poem II: Returning Geese and Reluctance to Leave the South
 
-#### The Alimentary Futurity: From Visual Ekphrasis to Gastronomic Anticipation
+The second quatrain shifts from shoreline flora and water to migrating birds high above the river: *liang liang gui hong yu po qun, yi yi hai si bei gui ren. yao zhi shuo mo duo feng xue, geng dai jiang nan ban yue chun.* (两两归鸿欲破群，依依还似北归人。遥知朔漠多风雪，更待江南半月春。) — "In pairs, returning wild geese seem ready to break from the flock, lingering affectionately just like travelers heading north. Knowing from afar that northern deserts still hold heavy wind and snow, they wait to enjoy another half-month of Jiangnan spring." Watching *gui hong* (归鸿, homebound geese) hesitate in pairs (*yi yi*, 依依, reluctant to part), the speaker projects human travel emotions onto their flight, comparing them to *bei gui ren* (北归人, northerners bound for home). By contrasting distant *shuo mo* (朔漠, windswept northern wastes) with *jiang nan ban yue chun* (江南半月春, fifteen more days of mild southern warmth), Su Shi turns a painted flock into a gentle meditation on attachment to place and season.
 
-The first quatrain’s terminal couplet executes a devastating sensory and temporal leap: **Lou hao man di lu ya duan, zheng shi he tun yu shang shi.** (蒌蒿满地芦芽短，正是河豚欲上时。). *Lou hao* (蒌蒿—artemisia, a marsh herb) and *lu ya* (芦芽—reed shoots) are visual objects in the foreground of the painting: short, green, botanical. Yet the poet does not stop at vision. The demonstrative *zheng shi* (正是—it is precisely) introduces a temporal precision that transcends the painting’s eternal present. The *he tun* (河豚—pufferfish) is not in the painting; it is a future culinary object, a gastronomic event that has not yet occurred but is about to. The phrase *yu shang shi* (欲上时—the time when it is about to ascend) transforms the river from a visual scene into a food supply chain. The pufferfish is migrating upstream to spawn, and the poet knows—through the same non-visual, cultural knowledge that the duck knows temperature—that this migration coincides with the availability of artemisia and reed shoots, the classic accompaniments to pufferfish cuisine. This is *alimentary futurity*: the poem moves from the eye to the tongue, from the present image to the future meal, from ekphrastic description to gastronomic prophecy. The painting shows plants; the poem tastes fish.
+### Translation Notes: Xu Yuanchong
 
-#### The Avian Sociology and Remote Cognition: Migration, Fidelity, and Climatic Topology
-
-The second quatrain shifts from the river’s surface to the sky’s migratory corridor: **Liang liang gui hong yu po qun, yi yi hai si bei gui ren.** (两两归鸿欲破群，依依还似北归人。). The *gui hong* (归鸿—returning wild geese) are not merely birds; they are a social formation, a *avian society* in the process of dissolution. The phrase *liang liang* (两两—in pairs, two by two) describes a micro-unit within the larger flock, and *yu po qun* (欲破群—about to break the group) introduces a sociological tension: the paired birds are on the verge of deserting the collective. The simile *yi yi hai si bei gui ren* (依依还似北归人—lingering, reluctant, resembling northerners returning home) performs a radical anthropomorphic projection. The birds are not like travelers; they *are* travelers, complete with the emotional viscosity of human migration. The reduplicative *yi yi* (依依—reluctant, lingering, attached) is the affective signature of displacement, the same word used to describe lovers parting. The poet sees the geese not as zoological specimens but as *bei gui ren* (北归人—northerners returning home), a category that includes himself and every exiled official in the Song bureaucracy. The sky becomes a mirror of human social dynamics.
-
-#### The Climatic Topology: Remote Knowledge and the Politics of the Half-Month Delay
-
-The poem’s terminal couplet delivers a masterpiece of spatial cognition: **Yao zhi shuo mo duo feng xue, geng dai Jiangnan ban yue chun.** (遥知朔漠多风雪，更待江南半月春。). The verb phrase *yao zhi* (遥知—to know from afar) is the cognitive counterpart to the duck’s *xian zhi* (to know first). Where the duck knows through bodily immersion, the poet knows through *remote cognition*, through a mental traversal of geographic distance. The *shuo mo* (朔漠—northern desert, the frontier) is a climatic hell of wind and snow, the polar opposite of the Jiangnan spring. The poet, standing in the warm south, can mentally project the meteorological catastrophe of the north. Yet the final line introduces a temporal consolation: *geng dai Jiangnan ban yue chun* (更待江南半月春—wait another half-month of Jiangnan spring). The *geng dai* (更待—to wait further, to expect additionally) is a temporal command issued to the geese, or perhaps to himself. The half-month (*ban yue*) is a precise meteorological credit: the Jiangnan spring will continue for fifteen more days before the north catches up. This is the *seasonal precocity* of the south, its climatic privilege over the frontier. The poem ends not with the painting but with a weather forecast, a temporal calculation, and a geographic consolation: stay here, wait, the south is still warm.
+This English version is by Chinese translator and scholar Xu Yuanchong (1921–2021) from his *Selected Poems of Su Shi*. Xu uses distinct end-rhyme patterns to separate the two quatrains—rhyming couplets (`aabb`) in the first poem to highlight its brisk sensory observations, and enclosed rhyme (`cddc`) in the second to echo the geese's lingering hesitation. To keep the seasonal details clear without footnotes, he translates *lou hao* (蒌蒿), *lu ya* (芦芽), and *he tun* (河豚) directly as "weeds," "reeds," and "globefish."
