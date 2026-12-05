@@ -4,11 +4,13 @@ title_zh: "遣悲怀之一"
 poet: "yuan-zhen"
 dynasty: "tang"
 aliases:
-  - "/yuanzhen-poems/elegy-1.html"
+- "/yuanzhen-poems/elegy-1.html"
 image: "https://static.cn-poetry.com/elegy-1.webp"
-form: "7-char Regulated"
+form: "Seven-character Regulated Verse"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
+translation_source: "The Jade Mountain (1929)"
 english: |
   O youngest, best-loved daughter of Xie,
   Who unluckily married this penniless scholar,
@@ -20,38 +22,44 @@ english: |
   And all that I can bring to you is a temple sacrifice.
 chinese_simplified: |
   谢公最小偏怜女，自嫁黔娄百事乖。
-  顾我无衣搜荩箧，泥他沽酒拨金钗。
+  顾我无衣搜荩箧，泥他沽酒拔金钗。
   野蔬充膳甘长藿，落叶添薪仰古槐。
-  今日俸钱过十万，与君营奠复营宅。
+  今日俸钱过十万，与君营奠复营斋。
 chinese_traditional: |
   謝公最小偏憐女，自嫁黔婁百事乖。
   顧我無衣搜藎篋，泥他沽酒拔金釵。
   野蔬充膳甘長藿，落葉添薪仰古槐。
   今日俸錢過十萬，與君營奠復營齋。
 legacy_tags:
-  - "Wulu"
-  - "Elegy"
-  - "Grief"
-  - "Poverty"
-  - "Irony"
+- "Wei Cong"
+- "Marital Devotion"
+- "Mourning"
+- "Qian Lou"
+- "Mid-Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Political Economy of Marital Death: Aristocratic Descent, Scarcity Domesticity, and the Structural Irony of Posthumous Wealth in Yuan Zhen's "An Elegy I"
+### Shared Hardship and Belated Prosperity in Yuan Zhen's "Qian Bei Huai zhi Yi" (遣悲怀之一)
 
-#### The Aristocratic Descent: The General's Daughter and the Impoverished Scholar
+Composed after the death of his first wife, Wei Cong (courtesy name Huizi, d. 809 at age twenty-seven), "Qian Bei Huai zhi Yi" (遣悲怀之一)—"An Elegy I"—opens Yuan Zhen's famous three-poem elegiac sequence. Wei Cong was the youngest daughter of Wei Xiaqing, a prominent Tang civil official who served as Governor of Jingzhao and Minister of Rites, yet she married Yuan Zhen (779–831) when he was still a struggling junior scholar and endured years of severe household scarcity with unwavering grace. Structured as a fifty-six-character seven-character regulated verse (*qi yan lü shi*, 七言律诗), the poem anchors its even lines—and its opening line—on five level-tone rhymes from the Middle Chinese *jia* (佳) rhyme group (*guai*, 乖; *chai*, 钗; *huai*, 槐; *zhai*, 斋). Rather than relying on abstract lamentation, Yuan Zhen builds his tribute out of ordinary domestic scenes—a wicker trunk, a pawned hairpin, bean-leaf soup, and fallen firewood—before confronting the bitter irony that wealth arrived only after she was gone.
 
-Yuan Zhen's *Qian Bei Huai zhi Yi* (遣悲怀之一)—translated as *An Elegy I*—opens with a devastating social diagnosis encoded in classical allusion: **Xie gong zui xiao pian lian nu, zi jia Qian Lou bai shi guai.** (谢公最小偏怜女，自嫁黔娄百事乖。). The "Xie Gong" (谢公) refers to the Eastern Jin statesman Xie An, here functioning as a metonym for Yuan Zhen's father-in-law Wei Xiaqing (韦夏卿), a high-ranking Tang official who served as Governor of Jingzhao and Minister of Rites. The phrase "youngest and most doted-upon daughter" (*zui xiao pian lian nu*) establishes the bride's origin in the apex of the bureaucratic aristocracy. The second line executes a violent class plunge: she "married Qian Lou" (*zi jia Qian Lou*)—the Spring and Autumn period recluse famous for his absolute poverty and moral integrity. Yuan Zhen deploys this self-identification with Qian Lou not as romantic humility, but as a sociological confession. The phrase "a hundred affairs went awry" (*bai shi guai*)—*guai* meaning "contrary," "perverse," "mismatched"—records the structural friction between her aristocratic habitus and the material reality of his poverty. The marriage was not merely a romantic choice; it was a hypergamous descent that subjected a minister's daughter to the anti-ceremonial violence of scarcity.
+#### First Couplet: A Minister's Daughter Wed to a Poor Scholar
 
-#### The Sartorial Archaeology: The Straw Chest and the Pawned Hairpin
+The opening couplet frames the stark contrast between Wei Cong's privileged upbringing and the hardship she entered through marriage: *xie gong zui xiao pian lian nu, zi jia qian lou bai shi guai.* (谢公最小偏怜女，自嫁黔娄百事乖。) — "The youngest, most favored daughter of Master Xie, since marrying Qian Lou, has seen every affair go awry." In line one, *xie gong* (谢公) alludes to the Eastern Jin statesman Xie An—famous for cherishing his gifted niece Xie Daoyun—as a graceful tribute to Wei Xiaqing's affection for *zui xiao pian lian nu* (最小偏怜女, his youngest and most doted-upon daughter). Line two pivots sharply with *zi jia qian lou* (自嫁黔娄), where Yuan Zhen compares himself to Qian Lou, the ancient recluse celebrated for principled poverty. The closing phrase *bai shi guai* (百事乖, "a hundred things went wrong") sums up the relentless domestic setbacks that replaced the comfort of her father's household.
 
-The second couplet excavates the domestic micro-economics of their impoverished union: **Gu wo wu yi sou jin qie, ni ta gu jiu bo jin chai.** (顾我无衣搜荩箧，泥他沽酒拨金钗。). "Seeing I had no clothes" (*gu wo wu yi*), she "searched the straw chest" (*sou jin qie*)—*jin* (荩) referring to the coarse, grass-woven storage containers of the poor, not the lacquered cabinets of her father's mansion. This is material archaeology at its most intimate: the wife's hands rummaging through woven straw to find fabric for her husband's body. The second line introduces the erotic economics of mutual humiliation: she "softly coaxed" (*ni ta*)—the verb *ni* (泥) suggesting a clinging, almost childlike entreaty—to sell wine, and "plucked out her golden hairpin" (*bo jin chai*) to serve as currency. The golden hairpin (*jin chai*) is a crucial class artifact: it is the last portable residue of her aristocratic dowry, a piece of ministerial gold now liquidated for alcohol. The couplet thus documents the conversion of her bodily ornaments into household liquidity, a process that stripped her of the very markers of the rank into which she was born.
+#### Second Couplet: Searching a Wicker Chest and Pawning a Golden Hairpin
 
-#### The Botanical Subsistence: Wild Vegetables and the Ancient Pagoda Tree
+The first parallel couplet brings their early poverty into sharp, intimate focus through two concrete gestures of devotion: *gu wo wu yi sou jin qie, ni ta gu jiu ba jin chai.* (顾我无衣搜荩箧，泥他沽酒拔金钗。) — "Seeing I had no clothes, she searched her coarse wicker chest; gently coaxed to buy wine, she pulled out her golden hairpin." In line three, noticing *wu yi* (无衣, that her husband lacked proper garments), she rummages through *jin qie* (荩箧, a humble trunk woven from grass rather than lacquered wood) to find fabric to mend or tailor for him. Line four balances that thrift with warmth: met with *ni ta* (泥他, gentle, persistent coaxing) to *gu jiu* (沽酒, buy wine to cheer their spirits), she responds without hesitation by *ba jin chai* (拔金钗, pulling out her golden hairpin)—one of the last remaining keepsakes of her bridal dowry—to pay the wine-seller.
 
-The third couplet scales the domestic economy from sartorial to nutritional and thermal subsistence: **Ye shu chong shan gan chang huo, luo ye tian xin yang gu huai.** (野蔬充膳甘长藿，落叶添薪仰古槐。). "Wild vegetables served as meals" (*ye shu chong shan*), and she "sweetly accepted the long bean-leaves" (*gan chang huo*)—the verb *gan* (甘) meaning "to find sweet," "to resign oneself with contentment," a gustatory and moral discipline that transformed deprivation into aesthetic preference. The second line completes the ecology of poverty: "fallen leaves added to the firewood" (*luo ye tian xin*), and they "looked up to the ancient pagoda tree" (*yang gu huai*)—their sole source of fuel. The *yang* (仰) is a posture of radical dependence: they did not merely use the tree; they looked up to it as one looks up to a patron or a deity. The ancient pagoda tree (*gu huai*) becomes the only reliable provider in their domestic economy, replacing the absent father-in-law's wealth with botanical charity. The couplet transforms their household into a pre-agricultural, foraging unit surviving on vegetable matter and arboreal detritus—a minister's daughter reduced to gathering leaves beneath a tree.
+#### Third Couplet: Wild Herbs for Supper and Fallen Leaves for Fuel
 
-#### The Structural Irony: The Salary of the Dead and the Architecture of Useless Restitution
+The second parallel couplet widens the lens from clothing and wine to daily food and hearth-fire: *ye shu chong shan gan chang huo, luo ye tian xin yang gu huai.* (野蔬充膳甘长藿，落叶添薪仰古槐。) — "Wild herbs filled our meals, yet she relished the long bean-leaves; fallen leaves replenished our firewood, gathered from beneath an ancient locust tree." Each line pivots on a single expressive verb—what traditional critics call a "poem's eye" (*shi yan*, 诗眼). In line five, *gan* (甘, "to find sweet" or "accept contentedly") reveals that Wei Cong never complained when *ye shu* (野蔬, foraged greens) and *chang huo* (长藿, coarse bean leaves) replaced fine dishes. In line six, *yang* (仰, "looking up to" or "relying upon") captures the household watching *gu huai* (古槐, an old courtyard locust tree) for *luo ye* (落叶, shed leaves) to serve as *tian xin* (添薪, extra kindling) when they could not afford firewood.
 
-The final couplet delivers one of the most economically devastating conclusions in the Chinese elegiac tradition: **Jin ri feng qian guo shi wan, yu jun ying dian fu ying zhai.** (今日俸钱过十万，与君营奠复营宅。). "Today my salary exceeds one hundred thousand" (*feng qian guo shi wan*)—the poet has finally ascended to the high bureaucratic ranks that would have made their marriage materially viable. Yet this wealth arrives as a catastrophic temporal misalignment. The money can only be deployed posthumously: "for you I arrange the sacrifice and rebuild the tomb" (*yu jun ying dian fu ying zhai*). The verbs *ying* (营)—"to arrange," "to construct," "to manage"—are the same administrative verbs he would use for official building projects, yet here they are applied to mortuary architecture. The "sacrifice" (*dian*) and the "tomb" (*zhai*) are the only structures he can now offer her. The structural irony is absolute: the wealth that could have redeemed her poverty during her lifetime is now spent on her corpse. The poem thus concludes not with spiritual consolation, but with a brutal audit of deferred capital. The dead wife becomes the first beneficiary of a salary she never lived to share, and the poet's bureaucratic success is permanently stained by its uselessness to the only person who suffered for his early failure.
+#### Fourth Couplet: A High Stipend Spent Only on Memorial Rites
+
+In the closing couplet, the poem moves abruptly from past scarcity to present promotion, delivering its deepest emotional blow: *jin ri feng qian guo shi wan, yu jun ying dian fu ying zhai.* (今日俸钱过十万，与君营奠复营斋。) — "Today my official stipend exceeds a hundred thousand coins, yet all I can do for you is arrange libations and memorial rites." Having risen to higher office, Yuan Zhen now receives *feng qian guo shi wan* (俸钱过十万, a generous monthly salary exceeding a hundred thousand cash). Yet addressing his late wife directly as *jun* (君, "you"), he confronts the futility of success that arrives too late: all his newfound income can buy is *ying dian* (营奠, funeral libations) and *ying zhai* (营斋, Buddhist and Taoist memorial services for her soul—a line also transmitted in some early editions as *ying zhai*, 营宅, "constructing a tomb"). By ending on the quiet repetition of *ying* (营, "to arrange"), Yuan Zhen turns official prosperity into an enduring reminder of unpaid devotion.
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu (1929)
+
+This English version comes from *The Jade Mountain* (1929), the landmark translation of *Three Hundred Tang Poems* (《唐诗三百首》) by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954). Three interpretive choices stand out when comparing their rendering with Yuan Zhen's original lines. First, in the opening couplet, the translators retain the family name "Xie" while paraphrasing the allusion to *Qian Lou* (黔娄) as "this penniless scholar," allowing English readers to grasp the social contrast immediately without a footnote. Second, in line four, the colloquial phrase *ni ta* (泥他, "gently coaxing") has historically invited two readings—either the wife coaxing her husband to drink, or the husband coaxing his wife for wine money; Bynner and Kiang adopt the second interpretation ("And I coaxed off your hairpins of gold, to buy wine with"). Finally, rendering *ying dian fu ying zhai* (营奠复营斋) as "a temple sacrifice" condenses two distinct Tang mourning observances into a single poignant image that closes the poem on an understated note.
