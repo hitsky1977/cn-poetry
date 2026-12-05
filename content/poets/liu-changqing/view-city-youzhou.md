@@ -1,14 +1,16 @@
 ---
-title: "An Evening View of the City of Youzhou After Coming From Hankou to Parrot Island a Poem Sent to My Friend Governor Yuan"
+title: "An Evening View of the City of Yuezhou After Coming From Hankou to Parrot Island a Poem Sent to My Friend Governor Yuan"
 title_zh: "自夏口至鹦鹉洲夕望岳阳寄源中丞"
 poet: "liu-changqing"
 dynasty: "tang"
 aliases:
-  - "/liuchangqing-poetry/view-city-youzhou.html"
+- "/liuchangqing-poetry/view-city-youzhou.html"
 image: "https://static.cn-poetry.com/view-city-youzhou.webp"
 form: "7-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   No ripples in the river, no mist on the islands,
   Yet the landscape is blurred toward my friend in Chu....
@@ -29,28 +31,35 @@ chinese_traditional: |
   孤城背嶺寒吹角，獨樹臨江夜泊船。
   賈誼上書憂漢室，長沙謫去古今憐。
 legacy_tags:
-  - "Regulated Verse"
-  - "River"
-  - "Dusk"
-  - "Distance"
+- "River"
+- "Dusk"
+- "Exile"
+- "Friendship"
+- "Mid-Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Hydrological Gaze of the Exile: The Aqueous Void, the Avian Transit, and the Acoustic Geometry of the Frontier City in Liu Changqing's "An Evening View of the City of Youzhou After Coming From Hankou to Parrot Island"
+### Autumn Waters, Distant Horizons, and Shared Banishment in Liu Changqing's "Zi Xia Kou Zhi Yingwu Zhou Xi Wang Yueyang Ji Yuan Zhongcheng" (自夏口至鹦鹉洲夕望岳阳寄源中丞)
 
-#### The Aqueous Void: The Absence of Wave and Smoke as the Zero-Degree of the Landscape
+Composed during the Mid-Tang period by Liu Changqing (c. 726–c. 786), "Zi Xia Kou Zhi Yingwu Zhou Xi Wang Yueyang Ji Yuan Zhongcheng" (自夏口至鹦鹉洲夕望岳阳寄源中丞)—"An Evening View of the City of Yuezhou After Coming From Hankou to Parrot Island a Poem Sent to My Friend Governor Yuan"—records an autumn evening spent along the middle Yangtze River thinking of his exiled friend Vice Censor-in-Chief Yuan (*Yuan Zhongcheng*, 源中丞). Traveling from Xiakou (modern Wuchang, Wuhan) to Yingwuzhou (Parrot Island, a sandbar in the Yangtze named after the Eastern Han writer Mi Heng's *Rhapsody on a Parrot*), the speaker gazes southwest toward Yueyang (Yuezhou, at the northeastern outlet of Lake Dongting in modern Hunan), where Yuan was serving in demotion. Written in the fifty-six-character seven-character regulated verse form (*qi yan lü shi*, 七言律诗), the poem enters the rhyme scheme in the first line (*shou ju ru yun*, 首句入韵) and sustains a single expansive level-tone rhyme in the *xian* (先) group (*yan*, 烟; *ran*, 然; *tian*, 天; *chuan*, 船; *lian*, 怜), matching the vast sweep of river and sky.
 
-Liu Changqing's *Zi Xia Kou Zhi Yingwu Zhou Xi Wang Yueyang Ji Yuan Zhongcheng* (自夏口至鹦鹉洲夕望岳阳寄源中丞)—a heptasyllabic regulated verse (*qiyan lüshi*) composed during the poet's demotion and transit through the lake-river corridor of the middle Yangtze—opens with a hydrological negation that strips the river of all kinetic and thermal signatures: **Ting zhou wu lang fu wu yan, Chu ke xiang si yi miao ran.** (汀洲无浪复无烟，楚客相思益渺然。). The "sandbank and islet" (*ting zhou*) exhibit "no waves" (*wu lang*) and "no smoke" (*wu yan*), the double negation establishing a zero-degree landscape in which the river's surface has been flattened into a liquid mirror and the human settlements have been erased from the chromatic field. The *wu yan* (无烟 / no smoke) is not merely a meteorological observation but a demographic index: the absence of cooking smoke signals the absence of domestic hearths, the riverbank having been evacuated of its human thermal infrastructure. The "Chu traveler" (*Chu ke*)—the poet's self-identification with the ancient exiled persona of the Chu region—experiences "longing that grows ever more distant" (*xiang si yi miao ran*), the *miao ran* (渺然 / distant/vast) encoding a cognitive dissolution in which the object of longing recedes not because of physical distance but because of the aqueous void's capacity to absorb all directional vectors. The opening couplet thus establishes the poem's central phenomenological condition: the exile does not gaze upon a landscape but upon the absence of landscape, a hydrological blank that renders the eye homeless.
+#### Opening Couplet: Calm Sandbars and Boundless Longing
 
-#### The Avian Transit and the Horizontal Infinity: The Hankou Sunset and the Dongting Autumn Water
+The opening couplet pairs an unusually clear river vista with an inward sense of vastness: *ting zhou wu lang fu wu yan, chu ke xiang si yi miao ran.* (汀洲无浪复无烟，楚客相思益渺然。) — "Over the sandbars and islets there are neither waves nor evening mist; the longing of this traveler in Chu grows all the more boundless." Along *ting zhou* (汀洲, low river islets), the water is still and the air free of haze, yet that very clarity reveals how far Yueyang lies beyond the horizon, deepening the homesick yearning (*xiang si yi miao ran*, 相思益渺然) of a displaced official calling himself *chu ke* (楚客, a wanderer in the ancient southern land of Chu).
 
-The regulated verse's pivotal couplet introduces a devastating visual expansion that re-scales the exile's body into insignificance: **Han kou xi yang xie du niao, Dong ting qiu shui yuan lian tian.** (汉口夕阳斜渡鸟，洞庭秋水远连天。). At "Hankou" (*Han kou*)—the confluence of the Han and Yangtze rivers, the central logistical node of the Tang empire—the "setting sun" (*xi yang*) silhouettes the "slanting transit of birds" (*xie du niao*), the *xie* (斜 / slant) introducing a diagonal vector that cuts across the horizontal expanse of the water, the birds' flight path registering as a brief, angular scratch upon the vast chromatic gradient of the dusk. Simultaneously, the "Dongting autumn water" (*Dong ting qiu shui*) stretches "far to connect with the sky" (*yuan lian tian*), the horizon line having been abolished by the liquid plane that merges chromatically with the atmospheric dome. Through a structuralist reading, the couplet enforces a double infinity: the horizontal infinity of the lake-sky continuum and the vertical infinity of the sunset's chromatic recession. The bird's slanting transit is the only kinetic event in this infinite field, and its brevity only intensifies the exile's own immobility.
+#### Second Couplet: Returning Birds at Hankou and Autumn Waters of Dongting
 
-#### The Acoustic Geometry: The Isolated City, the Mountain Back, and the Horn's Cold Percussion
+Widening the lens across space, the second couplet offers one of the most celebrated panoramic landscapes in Tang regulated verse: *han kou xi yang xie du niao, dong ting qiu shui yuan lian tian.* (汉口夕阳斜渡鸟，洞庭秋水远连天。) — "In the setting sun at Hankou, birds fly slantwise across the water; the autumn waters of Lake Dongting stretch afar to merge with the sky." Moving from near to far, the couplet balances the diagonal flight of homing birds (*xie du niao*, 斜渡鸟) over *han kou* (汉口, the confluence of the Han and Yangtze rivers) against the boundless horizon where *dong ting qiu shui* (洞庭秋水, the swelling autumn expanse of Lake Dongting) meets the sky (*yuan lian tian*, 远连天).
 
-The neck couplet compresses the panoramic into a claustrophobic, sonic architecture: **Gu cheng bei ling han chui jiao, du shu lin jiang ye bo chuan.** (孤城背岭寒吹角，独树临江夜泊船。). The "isolated city" (*gu cheng*) has its "back to the mountain" (*bei ling*), a postural description that converts the settlement into a body turned away from the viewer, its face hidden by the geological massif that serves as both shield and prison. The "cold horn" (*han chui jiao*) is "blown" (*chui*), the acoustic signal piercing the thermal void with a metallic, military frequency that announces the city's frontier status. The "solitary tree" (*du shu*) stands "facing the river" (*lin jiang*), its vegetal body functioning as the only vertical marker in a landscape that has been horizontally flattened by the lake water. Beneath it, the "night-moored boat" (*ye bo chuan*) completes the acoustic and spatial triangulation: the city with its horn, the tree with its silent vigil, and the boat with its suspended motion. Through a phenomenological lens, the couplet constructs a sensory deprivation chamber in which the exile is trapped between the horn's cold blast and the boat's immobile hull, the night having converted the river corridor into a zone of acoustic and kinetic arrest.
+#### Third Couplet: A Chill Horn by the Rampart and a Lone Boat at Night
 
-#### The Intertextual Consolation: The Jia Yi Precedent and the Prohibition of Tears at the Youzhou Gate
+As dusk gives way to nightfall, the third couplet turns from broad daylight vistas to close, solitary details of sound and shelter: *gu cheng bei ling han chui jiao, du shu lin jiang ye bo chuan.* (孤城背岭寒吹角，独树临江夜泊船。) — "Against the ridge, a lone walled town sounds a chill evening horn; beside a solitary tree facing the river, a boat moors for the night." Backing onto the hills (*bei ling*, 背岭), the fortified town echoes with the cold blast of a garrison horn (*han chui jiao*, 寒吹角), while down at the bank a single tree (*du shu*, 独树) stands watch over the poet's moored vessel (*ye bo chuan*, 夜泊船), quietly mirroring the isolation of both the sender and his distant friend.
 
-The poem's final couplet executes a devastating historical and emotional maneuver: **Jia Fu Cheng xuan you dai, Yue zhou cheng wai mo shan ran.** (贾傅承宣有代，岳州城外莫潸然。). "Jia Fu" (*Jia Fu*)—the Han dynasty statesman and poet Jia Yi, who was demoted to the position of tutor to the prince of Changsha and whose lament at the frontier became the archetype of the literatus's exile grief—is invoked as the primary intertext. "Cheng xuan" (*Cheng xuan*) refers to the addressee, Yuan Zhongcheng (Governor Yuan), whose name and title are compressed into the phonetic and semantic field of the line. The phrase "you dai" (有代 / there is a successor/replacement) performs a devastating historical rationalization: Jia Yi had his successors, and Yuan's own demotion is merely a repetition-compulsion of the ancient pattern, his grief already pre-scripted by the archive. The final imperative—"do not weep" (*mo shan ran*) outside the walls of "Yuezhou" (*Yue zhou*)—is not a consolation but a prohibition, the poet denying his friend the very affect that the poem has spent seven lines generating. The regulated verse completes its architectural arc: from the aqueous void and the zero-degree landscape, through the avian transit and the horizontal infinity, past the acoustic geometry of the isolated city and the solitary tree, into the final intertextual consolation that names the grief only to forbid its expression. The poem stands as the definitive High Tang monument to the tragedy of the bureaucratic exile—the recognition that the river corridor is not a pathway home but a liquid archive of ancient lament, and that the only dignity available to the demoted official is the deliberate, militant suppression of his own tears.
+#### Closing Couplet: Jia Yi's Loyal Memorial and Exile to Changsha
+
+The final couplet anchors personal sympathy in historical precedent: *jia yi shang shu you han shi, chang sha zhe qu gu jin lian.* (贾谊上书忧汉室，长沙谪去古今怜。) — "Jia Yi submitted memorials out of concern for the House of Han, yet his banishment to Changsha has moved hearts across past and present." Invoking the Western Han statesman and writer *jia yi* (贾谊, 200–168 BCE), whose candid proposals (*shang shu*, 上书) led to his demotion as tutor to the Prince of Changsha (*chang sha zhe qu*, 长沙谪去, along the same Dongting–Xiang River corridor as Yueyang), Liu Changqing honors Vice Censor-in-Chief Yuan's loyalty while linking their shared political misfortune to an enduring tradition of principled service.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner renders the heptasyllabic lines into unrhymed, natural English cadence, using an ellipsis before the fifth line (`...From a bleak mountain wall`) to mark the transition from sunset panorama to nightfall. He preserves key historical and geographical names—Hankou, Lake Dongting, Jia Yi, and Changsha—directly in English so readers can follow both the river geography and the classical allusion.
