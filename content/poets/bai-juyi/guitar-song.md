@@ -12,7 +12,7 @@ aliases:
   - "/baijuyi-poems/guitar-song.html"
 image: "https://static.cn-poetry.com/guitar-song.webp"
 english: |
-  In the tenth year of Yuanhe I was banished and demoted to be assistant official in Jiujiang. In the summer of the next year I was seeing a friend leave Penpu and heard in the midnight from a neighbouring boat a guitar played in the manner of the capital. Upon inquiry, I found that the player had formerly been a dancing-girl there and in her maturity had been married to a merchant. I invited her to my boat to have her play for us. She told me her story, heyday and then unhappiness. Since my departure from the capital I had not felt sad; but that night, after I left her, I began to realize my banishment. And I wrote this long poem -- six hundred and twelve characters.
+  In the tenth year of Yuanhe I was banished and demoted to be assistant official in Jiujiang. In the summer of the next year I was seeing a friend leave Penpu and heard in the midnight from a neighbouring boat a guitar played in the manner of the capital. Upon inquiry, I found that the player had formerly been a dancing-girl there and in her maturity had been married to a merchant. I invited her to my boat to have her play for us. She told me her story, heyday and then unhappiness. Since my departure from the capital I had not felt sad; but that night, after I left her, I began to realize my banishment. And I wrote this long poem -- six hundred and sixteen characters.
   I was bidding a guest farewell, at night on the Xunyang River,
   Where maple-leaves and full-grown rushes rustled in the autumn.
   I, the host, had dismounted, my guest had boarded his boat,
@@ -202,20 +202,24 @@ legacy_tags:
 
 ## Meaning & Analysis
 
-### The Acoustic Transcription of Exile: Materialist Resonance, Epistemological Solitude, and the Inundated Robe in Bai Juyi's "The Song of the Pipa"
+### 贬臣与迟色琵琶女的相遇：白居易《琵琶行》中的乐声、身世与共鸣
 
-#### The Liminal Shore: Autumnal Desiccation and the Silent Lunar Witness
+#### 秋夜江头：一场无乐的离别
 
-Bai Juyi’s *Pipa Xing* (琵琶行并序)—the undisputed twin pinnacle of his narrative genius alongside *Chang Hen Ge*—opens by establishing a bleak, shivering geographical threshold that isolates the demoted bureaucrat: **Xun yang jiang tou ye song ke, feng ye di hua qiu se se.** (浔阳江头夜送客，枫叶荻花秋瑟瑟). The Xunyang riverbank under the cover of night acts as an arena of political and social eviction, where the seasonal decay of "maple leaves and silver reed blossoms" rustles under a bitter autumn wind (*se se*). The host and guest mount a despairing parting ritual on a boat, completely cut off from the sophisticated acoustic infrastructure of the capital—**举酒欲饮无管弦 (ju jiu yu yin wu guan xian)**. The ultimate weight of this spatial displacement is captured by a striking, un-feeling optical void: **别时茫茫江浸月 (bie shi mang mang jiang jin yue)**. The boundless, empty river literally swallows the cold moonlight, freezing the human subjects inside a vast landscape that remains completely indifferent to their separation.
+白居易的《琵琶行》（琵琶行并序）与《长恨歌》并称其叙事长诗的两大高峰。诗前小序交代了写作缘起：诗人因直言被贬为江州司马，元和十一年的秋天在浔阳江头送客，听见船中有人夜弹琵琶，其音"铮铮然有京都声"。一问之下，才知道弹者本是长安的乐伎，年长色衰、嫁作商人妇，如今独守空船。诗人听其自述，"是夕始觉有迁谪意"，于是写成这首六百余言的长篇相赠。
 
-#### The alchemical Translation of Sound: Material Metaphors and Kinetic Rupture
+开篇即把人物安置在一个萧瑟冷落的环境里：**Xun yang jiang tou ye song ke, feng ye di hua qiu se se.**（浔阳江头夜送客，枫叶荻花秋瑟瑟）。秋夜的江岸、枫叶荻花在寒风中作响，主客下马上船、举杯欲饮，却偏逢"无管弦"——**举酒欲饮无管弦 (ju jiu yu yin wu guan xian)**——离筵本已凄清，又无音乐相慰，离别便格外难受。末了以一片空阔之景收束离情：**别时茫茫江浸月 (bie shi mang mang jiang jin yue)**，茫茫江水浸着冷月，江月无言，反照出离人各自的怅惘。
 
-The core momentum of the narrative poem explodes as a drifting merchant vessel introduces an anonymous female Pipa master, triggering the most celebrated, high-precision transcription of musical performance in world literature: **Da xian cao cao ru ji yu, xiao xiao qie qie ru si yu. Cao cao qie qie cuo za dan, da zhu xiao zhu luo yu pan.** (大弦嘈嘈如急雨，小弦切切如私语。嘈嘈切切错杂弹，大珠小珠落玉盘). Bai Juyi rejects abstract, mystical vocabulary; he translates acoustic frequencies into heavy, materialist vectors. The thick strings simulate driving rain, the thin strings mimic whispers, and their collective convergence creates the tactile, ballistic impact of "large and small pearls splashing down onto a jade plate." The music tracks an volatile psychological journey, transitioning from liquid smoothness (*shui di gua*) to an acute acoustic freeze—**冰泉冷涩弦凝绝，凝绝不通声暂歇 (bing quan leng se xian ning jue, ning jue bu tong sheng zan xie)**. This silence is not empty; it acts as a high-pressure reservoir of un-expended emotional trauma (*an hen*) that suddenly detonates in a violent structural rupture, sounding like a shattering silver vase and charging cavalry spears (*yin ping zha po shui jiang beng, tie qi tu chu dao qiang ming*), before terminating in a sharp, definitive slash that tears through the air like splitting silk (*ru lie bo*).
+#### 摹声千古：把乐声写成可以看见的形象
 
-#### The Sociological Axiom: Shared Displacement and Ecological Torture
+琵琶女在"千呼万唤"之后"犹抱琵琶半遮面"地出场，先转轴拨弦、未成曲调而已有情。全诗最为人称道的一段，是用一连串具体可感的形象来摹写音乐：**Da xian cao cao ru ji yu, xiao xian qie qie ru si yu. Cao cao qie qie cuo za dan, da zhu xiao zhu luo yu pan.**（大弦嘈嘈如急雨，小弦切切如私语。嘈嘈切切错杂弹，大珠小珠落玉盘）。粗弦的沉重整如骤雨，细弦的轻细恰如私语，或粗或细交错弹奏，便像大小珍珠一颗颗落在玉盘上——听觉被译成了视觉与触觉，读者几乎能"看见"那声音。乐声接着由花下莺啼的流利，转入冰下泉流的滞涩：**冰泉冷涩弦凝绝，凝绝不通声暂歇 (bing quan leng se xian ning jue, ning jue bu tong sheng zan xie)**，弦声仿佛冻住、暂时停歇。可这静默并非空无——"别有幽愁暗恨生，此时无声胜有声"，凝滞的沉默里积蓄的情感，反而比有声时更深。随后银瓶乍破、铁骑突出，乐声骤然高亢激越，终以"四弦一声如裂帛"一刀收住；曲罢"东船西舫悄无言，唯见江心秋月白"，以四周的寂静与江心一轮秋月，反衬出乐声撼人之深。
 
-Following this sonic assault, the poem executes its grand ideological synthesis, formulating the absolute universal law of cross-class emotional recognition: **Tong shi tian ya lun luo ren, xiang feng he bi ceng xiang shi!** (同是天涯沦落人，相逢何必曾相识！). The text maps a structural convergence between two discarded bodies: the aging, abandoned courtesan who has been reduced to a merchant's wife, and the elite imperial poet who has been cast out of the court. Bai Juyi provides a brutal, materialist description of his regional exile in Xunyang: the territory is damp and low-lying (*di di shi*), surrounded exclusively by bitter bamboo and wild yellow reeds (*huang lu ku zhu*). The refined auditory palate of the scholar is subjected to continuous acoustic torture—hearing only the visceral, blood-spitting cries of the nightjar and the weeping of gibbons (*du juan ti xue yuan ai ming*). The landscape functions as an environmental prison that erases his civic identity, leaving him stranded on the margins of history.
+#### 同命相怜：一句道尽天涯沦落
 
-#### The Somatic Inundation: The Tear-Soaked Official Robe as Historical Ledger
+琵琶女自叙身世：少年时"十三学得琵琶成，名属教坊第一部"，五陵年少争赠缠头、一曲红绡不计其数；而后"弟走从军阿姨死，暮去朝来颜色故"，门前冷落，终究"老大嫁作商人妇"，而商人重利轻别，留下她"绕船月明江水寒"。诗人由乐声与身世深感触动，发出全诗的点睛之句：**Tong shi tian ya lun luo ren, xiang feng he bi ceng xiang shi!**（同是天涯沦落人，相逢何必曾相识！）。一个是漂泊沦落的乐伎，一个是被弃置的朝臣，身份悬殊，处境却彼此映照，于是素不相识也能一见如故。诗人又自述谪居浔阳，地势低湿、终岁不闻丝竹，朝暮所闻只有"杜鹃啼血猿哀鸣"，纵有山歌村笛也"呕哑嘲哳难为听"——以此反衬今夜琵琶之声"如听仙乐耳暂明"。
 
-The masterpiece arrives at its devastating, iconic climax by recording a total collapse of the bureaucrat's emotional defenses during the musician's final, melancholic reprise: **Qi qi bu si xiang qian sheng, man zuo zhong wen jie yan qi. Zuo zhong qi xia shui zui duo? Jiang zhou si ma qing shan shi.** (凄凄不似向前声，满座重闻皆掩泣。座中泣下谁最多？江州司马青衫湿). The sudden shift in musical tone forces the entire audience to cover their faces in tears. Yet, the final, supreme audit of grief is reserved exclusively for the poet himself. His blue official robe (*qing shan*)—the literal material signifier of his low administrative rank as the Sima of Jiangzhou—is physically and thoroughly soaked with his own weeping (*shi*). Through a psychoanalytic lens, this liquid inundation marks the absolute surrender of the civil ego to the trauma of exile. The soaked robe stands as a permanent, visible historical ledger, proving that when geopolitical purging strips the intellectual of his political sovereignty, his own body becomes a reservoir of dynastic sorrow, drowning his official uniform in tears on a forgotten river shore.
+#### 青衫湿透：以一人之泪收束全篇
+
+诗人"为君翻作琵琶行"，琵琶女感其言而重坐促弦，**Qi qi bu si xiang qian sheng, man zuo zhong wen jie yan qi. Zuo zhong qi xia shui zui duo? Jiang zhou si ma qing shan shi.**（凄凄不似向前声，满座重闻皆掩泣。座中泣下谁最多？江州司马青衫湿）。重弹的曲调比先前更其凄楚，满座之人掩面而泣，而落泪最多的正是诗人自己。青衫是唐代低位官员的服色，"江州司马青衫湿"——被贬谪、被冷落的诗人，把一腔迁谪之悲尽数付与这一身湿透的青衫，与琵琶女的沦落之悲汇成同一处。至此，乐声、身世、贬谪三重悲意，在"青衫湿"这一形象上合为一体。
+
+全诗以琵琶声为线索，串起"送客—听曲—闻身世—生共鸣—重弹—泣下"，把音乐描写、琵琶女的身世之感与自身的迁谪之悲熔铸一处；"同是天涯沦落人，相逢何必曾相识"也因此穿越千年，成为写尽人间同病相怜的不朽名句。

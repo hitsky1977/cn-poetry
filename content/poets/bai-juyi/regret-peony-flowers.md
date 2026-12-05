@@ -12,7 +12,7 @@ english: |
   Once morning's winds have blown, they surely won't survive,
   At night I gaze by lamplight, to cherish the fading red.
 chinese_simplified: |
-  惆帐阶前红牡丹，晚来唯有两枝残。
+  惆怅阶前红牡丹，晚来唯有两枝残。
   明朝风起应吹尽，夜惜衰红把火看。
 chinese_traditional: |
   惆帳階前紅牡丹，晚來唯有兩枝殘。

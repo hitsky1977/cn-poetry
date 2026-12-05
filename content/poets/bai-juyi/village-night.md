@@ -13,10 +13,10 @@ english: |
   Bright, the moon, and here below, barley flowers like snow.
 chinese_simplified: |
   霜草苍苍虫切切，村南村北行人绝。
-  独出门前望夜田，月明荞麦花如雪。
+  独出门前望野田，月明荞麦花如雪。
 chinese_traditional: |
   霜草蒼蒼蟲切切，村南村北行人絕。
-  獨出門前望夜田，月明蕎麥花如雪。
+  獨出門前望野田，月明蕎麥花如雪。
 legacy_tags:
   - "Jueju"
   - "Autumn"

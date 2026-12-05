@@ -34,30 +34,33 @@ chinese_traditional: |
   又送王孫去，萋萋滿別情。
 legacy_tags:
   - "Mid-Tang Dynasty"
-  - "Fude Shi"
   - "Grass Imagery (Cao)"
   - "Cyclical Rebirth"
   - "Resilience"
-  - "Songbie Shi"
-  - "Environmental Reclamation"
 ---
 
 ## Meaning & Analysis
 
-### The Unconquerable Root: Cyclical Rebirth, Imperial Decay, and Botanical Solidarity in Bai Juyi's "Farewell on the Ancient Plain"
+### An Examination Poem That Outgrew Its Assignment
 
-#### The Cyclical Pulse: Subverting the Rigor of Examination Verse
+Bai Juyi is said to have written *Farewell on the Ancient Plain* in his mid-teens as a practice piece in the *fu-de* (赋得) manner—a "set-topic" exercise in which a poet must write on a prescribed subject, here the grass of an ancient plain, with a farewell appended. What makes the poem remarkable is how completely it outgrows that schoolroom frame: the grass is never a mere decorative theme but the poem's governing image, and the farewell grows naturally out of it.
 
-Bai Juyi’s *Fu de gu yuan cao song bei* (赋得古原草送别)—composed when the poet was a mere sixteen-year-old prodigy—stands as a miraculous moment in literary history where a rigid bureaucratic template was transformed into a universal meditation on survival. The prefix **赋得 (fude)** indicates an examination poem, a highly institutionalized exercise where candidates were forced to compose verses based on a pre-assigned topic or line from an older text. The opening movement introduces a thick, rolling landscape: **li li yuan shang cao, yi sui yi ku rong** (离离原上草，一岁一枯荣). The binome *lili* captures the luxuriant, densely tangled height of the wild grass blanketing the ancient plain. Bai Juyi immediately establishes an unyielding biological rhythm—the grass withers and flourishes exactly once a year (*yi ku rong*). By framing nature as an eternal, repeating clock, the young poet prepares the reader for an economic reality: decay is never a permanent endpoint; it is merely the mandatory prerequisite for rebirth.
+Note the structure of the title. Its second clause, "seeing off" (送别), is held in reserve until the very last couplet. The first six lines describe the grass alone, and only at the end do we learn that all of it has been preparing a parting.
 
-#### The Invincible Undercurrent: Fire and Breath as Existential Defiance
+### The Four Couplets
 
-The core philosophical engine of the poem resides in its legendary second couplet, universally recognized as the definitive anthem of human and natural resilience: **ye huo shao bu jin, chun feng chui you sheng** (野火烧不尽，春风吹又生). The translation tracks this structural tension perfectly: "Wildfires cannot burn it to exhaustion; the spring breeze blows it back to life." Through an eco-critical and political framework, this line exposes a profound anatomical truth about the grass. The roaring autumn and winter wildfires unleashed by frontier herdsmen sweep across the topsoil, incinerating the visible leaves and stalks into ash. However, the subterranean root system—hidden deep within the earth—remains completely untouched and impregnable. The "wildfire" operates as a supreme metaphor for external trauma, political persecution, or dynastic chaos. No matter how aggressively the surface-level mechanisms of oppression attempt to liquidate the subject, the vital life force preserves its internal capital, waiting patiently for the rhythmic arrival of the spring breeze to regenerate its empire of green.
+**离离原上草，一岁一枯荣** (*li li yuan shang cao, yi sui yi ku rong*)
+"Lush, lush the grass upon the plain; once a year it withers and flourishes." The reduplicated 离离 (lili) renders the thick, spreading abundance of the grass. The line sets up the poem's central pattern—the yearly round of decay and renewal—as an unremarkable fact of nature, so that what follows can quietly build on it.
 
-#### The Green Takeover: Nature Overrunning the Infrastructure of Man
+**野火烧不尽，春风吹又生** (*ye huo shao bu jin, chun feng chui you sheng*)
+"Wildfire cannot burn it out; the spring wind blows and it lives again." This is the couplet that made the young poet's name. The fire destroys only what is visible above ground; the roots are left untouched, and the return is quiet and inevitable. The lines are read first as the plain life of the grass, but their very plainness gives them force—they state a patient, unkillable persistence that readers have long applied to human endurance as well.
 
-The third couplet transitions from vertical biological resilience to a massive, horizontal spatial expansion: **yuan fang qin gu dao, qing cui jie huang cheng** (远芳侵古道，晴翠接荒城). The poet describes the far-off fragrance encroaching upon or invading the "ancient road" (*gu dao*), while the radiant green washes over and connects with the "ruined town" (*huang cheng*). Within the framework of spatial criticism, this couplet documents a striking ecological reclamation. The roads and walled cities are the hard, physical infrastructure of the human empire—symbols of administrative control, military mobility, and political governance. Yet, Bai Juyi displays these human monuments in a state of advanced decay ("ancient" and "ruined"). Nature, through the soft and relentless agency of grass, is actively erasing the boundaries of civilization. The wild green carpet spills across the trade routes and scales the abandoned battlements, proving that human empires are merely brief, unstable geometric interventions against the infinite, level horizon of the wild earth.
+**远芳侵古道，晴翠接荒城** (*yuan fang qin gu dao, qing cui jie huang cheng*)
+"Its far-spreading fragrance invades the ancient road; sunny green joins the ruined city." The grass now spreads sideways across the human world—over the old road and up to the deserted walls. Two words carry the couplet: 侵 ("encroaches upon") and 接 ("joins, reaches"), both quietly active, showing the grass taking possession of places that men built and then left. The "ancient road" and "ruined city" also introduce the poem's second theme—the passage of time—which will meet the personal farewell at the close.
 
-#### The Trans-Species Sympathy: The Landscape as a Container of Grief
+**又送王孙去，萋萋满别情** (*you song wang sun qu, qi qi man bie qing*)
+"Again I see my friend away; the thick grass is full of parting feeling." 王孙 (wang-sun, "prince's scion") is a set phrase drawn from the *Chu ci* for a departed noble friend—"grass, lush and green, seems to grieve for the lord who comes not back." Bai Juyi borrows it here for the friend being seen off. The thick growth (萋萋) that has filled the plain throughout now "fills" the farewell as well: the same green vitality that opened the poem becomes the very medium through which the parting is felt. The grass, described for six lines, turns out at last to have been the emotion all along.
 
-The masterpiece achieves its emotional resolution by seamlessly collapsing this grand ecological drama into an intimate human farewell: **you song wang sun qu, qi qi man bie qing** (又送王孙去，萋萋满别情). The term **王孙 (wangsun)**—originally a reference to princes or noblemen in ancient Chu literature—functions here as a general, elegant metonymy for a departing dear friend. As the traveler recedes down the grass-choked highway, the poet looks out at the overgrown wilderness and experiences a profound moment of trans-species sympathy. The thick, lush growth of the grass (*qi qi*) is no longer viewed as a detached botanical event; it is rendered as a material extension of human interiority, literally "brim-full of parting sorrow." Bai Juyi does not leave his friend alone in a cold, barren void. By showing that the road itself is wrapped in an invincible, living green carpet that survives both fire and winter, the landscape becomes a protective blanket for the journey, reassuring the exile that no matter how desolate the path ahead appears, the seeds of eventual return and reunion are already buried deep beneath the sand.
+### Why It Lasts
+
+The poem's fame rests on the second couplet, but its craft lies in the structure. Three lines of apparently impersonal description resolve, in the final couplet, into a farewell; the resilience of the grass and the persistence of feeling are made to echo one another. The poem therefore ends neither as a nature description nor as a simple valediction, but as both at once.
