@@ -4,14 +4,17 @@ title_zh: "战城南"
 poet: "li-bai"
 dynasty: "tang"
 aliases:
-  - "/libai-poetry/fighting-south-of-town.html"
+- "/libai-poetry/fighting-south-of-town.html"
 image: "https://static.cn-poetry.com/fighting-south-of-town.webp"
+form: "Yuefu"
+translator: "Xu Yuanchong"
+translation_source: "Selected Poems of Li Bai"
 english: |
   Last year we fought
   At River's source;
-  This year.
-  we fight Along its course.
-  We've washed our swords in Parthian seas off bloody stains
+  This year we fight
+  Along its course.
+  We've washed our swords in Parthian seas of bloody stains
   And grazed our horses on the grass in mountain's snow.
   For miles and miles we made campaigns
   Till weak and old our warriors grow.
@@ -22,15 +25,15 @@ english: |
   See beacon fires on the frontier!
   Still warriors fight from year to year.
   In wilderness the fighters die
-  Rider less horses neigh toward the sky；
+  Riderless horses neigh toward the sky;
   Crows pecking human entrails flee
-  And hang the mona withered tree.
+  And hang them on a withered tree.
   The blood of soldiers smears the grass.
   Without them what could generals do?
-  War is a fearful thing， alas!
-  For rulers wise.'t would be the last means resorted to.
+  War is a fearful thing, alas!
+  For rulers wise, 'twould be the last means resorted to.
 chinese_simplified: |
-  去年战，桑乾源，今年战，葱河道。
+  去年战，桑干源，今年战，葱河道。
   洗兵条支海上波，放马天山雪中草。
   万里长征战，三军尽衰老。
   匈奴以杀戮为耕作，古来唯见白骨黄沙田。
@@ -43,42 +46,43 @@ chinese_simplified: |
 chinese_traditional: |
   去年戰，桑乾源，今年戰，蔥河道。
   洗兵條支海上波，放馬天山雪中草。
-  萬里長徵戰，三軍盡衰老。
+  萬里長征戰，三軍盡衰老。
   匈奴以殺戮爲耕作，古來唯見白骨黃沙田。
   秦家築城避胡處，漢家還有烽火然。
-  烽火燃不息，徵戰無已時。
+  烽火燃不息，征戰無已時。
   野戰格鬥死，敗馬號鳴向天悲。
   烏鳶啄人腸，銜飛上掛枯樹枝。
   士卒塗草莽，將軍空爾爲。
-  乃知兵者是兇器，聖人不得已而用之。
+  乃知兵者是凶器，聖人不得已而用之。
 legacy_tags:
-  - "Gushi"
-  - "War"
-  - "Frontier"
-  - "History"
-  - "Sorrow"
+- "War"
+- "Frontier"
+- "Anti-War"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### A River of Bones: Li Bai's Cry Against Endless War
+### Endless Frontier Campaigns, Battlefield Carnage, and the Daoist Warning Against War in Li Bai's "Zhan Cheng Nan" (战城南)
 
-#### War That Never Stops Moving
+Composed around 750–751 during the late Tianbao era of the High Tang—when Emperor Xuanzong's costly military expeditions across the Pamirs into Central Asia and along the southwestern frontier exacted a heavy toll in lives—Li Bai's (701–762) *Zhan Cheng Nan* (战城南)—"Fighting in the South of the Town"—reimagines a traditional Han-dynasty *yuefu* ritual war song (*Nao Ge*, 铙歌) as an uncompromising indictment of imperial expansionism. Cast in twenty lines of irregular mixed-meter *yuefu* verse (*za yan yue fu*, 杂言乐府) alternating three-, five-, seven-, and nine-character lines, the poem reinforces its argument through three deliberate rhyme shifts: opening with heavy oblique-tone rhymes in the rising *hao* (上声十九皓) group (*dao*, 道; *cao*, 草; *lao*, 衰老) to convey the exhaustion of continuous campaigning, moving into level-tone rhymes in the *xian* (下平一先) group (*tian*, 田; *ran*, 然) across historical dynasties, and locking its final ten lines into an unbroken level-tone rhyme in the *zhi* (上平四支) group (*shi*, 时; *bei*, 悲; *zhi*, 枝; *wei*, 为; *zhi*, 之).
 
-Li Bai's *Zhan Cheng Nan* (战城南) is an ancient ballad (*gushi*) written in the old Han dynasty "Yuefu" style. It opens with a terrible rhythm that feels like marching boots: **Qu nian zhan, Sanggan yuan; jin nian zhan, Cong he dao.** (去年战，桑干源，今年战，葱河道。) "Last year we fought at the Sanggan River source; this year we fight at the Cong River." The war does not rest. It simply moves from one far corner of the empire to another, eating year after year.
+#### First Movement: Distant Campaigns from the Sanggan to the Parthian Sea
 
-#### Washing Swords in Distant Seas
+The poem opens with clipped three-character drumbeats that trace the relentless geographical stretch of frontier warfare: *qu nian zhan, sang gan yuan, jin nian zhan, cong he dao. xi bing tiao zhi hai shang bo, fang ma tian shan xue zhong cao. wan li chang zheng zhan, san jun jin shuai lao.* (去年战，桑干源，今年战，葱河道。洗兵条支海上波，放马天山雪中草。万里长征战，三军尽衰老。) — "Last year we fought at the source of the Sanggan River; this year we fight along the course of the Congling River. We washed our weapons in the waves of the Tiaozhi Sea and grazed our horses on the snow-covered grass of Mount Tian; after ten thousand *li* of ceaseless campaigns, the entire army has grown old and worn." Moving from *Sanggan yuan* (桑干源, the upper Yongding River in northern Shanxi) westward to *Conghe dao* (葱河道, the river basins of the Pamir Mountains), *Tiaozhi hai* (条支海, the Persian Gulf region), and *Tian Shan* (天山, the Celestial Mountains), Li Bai compresses decades of overreach into the stark summary *san jun jin shuai lao* (三军尽衰老).
 
-The poem then stretches the map to an almost impossible size: **Xi bing Tiaozhi hai shang bo, fang ma Tianshan xue zhong cao.** (洗兵条支海上波，放马天山雪中草。) Soldiers wash their weapons in the waves of the Tiaozhi Sea (the Persian Gulf), and graze their horses in the snow-grass of the Tianshan Mountains. These are not real battle reports; they are a poet's way of saying the empire has stretched its arms too far. Then comes the human cost: **Wan li chang zheng zhan, san jun jin shuai lao.** (万里长征战，三军尽衰老。) After ten thousand miles of marching, the whole army has grown old before its time.
+#### Second Movement: Harvests of White Bones and Unquenched Beacon Fires
 
-#### A History Written in White Bones
+Turning from immediate campaigns to centuries of border conflict, the middle lines expose the futility of purely military solutions: *xiong nu yi sha lu wei geng zuo, gu lai wei jian bai gu huang sha tian. qin jia zhu cheng bi hu chu, han jia hai you feng huo ran.* (匈奴以杀戮为耕作，古来唯见白骨黄沙田。秦家筑城避胡处，汉家还有烽火然。) — "The Xiongnu take slaughter as their plowing and sowing; from ancient times, only white bones have been seen across fields of yellow sand. Where the House of Qin built the Great Wall to ward off northern tribes, under the House of Han alarm beacons still blazed." Metaphorically equating nomad raids with farming (*yi sha lu wei geng zuo*, 以杀戮为耕作) whose sole crop is *bai gu* (白骨, bleached bones), Li Bai notes that even *Qin jia zhu cheng* (秦家筑城, the Qin Great Wall) could not prevent *feng huo ran* (烽火然, beacon fires burning—retaining *ran*, 然, as the classical orthography for *ran*, 燃).
 
-Li Bai looks back at centuries of the same story: **Xiongnu yi sha lu wei geng zuo, gu lai wei jian bai gu huang sha tian.** (匈奴以杀戮为耕作，古来唯见白骨黄沙田。) To the northern nomads, killing is their farming; and for thousands of years, the only harvest has been white bones scattered across yellow sand. He reminds us that even the Great Wall, built by the Qin to keep the enemy out, did not stop the fires: **Qin jia zhu cheng bi hu chu, Han jia hai you feng huo ran.** (秦家筑城避胡处，汉家还有烽火燃。) The Han dynasty still had to light warning fires. The wall did not end the war; it only proved that war never ends.
+#### Third Movement: Riderless Warhorses and Crows on Withered Branches
 
-#### The Field After the Battle
+Locking into its sustained *zhi* rhyme, the third movement strips away all romantic glamour through unflinching physical realism: *feng huo ran bu xi, zheng zhan wu yi shi. ye zhan ge dou si, bai ma hao ming xiang tian bei. wu yuan zhuo ren chang, xian fei shang gua ku shu zhi. shi zu tu cao mang, jiang jun kong er wei.* (烽火燃不息，征战无已时。野战格斗死，败马号鸣向天悲。乌鸢啄人肠，衔飞上挂枯树枝。士卒涂草莽，将军空尔为。) — "Beacon fires burn without cease, and warfare knows no end. In open battle men die in hand-to-hand combat, while defeated warhorses neigh mournfully toward the sky; crows and kites peck at human entrails and fly up to drape them over withered branches. Common soldiers smear the wild grass with their blood, while generals achieve nothing for all their striving." Rather than celebrating martial glory, the visceral sequence—*bai ma hao ming* (败马号鸣), *wu yuan zhuo ren chang* (乌鸢啄人肠), and *shi zu tu cao mang* (士卒涂草莽)—exposes the human cost borne by rank-and-file troops for hollow ambitions (*jiang jun kong er wei*, 将军空尔为).
 
-The poem then shows us what the battlefield really looks like: **Ye zhan ge dou si, bai ma hao ming xiang tian bei. Wu yuan zhuo ren chang, xian fei shang gua ku shu zhi.** (野战格斗死，败马号鸣向天悲。乌鸢啄人肠，衔飞上挂枯树枝。) Men die in the wild grass. Their horses stand over them, crying to the sky. Crows and kites peck at their bodies, carrying intestines up to hang on bare branches. It is not a heroic death; it is meat left for birds. The soldiers become mud and grass; the generals win nothing: **Shi zu tu cao mang, jiang jun kong er wei.** (士卒涂草莽，将军空尔为。) The men are smeared into the weeds, and the generals have achieved nothing but emptiness.
+#### Closing Movement: Weapons as Ominous Instruments
 
-#### The Final Warning
+In the final couplet, visceral horror distills into calm, authoritative moral judgment: *nai zhi bing zhe shi xiong qi, sheng ren bu de yi er yong zhi.* (乃知兵者是凶器，圣人不得已而用之。) — "Thus we know that weapons are instruments of ill omen, which a wise ruler employs only when there is no other choice." Drawing directly on Chapter 31 of the *Dao De Jing* (*bing zhe bu xiang zhi qi... bu de yi er yong zhi*, 兵者不祥之器……不得已而用之), Li Bai closes with a timeless warning that frames defensive restraint as the true mark of statesmanship.
 
-After all this horror, Li Bai speaks one quiet line of truth: **Nai zhi bing zhe shi xiong qi, sheng ren bu de yi er yong zhi.** (乃知兵者是凶器，圣人不得已而用之。) "Then we know: weapons are tools of evil. The wise ruler only uses them when there is no other choice." It sounds like a lesson from a book, but coming after the images of bones and birds, it feels like a scream wrapped in a whisper. Li Bai wrote this during the Tianbao years, when Emperor Xuanzong was sending armies again and again to distant frontiers. The poem is not just about ancient wars. It is a letter to the present, begging the emperor to look at what his glory is costing.
+### Translation Notes: Xu Yuanchong
+
+This English version is by Chinese translator Xu Yuanchong (1921–2021), published in his *Selected Poems of Li Bai*. Xu mirrors the brisk, percussive three-character phrases of the opening lines ("Last year we fought / At River's source; / This year we fight / Along its course"), identifies *Tiaozhi hai* (条支海) for English readers as "Parthian seas," and uses tight, alternating and paired end-rhymes throughout to preserve the ballad's driving momentum and solemn concluding maxim.

@@ -4,10 +4,13 @@ title_zh: "水调歌头·游览"
 poet: "huang-tingjian"
 dynasty: "song"
 aliases:
-  - "/huang-tingjian-poems/water-melody-huangtingjian.html"
+- "/huang-tingjian-poems/water-melody-huangtingjian.html"
 image: "https://static.cn-poetry.com/water-melody-huangtingjian.webp"
+form: "Ci"
+translator: "Xu Yuanchong"
+translation_source: "300 Song Lyrics"
 english: |
-  How could grass be so green?O Spring
+  How could grass be so green? O Spring
   Enters the fairy stream,
   Where countless peach blooms beam,
   And on the branch of the tree golden orioles sing.
@@ -24,8 +27,8 @@ english: |
   Who would drink up with me my spiral cup?
   I come to seek for the immortal's trace,
   Not for the rouged lips and powdered face.
-  Why should I long,long croon?
-  Drunk,I would dance downhill soon,
+  Why should I long, long croon?
+  Drunk, I would dance downhill soon,
   Followed by the bright moon.
 chinese_simplified: |
   瑶草一何碧，春入武陵溪。
@@ -40,34 +43,40 @@ chinese_traditional: |
   瑤草一何碧，春入武陵溪。
   溪上桃花無數，枝上有黃鸝。
   我欲穿花尋路，直入白雲深處，浩氣展虹霓。
-  只恐花深裏，紅露溼人衣。
+  只恐花深裏，紅露濕人衣。
   坐玉石，倚玉枕，拂金徽。
   謫仙何處？無人伴我白螺杯。
   我爲靈芝仙草，不爲朱脣丹臉，長嘯亦何爲？
   醉舞下山去，明月逐人歸。
 legacy_tags:
-  - "Heroic Style"
-  - "Nature"
-  - "Ci Lyrics"
-  - "Philosophy"
+- "Nature"
+- "Daoism"
+- "Reclusion"
+- "Northern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Existential Vertigo: Kinetic Celestial Currents, Alchemical Erasure, and the Sovereign Mind in Huang Tingjian's "Shui Diao Ge Tou"
+### Wuling Peach Blossoms, the Banished Immortal's Cup, and Moonlight Down the Mountain in Huang Tingjian's "Shui Diao Ge Tou" (水调歌头·游览)
 
-#### The Astronomical Vortex: Cosmic Scaling and the Somatic Flight
+Composed during the Northern Song period by poet and calligrapher Huang Tingjian (1045–1105) under the subtitle *Youlan* (游览, "Spring Excursion"), *Shui Diao Ge Tou* (水调歌头·游览)—"Prelude to Water Melody"—blends Daoist mountain imagery with the uninhibited spirit of High Tang poetry. Cast in the ninety-five-character *Shui Diao Ge Tou* tune pattern across two stanzas, the lyric sustains a single, buoyant level-tone rhyme throughout in Category 3 (*qi*/*wei*, 齐微) of the *Cilin Zhengyun* (*xi*, 溪; *li*, 鹂; *ni*, 霓; *yi*, 衣; *hui*, 徽; *bei*, 杯; *wei*, 为; *gui*, 归), whose bright high vowels echo the clarity of spring water and mountain air.
 
-Huang Tingjian’s *Shui Diao Ge Tou* (水调歌头·游览)—a towering monument of late Northern Song Dynasty rationalist and expansive poetics (*Haofang*)—opens by performing a violent vertical acceleration that launches human consciousness directly into the celestial gears: **Yao wang jia qing qi, zao wan xiao sheng ying.** (瑶望驾青气，早晚啸声迎。). Gaze locked onto the distant, soaring green vapors of immortal transit, the poet demands to know when his own roaring cry (*xiao sheng*) will be answered by the heavens. This macro-cosmic scale instantly shifts into a brilliant piece of kinetic, cosmic choreography: **Bu zhi jin xi he xi, neng fou yu peng xing.** (不知今夕何夕，能否驭蓬行。). The speaker experiences a complete collapse of ordinary temporal coordinates—he "knows not what night this is" (*jin xi he xi*), a state of existential vertigo that allows him to conceptually master the universe, riding the wild, drifting winds across the starry archipelago like a sovereign celestial traveler.
+#### Upper Stanza, Opening Lines: Jade Grass, Wuling Stream, and Golden Orioles
 
-#### The Alchemical Transmutation: Pulverizing the Mundane World from Above
+The upper stanza opens with a sudden burst of luminous spring color: *yao cao yi he bi, chun ru wu ling xi. xi shang tao hua wu shu, zhi shang you huang li.* (瑶草一何碧，春入武陵溪。溪上桃花无数，枝上有黄鹂。) — "How vivid green is the jade-like grass as spring enters Wuling Stream! Above the stream bloom countless peach blossoms, and on the branches sit golden orioles." Alluding directly to Tao Yuanming's *Peach Blossom Spring* (*Taohuayuan Ji*, 桃花源记) through *Wuling xi* (武陵溪), Huang Tingjian layers emerald *yao cao* (瑶草, fragrant immortal herbs), pink *tao hua* (桃花), and bright *huang li* (黄鹂, golden orioles) into an immediate vision of earthly paradise.
 
-The lyric achieves its first philosophical climax by executing a radical, optical liquidation of earthly geography and political systems: **Wo yu cheng feng gui qu, gun gun jiu zhou chen.** (我欲乘风归去，滚滚九州尘。). Standing on the precipice of cosmic transit, the poet watches the human empire fade away into a meaningless, rolling cloud of terrestrial dust (*jiuzhou chen*). Through a structuralist framework, this is an act of absolute ideological deconstruction. The grand administrative territories of the Song dynasty are flattened into an microscopic, dirty theater of transience. The text follows this erasure with an extraordinary visual configuration of night optics: **Chuang tian qu, kan guang jing, yi shi jian kai ping.** (窗天衢，看光景，一面镜开平。). The sky is treated as a vast, open architectural window (*tian qu*) where the newly uncovered moon opens up like a singular, flat bronze mirror (*jian kai ping*), polishing the consciousness clean of all worldly impurities.
+#### Upper Stanza, Closing Lines: Heroic Spirit in White Clouds and Crimson Dew
 
-#### The Paradox of Return: Temporal Decay and the Cold Reality of the Shore
+From quiet observation, the speaker turns to an urge for upward ascent tempered by delicate sensory hesitation: *wo yu chuan hua xun lu, zhi ru bai yun shen chu, hao qi zhan hong ni. zhi kong hua shen li, hong lu shi ren yi.* (我欲穿花寻路，直入白云深处，浩气展虹霓。只恐花深里，红露湿人衣。) — "I wish to thread through the blossoms in search of a path, ascending straight into the depths of white clouds where heroic spirit unfurls like a rainbow; I fear only that deep within the flowers, crimson dew will drench my robes." Balancing Mencian *hao qi* (浩气, expansive moral vigor) with the tender image of petal-tinted dew (*hong lu*, 红露), the stanza pauses between transcendence and enchantment.
 
-The structural pivot of the second stanza performs a heavy, sudden gravitational descent, forcing the cosmic mind back into the painful limits of the mortal calendar: **Qiu shui jing, chan ying luo, yu gu qing.** (秋水净，蝉影落，玉骨清。). The landscape narrows to a freezing river corridor—the autumn waters turn crystal clear, the shadow of the winter cicada falls into silence, and the poet's own body feels as cold and brittle as white jade (*yu gu qing*). This crystalline purity is instantly threatened by a realization of temporal erosion: **Mo dao jin xiao feng yue, du zhao lao gu gong.** (莫道今宵风月，独照老孤公。). The glorious moonlight does not act as a comforting aesthetic luxury; it functions as an un-feeling optical searchlight that isolates and mocks the aging, stranded scholar (*lao gu gong*), exposing a state of profound domestic and political exile.
+#### Lower Stanza, Opening Lines: Jade Stones, Golden Lute-Studs, and Seeking the Banished Immortal
 
-#### The Metaphysical Sovereign: Swallowing the Universe to Defeat Dislocation
+At the transition to the lower stanza (*guopian*, 过片), three crisp three-character phrases establish a serene mountain retreat before invoking a kindred spirit across time: *zuo yu shi, yi yu zhen, fu jin hui. zhe xian he chu? wu ren ban wo bai luo bei.* (坐玉石，倚玉枕，拂金徽。谪仙何处？无人伴我白螺杯。) — "Sitting on jade-smooth rock, leaning against a stone pillow, I brush the golden studs of my *qin*. Where is the Banished Immortal now? No one is here to share my white conch-shell cup." Referencing *jin hui* (金徽, the thirteen golden inlaid position markers on a *guqin*) and calling out to *Zhexian* (谪仙, the "Banished Immortal"—Tang poet Li Bai), Huang Tingjian laments the absence of a drinking companion equal to his *bai luo bei* (白螺杯, pearly conch-shell goblet).
 
-The masterpiece terminates by mounting a magnificent, defiant act of cognitive rebellion, completely overthrowing the misery of physical isolation through an immense alchemical expansion of the ego: **Diao chan yu, chao tian que, jiu xiao xiao sa, du zi qu lou.** (吊蝉羽，朝天阙，旧潇洒，独自去留。). While the rigid machinery of the imperial court demands passive submission, Huang Tingjian re-claims absolute personal sovereignty. He treats his own body as a light, shedding insect shell (*chan yu*) ready to fly beyond the palace gates. The lyric finishes with a supreme declaration of cosmic communion: **Huan wo dong ting chun se, cha hai ru bei sheng.** (唤我洞庭春色，插海入杯生。). The speaker commands the entire vast landscape of Dongting Lake to become his private, springtime wine, and physically "plunges the absolute ocean directly into his drinking cup" (*cha hai ru bei sheng*). The poem stands as the ultimate triumph of rationalist optimism, proving that when geopolitical exile strips the scholar of his civil power, the liberated intellect can swallow the planet whole, converting a prison shore into a personal, boundless ocean of eternal freedom.
+#### Lower Stanza, Closing Lines: Immortal Herbs, Long Whistling, and Dancing Home Under the Moon
+
+In the closing lines, the poet affirms his allegiance to spiritual purity over courtly allure and departs in joyful solitude: *wo wei ling zhi xian cao, bu wei zhu chun dan lian, chang xiao yi he wei? zui wu xia shan qu, ming yue zhu ren gui.* (我为灵芝仙草，不为朱唇丹脸，长啸亦何为？醉舞下山去，明月逐人归。) — "I came for *lingzhi* and immortal herbs, not for crimson lips and rouged cheeks—what need is there even for long, resonant whistling? Tipsy, I go dancing down the mountain, while the bright moon follows me home." Contrasting Daoist *lingzhi xian cao* (灵芝仙草) with worldly *zhu chun dan lian* (朱唇丹脸), and moving beyond the Wei-Jin recluse habit of *chang xiao* (长啸, prolonged whistling), Huang Tingjian closes by echoing Li Bai's famous line *shan yue sui ren gui* (山月随人归), turning the mountain moon itself into his faithful companion.
+
+### Translation Notes: Xu Yuanchong
+
+This English version is by Chinese translator Xu Yuanchong (1921–2021), published in his *300 Song Lyrics*. Xu mirrors the varied line lengths and brisk internal rhymes of the *Shui Diao Ge Tou* pattern ("fairy stream" / "blossoms beam" / "orioles sing"), renders *Zhexian* (谪仙) as "poet of the fairyland," and closes with a light, rhythmic cadence that matches the speaker's moonlit descent down the mountain.

@@ -4,13 +4,17 @@ title_zh: "扬州慢·淮左名都"
 poet: "jiang-kui"
 dynasty: "song"
 aliases:
-  - "/jiangkui-poems/yangzhou-tune.html"
+- "/jiangkui-poems/yangzhou-tune.html"
 image: "https://static.cn-poetry.com/jiang-kui/yangzhou-tune.webp"
+form: "Ci"
+translator: "Xu Yuanchong"
+translation_source: "300 Song Lyrics"
 english: |
-  On Winter Solstice in 1127,I passed Yangzhou.It turned fine after one night of snow.I saw the fieldsovergrown with wild wheat and weeds.When I entered the ruined town,I looked around and was grieved to see green water cold and to hear sad horns blow at dusk.I felt sad and dreary to compare the present desolation with the past glory and composed the following tune which reveals the grief of a ruined country,as says my old uncle-in-law.
+  On Winter Solstice in 1176, I passed Yangzhou. It turned fine after one night of snow. I saw the fields overgrown with wild wheat and weeds. When I entered the ruined town, I looked around and was grieved to see green water cold and to hear sad horns blow at dusk. I felt sad and dreary to compare the present desolation with the past glory and composed the following tune which reveals the grief of a ruined country, as says my old uncle-in-law.
+
   In the famous town east of River Huai
   And scenic spot of Bamboo West,
-  Breaking my journey,I alight for a short rest.
+  Breaking my journey, I alight for a short rest.
   In breeze the splendid three-mile road did I pass by.
   'Tis now o'ergrown with wild green wheat and weeds.
   Since Southern shore was overrun by Jurchen steeds,
@@ -34,9 +38,9 @@ english: |
 chinese_simplified: |
   淳熙丙申至日，予过维扬。夜雪初霁，荠麦弥望。入其城，则四顾萧条，寒水自碧，暮色渐起，戍角悲吟。予怀怆然，感慨今昔，因自度此曲。千岩老人以为有“黍离”之悲也。
   淮左名都，竹西佳处，解鞍少驻初程。
-  过春风十里。尽荠麦青青。
+  过春风十里，尽荠麦青青。
   自胡马窥江去后，废池乔木，犹厌言兵。
-  渐黄昏，清角吹寒。都在空城。
+  渐黄昏，清角吹寒，都在空城。
   杜郎俊赏，算而今、重到须惊。
   纵豆蔻词工，青楼梦好，难赋深情。
   二十四桥仍在，波心荡、冷月无声。
@@ -44,36 +48,46 @@ chinese_simplified: |
 chinese_traditional: |
   淳熙丙申至日，予過維揚。夜雪初霽，薺麥彌望。入其城，則四顧蕭條，寒水自碧，暮色漸起，戍角悲吟。予懷愴然，感慨今昔，因自度此曲。千巖老人以爲有「黍離」之悲也。
   淮左名都，竹西佳處，解鞍少駐初程。
-  過春風十里。盡薺麥青青。
+  過春風十里，盡薺麥青青。
   自胡馬窺江去後，廢池喬木，猶厭言兵。
-  漸黃昏，清角吹寒。都在空城。
+  漸黃昏，清角吹寒，都在空城。
   杜郎俊賞，算而今、重到須驚。
   縱豆蔻詞工，青樓夢好，難賦深情。
   二十四橋仍在，波心蕩、冷月無聲。
   念橋邊紅藥，年年知爲誰生。
 legacy_tags:
-  - "Nostalgia"
-  - "Melancholy"
-  - "Ci Lyrics"
-  - "War"
+- "Yangzhou"
+- "War"
+- "Nostalgia"
+- "Southern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Topography of Ruin: Chronotopic Dislocation, Acoustic Void, and the Architectural Scar in Jiang Kui's "Yangzhou Man"
+### Overgrown Streets, Garrison Horns, and Silent Moonlight in Jiang Kui's "Yangzhou Man" (扬州慢·淮左名都)
 
-#### The Dislocated Capital: Military Vectors and the Phantom Highway
+Composed on the Winter Solstice of 1176 (*Chunxi bingshen*, 淳熙丙申) by Southern Song poet-composer Jiang Kui (c. 1155–1221), *Yangzhou Man* (扬州慢·淮左名都)—"Slow Tune of Yangzhou"—records the poet's stunned sorrow upon entering Yangzhou fifteen years after the devastating Jurchen invasion of 1161 under Jin ruler Wanyan Liang. Preserved with Jiang Kui's original *gongche* musical notation in his *Baishi Daoren Gequ* (白石道人歌曲), this ninety-eight-character *manci* (慢词, slow-tempo *ci* lyric) is one of the earliest and finest self-composed tunes (*ziduqu*, 自度曲) in Chinese literary history. Sustained throughout both stanzas by a single, resonant level-tone rhyme in Category 11 (*geng*/*qing*/*zheng*, 庚青蒸) of the *Cilin Zhengyun* (*cheng*, 程; *qing*, 青; *bing*, 兵; *cheng*, 城; *jing*, 惊; *qing*, 情; *sheng*, 声; *sheng*, 生), the melody moves with measured dignity from historical shock to quiet, lingering elegy.
 
-Jiang Kui’s *Yangzhou Man* (扬州慢·淮左名都)—composed in the winter of 1176 AD during his visit to the devastated metropolis of Yangzhou—opens by projecting a severe tension between legendary administrative majesty and current geopolitical desolation: **Huai zuo ming du, zhu tou jia jing, jie an jing shen chu fu.** (淮左名都，竹西佳处，解鞍少驻初程。). The city is historically labeled as the "famous capital of the Huai region" and a lush sanctuary of bamboo orchards (*zhuxi*), yet the speaker's first somatic action is to "unbuckle his saddle" (*jie an*) amidst an landscape of absolute chaos. This tension instantly collapses into a sweeping geographical survey of the post-war highway: **Guo chun feng shi li, jin ji mu、ji mu qi qing.** (过春风十里，尽荠麦、青青。). The "ten miles of spring breeze"—Du Mu's famous Tang Dynasty poetic marker for Yangzhou's absolute sensory and erotic luxury—has been completely liquidated. In its place, the poet records an unbroken, aggressive monoculture of wild shepherd's purse and wheat growing over the ruins (*ji mai qingqing*). Through a structuralist framework, nature has reclaimed and buried human history, transforming a bustling commercial highway into a flat, silent botanical graveyard.
+#### The Prose Preface: Winter Snow and the Grief of "Shuli"
 
-#### The Institutionalized Trauma: The Sound of the Horn and Spatial Alienation
+Jiang Kui opens with a concise, crystalline prose preface (*xiaoxu*, 小序) that sets the scene and frames the lyric's moral weight: *chun xi bing shen zhi ri, yu guo wei yang. ye xue chu ji, ji mai mi wang... qian yan lao ren yi wei you "shu li" zhi bei ye.* (淳熙丙申至日，予过维扬。夜雪初霁，荠麦弥望……千岩老人以为有“黍离”之悲也。) — "On the Winter Solstice of 1176, I passed through Weiyang [Yangzhou]. Night snow had just cleared, and wild shepherd's purse and wheat stretched as far as the eye could see... The Old Man of Thousand Crags remarked that it carried the grief of 'Drooping Millet.'" Citing the praise of his mentor and uncle-in-law Xiao Dezao (萧德藻, styled Qianyan Laoren), Jiang Kui links his lyric to *Shuli* (黍离, *Classic of Poetry*, *Mao* 65), in which a Zhou official weeps over millet growing amidst the ruined palaces of the fallen Western Zhou capital.
 
-The first stanza concludes by introducing a terrifying acoustic vector that codifies the permanent military occupation and structural collapse of the Southern Song borderlands: **Zi hu ma kui jiang, fei chi kong luan, fei bing yan bing.** (自胡马窥江去后，废池乔木，犹厌言兵。). Ever since the Jurchen "barbarian horses" (*hu ma*) advanced to the Yangtze River during the catastrophic invasions of 1161 AD, the local geography has been permanently traumatized. The "abandoned ponds and ancient trees" (*fei chi qiao mu*) are described through a radical pathetic fallacy—they "still loathe any mention of warfare" (*you yan yan bing*). This spatial alienation achieves its peak at nightfall: **Chuang chan han jiao. Sui chao ming qing, xiao jiao qing leng.** (渐黄昏，清角吹寒，都在空城。). The sharp, icy wail of the military horn (*qing jiao*) rings out through the twilight, echoing exclusively inside an "empty city" (*kong cheng*). The horn does not offer civic protection; it acts as an acoustic clock that marks the total eviction of human life from the municipal center, trapping the speaker inside a cold, resonant cage of dynastic defeat.
+#### Upper Stanza, Opening Lines: A Famed Capital Choked with Wild Wheat
 
-#### The Mnemonic Ruin: Du Mu's Ghost and the Bankruptcy of Elegant Style
+The lyric proper begins by contrasting Yangzhou's storied reputation with what actually meets the traveler's eyes: *huai zuo ming du, zhu xi jia chu, jie an shao zhu chu cheng. guo chun feng shi li, jin ji mai qing qing.* (淮左名都，竹西佳处，解鞍少驻初程。过春风十里，尽荠麦青青。) — "Famed metropolis east of the Huai River, scenic retreat of Bamboo West, I unsaddle to pause briefly on the first stage of my journey. Passing along the ten-mile road of spring breezes, all I see is green shepherd's purse and wild wheat." Alluding to Late Tang poet Du Mu's celebration of *Zhuxi* (竹西, Bamboo West Pavilion) and *chun feng shi li* (春风十里, "ten miles of spring breeze along the Yangzhou road"), Jiang Kui pivots on the lead-in verb *guo* (过, passing by) to reveal commercial avenues reduced to wild, untended fields.
 
-The structural pivot of the second stanza stages a direct, agonizing intertextual dialogue with the ghost of Tang Dynasty poetics, deconstructing the absolute failure of literature to heal historical ruin: **Du Lang jun shu, suan chong lai、shou chang nan qing.** (杜郎俊赏，算重来、重记难成。). The poet summons Du Mu (*Du Lang*)—the preeminent architect of Yangzhou's literary myth—and claims that even if his brilliant spirit were to return, his "elegant appreciation" would completely break down; he would find it impossible to compose new verses or recognize his old haunts (*nan cheng*). Jiang Kui performs a profound act of literary criticism. He implies that the scale of the Southern Song's historical trauma is so radical that it has completely bankrupt the traditional romantic vocabulary of the past. The classic lines about "girdles of silk" and "dreaming of chamber girls" are rendered entirely useless, exposing a deep psychological fracture where the old forms can no longer process the raw horror of contemporary ruins.
+#### Upper Stanza, Closing Lines: War-Weary Trees and Cold Horns in an Empty City
 
-#### The Architectural Scar: Cold Moonlight and the Silent Collapse of Intimacy
+Moving from outward desolation to lingering collective trauma, the upper stanza closes at dusk: *zi hu ma kui jiang qu hou, fei chi qiao mu, you yan yan bing. jian huang hun, qing jiao chui han, dou zai kong cheng.* (自胡马窥江去后，废池乔木，犹厌言兵。渐黄昏，清角吹寒，都在空城。) — "Ever since northern warhorses peered across the Yangzi and withdrew, ruined ponds and towering old trees still loathe any mention of war. Gradually twilight falls; crisp military horns blow chill notes, all echoing within an empty city." Referring to the 1161 Jin advance to the north bank of the Yangzi (*hu ma kui jiang*, 胡马窥江), Jiang Kui endows *fei chi qiao mu* (废池乔木, abandoned gardens and ancient trees) with human memory, before letting the solitary bugle (*qing jiao*, 清角) ring out across *kong cheng* (空城, an emptied city).
 
-The masterpiece arrives at its immortal, world-historical aesthetic climax by executing a final, devastating visual alignment of cold space and dead romance: **Twenty-four qiao reng zai, bo xin dang、leng yue wu sheng. Nian qiao bian hong yao, nian nian sheng, zhi wei shui sheng.** (二十四桥仍在，波心荡、冷月无声。念桥边红药，年年知为谁生。). The famous "Twenty-Four Bridges"—the historical epicenter of courtesan culture and musical brilliance—remain physically standing as empty architectural scars across the water. Yet, their performance is dead. The water ripples idly at the center of the lake (*bo xin dang*), reflecting a "cold moon" that is entirely "voiceless and silent" (*leng yue wu sheng*). Beneath this dead lunar light, the brilliant red medicinal peonies (*hong yao*) beside the bridge continue to sprout and bloom year after year (*nian nian sheng*). This botanical persistence is the ultimate index of cosmic horror. The flowers execute their luxurious crimson display in an absolute human void, asking an unanswerable question: "For whom do they bloom?" The poem stands as an unassailable monument to **清刚 (Qinggang — crisp, skeletal clarity)** aesthetics, proving that when military catastrophe empties the human world, nature's beauty is converted into a terrifying, automated theater of isolation, leaving the broken traveler to watch the eternal return of spring across a landscape of absolute death.
+#### Lower Stanza, Opening Lines: Du Mu's Ghost and the Limits of Romantic Verse
+
+At the transition to the lower stanza (*guopian*, 过片), Jiang Kui summons the literary patron saint of Yangzhou to measure the chasm between Tang splendor and Southern Song ruin: *du lang jun shang, suan er jin, chong dao xu jing. zong dou kou ci gong, qing lou meng hao, nan fu shen qing.* (杜郎俊赏，算而今、重到须惊。纵豆蔻词工，青楼梦好，难赋深情。) — "Even Du Mu with his refined aesthetic taste—reckon that if he returned today, he would surely be startled. Though his verses on the cardamom bud were finely wrought and his dreams of the blue-curtained mansions fond, he could scarcely compose words equal to this deep sorrow." Referencing Du Mu's famous Yangzhou lines on a young courtesan like a cardamom blossom (*doukou ci gong*, 豆蔻词工) and his ten-year "Yangzhou dream" (*qinglou meng hao*, 青楼梦好), Jiang Kui suggests that the graceful conventions of Tang romantic poetry fall short before the gravity of dynastic loss.
+
+#### Lower Stanza, Closing Lines: Silent Moonlight Over Twenty-Four Bridges and Crimson Peonies
+
+The closing lines distill civic tragedy into two unforgettable images of enduring beauty without human witness: *er shi si qiao reng zai, bo xin dang, leng yue wu sheng. nian qiao bian hong yao, nian nian zhi wei shui sheng.* (二十四桥仍在，波心荡、冷月无声。念桥边红药，年年知为谁生。) — "The Twenty-Four Bridges still remain, while in the heart of the ripples a cold moon sways without a sound. Think of the red peonies beside the bridges—year after year, for whom do they know to bloom?" Recalling Du Mu's moonlit *Ershisi Qiao* (二十四桥, Twenty-Four Bridges), Jiang Kui combines visual motion (*bo xin dang*, rippling water) with uncanny stillness (*leng yue wu sheng*, a soundless cold moon), and ends with Yangzhou's celebrated *hong yao* (红药, crimson herbaceous peonies) blooming faithfully each spring in an empty city.
+
+### Translation Notes: Xu Yuanchong
+
+This English version is by Chinese translator Xu Yuanchong (1921–2021), published in his *300 Song Lyrics*. Xu translates both Jiang Kui's prose preface (rendering *Qianyan Laoren*, 千岩老人, as "my old uncle-in-law," reflecting Xiao Dezao's familial relationship to Jiang Kui) and the two stanzas in crisp, rhymed English verse, converting *shi li* (十里) into "three-mile" to approximate the physical distance while preserving the elegiac cadence of the closing question.
