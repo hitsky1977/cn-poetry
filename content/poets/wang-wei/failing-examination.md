@@ -4,11 +4,13 @@ title_zh: "送綦毋潜落第还乡"
 poet: "wang-wei"
 dynasty: "tang"
 aliases:
-  - "/wangwei-poems/failing-examination.html"
+- "/wangwei-poems/failing-examination.html"
 image: "https://static.cn-poetry.com/failing-examination.webp"
 form: "5-char Ancient"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   In a happy reign there should be no hermits;
   The wise and able should consult together....
@@ -19,7 +21,7 @@ english: |
   ...To spend the Day of No Fire on one of the southern rivers,
   You have mended your spring clothes here in these northern cities.
   I pour you the farewell wine as you set out from the capital --
-  Soon I shall be left behind here by my bosomfriend.
+  Soon I shall be left behind here by my bosom friend.
   In your sail-boat of sweet cinnamon-wood
   You will float again toward your own thatch door,
   Led along by distant trees
@@ -29,48 +31,51 @@ english: |
 chinese_simplified: |
   圣代无隐者，英灵尽来归。
   遂令东山客，不得顾采薇。
-  既至君门远，孰云吾道非。
+  既至金门远，孰云吾道非。
   江淮度寒食，京洛缝春衣。
-  置酒临长道，同心与我违。
+  置酒长安道，同心与我违。
   行当浮桂棹，未几拂荆扉。
   远树带行客，孤城当落晖。
   吾谋适不用，勿谓知音稀。
 chinese_traditional: |
   聖代無隱者，英靈盡來歸。
   遂令東山客，不得顧采薇。
-  既至金門遠，孰雲吾道非。
+  既至金門遠，孰云吾道非。
   江淮度寒食，京洛縫春衣。
   置酒長安道，同心與我違。
   行當浮桂棹，未幾拂荊扉。
   遠樹帶行客，孤城當落暉。
   吾謀適不用，勿謂知音稀。
 legacy_tags:
-  - "Old Style Verse"
-  - "Examination"
-  - "Consolation"
-  - "Reclusion"
+- "Farewell"
+- "Examination"
+- "Consolation"
+- "Reclusion"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Political Economy of the Examination: The Imperial Co-optation of Reclusion, the Spatial Pathology of the Failed Candidate, and the Consolation of the Confidant in Wang Wei's "To Qiwu Qian Bound Home After Failing In An Examination"
+### Unfulfilled Ambition, Journeying Homeward, and Lasting Sympathy in Wang Wei's "Song Qiwu Qian Luo Di Huan Xiang" (送綦毋潜落第还乡)
 
-#### The Imperial Vacuum: The Absorption of the Reclusive Elite and the Prohibition of Withdrawal
+Composed during the High Tang period by Wang Wei (c. 701–761), "Song Qiwu Qian Luo Di Huan Xiang" (送綦毋潜落第还乡)—"To Qiwu Qian Bound Home After Failing In An Examination"—bids farewell to his friend Qiwu Qian (a Jiangnan scholar who returned south after an unsuccessful civil service examination prior to passing the *jinshi* degree in 726). Written in the eighty-character five-character old-style verse form (*wu yan gu shi*, 五言古诗), the poem sustains a single level-tone rhyme across all eight couplets in the *wei* (微) group (*gui*, 归; *wei*, 薇; *fei*, 非; *yi*, 衣; *wei*, 违; *fei*, 扉; *hui*, 晖; *xi*, 稀). Combining the unforced flow of ancient-style verse with balanced middle couplets, the poem consoles a disappointed friend with warmth, dignity, and quiet confidence.
 
-Wang Wei's *Song Qiwu Qian Luo Di Huan Xiang* (送綦毋潜落第还乡)—a pentasyllabic old-style verse (*wuyan gushi*) that functions as a political X-ray of the High Tang examination state—opens with an imperial axiom that liquidates the autonomy of the reclusive subject: **Sheng dai wu yin zhe, ying ling jin lai gui.** (圣代无隐者，英灵尽来归。). In this "sage era" (*sheng dai*), there are "no recluses" (*wu yin zhe*) because the "heroic spirits" (*ying ling*) have all "come to return" (*lai gui*) to the imperial center. The poem thus diagnoses the Tang examination system not as a neutral meritocratic filter but as a totalizing vacuum that sucks all intellectual talent into the bureaucratic apparatus. The consequence is immediate and brutal: **Sui ling Dong shan ke, bu de gu cai wei.** (遂令东山客，不得顾采薇。). The "Dongshan guest" (*Dong shan ke*)—the archetype of the noble recluse embodied by Xie An—can no longer "turn to look at the gathering of ferns" (*gu cai wei*), the material practice of hermitage associated with Boyi and Shuqi. The state has monopolized the moral economy of withdrawal; reclusion is no longer a virtuous alternative but a structural impossibility.
+#### Opening and Second Couplets: Talent Called to Court Over Mountain Reclusion
 
-#### The Spatial Pathology of the Failed Candidate: The Proximity of the Gate and the Defense of the Way
+The first four lines praise the enlightened age that drew Qiwu Qian out of rural retirement to seek public service: *sheng dai wu yin zhe, ying ling jin lai gui. sui ling dong shan ke, bu de gu cai wei.* (圣代无隐者，英灵尽来归。遂令东山客，不得顾采薇。) — "In a sage reign there are no hidden recluses, for gifted spirits all come to serve the court. Thus a guest of Eastern Mountain could no longer linger over gathering wild ferns." Alluding to the Eastern Jin statesman Xie An's retreat at *dong shan* (东山, Eastern Mountain) and the Shang loyalists Boyi and Shuqi's *cai wei* (采薇, gathering mountain ferns in principled withdrawal), Wang Wei frames his friend's entry into the capital examinations as an honorable response to a flourishing era rather than worldly ambition.
 
-The poem's second movement exposes the cruel spatial paradox of the examination failure: **Ji zhi jun men yuan, shu yun wu dao fei.** (既至君门远，孰云吾道非。). The candidate has already arrived (*ji zhi*) at the "gate of the lord" (*jun men*), yet the gate remains "distant" (*yuan*)—a topological contradiction in which physical proximity coexists with absolute social exclusion. The rhetorical question "who says my way is wrong" (*shu yun wu dao fei*) executes a desperate epistemological defense: the failure is not a moral or intellectual deficit but a bureaucratic accident. The poem then archives the somatic cost of this spatial pursuit: **Jiang Huai du han shi, Jing Luo feng chun yi.** (江淮度寒食，京洛缝春衣。). The body of the examination candidate is distributed across the Jiang-Huai and Jing-Luo corridors, enduring the Cold Food Festival (*han shi*) in transit and sewing spring garments (*feng chun yi*) in the capital. This is not pastoral travel but the somatic archive of the examination circuit: seasonal labor, geographic dispossession, and the relentless expenditure of bodily capital in pursuit of the degree.
+#### Third and Fourth Couplets: Setbacks at the Palace Gate and Hardships on the Road
 
-#### The Ritual of Departure: The Long Road, the Heart's Betrayal, and the Aquatic Return
+Turning to the examination failure itself, the next two couplets defend Qiwu Qian's integrity while recalling his long travels between north and south: *ji zhi jin men yuan, shu yun wu dao fei. jiang huai du han shi, jing luo feng chun yi.* (既至金门远，孰云吾道非。江淮度寒食，京洛缝春衣。) — "Having arrived, the Golden Gate still proved distant—yet who can say our principles are wrong? Along the Yangzi and Huai you passed the Cold Food Festival; in Chang'an and Luoyang you mended your spring clothes." Referring to *jin men* (金门, the Han-dynasty Golden Horse Gate, a traditional metonym for the imperial court—recorded as *jun men*, 君门, "the sovereign's gate," in early anthologies such as the *Quan Tangshi* and *Wenyuan Yinghua*), Wang Wei insists in *shu yun wu dao fei* (孰云吾道非) that institutional rejection does not invalidate moral or literary worth. The tightly parallel fourth couplet traces the human cost of the examination circuit across *jiang huai* (江淮, the southern river plains) during *han shi* (寒食, the spring Cold Food Festival) and *jing luo* (京洛, the twin capitals Chang'an and Luoyang).
 
-The poem shifts from political diagnosis to the performative geometry of farewell: **Zhi jiu lin chang dao, tong xin yu wo wei.** (置酒临长道，同心与我违。). Wine is "placed" (*zhi*) beside the "long road" (*chang dao*), transforming the highway into an altar of departure. The "heart of the same mind" (*tong xin*)—the intimate bond between poet and candidate—now "violates" (*wei*) the speaker, the term carrying the full force of betrayal and structural separation. The candidate's return is then mapped as a topological inversion from public to private space: **Hang dang fu gui zhao, wei ji fu jing fei.** (行当浮桂棹，未几拂荆扉。). He will "soon float the cassia oars" (*fu gui zhao*), a nautical image of elegant but defeated retreat, and "before long brush the thornwood gate" (*fu jing fei*), re-entering the domestic enclosure from which the examination had extracted him. The old-style verse thus documents the full bureaucratic cycle: extraction, examination, exclusion, and forced re-domestication.
+#### Fifth and Sixth Couplets: Farewell Wine on the Capital Road and the Return Boat
 
-#### The Visual Dissolution: The Tree as Escort and the Village as Solar Terminal
+The fifth and sixth couplets shift from past exertion to the moment of parting and the homeward voyage ahead: *zhi jiu chang an dao, tong xin yu wo wei. xing dang fu gui zhao, wei ji fu jing fei.* (置酒长安道，同心与我违。行当浮桂棹，未几拂荆扉。) — "Setting out wine along the Chang'an road, a kindred spirit parts from me. Soon you will float away with oars of cassia wood, and before long brush open your rustic bramble gate." Pouring farewell cups beside *chang an dao* (长安道, the highway leading out of Chang'an—also transmitted as *lin chang dao*, 临长道, "beside the long road"), the speaker watches a *tong xin* (同心, kindred mind) depart toward *gui zhao* (桂棹, a light cassia-wood boat) and *jing fei* (荆扉, a simple country cottage gate), turning a political disappointment into a graceful return to familiar waters.
 
-The poem's visual register collapses into a terminal landscape that absorbs the departing body: **Yuan shu dai xing ke, gu cun dang luo hui.** (远树带行客，孤村当落晖。). The "distant trees" (*yuan shu*) "carry away" (*dai*) the traveling guest (*xing ke*), the vegetal world assuming the kinetic agency of escort and disappearance. The "solitary village" (*gu cun*) "faces" (*dang*) the "setting sun" (*luo hui*), establishing a chromatic and thermal terminus in which the village becomes the final receptor of solar decline. This is not a scenic postcard but a phenomenological dissolution: the candidate's body is progressively absorbed by the landscape—first seized by the trees, then deposited before the village, finally dissolved into the horizontal light of dusk. The visual field enacts the social erasure that the examination system has already performed.
+#### Seventh and Eighth Couplets: Distant Trees at Sunset and the Rare Confidant
 
-#### The Consolation of the Confidant: The Rationalization of Failure and the Economy of Rare Friendship
+The closing four lines widen outward into a tranquil landscape before ending on a note of steadfast friendship: *yuan shu dai xing ke, gu cheng dang luo hui. wu mou shi bu yong, wu wei zhi yin xi.* (远树带行客，孤城当落晖。吾谋适不用，勿谓知音稀。) — "Distant trees escort the departing traveler; a lone walled town faces the setting sun. Your plans merely happen not to be used right now—do not say that true understanding friends are few." In the spare imagery of *yuan shu dai xing ke* (远树带行客, distant trees seeming to guide the traveler along the horizon) and *gu cheng dang luo hui* (孤城当落晖, a solitary town bathed in evening light), the parting figure gradually recedes into twilight. The final couplet invokes *zhi yin* (知音, one who truly hears the music, from the classical story of Bo Ya and Zhong Ziqi) to assure Qiwu Qian that temporary neglect at court leaves his worth—and the esteem of his peers—undiminished.
 
-The poem executes its final ideological maneuver by offering a consolation that is simultaneously a confession: **Wu mou shi bu yong, wu wei zhi yin xi.** (吾谋适不用，勿谓知音稀。). "My strategy was merely not employed" (*wu mou shi bu yong*)—the speaker ventriloquizes the candidate's voice, or perhaps speaks his own hidden biography, framing the failure as a contingent administrative oversight rather than a metaphysical judgment. The imperative "do not say that confidants are rare" (*wu wei zhi yin xi*) introduces the final economy of the poem: in a world where the state has monopolized talent and the examination gate has closed, the only remaining currency is the rare friendship (*zhi yin*) that survives the wreckage of bureaucratic ambition. The old-style verse completes its architectural arc: from the imperial vacuum that prohibits reclusion, through the spatial pathology of the failed candidate, past the ritual of departure and the visual dissolution of the body, into the final, fragile consolation that the unexamined life may still possess the density of true friendship.
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner renders the ancient-style verse into unrhymed, natural English cadence, following the *jin men* (金门, "Gate of Gold") and *chang an dao* (长安道, "from the capital") readings and using ellipses (`....`) to mark the transitions between courtly ideals, travel hardships, and parting encouragement. He closes by translating *zhi yin* (知音) as "hear high music," preserving the classical musical metaphor for deep mutual understanding.
