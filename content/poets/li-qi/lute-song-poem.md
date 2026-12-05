@@ -4,11 +4,13 @@ title_zh: "琴歌"
 poet: "li-qi"
 dynasty: "tang"
 aliases:
-  - "/liqi-poetry/lute-song-poem.html"
+- "/liqi-poetry/lute-song-poem.html"
 image: "https://static.cn-poetry.com/lute-song-poem.webp"
 form: "7-char Ancient"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   Our host, providing abundant wine to make the night mellow,
   Asks his guest from Yangzhou to play for us on the lute.
@@ -28,35 +30,43 @@ chinese_simplified: |
   清淮奉使千余里，敢告云山从此始。
 chinese_traditional: |
   主人有酒歡今夕，請奏鳴琴廣陵客。
-  月照城頭烏半飛，霜悽萬樹風入衣。
+  月照城頭烏半飛，霜凄萬木風入衣。
   銅爐華燭燭增輝，初彈淥水後楚妃。
   一聲已動物皆靜，四座無言星欲稀。
   清淮奉使千餘里，敢告雲山從此始。
 legacy_tags:
-  - "Gushi"
-  - "Music"
-  - "Friendship"
-  - "Autumn"
-  - "Solitude"
-  - "Journey"
+- "Music"
+- "Guqin"
+- "Farewell"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### One Note That Stops the Night: Li Qi's Song of the Lute
+### Candlelight, Ancient Melodies, and a Departure for the Huai River in Li Qi's "Qin Ge" (琴歌)
 
-#### Wine, Moon, and a Guest from Guangling
+Composed during the High Tang period by Li Qi (c. 690–751), *Qin Ge* (琴歌)—"A Lute Song"—captures an evening farewell banquet held before an official journey along the Huai River. Written in ten lines of seven-character ancient verse (*qi yan gu shi*, 七言古诗), the poem shifts its rhyme three times to pace the evening's movement: opening with a brisk entering-tone (*ru sheng*, 入声) couplet in the *mo* (入声十一陌) group (*xi*, 夕; *ke*, 客), transitioning into six lines sustained by a resonant level-tone rhyme in the *wei* (上平五微) group (*fei*, 飞; *yi*, 衣; *hui*, 辉; *fei*, 妃; *xi*, 稀) as music holds the hall spellbound until dawn, and closing on a reflective rising-tone (*shang sheng*, 上声) couplet in the *zhi* (上声四纸) group (*li*, 里; *shi*, 始).
 
-Li Qi's *Qin Ge* (琴歌) is a seven-character ancient verse (*gushi*) written around 745 CE, on the eve of a journey to Qinghuai. The poet was at a farewell banquet when the host called for music. The poem opens with a warm invitation: **Zhu ren you jiu huan jin xi, qing zou ming qin Guang ling ke.** (主人有酒欢今夕，请奏鸣琴广陵客。) The host has wine; tonight we celebrate. He asks the guest from Guangling (Yangzhou) to play the lute. The word "huan" (欢) sets a joyful tone, but the night outside will soon turn cold.
+#### First Couplet: Evening Wine and a Guest from Guangling
 
-#### Frost on the Trees, Wind in the Clothes
+The opening couplet introduces host, occasion, and performer with effortless warmth: *zhu ren you jiu huan jin xi, qing zou ming qin guang ling ke.* (主人有酒欢今夕，请奏鸣琴广陵客。) — "Our host has fine wine to gladden tonight's gathering, and invites the guest from Guangling to play the resonant *qin*." Calling the musician *guang ling ke* (广陵客, a visitor from Guangling, modern Yangzhou—famed in Chinese musical lore through the legendary *Guangling San* tradition) signals at once that the performance will be no ordinary banquet accompaniment.
 
-Before the music begins, the poet looks out at the autumn night: **Yue zhao cheng tou wu ban fei, shuang qi wan shu feng ru yi.** (月照城头乌半飞，霜凄万树风入衣。) Moonlight touches the city walls; crows fly up in half-formed flocks. Frost makes ten thousand trees shiver, and the wind cuts through the clothes. The scene is cold and quiet, a perfect empty stage for what is about to happen. Then the room is warmed by light: **Tong lu hua zhu zhu zeng hui, chu tan Lu shui hou Chu fei.** (铜炉华烛烛增辉，初弹渌水后楚妃。) A copper stove glows, flowery candles brighten the hall, and the musician begins with "The Green Water," followed by "The Queen of Chu." These are ancient qin melodies—one clear and gentle, the other deep and sorrowful.
+#### Second Couplet: Moonlight on the Ramparts and Frost-Chilled Trees
 
-#### The Sound That Stops the World
+Before the first note sounds, the second couplet steps outside to establish the crisp autumn night surrounding the hall: *yue zhao cheng tou wu ban fei, shuang qi wan mu feng ru yi.* (月照城头乌半飞，霜凄万木风入衣。) — "Moonlight shines on the city wall where crows stir half in flight; frost chills ten thousand trees, and night wind pierces our robes." Pairing startled roosting crows (*wu ban fei*, 乌半飞) with frost-bitten woods (*shuang qi wan mu*, 霜凄万木—also recorded in early editions as *wan shu*, 万树), Li Qi uses the cold silence outdoors to frame the intimacy within.
 
-Then the miracle happens: **Yi sheng yi dong wu jie jing, si zuo wu yan xing yu xi.** (一声已动物皆静，四座无言星欲稀。) One note moves through the air, and everything goes still. The guests fall silent. Even the stars seem to fade, as if the sky itself is listening. Li Qi does not describe the music with adjectives. He describes what the music does to the world around it. The silence is louder than any sound. Time stops. The frost, the wind, the departing journey—all disappear for a moment inside the circle of the lute.
+#### Third Couplet: Copper Brazier, Painted Candles, and Classic Qin Airs
 
-#### A Goodbye to the Road, a Hello to the Mountains
+Returning indoors, the third couplet warms the visual scene just as the musician begins his repertoire: *tong lu hua zhu zhu zeng hui, chu tan lü shui hou chu fei.* (铜炉华烛烛增辉，初弹渌水后楚妃。) — "A bronze brazier and ornate candles double their glow; first he plucks 'Green Water,' and then 'Lament of the Consort of Chu.'" The repeated character in *hua zhu zhu zeng hui* (华烛烛增辉, candles brightening one another's gleam) heightens the festive radiance, while the program moves from *Lüshui* (渌水, an ancient *guqin* air celebrated for its limpid, flowing clarity) to *Chufei* (楚妃, short for *Chufei Tan*, 楚妃叹, a deeply moving piece traditionally linked to Fan Ji, the wise consort of King Zhuang of Chu).
 
-When the last note fades, the poet remembers why he is here: **Qing Huai feng shi qian yu li, gan gao yun shan cong ci shi.** (清淮奉使千馀里，敢告云山从此始。) He is about to travel a thousand miles on official duty to Qinghuai. But the music has opened something in his heart. "I dare to say," he writes, "the mountains and clouds begin from this moment." The word "gan" (敢) means "I dare"—it is a quiet rebellion. He will go on the journey, but part of him has already decided to return to a life of freedom among the peaks. The lute did not just entertain the guests. It reminded the poet of what he was about to leave behind.
+#### Fourth Couplet: A Single Note Stilling the Hall Until Stars Fade
+
+Rather than cataloguing finger techniques, the fourth couplet measures the music's power through the absolute stillness it commands: *yi sheng yi dong wu jie jing, si zuo wu yan xing yu xi.* (一声已动物皆静，四座无言星欲稀。) — "Hardly has a single note stirred when all things fall silent; guests on all four sides sit speechless until the stars begin to thin." With *yi sheng yi dong* (一声已动, the very first note set in motion), external noise ceases, listeners lose all impulse to speak (*si zuo wu yan*, 四座无言), and hours pass unnoticed until *xing yu xi* (星欲稀, pre-dawn stars fade in the sky).
+
+#### Fifth Couplet: An Imperial Mission Along the Huai and Vows to Cloud-Wrapped Hills
+
+As the music ends and dawn approaches, the closing couplet turns toward impending travel and enduring spiritual allegiance: *qing huai feng shi qian yu li, gan gao yun shan cong ci shi.* (清淮奉使千余里，敢告云山从此始。) — "Sent on an imperial mission along the clear Huai River for over a thousand *li*, I venture to declare to the clouds and mountains that my path toward retreat begins from this hour." Preparing to travel over a thousand *li* into the *qing huai* (清淮, clear Huai River) basin on official duty, the speaker nonetheless addresses *yun shan* (云山, cloud-veiled peaks, the classic High Tang emblem of eremitic freedom), affirming that true inward detachment begins not after retirement, but in the clarity awakened by this night's song.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner renders *qin* (琴) as "lute," identifies *Guangling* (广陵) by its modern city name "Yangzhou," and converts *qian yu li* (千余里, over a thousand Chinese *li*) into "three hundred miles" to give Western readers an immediate sense of distance. He also shifts the final couplet into the third person ("official duties await him") to keep the speaker's perspective consistent with the opening lines.

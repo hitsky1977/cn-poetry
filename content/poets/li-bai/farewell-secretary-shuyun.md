@@ -4,11 +4,13 @@ title_zh: "宣州谢朓楼饯别校书叔云"
 poet: "li-bai"
 dynasty: "tang"
 aliases:
-  - "/libai-poetry/farewell-secretary-shuyun.html"
+- "/libai-poetry/farewell-secretary-shuyun.html"
 image: "https://static.cn-poetry.com/farewell-secretary-shuyun.webp"
 form: "7-char Ancient"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   Since yesterday had to throw me and bolt,
   Today has hurt my heart even more.
@@ -37,31 +39,44 @@ chinese_traditional: |
   蓬萊文章建安骨，中間小謝又清發。
   俱懷逸興壯思飛，欲上青天攬明月。
   抽刀斷水水更流，舉杯消愁愁更愁。
-  人生在世不稱意，明朝散發弄扁舟。
+  人生在世不稱意，明朝散髮弄扁舟。
 legacy_tags:
-  - "Gushi"
-  - "Parting"
-  - "Wine"
-  - "Autumn"
-  - "Sorrow"
+- "Farewell"
+- "Wine"
+- "Autumn"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### When Sorrow Runs Like Water: Li Bai's Wild Farewell at Xietiao Tower
+### Unstoppable Time, Jian'an Literary Vigour, and Sorrow That Outlasts Wine in Li Bai's "Xuan Zhou Xie Tiao Lou Jian Bie Jiao Shu Shu Yun" (宣州谢朓楼饯别校书叔云)
 
-#### A Cry That Breaks the Sky
+Composed around 753 during the High Tang Tianbao era in Xuanzhou (modern Xuancheng, Anhui)—where Li Bai (701–762) hosted a farewell banquet atop the Northern Tower originally built by Southern Qi poet Xie Tiao (464–499) for his clansman Li Yun, an Imperial Collator (*Jiaoshu Lang*, 校书郎)—*Xuan Zhou Xie Tiao Lou Jian Bie Jiao Shu Shu Yun* (宣州谢朓楼饯别校书叔云) (also transmitted in early collections under the variant title *Pei Shi Yu Shu Hua Deng Lou Ge*, 陪侍御叔华登楼歌) transforms an occasional parting poem into one of classical Chinese literature's fiercest expressions of existential frustration and artistic pride. Cast in twelve lines of seven-character ancient verse (*qi yan gu shi*, 七言古诗), the poem opens with two irregular eleven-character sentences before locking into heptasyllabic rhythm, carried throughout by a single, resonant level-tone rhyme in the lower-level *you* (下平十一尤) group (*liu*, 留; *you*, 忧; *lou*, 楼; *liu*, 流; *chou*, 愁; *zhou*, 舟).
 
-Li Bai's *Xuan Zhou Xie Tiao Lou Jian Bie Jiao Shu Shu Yun* (宣州谢朓楼饯别校书叔云) is a seven-character ancient verse (*gushi*) written around 753 CE in Xuanzhou (modern Anhui). It is supposed to be a farewell poem, yet it begins like a shout of anger: **Qi wo qu zhe, zuo ri zhi ri bu ke liu; luan wo xin zhe, jin ri zhi ri duo fan you.** (弃我去者，昨日之日不可留；乱我心者，今日之日多烦忧。) "The days that left me behind—yesterday's sun cannot be held back. The days that tangle my heart—today brings too much worry." This is not a gentle goodbye. It is a man pouring out years of frustration before he can even say farewell.
+#### First Couplet: An Abrupt Outburst Against Vanishing Yesterday and Troubled Today
 
-#### Wine, Wind, and the Courage to Dream
+Dispensing with all conventional banquet courtesies, the poem bursts open mid-emotion in two sweeping eleven-syllable declarations: *qi wo qu zhe, zuo ri zhi ri bu ke liu; luan wo xin zhe, jin ri zhi ri duo fan you.* (弃我去者，昨日之日不可留；乱我心者，今日之日多烦忧。) — "That which abandons me and departs—the days of yesterday cannot be detained; that which troubles my heart—the days of today bring manifold vexation." By breaking the heptasyllabic meter into a 4+7 prose-like cadence (*qi wo qu zhe* / *zuo ri zhi ri bu ke liu*), Li Bai gives immediate voice to a decade of post-Chang'an disillusionment before naming either host or guest.
 
-Then the mood lifts into something vast and free: **Chang feng wan li song qiu yan, dui ci ke yi han gao lou.** (长风万里送秋雁，对此可以酣高楼。) A long wind carries autumn geese across ten thousand miles, and facing this view, the two friends can drink deeply in the high tower. Li Bai praises his uncle's writing as having the strong bones of the old Jian'an masters, and he dares to compare his own spirit to Xie Tiao, the young poet who once made this tower famous: **Peng lai wen jian an gu, zhong jian xiao xie you qing fa. Ju huai yi xing zhuang si fei, yu shang qing tian lan ming yue.** (蓬莱文章建安骨，中间小谢又清发。俱怀逸兴壮思飞，欲上青天揽明月。) For a moment, their hearts soar together, ready to climb into the sky and pull down the moon. It is the Li Bai we love best—wild, laughing, and larger than life.
+#### Second Couplet: Ten-Thousand-Mile Autumn Winds and Drinking in the High Tower
 
-#### The Water That Cannot Be Cut
+From inner turmoil, the second couplet flings open the casements onto an exhilarating autumn horizon: *chang feng wan li song qiu yan, dui ci ke yi han gao lou.* (长风万里送秋雁，对此可以酣高楼。) — "A sweeping wind across ten thousand *li* escorts the autumn wild geese; facing such a vista, we may drink heartily in this high tower." The crisp breadth of *chang feng wan li* (长风万里) and migrating *qiu yan* (秋雁) momentarily dissolves personal gloom, turning *han gao lou* (酣高楼, drinking deeply aloft) into a heroic gesture equal to the landscape.
 
-But the high mood crashes into one of the most famous images in all Chinese poetry: **Chou dao duan shui shui geng liu, ju bei xiao chou chou geng chou.** (抽刀断水水更流，举杯消愁愁更愁。) He draws his sword and strikes the river, but the water only flows faster. He raises his cup to drown his sorrow, yet the sorrow grows heavier. The picture is simple and terrible: some pains cannot be fought, and some sadness cannot be drunk away. It is a moment of bitter honesty from a man who has spent his life chasing dreams that the world refused to let him catch.
+#### Third Couplet: Palace-Library Prose, Jian'an Bone, and Lesser Xie's Clarity
 
-#### The Boat at Dawn
+Turning to literary fellowship, the third couplet pays dual homage to Li Yun's erudition and their shared poetic lineage: *peng lai wen zhang jian an gu, zhong jian xiao xie you qing fa.* (蓬莱文章建安骨，中间小谢又清发。) — "Your writings from the Penglai Palace Library carry the vigorous bone of Jian'an masters, while among us Lesser Xie shines forth once more with lucid brilliance." Here *Penglai* (蓬莱) refers to the Eastern Han imperial archive Dongguan (analogous to the Tang Palace Library where Collator Li Yun served), *Jian'an gu* (建安骨) praises the forthright, sinewy strength of late-Han Jian'an poetry, and *Xiao Xie* (小谢, "Lesser Xie") honors Xie Tiao—builder of the very tower where they drink—while simultaneously serving as Li Bai's proud self-portrait.
 
-The poem ends with a quiet, stubborn escape: **Ren sheng zai shi bu cheng yi, ming chao san fa nong bian zhou.** (人生在世不称意，明朝散发弄扁舟。) "Life in this world does not go my way. Tomorrow I will let my hair fall loose and play with a small boat." He is not really planning a fishing trip. He is saying goodbye to the life of robes and titles, and hello to the river. Behind the beautiful words, the farewell to his uncle is still there—but it has become part of a much larger farewell to everything that has ever disappointed him.
+#### Fourth Couplet: Soaring Inspiration Reaching for the Bright Moon
+
+Riding that surge of creative confidence, the fourth couplet vaults straight into the heavens: *ju huai yi xing zhuang si fei, yu shang qing tian lan ming yue.* (俱怀逸兴壮思飞，欲上青天揽明月。) — "Both of us harbor unbridled inspiration and soaring, heroic thoughts, longing to ascend the blue sky and pluck down the bright moon." Stepping momentarily outside the *you* rhyme into crisp oblique tones (*fei*, 飞; *yue*, 月), *lan ming yue* (揽明月, grasping the bright moon—also recorded in some editions as *lan ming yue*, 览明月, "gazing upon") captures the zenith of High Tang romantic audacity.
+
+#### Fifth Couplet: Severing Flowing Water and Drowning Sorrow in Wine
+
+At its highest altitude, the poem plunges back into reality through one of the most famous antitheses in Chinese poetry: *chou dao duan shui shui geng liu, ju bei xiao chou chou geng chou.* (抽刀断水水更流，举杯消愁愁更愁。) — "Draw a sword to sever water, and the water flows faster still; raise a cup to drown sorrow, and sorrow grows heavier still." Through effortless syntactic repetition (*shui shui geng liu*, *chou chou geng chou*, with *xiao chou* also transmitted in variant texts as *xiao chou*, 销愁), Li Bai exposes the futility of both forceful resistance and intoxicated escape when confronting deeper existential grief.
+
+#### Sixth Couplet: Unfulfilled Aspirations and Loosening Hair in a Small Skiff
+
+In the closing couplet, despair crystallizes into a defiant vow of withdrawal from official life: *ren sheng zai shi bu cheng yi, ming chao san fa nong bian zhou.* (人生在世不称意，明朝散发弄扁舟。) — "When life in this world fails to answer one's aspirations, tomorrow morning I shall loosen my hair and drift away in a small skiff." Echoing the Warring States statesman Fan Li—who abandoned high office to sail the lakes in a light boat (*bian zhou*, 扁舟)—*san fa* (散发, untying one's bound hair and casting aside the official cap and hairpin) seals the poem with an enduring image of personal freedom beyond worldly ambition.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner captures the impulsive momentum of Li Bai's opening lines with brisk colloquial energy ("Since yesterday had to throw me and bolt"), renders *Penglai* (蓬莱) as "the School of Heaven" to convey its celestial library associations, and preserves the sharp antithesis of sword, water, wine, and sorrow before closing on the timeless image of untying one's hair for a small boat.
