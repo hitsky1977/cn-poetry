@@ -4,8 +4,9 @@ title_zh: "闻乐天授江州司马"
 poet: "yuan-zhen"
 dynasty: "tang"
 aliases:
-  - "/yuanzhen-poems/hearing-news-friend-baijuyi.html"
+- "/yuanzhen-poems/hearing-news-friend-baijuyi.html"
 image: "https://static.cn-poetry.com/hearing-news-friend-baijuyi.webp"
+form: "Seven-character Quatrain"
 english: |
   The going-out lamp seems flameless, looms dim and flickering;
   This evening I hear my friend’s relegated to Jiujiang,
@@ -18,29 +19,23 @@ chinese_traditional: |
   殘燈無焰影幢幢，此夕聞君謫九江。
   垂死病中驚坐起，暗風吹雨入寒窗。
 legacy_tags:
-  - "Jueju"
-  - "Shock"
-  - "Grief"
-  - "Solidarity"
-  - "Exile"
+- "Bai Juyi"
+- "Friendship"
+- "Exile"
+- "Sickbed"
+- "Mid-Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Pathology of Political Shock: Vital Extinction, Corporeal Refusal, and Meteorological Malevolence in Yuan Zhen's "On Hearing the News that My Friend Bai Juyi Is Relegated to Jiujiang"
+### Unadorned Grief and Literary Fellowship in Yuan Zhen's "Wen Letian Shou Jiangzhou Sima" (闻乐天授江州司马)
 
-#### The Extinction of Interior Light: The Lamp as Vital Sign
+Composed in 815 during the Mid-Tang, "Wen Letian Shou Jiangzhou Sima" (闻乐天授江州司马)—"On Hearing the News that My Friend Bai Juyi Is Relegated to Jiujiang"—stands among the most celebrated expressions of friendship in classical Chinese literature. At the time, Yuan Zhen (779–831) was himself living in political banishment in remote Tongzhou (modern Dazhou, Sichuan) and lay gravely ill with malarial fever when word arrived that his lifelong friend Bai Juyi (courtesy name Letian, 772–846) had been demoted to Sub-prefect (*Sima*, 司马) of Jiangzhou (modern Jiujiang, Jiangxi) for speaking out of turn at court. Notice the telling shift between title and verse: whereas the title uses the neutral bureaucratic verb *shou* (授, "appointed"), the poem itself names the truth directly with *zhe* (谪, "banished"). Cast as a twenty-eight-character seven-character quatrain (*qi yan jue ju*, 七言绝句), the poem binds its first, second, and fourth lines onto three level-tone rhymes from the Middle Chinese *jiang* (江) rhyme group (*chuang*, 幢; *jiang*, 江; *chuang*, 窗). Qing critic Shen Deqian remarked that the third line succeeds precisely because it avoids literary ornament, capturing an unguarded surge of devotion from a sickbed.
 
-Yuan Zhen's *Wen Letian Shou Jiangzhou Sima* (闻乐天授江州司马)—translated as *On Hearing the News that My Friend Bai Juyi Is Relegated to Jiujiang*—opens with a diagnostic image of terminal interiority: **Can deng wu yan ying chuang chuang.** (残灯无焰影幢幢。). The "lamp" (*deng*) is not merely an object of illumination but a somatic proxy for the poet's own failing life-force. It is "crippled" or "residual" (*can*), its flame extinguished (*wu yan*), leaving only a "shadow swaying" (*ying chuang chuang*)—a flickering, unstable silhouette without heat or source. This is not romantic chiaroscuro; it is a medical vital sign expressed in domestic hardware. The lamp's extinction mirrors Yuan Zhen's own physical condition: he is writing from a sickbed, and the room's darkness is coextensive with his body's decline. The swaying shadow becomes the visual equivalent of a pulse that is weak, irregular, and proximate to cessation.
+#### First Couplet: A Guttering Lamp and Distant News of Exile
 
-#### The Catastrophic Bulletin: Relegation as Bodily Assault
+The opening couplet pairs the dim interior of a sickroom with the sudden arrival of political misfortune: *can deng wu yan ying chuang chuang, ci xi wen jun zhe jiu jiang.* (残灯无焰影幢幢，此夕闻君谪九江。) — "A guttering lamp without flame casts flickering shadows; tonight I hear you have been banished to Jiujiang." In line one, *can deng* (残灯, a dying oil lamp) has burned down to *wu yan* (无焰, no steady flame), leaving *ying chuang chuang* (影幢幢, wavering, indistinct shadows across the walls) that mirror the speaker's own ebbing strength. Line two cuts through that quiet gloom with *ci xi* (此夕, "this very night"), anchoring the shock to an exact nocturnal hour. By naming Bai Juyi directly as *jun* (君, "you") and pairing *wen* (闻, hearing the news) with *zhe jiu jiang* (谪九江, banished to Jiujiang), Yuan Zhen turns a distant court edict into an immediate personal blow.
 
-The second line introduces the external catastrophe that penetrates this chamber of dying light: **Ci xi wen jun zhe Jiujiang.** (此夕闻君谪九江。). "This evening" (*ci xi*)—the temporal precision is surgical. The news does not arrive as abstract information; it arrives as a punctual event that occupies the same nocturnal space as the dying lamp. The verb *wen* (闻)—"to hear," "to learn"—suggests a passive reception, yet the content of the news is an active demolition. Bai Juyi (Letian) has been "relegated" (*zhe*) to Jiujiang, appointed as the low-ranking military adjutant (*sima*) in the remote prefecture of Jiangzhou. In the mid-Tang political lexicon, this demotion is not merely a career setback; it is a form of spatial exile that carries the stigma of imperial displeasure. The poet, already physically compromised, receives this bulletin as a second assault upon his own organism.
+#### Second Couplet: Rising from a Sickbed into Wind and Rain
 
-#### The Corporeal Shock: The Dying Body's Refusal of Horizontal Passivity
-
-The third line delivers one of the most kinetic and devastating images in Tang friendship poetry: **Chui si bing zhong jing zuo qi.** (垂死病中惊坐起。). "Dying in illness" (*chui si bing zhong*)—the phrase is not hyperbolic. Yuan Zhen was gravely ill in Tongzhou when he composed this poem. The body is horizontal, passive, and oriented toward death. Yet the news of Bai Juyi's exile triggers a neurological and muscular event that overrides the body's terminal trajectory: he "startles" (*jing*) and "sits up" (*zuo qi*). This is not a gradual awakening but a violent, involuntary spasm of sympathetic shock. The dying body refuses its own death protocol in order to register the political death of his friend. The line is a masterclass in what might be called "pathological solidarity"—the physical system of one man convulsing in response to the bureaucratic amputation of another. It transforms political empathy into a medical emergency.
-
-#### The Atmospheric Invasion: Meteorological Malevolence and the Cold Window
-
-The final line completes the poem with an environmental invasion that mirrors the emotional catastrophe: **An feng chui yu ru han chuang.** (暗风吹雨入寒窗。). The "dark wind" (*an feng*) is not merely a meteorological description; it is a malevolent agent that operates without light, without warning, and without mercy. It "blows rain" (*chui yu*) into the "cold window" (*han chuang*)—the same window behind which the poet has just sat up in shock. The rain's entry into the chamber dissolves the boundary between interior and exterior, between the sickroom and the political climate. The cold window, which should offer shelter and separation, becomes a permeable membrane through which the empire's cruelty enters as damp, chill, and darkness. The poem ends not with consolation, but with the total collapse of environmental shelter: the poet, already dying, now sits upright in a room that the weather itself has invaded, sharing his friend's exile through the medium of atmospheric penetration.
+In the closing couplet, sudden physical movement gives way to the bleak weather outside the room: *chui si bing zhong jing zuo qi, an feng chui yu ru han chuang.* (垂死病中惊坐起，暗风吹雨入寒窗。) — "Near death in sickness, I start up into a sitting posture; a dark wind blows rain against the cold window." Line three hinges on the single verb *jing* (惊, "startled"), which overrides *chui si bing zhong* (垂死病中, lying near death in severe illness) and forces the weakened body into *zuo qi* (坐起, sitting upright in bed). Reading this couplet later in his *Letter to Yuan Jiu* (《与元九书》), Bai Juyi confessed that even strangers could scarcely hear such lines unmoved, and that reciting them still left his own heart aching. Line four then turns outward to *an feng chui yu* (暗风吹雨, an unseen night wind driving rain) against *han chuang* (寒窗, a cold windowpane). Without adding a single word of self-pity, the chill rain blowing across the window extends the poet's solitary sickroom outward toward the river journey his friend must now endure.
