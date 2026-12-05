@@ -4,11 +4,13 @@ title_zh: "集灵台之一"
 poet: "zhang-hu"
 dynasty: "tang"
 aliases:
-  - "/zhanghu-poetry/assembled-angels-1.html"
+- "/zhanghu-poetry/assembled-angels-1.html"
 image: "https://static.cn-poetry.com/assembled-angels-1.webp"
-form: "7-char Quatrain"
+form: "Seven-character Quatrain"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
+translation_source: "The Jade Mountain (1929)"
 english: |
   The sun has gone slanting over a lordly roof
   And red-blossoming branches have leaned toward the dew
@@ -21,25 +23,27 @@ chinese_traditional: |
   日光斜照集靈臺，紅樹花迎曉露開。
   昨夜上皇新授籙，太真含笑入簾來。
 legacy_tags:
-  - "Jueju"
-  - "Palace"
-  - "History"
-  - "Taoism"
-  - "Sorrow"
+- "Huaqing Palace"
+- "Emperor Xuanzong"
+- "Yang Guifei"
+- "Taoist Ritual"
+- "Court Satire"
 ---
 
 ## Meaning & Analysis
 
-### A Smile Behind the Curtain: Zhang Hu's Quiet Look at the Emperor's Morning
+### Sacred Ritual and Court Indulgence in Zhang Hu's "Ji Ling Tai Zhi Yi" (集灵台之一)
 
-#### Sunlight and Flowers on the Holy Terrace
+Written in the Mid-to-Late Tang by Zhang Hu (c. 785–849), decades after the An Lushan Rebellion had shattered Tang prosperity, "Ji Ling Tai Zhi Yi" (集灵台之一), "On the Terrace of Assembled Angels I," looks back at the court extravagance of Emperor Xuanzong's Tianbao reign (742–756). In 747, Xuanzong built the Terrace of Assembled Angels inside Huaqing Palace on Mount Li for Taoist fasting and prayers for immortality. Composed as a twenty-eight-character seven-character quatrain (*qi yan jue ju*, 七言绝句), the poem binds its first, second, and fourth lines with three level-tone rhymes (*tai*, 台; *kai*, 开; *lai*, 来) from the classical *hui* (灰) rhyme group. Behind the surface polish of an imperial palace verse, Zhang Hu sets solemn Taoist purification directly against palace favoritism, exposing the contradiction that weakened the empire from within.
 
-Zhang Hu's *Ji Ling Tai Zhi Yi* (集灵台之一) is a seven-character quatrain (*jueju*) written during the Tianbao period, when Emperor Xuanzong of Tang was growing old and deeply absorbed in Taoist rituals. The poem opens with a morning scene that looks almost too beautiful to be real: **Ri guang xie zhao Ji ling tai, hong shu hua ying xiao lu kai.** (日光斜照集灵台，红树花迎晓露开。) Slanted morning sunlight touches the Terrace of Assembled Angels. Red flowers on the trees open to greet the dawn dew. The words are gentle and bright, painting a picture of a holy place waking up to a perfect day.
+#### First Couplet: Morning Light on the Terrace of Assembled Angels
 
-#### A Taoist Rite, Then a Different Guest
+The opening couplet frames the imperial altar in fresh dawn light and dewy blossoms: *ri guang xie zhao ji ling tai, hong shu hua ying xiao lu kai.* (日光斜照集灵台，红树花迎晓露开。) — "Slanting sunlight shines across the Terrace of Assembled Angels; red tree blossoms open to greet the morning dew." In line one, *ri guang xie zhao* (日光斜照, early rays angled across the eaves) illuminates *ji ling tai* (集灵台, the ceremonial terrace built to summon immortals), giving the sanctuary an air of quiet majesty. Line two softens that ritual grandeur with *hong shu hua* (红树花, crimson blossoms) opening to meet *xiao lu* (晓露, the crisp dew of daybreak). The scenery appears tranquil and auspicious—a calm prelude before the third line pivots sharply toward human conduct inside the palace.
 
-But the second half of the poem turns this holy picture into something else: **Zuo ye shang huang xin shou lu, Tai zhen han xiao ru lian lai.** (昨夜上皇新授箓，太真含笑入帘来。) "Last night the retired emperor received new Taoist registers. This morning, Tai Zhen enters with a smile, slipping behind the curtain." The "shang huang" (上皇) was the title Xuanzong took after he gave the throne to his son. "Shou lu" (授箓) means receiving Taoist registers—a sacred ceremony that was supposed to bring spiritual purity. And "Tai Zhen" (太真) was the Taoist name of Lady Yang, the emperor's beloved. Zhang Hu places these two facts side by side: the holy ritual of last night, and the smiling woman of this morning. He does not explain the connection. He simply lets the reader feel the gap between what the emperor pretends to be—a Taoist sage—and what he actually is: an old man still ruled by a young woman's smile.
+#### Second Couplet: A Sacred Taoist Rite and Lady Yang's Smile
 
-#### Praise That Hides a Sigh
+In classical quatrain structure, the third line executes a sudden turn (*zhuan*, 转), setting a solemn ceremony beside a morning visit: *zuo ye shang huang xin shou lu, tai zhen han xiao ru lian lai.* (昨夜上皇新授箓，太真含笑入帘来。) — "Last night the reigning emperor newly received his Taoist registers; this morning Taizhen enters through the curtains with a smile." In Tang palace verse, *shang huang* (上皇) serves as an honorific for the reigning sovereign rather than a retired monarch, while *shou lu* (授箓) denotes a formal Taoist initiation requiring strict fasting and freedom from worldly desire. Yet at daybreak arrives *tai zhen* (太真)—the official Taoist monastic name bestowed on Yang Guifei before she entered the imperial harem—stepping *han xiao ru lian lai* (含笑入帘来, parting the palace curtains with a knowing smile). By using her religious title rather than her consort rank, Zhang Hu lets the juxtaposition speak for itself: a ruler newly consecrated in spiritual abstinence welcomes the very attachment that clouds his judgment.
 
-Like Zhang Hu's other palace poems, this looks like a simple record of court life. But the details are too sharp to be innocent. The flowers open for the dew; the woman enters with a smile. The holy terrace is made for gods, yet the guest who crosses it is not a priest but a favourite. The poem does not shout its criticism. It only shows us the morning light, the red blossoms, and the curtain moving as a woman steps through. And in that quiet picture, we see an empire forgetting the difference between the temple and the bedroom.
+### Translation Notes: Witter Bynner & Kiang Kang-hu (1929)
+
+This English version appears in *The Jade Mountain* (1929), the pioneering translation of *Three Hundred Tang Poems* (《唐诗三百首》) by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954). Readers comparing the rendering against the Chinese text will notice two major shifts in meaning. First, Bynner translates *shang huang xin shou lu* (上皇新授箓, "the emperor newly received Taoist registers") as "the Emperor last night summoned a new favourite," replacing a sacred Taoist initiation rite with an imperial tryst and treating Yang Guifei as a newcomer rather than an established consort. Second, rendering *tai zhen* (太真) simply as "Lady Yang" smooths over the sharp irony of her Taoist religious name appearing the morning after an ascetic ceremony. While Bynner's lines preserve the narrative flow of a palace vignette, the original Chinese relies on that clash between religious devotion and imperial indulgence for its quiet satirical bite.
