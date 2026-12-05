@@ -4,11 +4,13 @@ title_zh: "宿桐庐江寄广陵旧游"
 poet: "meng-haoran"
 dynasty: "tang"
 aliases:
-  - "/menghaoran-poems/old-friend-yangzhou.html"
+- "/menghaoran-poems/old-friend-yangzhou.html"
 image: "https://static.cn-poetry.com/old-friend-yangzhou.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   With monkeys whimpering on the shadowy mountain,
   And the river rushing through the night,
@@ -24,33 +26,40 @@ chinese_simplified: |
   建德非吾土，维扬忆旧游。
   还将两行泪，遥寄海西头。
 chinese_traditional: |
-  山暝聞猿愁，滄江急夜流。
+  山暝聽猿愁，滄江急夜流。
   風鳴兩岸葉，月照一孤舟。
   建德非吾土，維揚憶舊遊。
   還將兩行淚，遙寄海西頭。
 legacy_tags:
-  - "Regulated Verse"
-  - "Night"
-  - "Solitude"
-  - "Friendship"
+- "Night"
+- "Solitude"
+- "Friendship"
+- "Homesickness"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Nocturnal Acoustics of Exile: Simian Lament, Fluvial Velocity, and the Postal Economy of Tears in Meng Haoran's "To My Old Friend in Yangzhou From a Boat Moored at Night on the Tonglu River"
+### River Night Solitude and Distant Friendship in Meng Haoran's "Su Tonglu Jiang Ji Guangling Jiuyou" (宿桐庐江寄广陵旧游)
 
-#### The Simian Lament and the Hydrological Acceleration of Dusk
+Composed during the High Tang period by Meng Haoran (689–740) while traveling through the Wu-Yue region, "Su Tonglu Jiang Ji Guangling Jiuyou" (宿桐庐江寄广陵旧游)—"To My Old Friend in Yangzhou From a Boat Moored at Night on the Tonglu River"—captures a sleepless night aboard a boat anchored along the Tonglu River (the stretch of the Qiantang River system flowing past Jiande in modern central Zhejiang) as the poet thinks of old companions in Guangling (modern Yangzhou, Jiangsu). Written in the forty-character five-character regulated verse form (*wu yan lü shi*, 五言律诗), the poem enters the rhyme scheme in the very first line and sustains a single level-tone rhyme across all five rhyme positions in the *you* (尤) group (*chou*, 愁; *liu*, 流; *zhou*, 舟; *you*, 游; *tou*, 头), giving the verse a resonant, lingering cadence suited to nocturnal longing.
 
-Meng Haoran's *Su Tonglu Jiang Ji Guangling Jiuyou* (宿桐庐江寄广陵旧游)—a pentasyllabic regulated verse (*wuyan lüshi*) that constructs a nocturnal sensory map of the riverine exile—opens with a dual acoustic and kinetic assault: **Shan ming ting yuan chou, cang jiang ji ye liu.** (山暝听猿愁，沧江急夜流。). The "mountain darkens" (*shan ming*), the *ming* (暝 / dusk/darkening) operating as a chromatic and temporal threshold that extinguishes daylight and activates the nocturnal soundscape. The "listening to the gibbon's sorrow" (*ting yuan chou) positions the poet as a passive acoustic receptor, the gibbon's cry (*yuan*) functioning as a zoological trigger that induces the human affect of *chou* (愁 / sorrow). The "dark green river" (*cang jiang*) "flows rapidly through the night" (*ji ye liu*), the adverb *ji* (急 / rapid/urgent) attributing kinetic desperation to the hydrological body. The opening couplet thus establishes the poem's central mechanism: the river traveler is suspended between the simian acoustic above and the fluvial velocity below, both forces conspiring to prevent the somatic and emotional stabilization of the subject.*
+#### Opening Couplet: Darkening Hills, Gibbon Cries, and a Swift Night Current
 
-#### The Aeolian Percussion and the Lunar Isolation of the Vessel
+The opening couplet establishes a somber mood through sound and motion at dusk: *shan ming ting yuan chou, cang jiang ji ye liu.* (山暝听猿愁，沧江急夜流。) — "As the hills darken, listening to gibbons brings sorrow; the dark-green river rushes swiftly through the night." As twilight settles over the mountains (*shan ming*, 山暝), the plaintive cries of gibbons (*ting yuan chou*, 听猿愁—also transmitted as *wen yuan chou*, 闻猿愁, in early anthologies such as the *Heyue Yingling Ji*) heighten the traveler's unease, while the rapid nocturnal current (*ji ye liu*, 急夜流) reinforces a sense of restlessness on the water.
 
-The regulated verse's pivotal couplet introduces a meteorological and optical environment that intensifies the solitary condition: **Feng ming liang an ye, yue zhao yi gu zhou.** (风鸣两岸叶，月照一孤舟。). The "wind cries" (*feng ming*) through the "leaves of both banks" (*liang an ye*), the verb *ming* (鸣 / cry/sing) transforming the vegetal rustling into an aeolian percussion that lacks melodic structure but possesses rhythmic violence. The "moon illuminates" (*yue zhao*) the "single lonely boat" (*yi gu zhou*), the numerical specificity of *yi* (一 / one) reducing the flotilla to a singular, isolated unit. The moon here functions not as a companion but as a prosecutorial searchlight that exposes the boat's solitude with merciless clarity. Through a phenomenological lens, this couplet enacts a sensory bifurcation: the wind and leaves compose an acoustic surround that presses upon the traveler from the lateral banks, while the moon and boat compose a vertical axis of optical isolation that suspends the subject in a beam of lunar solitude. The "both banks" (*liang an*) are present as acoustic producers but absent as social anchors, proving that the river's lateral geography offers only sound, not shelter.
+#### Second Couplet: Wind in the Leaves and Moonlight on a Lone Boat
 
-#### The Territorial Alienation and the Archaeology of Past Companionship
+The second couplet presents one of Meng Haoran's most celebrated parallel landscapes: *feng ming liang an ye, yue zhao yi gu zhou.* (风鸣两岸叶，月照一孤舟。) — "Wind rustles through the leaves along both banks; moonlight shines down upon a single solitary boat." By balancing *feng ming* (风鸣, wind sounding through *liang an ye*, 两岸叶, the foliage on either shore) against *yue zhao* (月照, cool moonlight illuminating *yi gu zhou*, 一孤舟, one lone vessel), the couplet surrounds the speaker with restless autumn sound while isolating his small boat in a pool of pale light.
 
-The neck couplet shifts from nocturnal sensation to territorial and mnemonic diagnosis: **Jian de fei wu tu, Wei yang yi jiuyou.** (建德非吾土，维扬忆旧游。). "Jiande is not my soil" (*Jian de fei wu tu*), the *fei wu tu* (非吾土 / not my soil) invoking the *Chuci* topos of the exile who recognizes the alien territory as ontologically foreign to his embodied identity. The "soil" (*tu*) is not merely dirt but a territorial substance that refuses to absorb the traveler's footprints, marking him as a permanent outsider. The compensatory movement is mnemonic: "Weiyang" (*Wei yang*)—the ancient name for Yangzhou/Guanling—triggers the "recollection of old companions" (*yi jiuyou*). The *yi* (忆 / recollect) operates as a cognitive migration that transports the subject from the alien present of Jiande to the familiar past of Yangzhou, proving that memory is the only available technology for territorial escape. Through a structuralist reading, the couplet enforces a spatial polarity: the present location is defined by its refusal to be home, while the remembered location is defined by its irretrievable distance.
+#### Third Couplet: Alien Soil in Jiande and Memories of Yangzhou
 
-#### The Postal Economy of Tears: The Liquid Letter and the Western Sea as Terminal Horizon
+Turning inward from sensory perception to reflection, the third couplet contrasts present displacement with past fellowship: *jian de fei wu tu, wei yang yi jiu you.* (建德非吾土，维扬忆旧游。) — "Jiande is not my native soil; I recall old companionships in Weiyang." Echoing Wang Can's famous line from *Denglou Fu* ("Rhapsody on Climbing the Tower," *sui xin mei er fei wu tu xi*, 虽信美而非吾土兮, "though truly fair, this is not my homeland"), Meng Haoran names *jian de* (建德, the district along the Tonglu River) as an unfamiliar stopping place, turning his thoughts to *jiu you* (旧游, former travels and close friends) in *wei yang* (维扬, a classical literary name for Yangzhou derived from the *Shangshu* phrase *Huai hai wei Yangzhou*, 淮海惟扬州).
 
-The poem's final couplet executes a devastating materialization of grief as a postal commodity: **Huan jiang liang hang lei, yao ji hai xi tou.** (还将两行泪，遥寄海西头。). "Again, I take these two lines of tears" (*huan jiang liang hang lei*), the *liang hang* (两行 / two lines) measuring the tears as a liquid text that conforms to the vertical format of the Chinese written column. The tears are not merely wept but "sent" (*ji*), transformed into a postal object that travels across the hydrological and territorial gap. The destination is "the western head of the sea" (*hai xi tou*), the *hai* (海 / sea) referring not to the ocean but to the vast lacustrine and riverine expanse of the lower Yangtze delta, its "western head" marking the Yangzhou coordinates from the poet's current eastern position on the Tonglu River. The regulated verse completes its architectural arc: from the simian lament and hydrological acceleration, through the aeolian percussion and lunar isolation, past the territorial alienation and mnemonic archaeology, into the final postal economy in which the exile's tears become the only transportable currency of friendship. The poem stands as the definitive High Tang monument to the liquid logistics of riverine solitude—demonstrating that when the body cannot traverse the water, the water itself must carry the body's liquid grief to the distant friend.
+#### Closing Couplet: Sending Two Streams of Tears Toward the Western Shore of the Sea
+
+The final couplet channels that homesickness into a direct, unadorned gesture of affection: *huan jiang liang hang lei, yao ji hai xi tou.* (还将两行泪，遥寄海西头。) — "Still I take these two streams of tears, and send them afar toward the western edge of the sea." Rather than speaking of letters that cannot quickly cross the distance, the speaker entrusts *liang hang lei* (两行泪, two lines of tears) to carry his remembrance northeastward toward *hai xi tou* (海西头, "the western shore of the sea," referring to Guangling near the East China Sea coast), closing the poem with quiet emotional sincerity.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner uses anaphoric "And" clauses across lines two through four to echo the balanced parallelism of the middle couplet, renders *jian de* (建德) smoothly as "this inland district" while naming *wei yang* (维扬) directly as "Yangzhou," and translates *hai xi tou* (海西头) as "the nearest touch of the sea."
