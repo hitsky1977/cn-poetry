@@ -4,18 +4,19 @@ title_zh: "旅夜书怀"
 poet: "du-fu"
 dynasty: "tang"
 aliases:
-  - "/dufu-poetry/night-abroad.html"
+- "/dufu-poetry/night-abroad.html"
 image: "https://static.cn-poetry.com/night-abroad.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
 english: |
-  A light wind is rippling at the grassy shore....
+  A light wind is rippling at the grassy shore...
   Through the night, to my motionless tall mast,
   The stars lean down from open space,
   And the moon comes running up the river.
   ...If only my art might bring me fame
-  And free my sick old age from office! --
+  And free my sick old age from office! —
   Flitting, flitting, what am I like
   But a sand-snipe in the wide, wide world!
 chinese_simplified: |
@@ -29,30 +30,34 @@ chinese_traditional: |
   名豈文章著，官應老病休。
   飄飄何所似，天地一沙鷗。
 legacy_tags:
-  - "Lüshi"
-  - "Journey"
-  - "Nature"
-  - "Night"
-  - "Sorrow"
-  - "Solitude"
+- "Solitude"
+- "Journey"
+- "Night"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### A Small Boat Under a Giant Sky: Du Fu's Night of Solitude
+### Towering Masts, Surging Moonlight, and a Lone Gull Between Heaven and Earth in Du Fu's "Lü Ye Shu Huai" (旅夜书怀)
 
-#### The Grass and the Mast
+Composed in the summer of 765 CE after the death of his friend and patron Yan Wu forced High Tang master Du Fu (712–770) to leave his Chengdu cottage and drift eastward with his family down the Yangzi River, *Lü Ye Shu Huai* (旅夜书怀, "Writing My Thoughts While Traveling at Night") is canonized in *Three Hundred Tang Poems* (*Tangshi Sanbai Shou*, 唐诗三百首) as one of the supreme five-character regulated verses (*wuyan lüshi*, 五言律诗) in the Chinese tradition. Cast in the oblique-opening, unrhymed-first-line pattern, the forty-character poem rhymes its even lines on four open level-tone (*pingsheng*, 平声) syllables in the lower-level *you* (下平十一尤) group (*zhou*, 舟; *liu*, 流; *xiu*, 休; *ou*, 鸥). Across four tightly linked couplets, Du Fu contrasts the immense scale of river and sky against the fragility of a single wandering life.
 
-Du Fu's *Lü Ye Shu Huai* (旅夜书怀) is a five-character regulated verse (*lüshi*) written in 765 CE, when the poet was sailing down the Yangtze River after leaving Chengdu. His friend and protector Yan Wu had just died, and Du Fu was once again on the road with no home. The poem opens with a quiet, lonely picture: **Xi cao wei feng an, wei qiang du ye zhou.** (细草微风岸，危樯独夜舟。) Thin grass grows along the riverbank, stirred by a soft breeze. A single boat is moored for the night, its tall mast rising like a lonely finger against the dark. The grass is "thin" and the boat is "alone"—small, fragile things in a world that does not notice them.
+#### Lines 1–2: Delicate Grass Along a Breezy Shore and a Tall Mast on a Solitary Night Boat
 
-#### Stars and a River That Never Sleep
+The opening couplet (*shoulian*, 首联) anchors the scene in stillness and vulnerability: *xi cao wei feng an, wei qiang du ye zhou.* (细草微风岸，危樯独夜舟。) — "Slender grass lines the shore in a faint breeze; a towering mast rises above my solitary night boat." By pairing delicate, close-range details (*xicao*, 细草, fine riverside grass; *weifeng*, 微风, a gentle breeze) with the vertical line of *weiqiang* (危樯, a tall mast standing straight in the dark), Du Fu establishes both the smallness of *du ye zhou* (独夜舟, a lone boat moored for the night) and an upward visual axis leading directly into the night sky.
 
-Then the poem opens its eyes to the vast sky: **Xing chui ping ye kuo, yue yong da jiang liu.** (星垂平野阔，月涌大江流。) The stars hang so low that they seem to touch the endless flat plain, making the earth feel wider than the sky. The moon rises and falls on the great river, its light "pouring" like water into water. These two lines are famous for their size and power. Yet Du Fu is not celebrating nature. He is using the giant sky and the endless river to show how small one man in one boat truly is. The wider the world, the lonelier the traveller.
+#### Lines 3–4: Stars Hanging Low Over the Broad Plain and the Moon Surging on the Great River
 
-#### A Name Built on the Wrong Thing
+The chin couplet (*hanlian*, 颔联) bursts outward into one of the most celebrated cosmic landscapes in Tang poetry: *xing chui ping ye kuo, yue yong da jiang liu.* (星垂平野阔，月涌大江流。) — "Stars hang low to the horizon, making the flat plain seem all the wider; the moon surges upward on the rolling current of the Great River." Through the kinetic verbs *chui* (垂, hanging down) and *yong* (涌, welling or leaping up), Du Fu captures how an unobstructed horizon makes constellations appear to touch the earth while moonlight breaks and rises with the waves of the Yangzi—using the grandeur of nature not to console the traveler, but to sharpen his sense of isolation.
 
-In the middle of the poem, Du Fu turns his anger inward: **Ming qi wen zhang zhu, guan ying lao bing xiu.** (名岂文章著，官应老病休。) "Did I become famous for my poetry? And should I leave my post simply because I am old and sick?" He asks these questions with a bitter edge. He always wanted to serve his country as a statesman, not as a writer. Yet history remembers him as a poet, and politics threw him away. The word "qi" (岂) means "how could it be?"—he cannot accept that his name rests on poems while his dreams of service lie broken.
+#### Lines 5–6: Fame Won Merely Through Writing and Official Service Ended by Age and Illness
 
-#### A Bird with No Tree
+The neck couplet (*jinglian*, 颈联) turns sharply inward to voice the deepest regret of Du Fu's career: *ming qi wen zhang zhu, guan ying lao bing xiu.* (名岂文章著，官应老病休。) — "Was my name ever meant to be known merely for literary writing? My official career must end—ostensibly because of old age and illness." Rooted in the Confucian ideal of serving the state through practical governance rather than letters alone, the rhetorical question *ming qi wen zhang zhu* (名岂文章著) carries bitter irony, while *guan ying lao bing xiu* (官应老病休) masks political neglect and the loss of his patron behind wry understatement.
 
-The poem ends with one of the saddest images in Chinese poetry: **Piao piao he suo si, tian di yi sha ou.** (飘飘何所似，天地一沙鸥。) "Drifting, drifting—what am I like? A single sand gull between heaven and earth." The bird is alone, with no nest, no flock, no shore to rest on. It simply floats on the wind, too small for the sky to notice and too light to control its own path. Du Fu looks at himself and sees this bird. After a lifetime of war, loss, and wandering, he is still floating, still searching for a place to land. The night will end, but the drifting will not.
+#### Lines 7–8: Drifting Aimlessly Like a Single Sand Gull Between Heaven and Earth
+
+The tail couplet (*weilian*, 尾联) reunites inner grief with the vast nocturnal world introduced at the start: *piao piao he suo si, tian di yi sha ou.* (飘飘何所似，天地一沙鸥。) — "Drifting endlessly without a harbor, what do I resemble? A single sand gull between heaven and earth." Returning to the image of the solitary river craft, Du Fu answers his own question (*he suo si*, 何所似) by shrinking his entire existence to *yi sha'ou* (一沙鸥, one lone gull) suspended within the boundless expanse of *tiandi* (天地, heaven and earth), closing the poem on a note of quiet, unforgettable majesty.
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This unrhymed English version is by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954), published in *The Jade Mountain* (1929). Using clean, rhythmic phrasing, the translators capture the visual sweep of lines 3–4 ("The stars lean down from open space, / And the moon comes running up the river") and the lonely cadence of *sha'ou* (沙鸥) as "a sand-snipe in the wide, wide world," while softening the bitter rhetorical irony of lines 5–6 into a wistful optative sigh ("If only my art might bring me fame...").

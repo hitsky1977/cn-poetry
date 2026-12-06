@@ -4,8 +4,10 @@ title_zh: "房兵曹胡马"
 poet: "du-fu"
 dynasty: "tang"
 aliases:
-  - "/dufu-poetry/general-fang-steed.html"
+- "/dufu-poetry/general-fang-steed.html"
 image: "https://static.cn-poetry.com/general-fang-steed.webp"
+form: "5-char Regulated"
+translator: "Xu Yuanchong"
 english: |
   The steed from the barbaric west
   Has angular frame and strong chest.
@@ -26,29 +28,34 @@ chinese_traditional: |
   所向無空闊，真堪託死生。
   驍騰有如此，萬里可橫行。
 legacy_tags:
-  - "Regulated Verse"
-  - "Horse"
-  - "Ambition"
-  - "Youth"
-  - "Frontier"
+- "Horse"
+- "Ambition"
+- "Youth"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Osteological Cartography of Equine Power: Frontier Provenance, Auricular Geometry, and the Biopolitics of Territorial Ambition in Du Fu's "General Fang's Steed"
+### Bamboo-Sharp Ears, Wind-Borne Hooves, and Youthful Ambition in Du Fu's "Fang Bingcao Huma" (房兵曹胡马)
 
-#### The Frontier Provenance and the Osteological Architecture of the Ferghana Horse
+Composed around 740–741 CE during High Tang master Du Fu's (712–770) spirited youthful travels through the northern plains of Qi and Zhao (modern Shandong and Hebei)—more than a decade before the An Lushan Rebellion—*Fang Bingcao Huma* (房兵曹胡马, "Military Adjutant Fang's Central Asian Horse") celebrates both a prized warhorse and the poet's own unbridled confidence. Written in forty characters as a five-character regulated verse (*wuyan lüshi*, 五言律诗) in the level-opening, unrhymed-first-line pattern, the poem rhymes its even lines on four crisp level-tone (*pingsheng*, 平声) syllables in the lower-level *geng* (下平八庚) group (*cheng*, 成; *qing*, 轻; *sheng*, 生; *xing*, 行). Structurally, Du Fu divides the poem cleanly into two halves: the opening two couplets sculpt the steed's physical anatomy with razor-sharp precision, while the closing two couplets rise from martial trust to sweeping heroic aspiration.
 
-Du Fu's *Fang Bing Cao Hu Ma* (房兵曹胡马)—composed circa 740-741 during the poet's youthful roaming through Qi and Zhao, a period of aristocratic hunting and equestrian enthusiasm that preceded the catastrophic An Lushan Rebellion—opens with a devastating declaration of exotic provenance and anatomical extremity: **Hu ma da yuan ming, feng leng shou gu cheng.** (胡马大宛名，锋棱瘦骨成。). The "Hu horse" (*hu ma*) is not merely a domestic steed but a creature of the frontier, its identity inseparable from the geopolitical imaginary of the Tang Empire's western expansion. The "Ferghana name" (*da yuan ming*) invokes the legendary blood-sweating horses of the Dayuan kingdom (modern Uzbekistan), a breed that had become synonymous with imperial military prestige since the Han dynasty's military campaigns to acquire them. The "sharp edges" (*feng leng*) that "form its lean bones" (*shou gu cheng*) introduce an osteological cartography that privileges structural angularity over muscular volume: this is not a horse of flesh but a horse of blades, its skeleton protruding through the skin like the armature of a war machine. The "lean bones" are not a sign of malnutrition but of aristocratic breeding, a physiological austerity that signals speed, endurance, and the capacity for violence. The opening couplet thus establishes a regime of equine biopolitics: the horse is a frontier import, a biological asset whose value is measured not in weight but in the lethal geometry of its frame.
+#### Lines 1–2: A Famed Steed of Ferghana Built of Clean-Cut, Sinewy Bone
 
-#### The Auricular Geometry and the Aerodynamics of the Gallop
+The opening couplet (*shoulian*, 首联) announces the horse's pedigree and lean, muscular build: *Hu ma Da yuan ming, feng leng shou gu cheng.* (胡马大宛名，锋棱瘦骨成。) — "This Central Asian steed bears the famed lineage of Ferghana, its lean frame sculpted with sharp, clean-cut contours." Naming *Dayuan* (大宛, the Ferghana Valley in Central Asia celebrated since Han Emperor Wu's campaigns for its blood-sweating "heavenly horses") and pairing *fengleng* (锋棱, angular ridges) with *shougu* (瘦骨, lean bone without superfluous flesh), Du Fu captures the taut, battle-ready physique of a true thoroughbred.
 
-The second couplet delivers a masterful exercise in zoological formalism and kinetic physics: **Zhu pi shuang er jun, feng ru si ti qing.** (竹批双耳峻，风入四蹄轻。). The "bamboo-sliced ears" (*zhu pi shuang er*) that stand "sharp and erect" (*jun*) constitute an auricular geometry that was recognized in classical equine physiognomy as the definitive marker of the thousand-li horse. The simile is not merely decorative but diagnostic: the ears are not merely pointed but sliced like bamboo, a vegetal metaphor that transforms the horse's sensory organs into weapons. The "wind entering the four hooves" (*feng ru si ti qing*) is the poem's most devastating kinetic proposition: the horse does not merely run upon the earth but generates its own meteorological field, the wind passing through the hooves as if the animal were a pneumatic engine rather than a biological organism. The "lightness" (*qing*) of the hooves is not a subjective impression but a physical property—the horse's contact with the ground is so brief, so minimal, that it achieves a state of sustained levitation. The couplet thus establishes a regime of aerodynamic supremacy: the horse is not merely fast but structurally optimized for velocity, its ears as sharp as blades and its hooves as insubstantial as air.
+#### Lines 3–4: Ears Pointed Like Split Bamboo and Four Hooves Buoyed by the Wind
 
-#### The Spatial Annihilation and the Ontology of Trust
+The chin couplet (*hanlian*, 颔联) brings the horse's alertness and speed into vivid focus through tight parallelism (*duizhang*, 对仗): *zhu pi shuang er jun, feng ru si ti qing.* (竹批双耳峻，风入四蹄轻。) — "Its two ears stand erect and pointed like freshly split bamboo; wind rushes beneath its four hooves, making every stride feel weightless." Drawing on traditional Chinese horse-judging lore (*xiangma*, 相马)—which prized upright, bamboo-blade ears (*zhu pi shuang er*, 竹批双耳) as a mark of keen spirit—Du Fu balances static anatomical sharpness against the exhilarating sensation of *feng ru si ti qing* (风入四蹄轻), as if the wind itself were lifting the horse forward.
 
-The third couplet abandons physical description entirely and plunges into the philosophical and military implications of the horse's capabilities: **Suo xiang wu kong kuo, zhen kan tuo si sheng.** (所向无空阔，真堪托死生。). The "direction taken" (*suo xiang*) admits "no emptiness or vastness" (*wu kong kuo*)—a spatial annihilation that collapses the distinction between near and far, between traversable and impassable. The horse does not merely overcome distance; it negates the very concept of spatial resistance. The "truly worthy" (*zhen kan*) of "entrusting life and death" (*tuo si sheng*) introduces an ontological proposition of absolute trust: the horse is not merely a vehicle but a covenant, a biological contract in which the rider's mortality is transferred to the animal's physiological reliability. This is not sentimental attachment but military pragmatism: in the frontier warfare of the Tang Empire, the horse was the difference between survival and death, and Du Fu's assertion that this horse can be trusted with one's life establishes a regime of martial ontology in which the animal becomes the guarantor of human existence.
+#### Lines 5–6: Crossing Every Vast Expanse and Worthy of Entrusting Life and Death
 
-#### The Biopolitical Manifesto and the Territorial Imperative of Youth
+The neck couplet (*jinglian*, 颈联) shifts from outward appearance to inward mettle and battlefield loyalty: *suo xiang wu kong kuo, zhen kan tuo si sheng.* (所向无空阔，真堪托死生。) — "Wherever it charges, no open plain seems too vast or distant; it is truly worthy of entrusting one's life and death." Having shown the horse's speed, Du Fu now stresses its stamina and dependability: *wu kong kuo* (无空阔) turns boundless terrain into effortless ground, while *zhen kan tuo si sheng* (真堪托死生) elevates the animal into a trusted comrade-in-arms.
 
-The poem achieves its terminal resolution through a devastating synthesis of equine capability and imperial ambition: **Xiao teng you ru ci, wan li ke heng xing.** (骁腾有如此，万里可横行。). The "galloping and leaping" (*xiao teng*) that is "like this" (*you ru ci*) refers not merely to the physical performance described in the preceding lines but to a total biopolitical package: the Ferghana provenance, the blade-like bones, the bamboo-sliced ears, the wind-driven hooves, and the spatial annihilation of distance. The "ten thousand li" (*wan li*) that can be "traversed horizontally" (*heng xing*) is the poem's imperial climax: the horse is not merely a personal possession but an instrument of territorial expansion, a biological technology capable of projecting Tang military power across the vastness of the Eurasian steppe. The "horizontal traversal" (*heng xing*) is particularly significant—it implies not merely travel but domination, a lateral sweep across the frontier that maps the horse's kinetic capabilities onto the empire's geographical ambitions. The poem thus concludes as a manifesto of youth and power: written when Du Fu was in his late twenties, during a period of aristocratic confidence and imperial expansion, the poem encodes the poet's own aspirations for military service and territorial achievement through the figure of the horse. The animal is not merely praised; it is recruited as a surrogate for the poet's own unfulfilled ambitions, a biological proxy for the martial glory that Du Fu would later see destroyed by the An Lushan Rebellion. The poem stands as the definitive monument to the Tang equine aristocracy: the horse as frontier import, anatomical blade, aerodynamic engine, guarantor of survival, and instrument of imperial domination.
+#### Lines 7–8: With Galloping Spirit Like This, One Can Stride Unchecked Across Ten Thousand Li
+
+The tail couplet (*weilian*, 尾联) gathers the horse's prowess into an exhilarating surge of youthful ambition: *xiao teng you ru ci, wan li ke heng xing.* (骁腾有如此，万里可横行。) — "Possessing such fierce, soaring vigor as this, one could ride unchecked across ten thousand *li*." Through *xiaoteng* (骁腾, valiant galloping) and *wanli ke hengxing* (万里可横行, striding freely across ten thousand *li*), Du Fu merges admiration for Adjutant Fang's charger with his own early aspiration to serve the empire with bold, unhindered energy.
+
+### Translation Notes: Xu Yuanchong
+
+This brisk, rhymed English version is by Chinese translator Xu Yuanchong (1921–2021). Using four compact rhyming couplets (AABBCCDD) with strong rhythmic beats, Xu Yuanchong mirrors the galloping momentum of Du Fu's five-character lines while translating *bingcao* (兵曹, Military Adjutant) in the title broadly as "General" and rendering *Dayuan* (大宛) descriptively as "the barbaric west" so the verse reads smoothly without historical footnotes.

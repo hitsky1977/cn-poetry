@@ -4,43 +4,44 @@ title_zh: "江南逢李龟年"
 poet: "du-fu"
 dynasty: "tang"
 aliases:
-  - "/dufu-poetry/meeting-liguinian.html"
+- "/dufu-poetry/meeting-liguinian.html"
 image: "https://static.cn-poetry.com/meeting-liguinian.webp"
 form: "7-char Quatrain"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
 english: |
   I met you often when you were visiting princes
   And when you were playing in noblemen's halls.
-  ...Spring passes.... Far down the river now,
+  ...Spring passes... Far down the river now,
   I find you alone under falling petals.
 chinese_simplified: |
-  岐王宅里寻常见，催九堂前几度闻。
+  岐王宅里寻常见，崔九堂前几度闻。
   正是江南好风景，落花时节又逢君。
-  ---------------------------------------
 chinese_traditional: |
-  岐王宅裡尋常見， 崔九堂前幾度聞。
-  正是江南好風景， 落花時節又逢君。
+  岐王宅裡尋常見，崔九堂前幾度聞。
+  正是江南好風景，落花時節又逢君。
 legacy_tags:
-  - "Jueju"
-  - "Music"
-  - "Friendship"
-  - "Nostalgia"
-  - "Sorrow"
+- "Nostalgia"
+- "Music"
+- "Friendship"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### A Song from the Past: Du Fu's Last Meeting with an Old Musician
+### Memories of Kaiyuan Splendor and a Reunion Under Falling Petals in Du Fu's "Jiangnan Feng Li Guinian" (江南逢李龟年)
 
-#### When Music Filled the Houses of Princes
+Composed in the late spring of 770 CE in Tanzhou (modern Changsha, Hunan) during the final year of High Tang master Du Fu's (712–770) life, *Jiangnan Feng Li Guinian* (江南逢李龟年, "Meeting Li Guinian in Jiangnan") is canonized in *Three Hundred Tang Poems* (*Tangshi Sanbai Shou*, 唐诗三百首) as one of the most poignant seven-character quatrains (*qiyan jueju*, 七言绝句) in classical Chinese literature. Cast in the level-opening, unrhymed-first-line pattern (ending line 1 on the oblique-tone syllable *jian*, 见), the twenty-eight-character poem rhymes its even lines on two resonant level-tone (*pingsheng*, 平声) syllables in the upper-level *wen* (上平十二文) group (*wen*, 闻; *jun*, 君). Running into Li Guinian (李龟年)—once the celebrated court singer favored by Emperor Xuanzong during the golden Kaiyuan era (713–741), now reduced to wandering south of the Yangzi in the aftermath of the An Lushan Rebellion (755–763)—Du Fu compresses the rise and fall of an entire age into two unadorned couplets without mentioning war or ruin once.
 
-Du Fu's *Jiang Nan Feng Li Gui Nian* (江南逢李龟年) is a seven-character quatrain (*jueju*) written around 770 CE, in the last year of the poet's life. He was travelling in Tanzhou (modern Changsha) when he ran into Li Guinian, the most famous singer of the old court. The poem opens with memories that now feel like a dream: **Qi wang zhai li xun chang jian, Cui jiu tang qian ji du wen.** (岐王宅里寻常见，崔九堂前几度闻。) "In Prince Qi's mansion I often saw you; in Cui Jiu's hall I heard you many times." These were the great houses of Chang'an during the golden Kaiyuan and Tianbao years. Li Guinian's voice was the sound of an empire at peace, and Du Fu was there to hear it.
+#### Lines 1–2: Frequent Encounters in Prince Qi's Mansion and Cui Jiu's Hall
 
-#### A Meeting in the Falling Flowers
+The opening couplet looks back forty years to the carefree brilliance of the capital in its prime: *Qi wang zhai li xun chang jian, Cui jiu tang qian ji du wen.* (岐王宅里寻常见，崔九堂前几度闻。) — "In Prince Qi's mansion I saw you often as an everyday sight; before Cui Jiu's hall I heard your singing many times." By naming *Qi wang* (岐王, Li Fan, younger brother of Emperor Xuanzong and an avid patron of music and letters) and *Cui jiu* (崔九, Palace Attendant Cui Di, the ninth son of his clan and a prominent figure at court), Du Fu recalls an era when artistic gatherings in Chang'an's grandest residences felt ordinary (*xunchang jian*, 寻常见) and endlessly repeatable (*ji du wen*, 几度闻)—an unspoken contrast with the vanished world both men have survived.
 
-The second half brings us to the present with a quiet shock: **Zheng shi Jiang nan hao feng jing, luo hua shi jie you feng jun.** (正是江南好风景，落花时节又逢君。) "It is just the season when Jiangnan is at its most beautiful, and in the time of falling flowers, I meet you again." The words sound gentle, even happy. But "luo hua shi jie" (落花时节) means more than spring petals dropping. It means the end of an era. The flowers are falling, the singer is old, the poet is dying, and the empire they both loved has been broken by war. The beautiful scenery of Jiangnan only makes the meeting feel sadder.
+#### Lines 3–4: Meeting Again Amid the Falling Blossoms of Scenic Jiangnan
 
-#### A Goodbye Hidden in a Hello
+The closing couplet leaps abruptly across decades and thousands of *li* to their chance reunion in the south: *zheng shi Jiang nan hao feng jing, luo hua shi jie you feng jun.* (正是江南好风景，落花时节又逢君。) — "Right now, amid the fine spring scenery of Jiangnan, in this season of falling blossoms, I meet you once again." The gentle irony of *hao fengjing* (好风景, lovely southern scenery) deepens the sorrow of *luohua shijie* (落花时节, the time of drifting petals), which evokes at once late spring, the twilight of two aging lives, and the faded glory of the Tang court; the quiet adverb *you* (又, "again") carries the full weight of everything lost between their first meetings in Chang'an and this final encounter far from home.
 
-The poem never mentions the An Lushan Rebellion. It never speaks of exile, hunger, or death. It simply says: we met again, in a good place, at a pretty time. Yet every reader feels the weight behind the words. The prince's mansion is gone. Cui Jiu's hall is dust. The court that once filled the capital with music has fled to the south. Two old men stand among falling flowers, and their silence says everything. It is one of the shortest and most powerful poems Du Fu ever wrote—a whole empire's rise and fall in twenty-eight characters.
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This unrhymed English version is by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954), published in *The Jade Mountain* (1929). Rather than burdening English readers with historical footnotes for *Qi wang* (岐王) and *Cui jiu* (崔九), the translators generalize both titles into "princes" and "noblemen's halls," keeping the narrative clear while preserving the stark contrast between past courtly splendor and the quiet poignancy of "I find you alone under falling petals."
