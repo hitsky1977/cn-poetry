@@ -4,54 +4,60 @@ title_zh: "巴山道中除夜书怀"
 poet: "cui-tu"
 dynasty: "tang"
 aliases:
-  - "/cuitu-poems/new-years-eve.html"
+- "/cuitu-poems/new-years-eve.html"
 image: "https://static.cn-poetry.com/new-years-eve.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
 english: |
   Farther and farther from the three Ba Roads,
   I have come three thousand miles, anxious and watchful,
-  Through pale snow-patches in the jagged nightmountains --
+  Through pale snow-patches in the jagged night-mountains —
   A stranger with a lonely lantern shaken in the wind.
   ...Separation from my kin
-  Binds me closer to my servants --
+  Binds me closer to my servants —
   Yet how I dread, so far adrift,
   New Year's Day, tomorrow morning!
 chinese_simplified: |
   迢递三巴路，羁危万里身。
-  乱山残雪夜，孤烛异乡春。
+  乱山残雪夜，孤烛异乡人。
   渐与骨肉远，转于僮仆亲。
-  那堪正漂泊，明日岁华新。
+  那堪正飘泊，明日岁华新。
 chinese_traditional: |
   迢遞三巴路，羈危萬里身。
   亂山殘雪夜，孤燭異鄉人。
   漸與骨肉遠，轉於僮僕親。
   那堪正飄泊，明日歲華新。
 legacy_tags:
-  - "Wulü"
-  - "NewYear"
-  - "Exile"
-  - "Solitude"
-  - "Snow"
+- "New Year"
+- "Solitude"
+- "Homesickness"
+- "Late Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Chronological Trauma of the Frontier New Year: Cartographic Extension, Geological Hostility, and the Domestic Inversion of the Servant in Cui Tu's "On New Year's Eve"
+### Mountain Snow, a Lone Candle, and New Year's Eve on the Road in Cui Tu's "Ba Shan Dao Zhong Chu Ye Shu Huai" (巴山道中除夜书怀)
 
-#### The Cartographic Extension and the Precarious Body of the Ten Thousand Li
+Composed by Late Tang poet Cui Tu (c. 854–?, courtesy name Lishan, a native of Fuchun in modern Zhejiang who passed the *jinshi* examination in 888 CE and spent much of his life traveling through Sichuan, Hunan, and the northwest), *Ba Shan Dao Zhong Chu Ye Shu Huai* (巴山道中除夜书怀, "Writing My Thoughts on New Year's Eve on the Road through the Ba Mountains," also preserved under the title *Chu Ye You Huai*, 除夜有怀) is canonized in *Three Hundred Tang Poems* (*Tangshi Sanbai Shou*, 唐诗三百首). Cast in forty characters as a five-character regulated verse (*wuyan lüshi*, 五言律诗) in the level-opening, unrhymed-first-line pattern, the poem rhymes its even lines on four level-tone (*pingsheng*, 平声) syllables in the upper-level *zhen* (上平十一真) group (*shen*, 身; *ren*, 人; *qin*, 亲; *xin*, 新). Through plain, unembellished diction and tight parallelism across its opening three couplets, Cui Tu distills the quiet ache of spending the lunar year's end far from home.
 
-Cui Tu's *Ba Shan Dao Zhong Chu Ye Shu Huai* (巴山道中除夜书怀)—a canonical Late Tang *wulü* that records the most catastrophic temporal intersection of the bureaucratic calendar and the exiled body—opens with a spatial and somatic audit of the journey's extremity: **Tiao di san ba lu, ji wei wan li shen.** (迢递三巴路，羁危万里身。). The "far-reaching, extended" (*tiao di*) is not a measurement but a cartographic torture, a spatial stretching that converts the "Three Ba" (*san ba*) region of eastern Sichuan into an infinite corridor. The "road" (*lu*) is not a path but a sentence, a linear imprisonment that the exile must walk. The "wandering precarious" (*ji wei*) body is a "ten thousand li" (*wan li*) somatic extension, a body that has been elongated to match the territorial mass of the empire. The body is not merely tired; it is structurally endangered by the very length of the road it must traverse. The opening couplet thus establishes the poem's governing topology: the New Year finds the subject at the maximum distance from home, suspended in a geological and administrative nowhere.
+#### Lines 1–2: Endless Roads Through the Three Ba Region and a Perilous Journey Ten Thousand Li from Home
 
-#### The Geological Hostility and the Thermal Isolation of the Solitary Candle
+The opening couplet (*shoulian*, 首联) sets the vast geographical scale and vulnerability of the traveler in balanced parallel lines: *tiao di san Ba lu, ji wei wan li shen.* (迢递三巴路，羁危万里身。) — "Endless and remote stretch the roads through the Three Ba lands; precarious and adrift is this body ten thousand *li* from home." Naming *Sanba* (三巴, the rugged mountain region of eastern Sichuan) alongside *jiwei* (羁危, the hazards of lonely travel), Cui Tu establishes both physical distance and emotional fatigue from the outset.
 
-The second couplet introduces the nocturnal and thermal catastrophe of the mountain New Year: **Luan shan can xue ye, gu zhu yi xiang chun.** (乱山残雪夜，孤烛异乡春。). The "chaotic mountains" (*luan shan*) are not scenery but a geological hostility, a terrain that has lost all legible order and now actively obstructs the traveler's passage. The "remaining snow" (*can xue*) is the thermal residue of winter, a half-melted, half-frozen substance that makes the ground simultaneously slippery and impassable. The "night" (*ye*) is not a backdrop but a black solvent that dissolves the distinction between road and cliff. Against this geological and nocturnal assault, the "solitary candle" (*gu zhu*) is the only human artifact, a flame so small that it measures the vastness of the darkness rather than dispelling it. The "alien land spring" (*yi xiang chun*) is the cruelest temporal paradox: the season of renewal and reunion has arrived, but it has arrived in a place where the traveler does not belong. The couplet thus establishes a thermal regime of absolute isolation: the mountains are cold, the snow is cold, the night is cold, and the candle is the only warm thing, burning in a spring that is not his.
+#### Lines 3–4: Chaotic Peaks Under Lingering Snow and a Single Candle Beside a Stranger in an Alien Land
 
-#### The Domestic Inversion and the Servant as Surrogate Kin
+The chin couplet (*hanlian*, 颔联) narrows the scene from distant routes to the immediate chill of New Year's Eve: *luan shan can xue ye, gu zhu yi xiang ren.* (乱山残雪夜，孤烛异乡人。) — "A night of tangled mountains and patches of unmelted snow; a solitary candle beside a traveler in a strange land." Composed entirely of stark nouns without a single verb, the couplet pairs the cold, jagged darkness of *luan shan can xue ye* (乱山残雪夜) against the small, flickering warmth of *gu zhu yi xiang ren* (孤烛异乡人, where *ren*, "traveler," appears in some editions as *chun*, 春, "spring").
 
-The third couplet executes a devastating social inversion that reveals the collapse of the familial network: **Jian yu gu rou yuan, zhuan yu tong pu qin.** (渐与骨肉远，转于僮仆亲。). The "gradually" (*jian*) and "turning" (*zhuan*) establish a temporal vector of domestic entropy: the "flesh and bone" (*gu rou*)—the biological kinship network of parents, siblings, wife, children—has been "distantiated" (*yuan*) not by a single act of departure but by the cumulative attrition of years on the road. The distance is not geographical but relational; the family has become a memory that grows fainter with each administrative transfer. The "servant" (*tong pu*)—the slave, the attendant, the porter—has become "intimate" (*qin*), a surrogate kinship that the poet is forced to accept because the real kinship has been destroyed by distance. The couplet thus establishes a social pathology: the exile is so far from home that the only human touch available is the touch of the servant, and the New Year, which should be celebrated with family, must be celebrated with the hired body. This is not a consolation; it is a structural degradation of the domestic order.
+#### Lines 5–6: Growing Ever Farther from Flesh and Blood, and Turning Closer to Traveling Servants
 
-#### The Impossibility of the New Year and the Tomorrow That Will Not Renew
+The neck couplet (*jinglian*, 颈联) captures a poignant psychological shift produced by prolonged exile: *jian yu gu rou yuan, zhuan yu tong pu qin.* (渐与骨肉远，转于僮仆亲。) — "Gradually separated ever farther from my own flesh and blood, I have come instead to feel close to my attendant servants." Refining an earlier observation by High Tang poet Wang Wei, Cui Tu shows how prolonged absence erodes everyday contact with family (*gurou*, 骨肉) until the hired attendants sharing the road (*tongpu*, 僮仆) become the traveler's closest human companions on the festival night.
 
-The poem achieves its terminal resolution through a devastating temporal interrogation that cancels the very premise of the festival: **Na kan zheng piao bo, ming ri sui hua xin.** (那堪正飘泊，明日岁华新。). The "how can I bear" (*na kan*) is not a rhetorical flourish but a physiological report: the body cannot sustain the additional trauma of the New Year's arrival. The "just now wandering" (*zheng piao bo*) indicates that the poet is in the middle of his journey, not at its beginning or end, and the "tomorrow" (*ming ri*) that will bring the "new year" (*sui hua xin*) is not a promise but a threat. The new year requires a stable domestic frame—a home, a family, a hearth—against which the renewal can be measured. The exile has none of these. The "new" of the new year is thus a cruel mockery: the calendar turns, but the poet's condition does not. The poem stands as the definitive monument to the Late Tang frontier New Year: the road is endless, the mountains are hostile, the snow is half-dead, the candle is alone, the family is distant, the servant is intimate, and the tomorrow that the world celebrates as a beginning is, for the wanderer, merely another day of the same catastrophe.
+#### Lines 7–8: Hard to Endure This Drifting Life When Tomorrow Brings the New Year
+
+The tail couplet (*weilian*, 尾联) releases the pent-up sorrow of the preceding six lines in a direct, understated sigh: *na kan zheng piao bo, ming ri sui hua xin.* (那堪正飘泊，明日岁华新。) — "How can I bear still drifting aimlessly like this, when tomorrow the seasons turn and the new year begins?" Whereas New Year's Day (*suihua xin*, 岁华新) promises renewal and family reunion to settled households, for the homeless wanderer its arrival only sharpens the pain of another year spent adrift.
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This unrhymed English version is by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954), published in *The Jade Mountain* (1929). Preserving the regional reference to the "three Ba Roads" (*Sanba*, 三巴) while naturalizing *wanli* (万里, "ten thousand *li*") into "three thousand miles," the translators add "shaken in the wind" to heighten the fragility of the lone candle and close with an exclamatory cadence ("New Year's Day, tomorrow morning!") that mirrors the quiet heartbreak of Cui Tu's final line.

@@ -4,8 +4,10 @@ title_zh: "潼关吏"
 poet: "du-fu"
 dynasty: "tang"
 aliases:
-  - "/dufu-poetry/western-pass-officer.html"
+- "/dufu-poetry/western-pass-officer.html"
 image: "https://static.cn-poetry.com/western-pass-officer.webp"
+form: "5-char Ancient"
+translator: "Xu Yuanchong"
 english: |
   How hard do soldiers work and toil,
   Building ramparts on western soil!
@@ -16,9 +18,9 @@ english: |
   He asks me to dismount and look
   Around and points to mountain nook.
   The forts on the peaks scrape the sky,
-  Over them even birds can’t fly.
+  Over them even birds can't fly.
   When come the foe, we guard the wall,
-  There’s no fear for the capital.
+  There's no fear for the capital.
   He shows me the narrow pass too,
   Only single chariots file through.
   When guarded with long spear by one,
@@ -42,31 +44,38 @@ chinese_traditional: |
   士卒何草草，築城潼關道。
   大城鐵不如，小城萬丈餘。
   借問潼關吏，修關還備胡？
-  要我下馬行，爲我指山隅。
+  要我下馬行，為我指山隅。
   連雲列戰格，飛鳥不能逾。
   胡來但自守，豈復憂西都？
   丈人視要處，窄狹容單車。
   艱難奮長戟，萬古用一夫。
-  哀哉桃林戰，百萬化爲魚。
+  哀哉桃林戰，百萬化為魚。
   請囑防關將，慎勿學哥舒。
 legacy_tags:
-  - "Realist Poetry"
-  - "Tang Dynasty History"
-  - "Human Cost of War"
+- "History"
+- "War"
+- "Social Realism"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Ramparts of Despair: Military Desperation and Human Cost in Du Fu's "Tongguan Li"
+### Iron Ramparts, Natural Defiles, and the Lesson of Taolin in Du Fu's "Tongguan Li" (潼关吏)
 
-#### The Materiality of Defense: Iron Bastions and Fractured Realities
+Composed in the spring of 759 CE during the An Lushan Rebellion (755–763), *Tongguan Li* (潼关吏, "The Officer at Tong Pass") belongs to High Tang master Du Fu's (712–770) celebrated "Three Officers and Three Partings" (*San Li San Bie*, 三吏三别), written as the poet traveled westward from Luoyang back to his post in Huazhou after the Tang imperial army's collapse at Xiangzhou. Passing through Tongguan (Tong Pass, the strategic mountain gateway guarding the Yellow River bend and the approach to Chang'an), Du Fu casts twenty lines (100 characters) as a five-character ancient-style verse (*wuyan gushi*, 五言古诗). Following a non-rhyming opening couplet, every even line from line 4 onward rhymes on a level-tone (*pingsheng*, 平声) syllable across the merged Pingshui *yu* (上平六鱼 and 上平七虞) groups (*yu*, 余; *Hu*, 胡; *yu*, 隅; *yu*, 逾; *du*, 都; *ju* [车, in its classical reading]; *fu*, 夫; *yu*, 鱼; *shu*, 舒), giving the narrative dialogue a brisk, forceful cadence.
 
-Du Fu’s *Tongguan Li* (潼关吏)—composed in 759 AD amidst the catastrophic ruins of the An Lushan Rebellion—opens with a grim, visceral gaze at state-mandated mobilization. Witnessing the frantic fortification of the strategic Tong Pass, the poet immediate centers the exhausting, desperate labor of the conscripted peasantry: **shi zu he cao cao, zhu cheng Tong guan dao** (士卒何草草，筑城潼关道). The translation "How hard do soldiers work and toil" captures the surface fatigue, but the original text exposes a deeper, chaotic degradation of human dignity. Du Fu details the architectural scale of this defensive frenzy, where the massive primary ramparts are built stronger than solid iron—**da cheng tie bu ru** (大城铁不如)—and the secondary walls pierce tens of thousands of feet into the sky: **xiao cheng wan zhang gao** (小城万丈高). This hyper-saturated architectural scale emphasizes a profound psychological collective trauma: the Tang state, having lost its capital cities of Chang'an and Luoyang, is desperately throwing up literal iron barriers to wall off an existential void.
+#### Lines 1–6: Exhausted Soldiers Building Iron-Strong Walls and a Pointed Question to the Officer
 
-#### The Investigative Query: Displaced Authority and Systemic Skepticism
+The opening six lines capture the frantic fortification of Tong Pass and raise a searching question: *shi zu he cao cao, zhu cheng Tong guan dao. Da cheng tie bu ru, xiao cheng wan zhang yu. Jie wen Tong guan li, xiu guan hai bei Hu?* (士卒何草草，筑城潼关道。大城铁不如，小城万丈余。借问潼关吏，修关还备胡？) — "How hurried and worn are the soldiers building walls along the Tong Pass road! The main citadel is harder than iron, and the inner ramparts rise over ten thousand *zhang* high. May I ask the officer of Tong Pass: are you repairing these defenses once more to guard against the northern rebels?" By juxtaposing the grueling toil (*caocao*, 草草) of the troops with the monumental scale of the fortifications, Du Fu probes whether masonry alone can prevent another military collapse.
 
-The narrative momentum pivots sharply from epic architectural observation to an intimate, journalistic dialogue. The poet approaches a mid-level bureaucrat overseeing the construction—**jie wen Tong guan li** (借问潼关吏)—to ask if these colossal walls are truly sufficient to keep out the rebel invaders, referred to colloquially as bandits or foes: **xiu zhu hai bei dao** (修筑还备盗). Through the framework of dialogic criticism, this interrogation functions as a complex, multi-layered rhetorical device. Du Fu does not speak from the secure center of imperial authority; he acts as a displaced wanderer, voicing the deep, systemic anxiety of a population that has watched the legendary imperial army repeatedly collapse. The question is laced with tragic skepticism, asking whether material iron and cold stone can salvage a empire whose moral and political foundations have already rotted from within.
+#### Lines 7–16: The Officer's Tour of Cloud-High Palisades and a Chokepoint Held by One Man
 
-#### The Poet-Historian Paradigm: Individual Suffering vs. State Survival
+Instead of answering in abstractions, the pass officer invites the poet to dismount and inspect the terrain firsthand: *yao wo xia ma xing, wei wo zhi shan yu. Lian yun lie zhan ge, fei niao bu neng yu. Hu lai dan zi shou, qi fu you xi du? Zhang ren shi yao chu, zhai xia rong dan che. Jian nan fen chang ji, wan gu yong yi fu.* (要我下马行，为我指山隅。连云列战格，飞鸟不能逾。胡来但自守，岂复忧西都？丈人视要处，窄狭容单车。艰难奋长戟，万古用一夫。) — "He asks me to dismount and walk with him, pointing out the mountain recesses: 'Wooden palisades stand lined up into the clouds so not even flying birds can cross over. Should the rebels come, we need only hold our ground here—why worry again for the Western Capital? Look at the vital pass, old sir: so narrow it fits only a single chariot. In hard-pressed battle, one man wielding a long halberd can hold this defile for ten thousand ages.'" Through the officer's spirited demonstration, Du Fu underscores that Tong Pass is virtually impregnable when defended from within.
 
-Under Western structuralist and Marxist analysis, *Tongguan Li* stands as a definitive monument of Du Fu’s identity as the supreme **Poet-Historian**, or *shishi* (诗史). Unlike court poets who wrote grand panegyrics celebrating imperial defenses, Du Fu exposes the agonizing friction between state survival and individual obliteration. The iron-clad bastions snaking along the rugged mountain terrain are built directly upon the broken bodies and forced labor of the agrarian populace. By documenting this specific encounters on the road to Huazhou, Du Fu captures a structural trauma inherent in imperial survival: the common people must endure a hell of grueling toil to protect a dynastic lineage that has historically failed to protect them. The poem leaves the reader at a terrible threshold, staring at walls that are high enough to block the enemy, but also high enough to lock the suffering soldier within a perpetual prison of military service.
+#### Lines 17–20: Grieving Over the Battle of Taolin and Warning Commanders Not to Repeat Geshu Han's Error
+
+The closing four lines pivot from topographical strength to the bitter memory of 756 CE, when Tang general Geshu Han (哥舒翰), pressured by the court against his own strategic judgment, abandoned Tong Pass to march eastward and walked into a catastrophic ambush at Taolin (桃林, near modern Lingbao, Henan): *ai zai Taolin zhan, bai wan hua wei yu. Qing zhu fang guan jiang, shen wu xue Geshu.* (哀哉桃林战，百万化为鱼。请嘱防关将，慎勿学哥舒。) — "Alas for the Battle of Taolin, where a million men were swept into the river and turned to fish! Please urge the general now defending this pass: be careful never to follow Geshu's example." Blending vivid reportage with strategic counsel, Du Fu honors the soldiers' labor while delivering a blunt historical warning to the Tang high command.
+
+### Translation Notes: Xu Yuanchong
+
+This rhymed English version is by Chinese translator Xu Yuanchong (1921–2021), published in *300 Tang Poems* (《唐诗三百首》). Using ten consecutive rhyming couplets (AABBCCDDEE...) with brisk four-beat rhythms, Xu captures the conversational immediacy of Du Fu's ballad while translating *Taolin* (桃林) literally as "Peach Grove," rendering *xidu* (西都, Chang'an) as "the capital," and distilling the historical warning *shen wu xue Geshu* (慎勿学哥舒) into the clear, self-contained admonition "Be not defeated as that year!"
