@@ -4,17 +4,18 @@ title_zh: "春思"
 poet: "huangfu-ran"
 dynasty: "tang"
 aliases:
-  - "/huangfuran-poems/spring-thoughts.html"
+- "/huangfuran-poems/spring-thoughts.html"
 image: "https://static.cn-poetry.com/spring-thoughts.webp"
 form: "7-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
 english: |
-  Finch-notes and swallow-notes tell the new year....
+  Finch-notes and swallow-notes tell the new year...
   But so far are the Town of the Horse and the Dragon Mound
   From this our house, from these walls and Han Gardens,
   That the moon takes my heart to the Tartar sky.
-  I have woven in the frame endless words of my grieving....
+  I have woven in the frame endless words of my grieving...
   Yet this petal-bough is smiling now on my lonely sleep.
   Oh, ask General Dou when his flags will come home
   And his triumph be carved on the rock of Yanran mountain!
@@ -27,32 +28,36 @@ chinese_traditional: |
   鶯啼燕語報新年，馬邑龍堆路幾千。
   家住層城臨漢苑，心隨明月到胡天。
   機中錦字論長恨，樓上花枝笑獨眠。
-  爲問元戎竇車騎，何時返旆勒燕然。
+  為問元戎竇車騎，何時返旆勒燕然。
 legacy_tags:
-  - "Lüshi"
-  - "Spring"
-  - "War"
-  - "Sorrow"
-  - "Longing"
-  - "Family"
+- "Spring"
+- "Longing"
+- "Frontier"
+- "War"
 ---
 
 ## Meaning & Analysis
 
-### New Year Birds, Old Worries: Huangfu Ran's Spring Thoughts
+### Vernal Birdsong, Distant Garrisons, and Hopes for Peace in Huangfu Ran's "Chun Si" (春思)
 
-#### When Spring Arrives at the Front Door
+Composed by Mid-Tang poet Huangfu Ran (c. 717–c. 770, courtesy name Maozheng), *Chun Si* (春思, "Spring Thoughts") is a classic *guisiyuan* (闺思怨, "boudoir longing") poem canonized in *Three Hundred Tang Poems* (*Tangshi Sanbai Shou*, 唐诗三百首). Speaking in the voice of a wife separated from her husband on frontier campaign, Huangfu Ran casts fifty-six characters as a seven-character regulated verse (*qiyan lüshi*, 七言律诗) in the level-opening, first-line-rhyming pattern. Lines 1, 2, 4, 6, and 8 rhyme on five clear level-tone (*pingsheng*, 平声) syllables in the lower-level *xian* (下平一先) group (*nian*, 年; *qian*, 千; *tian*, 天; *mian*, 眠; *ran*, 然), moving seamlessly from bright spring scenery in the capital to the vast deserts of the northern frontier.
 
-Huangfu Ran's *Chun Si* (春思) is a seven-character regulated verse (*lüshi*) written in the Mid-Tang period, capturing the voice of a wife left at home while her husband fights on the frontier. The poem opens with a cruel contrast: **Ying ti yan yu bao xin nian, ma yi long dui lu ji qian.** (莺啼燕语报新年，马邑龙堆路几千。) Orioles sing and swallows chatter, bringing news of the new year. But the road to Mayi and Longdui—the far northern garrisons—stretches thousands of miles. Spring is here at her window, yet the man she loves is at the edge of a frozen desert.
+#### Lines 1–2: Orioles and Swallows Announcing the New Year Across Thousands of Miles from Mayi and Longdui
 
-#### A Heart That Travels on the Moon
+The opening couplet (*shoulian*, 首联) sets seasonal renewal in the capital sharply against the immense distance separating the couple: *ying ti yan yu bao xin nian, Mayi Longdui lu ji qian.* (莺啼燕语报新年，马邑龙堆路几千。) — "Orioles trill and swallows twitter to announce the new year, yet the road to Mayi and Dragon Mound stretches thousands of miles away." Pairing lively spring birdsong with two iconic northern frontier landmarks—*Mayi* (马邑, a strategic Han-era garrison in modern northern Shanxi) and *Longdui* (龙堆, the White Dragon Sand Dunes near Lop Nur in the Western Regions)—Huangfu Ran establishes an immediate tension between vernal warmth at home and harsh campaign duty abroad.
 
-The second pair of lines shows the distance between two worlds: **Jia zhu Qin cheng lin Han yuan, xin sui ming yue dao Hu tian.** (家住秦城邻汉苑，心随明月到胡天。) Her home sits near Chang'an, close to the old Han palace gardens, surrounded by everything civilised and safe. But her heart has already left. It rides the bright moon all the way to the "Hu sky"—the foreign heavens where the northern tribes live. She cannot send a letter that far, so she sends her thoughts instead, hoping the moon will find him in the night.
+#### Lines 3–4: Dwelling Beside Tiered Capital Walls and Han Gardens While the Heart Follows the Moon to Frontier Skies
 
-#### Weaving Hate into Silk, Laughing Flowers on the Tower
+The chin couplet (*hanlian*, 颔联) bridges that geographic chasm through nocturnal longing: *jia zhu ceng cheng lin Han yuan, xin sui ming yue dao Hu tian.* (家住层城临汉苑，心随明月到胡天。) — "My home stands beside the tiered capital walls overlooking the old Han imperial gardens, while my heart follows the bright moon all the way to the northern frontier sky." Anchoring the speaker in the sheltered refinement of Chang'an (*ceng cheng lin Han yuan*, 层城临汉苑, recorded in some editions as *Qin cheng lin Han yuan*, 秦城邻汉苑), the couplet contrasts bodily confinement in the capital with an imagination that travels nightly beneath the same moon to reach her husband.
 
-The middle lines turn to her lonely days: **Ji zhong jin zi lun chang hen, lou shang hua zhi xiao du mian.** (机中锦字论长恨，楼上花枝笑独眠。) On her loom, she weaves the "brocade characters"—a story from the Jin dynasty, when a wife named Su Hui wove a poem into silk to send to her exiled husband. Our poet does the same, stitching her long hatred and longing into every thread. Then she looks up at the balcony, and the flowering branches seem to laugh at her sleeping alone. The word "xiao" (笑) means laugh, but it is the flowers laughing at her sorrow, making the spring feel even colder.
+#### Lines 5–6: Brocade Characters on the Loom Telling Endless Grief and Flowering Branches Mocking Lonely Sleep
 
-#### When Will the General Turn His Banner Home?
+The neck couplet (*jinglian*, 颈联) turns inward to daily solitude through literary allusion and pointed personification: *ji zhong jin zi lun chang hen, lou shang hua zhi xiao du mian.* (机中锦字论长恨，楼上花枝笑独眠。) — "At the loom, brocade-woven characters recount my enduring sorrow; outside the upper chamber, flowering branches seem to laugh at my sleeping alone." Alluding to the fourth-century poet Su Hui (苏蕙), who wove an intricate palindrome poem (*Xuanji Tu*, 璇玑图) in colored silk for her exiled husband, the first line expresses grief through patient craft, while *xiao* (笑, "laughing" or "smiling") in the second turns vibrant spring blossoms into a poignant foil for her loneliness.
 
-The poem ends with a question shouted into the wind: **Wei wen yuan rong Dou Cheji, he shi fan pei le Yan ran?** (为问元戎窦车骑，何时返旆勒燕然。) "I ask the great commander, Lord Dou of the Chariots and Cavalry: when will you turn your banners and carve your victory on Yanran Mountain?" She is not really speaking to a general. She is speaking to the whole war, asking when the fighting will end so her husband can come home. The story of General Dou Xian carving his victory into the stone of Yanran Mountain is famous. But this wife does not care about stone or glory. She only wants the man who left her at the new year to return before the flowers fall.
+#### Lines 7–8: Asking Commander Dou of the Chariots and Cavalry When His Banners Will Return from Mount Yanran
+
+The tail couplet (*weilian*, 尾联) widens personal longing into a collective plea for victory and peace: *wei wen yuan rong Dou Cheji, he shi fan pei le Yanran.* (为问元戎窦车骑，何时返旆勒燕然。) — "May I ask the commander-in-chief, General Dou of the Chariots and Cavalry: when will you turn your banners homeward after carving your triumph on Mount Yanran?" Invoking Eastern Han general Dou Xian (窦宪, d. 92 CE), who defeated the Northern Xiongnu in 89 CE and had historian Ban Gu engrave a victory stele on Mount Yanran (modern Khangai Mountains in Mongolia), the speaker frames her wish for her husband's safe return as a hope for decisive peace on the border.
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This unrhymed English version is by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954), published in *The Jade Mountain* (1929). Using measured, lyrical phrasing, the translators render the frontier place-names *Mayi* (马邑) and *Longdui* (龙堆) literally as "the Town of the Horse and the Dragon Mound," follow the standard *ceng cheng* (层城) reading with "from these walls and Han Gardens," and preserve both the weaving allusion and General Dou Xian's Mount Yanran inscription at the close (note that the four-dot ellipses in lines 1 and 5 have been regularized to three dots here).
