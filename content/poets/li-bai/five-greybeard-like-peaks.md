@@ -4,8 +4,10 @@ title_zh: "望庐山五老峰"
 poet: "li-bai"
 dynasty: "tang"
 aliases:
-  - "/libai-poetry/five-greybeard-like-peaks.html"
-image: "http://static.cn-poetry.com/five-greybeard-like-peaks.webp"
+- "/libai-poetry/five-greybeard-like-peaks.html"
+image: "https://static.cn-poetry.com/five-greybeard-like-peaks.webp"
+form: "7-char Quatrain"
+translator: "Xu Yuanchong"
 english: |
   Southeast of Mountain Lu, Five Peaks of Greybeard stand
   As golden lotus carved by Heaven's azure hand.
@@ -15,27 +17,29 @@ chinese_simplified: |
   庐山东南五老峰，青天削出金芙蓉。
   九江秀色可揽结，吾将此地巢云松。
 chinese_traditional: |
-  廬山東南五老峯，青天削出金芙蓉。
+  廬山東南五老峰，青天削出金芙蓉。
   九江秀色可攬結，吾將此地巢雲松。
 legacy_tags:
-  - "Mount Lu"
-  - "Shanshui Shi"
-  - "Daoist Reclusion"
-  - "Celestial Craftsmanship"
+- "Mount Lu"
+- "Landscape"
+- "Reclusion"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Cosmic Architecture: Celestial Craftsmanship and Spatial Liberation in Li Bai’s "Wang Lushan Wulao Feng"
+### Heaven-Carved Golden Lotuses, the Nine Rivers, and Cloud-Pine Reclusion in Li Bai's "Wang Lushan Wulao Feng" (望庐山五老峰)
 
-#### The Sculpture of Heaven: The Golden Lotus and Azure Hands
+Composed by High Tang master Li Bai (701–762, courtesy name Taibai) during his travels to Mount Lu (*Lushan*, 庐山, in modern Jiujiang, Jiangxi) in the early 750s, *Wang Lushan Wulao Feng* (望庐山五老峰, "Gazing at the Five Elder Peaks of Mount Lu") celebrates the five craggy summits on the southeastern flank of the massif whose silhouettes resemble five aged sages seated shoulder to shoulder. Cast in twenty-eight characters as a seven-character quatrain (*qiyan jueju*, 七言绝句) infused with the bold, unrestrained cadence of ancient-style verse (*gujue*, 古绝), the poem rhymes lines 1, 2, and 4 on three resonant level-tone (*pingsheng*, 平声) syllables in the upper-level *dong* (上平二冬) group (*feng*, 峰; *rong*, 蓉; *song*, 松). Notably, lines 2 and 4 each close with three consecutive level tones (*jin fu rong*, 金芙蓉; *chao yun song*, 巢云松)—a classical *sanpingwei* (三平尾) cadence that gives the quatrain the monumental sweep of an ancient ode.
 
-Li Bai’s *Wang Lushan Wulao Feng* (望庐山五老峰) bypasses traditional descriptive landscape poetry, instantly elevating the physical geography of Mount Lu into a theater of celestial creation. The grand opening lines—**Lushan dongnan wu lao feng, qing tian xue chu jin fu rong** (庐山东南五老峰，青天削出金芙蓉)—execute a striking visual and ontological transformation. The Five Elder Peaks are not presented as passive geological formations of granite and soil; instead, they are carved out of the stark azure sky by an unseen, divine hand, appearing as a radiant "golden lotus" (*jin fu rong*). Through the framework of Daoist aesthetics, the sky acts as a cosmic canvas, and the mountain is a piece of sacred sculpture. By shifting the perspective from a terrestrial observer looking up to a cosmic artisan looking down, Li Bai strips the landscape of its earthly gravity, framing the peaks as pristine, immortal structures operating entirely outside the corruptible world of men.
+#### Lines 1–2: Five Elder Peaks Southeast of Mount Lu Carved from the Blue Sky Like a Golden Lotus
 
-#### The Panoramic Draft: Devouring the Nine Rivers
+The opening couplet transforms geological grandeur into an act of divine sculpture: *Lushan dong nan Wulao Feng, qing tian xue chu jin fu rong.* (庐山东南五老峰，青天削出金芙蓉。) — "Southeast of Mount Lu rise the Five Elder Peaks, chiseled out of the blue sky like a golden lotus blossom." Using the forceful verb *xue chu* (削出, "pared" or "sculpted out"), Li Bai treats the azure sky (*qingtian*, 青天) itself as the stone from which the five peaks are carved, while *jin furong* (金芙蓉, golden lotus) captures both the sunlit sheen of the sheer granite cliffs and their petaled, radiating silhouette.
 
-The internal momentum of the poem shifts from awe-struck observation to a radical, bodily engagement with the infinite landscape in the third line: **deng lan jiu jiang xiu ke lan** (登览九江秀可揽). Standing on the elevated precipice, looking out over the winding majesty of the "Nine Rivers" (the ancient Yangtze network), the poet claims a spectacular forms of spatial control. The vast, sprawling waterways of the empire are rendered so clear, intimate, and physically accessible that they can be metaphorically gathered or "scooped up" in one's hand. Through a phenomenological lens, this hyperbole dissolves the terrifying distance of the wilderness. The landscape does not overwhelm the human subject; rather, the poet’s mind expands to match the macrocosm, achieving a state of complete cognitive clarity where the entire empire's geography becomes an intimate, navigable grid.
+#### Lines 3–4: Gathering the Beauty of the Nine Rivers and Nesting Among Clouds and Pines
 
-#### Cosmic Withdrawal: The Cloud and Pine Nest
+The closing couplet sweeps from the mountain summits across the surrounding river basin before voicing a vow of mountain reclusion: *Jiujiang xiu se ke lan jie, wu jiang ci di chao yun song.* (九江秀色可揽结，吾将此地巢云松。) — "The scenic beauty of the Nine Rivers can be gathered right into one's arms; here I will build my nest amid the clouds and pines." Referencing *Jiujiang* (九江, the Nine Rivers—the historic name for the confluent waterways around Poyang Lake and the middle Yangzi in northern Jiangxi), *ke lan jie* (可揽结, "can be gathered and bound together") makes an immense landscape feel intimate enough to embrace, while *chao yun song* (巢云松, "nesting among clouds and pines") evokes the legendary Daoist hermit Chaofu (巢父) and Li Bai's longing for carefree spiritual liberty beyond court life.
 
-The masterpiece concludes with an ecstatic vow of absolute political uncoupling and spiritual relocation. Confronted by the absolute purity of the peaks, Li Bai declares his ultimate existential choice: **wo ben dong jia shu chao yun song** (吾将此地巢云松)—"Here I would make my nest amid the cloud and the pine." The word "nest" (*chao*) is deeply significant, evoking the legendary Daoist hermits who lived completely wild within the forest canopy, untamed by dynastic regulations. Written during a period of deep disillusionment with the volatile factional politics of the High Tang court in Chang'an, this vow functions as a powerful therapeutic manifesto. The cloud-shrouded pines of Mount Lu offer a permanent, sovereign sanctuary. By choosing to nest within the non-human absolute, the exiled poet proudly rejects imperial validation, reclaiming his agency as an immortal of the spirit who answers only to the architecture of the cosmos.
+### Translation Notes: Xu Yuanchong
+
+This rhymed English version is by Chinese translator Xu Yuanchong (1921–2021), published in *Selected Poems of Li Bai* (《李白诗选》) and *300 Tang Poems* (《唐诗三百首》). Using two brisk AABB rhyming couplets (*stand / hand*, *Nine / pine*) to echo the emphatic end-rhymes of the Chinese quatrain, Xu personifies *qing tian xue chu* (青天削出) as "carved by Heaven's azure hand," translates *lanjie* (揽结, "gather together") sensually as "drink in beauty," and preserves the Daoist hermit motif in "make my nest amid the cloud and pine."

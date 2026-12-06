@@ -4,58 +4,64 @@ title_zh: "苏小小墓"
 poet: "li-he"
 dynasty: "tang"
 aliases:
-  - "/lihe-poetry/suxiaoxiao-tomb.html"
+- "/lihe-poetry/suxiaoxiao-tomb.html"
 image: "https://static.cn-poetry.com/suxiaoxiao-tomb.webp"
+form: "Yuefu"
 english: |
   The orchid dew is like her eyes,
-  No rosettes on her tombs,grow bluer the pansies.
-  Little grass is her cushion.
+  No rosettes on her tombs, grow bluer the pansies.
+  Little grass is her cushion,
   pine tree is her roof.
   She wears the light wind as her gown
   and the clear stream as her bracelet.
   The carriage she sat silently waits for her in the twilight,
   The wildfire follows her like the blue sprites.
-  Now she's gone on the Xiling Bridge,only the sleet whines about her story.
+  Now she's gone on the Xiling Bridge, only the sleet whines about her story.
 chinese_simplified: |
   幽兰露，如啼眼。
   无物结同心，烟花不堪剪。
-  草如茵， 松如盖。
+  草如茵，松如盖。
   风为裳，水为珮。
   油壁车，夕相待。
-  冷翠烛， 劳光彩。
+  冷翠烛，劳光彩。
   西陵下，风吹雨。
 chinese_traditional: |
   幽蘭露，如啼眼。
   無物結同心，煙花不堪剪。
-  草如茵， 松如蓋。
-  風爲裳，水爲珮。
+  草如茵，松如蓋。
+  風為裳，水為珮。
   油壁車，夕相待。
-  冷翠燭， 勞光彩。
+  冷翠燭，勞光彩。
   西陵下，風吹雨。
 legacy_tags:
-  - "Gushi"
-  - "Ghost"
-  - "Beauty"
-  - "Decay"
-  - "Phantom"
+- "Ghost"
+- "Elegy"
+- "West Lake"
+- "Mid-Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Spectral Cosmetics of the Courtesan: Lacrimal Botany, Impossible Materiality, and the Elemental Couture of the Dead in Li He's "To the Tomb of Su Xiaoxiao"
+### Orchid Dew, Phantom Bridal Robes, and Cold Ghost-Fires in Li He's "Su Xiaoxiao Mu" (苏小小墓)
 
-#### The Lacrimal Botany: Orchid Dew as the Posthumous Eye
+Composed by Mid-Tang poet Li He (790–816, courtesy name Changji), *Su Xiaoxiao Mu* (苏小小墓, "The Tomb of Su Xiaoxiao") reimagines the lakeside grave of Su Xiaoxiao (fl. late 5th century), the celebrated Southern Qi courtesan and poet of Qiantang (modern Hangzhou, Zhejiang) buried beside Xiling Bridge on West Lake. Throughout the poem, Li He echoes and inverts Su Xiaoxiao's own famous *yuefu* ballad—in which she sang of riding an oil-walled carriage to meet her lover beneath the pines and cypresses of Xiling to tie a true-love knot (*jie tongxin*, 结同心). Cast in forty-six characters as an irregular-meter *yuefu* ballad (*zayan yuefu*, 杂言乐府) built from six three-character couplets framing a single five-character couplet, the poem relies exclusively on clipped oblique-tone (*zesheng*, 仄声) rhymes that shift across sections: *yan* (眼) and *jian* (剪) in the rising-tone *xian* (上声十六铣) group; *gai* (盖) and *pei* (珮) in the departing-tone *tai* (去声九泰) and *dui* (去声十一队) groups; *dai* (待) and *cai* (彩) in the rising-tone *hui* (上声十贿) group; and finally *yu* (雨) in the rising-tone *yu* (上声七麌) group, lending the verse an eerie, breath-held cadence.
 
-Li He's *Su Xiao Xiao Mu* (苏小小墓)—a spectral *gushi* that operates at the intersection of elegy, ghost narrative, and courtesan poetics—opens with a devastating act of synesthetic substitution: **You lan lu, ru ti yan.** (幽兰露，如啼眼。). The "secluded orchid" (*you lan*) is not a living flower but a funerary botanical, a plant that has colonized the tomb mound and now secretes "dew" (*lu*) that the poet reinterprets as "weeping eyes" (*ti yan*). This is not mere metaphor but a posthumous anatomy: the courtesan's eyes, which once commanded the gaze of patrons and poets, have been dissolved into the vegetal hydrology of the grave. The dew is not water; it is the condensed grief of the spectral body, a lacrimal secretion that persists after the ocular organs have decayed. The opening couplet thus establishes the poem's governing optics: the dead woman is not seen directly but read through the natural signs that have absorbed her, and the landscape of the tomb is a cosmetic palette in which orchid, dew, and eye are indistinguishable.
+#### Lines 1–2: Secluded Orchid Dew Resembling Weeping Eyes
 
-#### The Impossible Materiality: The Unknotable Heart and the Unscissable Mist-Flower
+The opening three-character couplet fuses tomb flora with human grief in a single compressed stroke: *you lan lu, ru ti yan.* (幽兰露，如啼眼。) — "Dewdrops on the secluded orchids look like weeping eyes." Rather than describing a ghost directly, Li He lets *you lan lu* (幽兰露, dew clinging to wild orchids beside the grave) stand in for *ti yan* (啼眼, tear-filled eyes), blurring the boundary between mourning landscape and lingering spirit.
 
-The second couplet introduces a phenomenology of failed love-objects that defines the courtesan's afterlife: **Wu wu jie tong xin, yan hua bu kan jian.** (无物结同心，烟花不堪剪。). The "nothing" (*wu wu*) that can "tie the concentric heart" (*jie tong xin*) refers to the material impossibility of the love-knot in the grave. The *tong xin jie* (concentric knot) is a textile token of mutual fidelity, but in the tomb there is no thread, no hand, and no reciprocity. The "mist-flowers" (*yan hua*)—a compound that simultaneously evokes the courtesan's ephemeral beauty and the smoke-like dissolution of the grave—are "unbearable to cut" (*bu kan jian*). The scissors that would prune or possess the flower are useless against a vegetal specter that exists only as vapor and color. The couplet thus establishes that the courtesan's erotic economy has been transformed into a negative theology: the objects of desire are present only as absences, and the poet's gaze cannot consume what has already become atmospheric.
+#### Lines 3–4: Nothing Left to Tie a True-Love Knot and Misty Blossoms Unbearable to Cut
 
-#### The Elemental Couture: Grass, Pine, Wind, and Water as the Ghost's Somatic Extension
+Expanding abruptly to five-character lines, the second couplet answers Su Xiaoxiao's ancient love song with quiet finality: *wu wu jie tong xin, yan hua bu kan jian.* (无物结同心，烟花不堪剪。) — "Nothing remains with which to tie a true-love knot; the misty spring blossoms cannot bear to be cut." Alluding directly to the lovers' knot (*tongxin jie*, 同心结) of Su Xiaoxiao's ballad, *wu wu* (无物, nothing at all) underscores the impossibility of earthly reunion, while *yanhua* (烟花, misty spring flowers—and by extension, fleeting romantic splendor) feels too fragile and sorrowful to touch.
 
-The third couplet constructs a complete wardrobe from the non-human materials of the tomb: **Cao ru yin, song ru gai. Feng wei chang, shui wei pei.** (草如茵，松如盖。风为裳，水为佩。). The "grass like a cushion" (*cao ru yin*) and the "pine like a canopy" (*song ru gai*) establish the horizontal and vertical architecture of the grave as a bedchamber. The grass is the mattress, the pine the canopy, and the tomb becomes a bridal suite in which the dead courtesan eternally awaits a patron who will never arrive. The "wind as skirt" (*feng wei chang*) and "water as pendant" (*shui wei pei*) complete the spectral costume: the courtesan's body is not clothed in silk but in meteorological and hydrological phenomena. The wind is the fabric that wraps her lower body, the water is the jade that hangs at her waist, and the entire natural world has been recruited into the service of her posthumous glamour. This is not the Confucian harmony of nature and humanity; it is a necromantic fashion system in which the elements are prosthetic extensions of the dead woman's desire to remain visible.
+#### Lines 5–8: Grass as Cushion, Pine as Canopy, Wind as Skirt, and Water as Jade Pendants
 
-#### The Phosphorescent Vigil and the Hydrometeorological Dissolution of the Grave
+Returning to brisk three-character lines, the middle section dresses the grave and its occupant in the surrounding elements: *cao ru yin, song ru gai. Feng wei chang, shui wei pei.* (草如茵，松如盖。风为裳，水为珮。) — "Wild grass serves as her cushioned mat, and pine boughs form her canopy; the breeze becomes her flowing skirt, and rippling water her jade girdle-pendants." By turning grass, pine, wind, and lake water into *yin* (茵, carriage or chamber cushions), *gai* (盖, carriage canopy), *chang* (裳, lower robe), and *pei* (珮, ornamental jade), Li He evokes the ghostly elegance of a spirit still dressed for an evening outing.
 
-The poem achieves its terminal resolution through a devastating inventory of the courtesan's vehicular and luminous afterlife: **You bi che, xi xiang dai. Leng cui zhu, lao guang cai. Xi ling xia, feng chui yu.** (油壁车，夕相待。冷翠烛，劳光彩。西陵下，风吹雨。). The "oil-painted carriage" (*you bi che*) is the vehicle of the courtesan's terrestrial profession, the mobile chamber in which she once received clients, and it now "awaits" (*xu dai*) her every evening in a ritual of eternal, futile expectation. The "cold green candle" (*leng cui zhu*) is the phosphorescent fire of the grave, the *will-o'-the-wisp* that burns without warmth and "toils" (*lao*) to produce "light and color" (*guang cai*). The candle is cold because it is spectral; it labors because it is conscious of its own insufficiency as a substitute for the living flame. The poem closes with the "west mound" (*xi ling*)—the Xiling Bridge near West Lake, the historical site of Su Xiaoxiao's tomb—under "wind and rain" (*feng chui yu*). The hydrometeorological assault does not disturb the dead; it is the dead's final acoustic signature, a weather system that has absorbed the courtesan's voice and now plays it back as percussive absence. The poem stands as the definitive monument to the Mid-Tang ghost: a woman who was once a commodity of desire and is now a system of natural signs, waiting in her elemental carriage by her cold candle while the wind and rain erase the last distinctions between her body and the landscape.
+#### Lines 9–14: An Oil-Painted Carriage Waiting at Dusk, Cold Green Ghost-Fires, and Wind-Blown Rain at Xiling
+
+The final six lines move into twilight expectancy before dissolving into bleak weather: *you bi che, xi xiang dai. Leng cui zhu, lao guang cai. Xi ling xia, feng chui yu.* (油壁车，夕相待。冷翠烛，劳光彩。西陵下，风吹雨。) — "Her oil-walled carriage waits silently at dusk; cold emerald ghost-candles toil to shed their dim glow; beneath Xiling, wind drives the rain." Recalling the *youbiche* (油壁车, lacquer-sided carriage) of Su Xiaoxiao's song alongside *leng cui zhu* (冷翠烛, cold green will-o'-the-wisps flickering over old graves), Li He brings the nocturnal vigil to a stark close with *Xi ling xia, feng chui yu* (西陵下，风吹雨), leaving only wind and rain sweeping across the lakeshore.
+
+### Translation Notes
+
+This free-verse English rendering expands Li He's terse three-character clauses into complete narrative sentences to make the imagery accessible to English readers. In doing so, it introduces several interpretive additions not present in the Chinese text—most notably rendering *wu wu jie tong xin, yan hua bu kan jian* (无物结同心，烟花不堪剪) as "No rosettes on her tombs, grow bluer the pansies" and glossing *leng cui zhu* (冷翠烛, "cold green candles") as "like the blue sprites" (missing spaces after commas in lines 2 and 9 have also been regularized here).

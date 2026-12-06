@@ -1,6 +1,7 @@
 # === Hugo 构建与缓存 ===
 /public/
 /resources/
+/tools/
 /.hugo_build.lock
 .hugo_build.lock
 /unmatched_tang300.txt
