@@ -4,11 +4,13 @@ title_zh: "佳人"
 poet: "du-fu"
 dynasty: "tang"
 aliases:
-  - "/dufu-poetry/alone-beauty.html"
+- "/dufu-poetry/alone-beauty.html"
 image: "https://static.cn-poetry.com/alone-beauty.webp"
 form: "5-char Ancient"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   Who is lovelier than she?
   Yet she lives alone in an empty valley.
@@ -49,7 +51,7 @@ chinese_simplified: |
   天寒翠袖薄，日暮倚修竹。
 chinese_traditional: |
   絕代有佳人，幽居在空谷。
-  自雲良家女，零落依草木。
+  自云良家子，零落依草木。
   關中昔喪亂，兄弟遭殺戮。
   官高何足論，不得收骨肉。
   世情惡衰歇，萬事隨轉燭。
@@ -58,31 +60,37 @@ chinese_traditional: |
   但見新人笑，那聞舊人哭。
   在山泉水清，出山泉水濁。
   侍婢賣珠回，牽蘿補茅屋。
-  摘花不插發，採柏動盈掬。
+  摘花不插髮，採柏動盈掬。
   天寒翠袖薄，日暮倚修竹。
 legacy_tags:
-  - "Solitude"
-  - "Isolation"
-  - "War"
-  - "Trauma"
+- "Solitude"
+- "War"
+- "Betrayal"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Topology of Disgrace: Spatial Dislocation, Kinship Annihilation, and Somatic Defiance in Du Fu's "The Beautiful Lady"
+### Empty Valleys, Fickle Candles, and Tall Bamboo at Dusk in Du Fu's "Jia Ren" (佳人)
 
-#### The Empty Valley: Class Erasure and Botanical Merging
+Composed in the autumn of 759 (*Qianyuan* 2nd year, 乾元二年) during Du Fu's sojourn in Qinzhou (modern Tianshui, Gansu) after withdrawing from court service, *Jia Ren* (佳人)—"A Fair Lady"—portrays a noblewoman ruined by the An Lushan Rebellion and abandoned by her husband, while simultaneously serving as a classical allegory for the upright scholar discarded by a fickle world yet steadfast in integrity. Cast in twenty-four lines of five-character ancient verse (*wu yan gu shi*, 五言古诗), the poem sustains a single, tightly clipped entering-tone rhyme scheme (*rusheng*, 入声) across all twelve even-numbered lines—alternating within the interlocking *wu* (入声一屋) and *wo* (入声二沃) rhyme groups (*gu*, 谷; *mu*, 木; *lu*, 戮; *rou*, 肉; *zhu*, 烛; *yu*, 玉; *su*, 宿; *ku*, 哭; *zhuo*, 浊; *wu*, 屋; *ju*, 掬; *zhu*, 竹)—whose abrupt, restrained stops mirror the heroine's suppressed grief and austere self-possession.
 
-Du Fu’s *Jia Ren* (佳人)—composed in 759 AD during his bitter retreat to Qinzhou following his resignation from the imperial court—opens by establishing an absolute, non-negotiable spatial eviction: **Jue dai you jian ren, you ju zai kong gu.** (绝代有佳人，幽居在空谷。). The lady, possessing a beauty that stands unrivaled across generations (*jue dai*), is violently re-localized inside an "empty valley" (*kong gu*). This landscape is not an idyllic, romantic retreat; it functions as a site of social and political exile. Her noble lineage as a child of a reputable household (*liang家子*) has been systematically liquidated by historical chaos, leaving her to drift and physically merge with the wild, un-managed flora—**零落依草木 (ling luo yi cao mu)**. Through a structuralist lens, the text records a brutal process of class erasure, stripping the elite subject of her civic status and reducing her survival to the baseline mechanics of botanical isolation.
+#### Lines 1–8: Peerless Beauty in an Empty Valley and Brothers Slain in Guanzhong
 
-#### Geopolitical Trauma: The Execution of Lineage and Institutional Impotence
+The opening eight lines introduce the heroine's secluded dignity and the historical catastrophe that destroyed her clan: *jue dai you jia ren, you ju zai kong gu. zi yun liang jia zi, ling luo yi cao mu. guan zhong xi sang luan, xiong di zao sha lu. guan gao he zu lun, bu de shou gu rou.* (绝代有佳人，幽居在空谷。自云良家子，零落依草木。关中昔丧乱，兄弟遭杀戮。官高何足论，不得收骨肉。) — "In our age there lives a woman of peerless beauty, dwelling in seclusion inside an empty valley. She tells how she came from a respectable family, now fallen and reduced to living among wild grass and trees. Earlier, during the turmoil in Guanzhong, her brothers were slaughtered; what use was their high official rank when no one could even gather their flesh and bones?" Grounding private tragedy in *Guanzhong xi sang luan* (关中昔丧乱, the rebel capture of Chang'an in 756), Du Fu exposes how imperial office vanished overnight into helplessness.
 
-The narrative scales up from personal desolation to expose the raw, historical wound of the An Lushan rebellion that shattered the imperial heartland: **Guan zhong xi sang luan, di xiong zao sha lu.** (关中昔丧乱，兄弟遭杀戮。). The catastrophe in Guanzhong operates as a violent geopolitical vector that physically obliterates her family network, subjecting her brothers to systematic military execution (*sha lu*). Du Fu documents a terrifying breakdown of elite institutional protection—高度的官职在崩溃的政权机器面前沦为废纸：**官高何足论，不得收骨肉 (guan gao he zuo lun, bu de shou gu rou)**. High administrative standing is rendered entirely useless; the state apparatus can no longer even guarantee the basic somatic dignity of gathering the bones and flesh of its dead aristocrats, leaving their remains scattered across war zones and leaving the surviving sister completely unprotected.
+#### Lines 9–16: Worldly Scorn Like a Flickering Candle and New Smiles Over Old Tears
 
-#### The Fickle Candle: Marital Abandonment and Acoustic Segregation
+With her family wiped out, the poem pivots to the cruelty of fair-weather society and marital betrayal: *shi qing e shuai xie, wan shi sui zhuan zhu. fu xu qing bo er, xin ren mei ru yu. he hun shang zhi shi, yuan yang bu du su. dan jian xin ren xiao, na wen jiu ren ku.* (世情恶衰歇，万事随转烛。夫婿轻薄儿，新人美如玉。合昏尚知时，鸳鸯不独宿。但见新人笑，那闻旧人哭。) — "Worldly feeling loathes decline and ruin; all affairs shift like a candle flame turning in the wind. Her husband is a fickle, callous youth whose new bride is as fair as jade. Even the silk-tree knows the hour to fold its leaves at dusk, and mandarin ducks never sleep alone; yet he sees only the new wife's smile—how could he hear the old wife weeping?" Contrasting the natural fidelity of *hehun* (合昏, the night-folding acacia/silk tree) and *yuanyang* (鸳鸯, mandarin ducks) with human heartlessness, Du Fu distills social abandonment into the unforgettable antithesis *dan jian xin ren xiao, na wen jiu ren ku* (但见新人笑，那闻旧人哭).
 
-The structural pivot of the poem tracks a devastating economic and domestic betrayal, articulating the volatile law of human utility during a dynastic collapse: **Shi qing e cui xie, wan shi sui zhuan zhu. Fu xu qing bo er, xin ren mei ru yu.** (世情恶衰歇，万事随转烛。夫婿轻薄儿，新人美如玉。). Human relationships conform to the fickle physics of a rotating candle (*zhuan zhu*), shifting instantly away from declining status. Once her kinship capital is bankrupt, her husband—characterized as a reckless, volatile opportunist (*qing bo er*)—evicts her from the domestic core, replacing her with a new, high-value asset who is "beautiful as jade." The home transforms into a site of violent acoustic segregation—**但见新人笑，那闻旧人哭 (dan jian xin ren xiao, na wen jiu ren ku)**. The structural borders of the household are optimized to record and amplify the laughter of the newly acquired concubine, while completely filtering out and silencing the weeping of the discarded wife.
+#### Lines 17–18: Mountain Spring Water Pure at Its Source and Muddy Downstream
 
-#### Somatic Defiance: The Crystalline Spring and the Architecture of Resilient Timber
+At the poem's moral hinge, a two-line proverb crystallizes the heroine's refusal to compromise her dignity: *zai shan quan shui qing, chu shan quan shui zhuo.* (在山泉水清，出山泉水浊。) — "While still in the mountain, spring water runs clear; once it leaves the mountain, spring water turns muddy." Echoing both her own choice to remain pure in her mountain valley and Du Fu's personal decision to step back from tainted court politics, this couplet transforms physical exile into ethical triumph.
 
-The masterpiece arrives at its immortal ideological resolution by executing a radical, materialist defense of moral and physiological purity against secular corruption: **Zai shan quan shui qing, chu shan quan shui zhuo.** (在山泉水清，出山泉水浊。). This axiom establishes an absolute law of environmental integrity: the spring remains pristine only by remaining locked within the vertical heights of the mountain (*zai shan*); once it flows down into the commercialized, human grid (*chu shan*), it undergoes an irreversible turbid pollution (*zhuo*). The lady embraces this isolation, deploying her remaining labor—sending her servant to sell pearls and pulling wild vines to mechanically repair her thatched roof (*qian luo bu mao wu*). The quatrain freezes into an iconic, sculptural silhouette pinned against the fading light: **Tian han cui xiu bao, ri mu yi xiu zhu.** (天寒翠袖薄，日暮倚修竹。). As the alpine winter deepens, her emerald silk sleeves are paper-thin, offering zero thermal protection. Yet, she stands motionless at twilight (*ri mu*), leaning her weight against the tall, resilient bamboo (*xiu zhu*). The bamboo operates as a haptic, structural proxy of her un-yielding rectitude. She refuses to re-enter the compromised economy of the valley, turning her frozen body into an eternal, sovereign monument of dignified refusal.
+#### Lines 19–24: Selling Pearls to Mend Thatch and Leaning by Tall Bamboo in the Chill Dusk
+
+The final six lines depict the heroine's quiet daily endurance and crystallize her portrait into one of the most iconic visual tableaux in Chinese poetry: *shi bi mai zhu hui, qian luo bu mao wu. zhai hua bu chai fa, cai bai dong ying ju. tian han cui xiu bao, ri mu yi xiu zhu.* (侍婢卖珠回，牵萝补茅屋。摘花不插发，采柏动盈掬。天寒翠袖薄，日暮倚修竹。) — "Her maid returns from selling pearls, and together they pull trailing vines to patch the thatched roof. She plucks wildflowers yet does not pin them in her hair, gathering evergreen cypress sprigs until both hands are full. The weather turns cold and her emerald-green sleeves are thin; at sunset she leans quietly against tall, slender bamboo." Having pawned her jewelry (*mai zhu*, 卖珠) for simple thatch, she prefers fragrant, evergreen *bai* (柏, cypress, traditional emblem of constancy) over ornamental blossoms (*zhai hua bu chai fa*, 摘花不插发) and stands serene against *xiu zhu* (修竹, tall bamboo)—a classic symbol of upright endurance through winter cold.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner renders *hehun* (合昏, the night-closing acacia tree) as "morning-glories furl at night," translates *bai* (柏, cypress) as "pine-needles," and captures the quiet poise of the closing couplet ("And, forgetting her thin silk sleeve and the cold, / She leans in the sunset by a tall bamboo") with spare, understated grace.
