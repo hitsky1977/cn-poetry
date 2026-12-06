@@ -4,8 +4,9 @@ title_zh: "江汉"
 poet: "du-fu"
 dynasty: "tang"
 aliases:
-  - "/dufu-poetry/on-river-han.html"
+- "/dufu-poetry/on-river-han.html"
 image: "https://static.cn-poetry.com/on-river-han.webp"
+form: "5-char Regulated"
 english: |
   On River Han my home thoughts fly,
   Bookworm with worldly ways in fright.
@@ -26,32 +27,34 @@ chinese_traditional: |
   落日心猶壯，秋風病欲蘇。
   古來存老馬，不必取長途。
 legacy_tags:
-  - "Tang Dynasty Poetry"
-  - "Five-Character Regulated Verse"
-  - "Late-Career Resilience"
-  - "Spatial Dislocation"
-  - "Solitude"
-  - "Aging and Mortality"
-  - "Political Abandonment"
-  - "Old Horse Allegory"
+- "Solitude"
+- "Aging"
+- "Patriotism"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Resilience of the Excluded: Cosmic Scaling, Celestial Mirroring, and the Pragmatic Sovereignty of Aging in Du Fu's "Jianghan"
+### Drifting Cloud, Solitary Moon, and the Old Horse's Wisdom in Du Fu's "Jianghan" (江汉)
 
-#### Cosmic Minimization: The Displaced Body Against the Void
+Composed in 768 (*Dali* 3rd year, 大历三年) after Du Fu (712–770) left Kuizhou and drifted along the confluence of the Yangtze and Han rivers (*Jianghan*, 江汉, in modern Hubei), *Jianghan* (江汉)—"On the Yangtze and Han Rivers"—distills the poet's late-life isolation, unquenched spirit, and longing to serve the state into forty crystalline words. Cast in eight lines of five-character regulated verse (*wu yan lü shi*, 五言律诗) in the oblique-tone opening pattern without first-line rhyme, the poem sustains four broad, resonant level-tone rhymes in the upper-level *yu* (上平七虞) group (*ru*, 儒; *gu*, 孤; *su*, 苏; *tu*, 途), whose open back vowels expand outward like river waters beneath an autumn sky.
 
-Du Fu’s *Jianghan* (江汉)—composed around 768 AD during his final, un-anchored years floating along the water systems of the Jiang and Han rivers—opens by violently staging the absolute vulnerability of the exiled individual: **Jianghan si gui ke, qiankun yi fu ru.** (江汉思归客，乾坤一腐儒。). The poet establishes an immense, crushing spatial scale. He defines his physical self as a perpetual "guest longing to return" (*si gui ke*) stranded between the rivers, and a single "rotten scholar" (*fu ru*) suspended between the vastness of heaven and earth (*qiankun*). Through a structuralist framework, this opening couplet operates as a brutal acts of psychological deflation. By utilizing the self-deprecating label *fu ru*, Du Fu strips away his imperial titles and intellectual pride, presenting his aging flesh as an insignificant particle drifting within an indifferent, boundless cosmos.
+#### First Couplet: A Homesick Traveler on the Rivers and One Pedantic Scholar Between Heaven and Earth
 
-#### Celestial Mirroring: The Spatial Extension of Solitude
+The opening couplet establishes the poet's physical displacement and social marginalization against an immense cosmic scale: *jiang han si gui ke, qian kun yi fu ru.* (江汉思归客，乾坤一腐儒。) — "Along the Yangtze and Han rivers I am a traveler longing for home; between heaven and earth, a single pedantic scholar." By juxtaposing the vast expanse of *Jianghan* (江汉) and *qiankun* (乾坤, the entire universe) with the bitter self-deprecation *yi fu ru* (一腐儒, "one useless bookworm"), Du Fu turns an official term of derision into a badge of unyielding moral integrity.
 
-The parallel couplet transitions from existential deflation to a spectacular display of optical and emotional projection, mapping his isolation onto the architecture of the sky: **Pian yun tian gong yuan, yong ye mei tong gu.** (片云天共远，永夜月同孤。). A "single slice of cloud" (*pian yun*) drifts into the absolute distance, sharing its exile with the infinity of the sky; meanwhile, across the "endless night" (*yong ye*), the poet sits wide awake, sharing a symmetric, solitary existence with the moon (*yue tong gu*). Within the semiotics of Tang verse, the cloud and the moon are not passive landscape backdrops. Du Fu treats them as cosmological duplicates of his own displacement. The cloud captures his un-moored kinetic movement across the empire, while the moon solidifies his static, psychological isolation, expanding his private trauma into a universal, celestial condition.
+#### Second Couplet: Sharing Distance with a Single Cloud and Solitude with the Midnight Moon
 
-#### The Sunset Dialectic: Somatic Defiance Against Seasonal Decay
+In the second couplet (*hanlian*, 颔联), immaculate parallelism projects the traveler's inner solitude onto the night sky: *pian yun tian gong yuan, yong ye yue tong gu.* (片云天共远，永夜月同孤。) — "A single wisp of cloud drifts equally far with the boundless sky; through the endless night I share solitude equally with the lone moon." Rather than treating cloud and moon as passive scenery, Du Fu fuses subject and cosmos through *gong* (共, "together with") and *tong* (同, "sharing alike"): the unmoored cloud mirrors his endless wandering, while the solitary moon mirrors his sleepless vigil.
 
-The internal movement of the regulated verse executes a sudden, magnificent reversal, transforming physical deterioration into a site of radical moral resistance: **Luo ri xin you zhuang, qiu feng bing yu su.** (落日心犹壮，秋风病欲苏。). The "setting sun" (*luo ri*) and the "autumn wind" (*qiu feng*) are traditional literary clichés for impending death and political ruin. Yet, Du Fu sets his interiority directly against these external signifiers: even as his life sets, his heart remains "robust and unyielding" (*xin you zhuang*), and within the freezing autumn current, his chronic illnesses feel as if they are "on the verge of recovery" (*bing yu su*). This is a supreme deployment of the heroic dialectic. The poet refuses to let his somatic decline dictate his psychological sovereignty, using the raw energy of his spirit to actively overwrite the terminal signals of his environment.
+#### Third Couplet: A Heart Still Valiant at Sunset and Illness Reviving in the Autumn Wind
 
-#### The Allegory of the Aged Steed: Reclaiming Utility Outside Imperial Vectors
+Turning dramatically from isolation to inner resilience, the third couplet (*jinglian*, 颈联) defies conventional emblems of decline: *luo ri xin you zhuang, qiu feng bing yu su.* (落日心犹壮，秋风病欲苏。) — "At sunset my heart remains valiant still; in the autumn wind my illness seems ready to revive." Where *luo ri* (落日, setting sun) and *qiu feng* (秋风, autumn wind) ordinarily signify old age and physical decay, Du Fu reverses their emotional polarity—asserting that twilight only sharpens his heroic resolve (*xin you zhuang*, 心犹壮) and crisp autumn air breathes fresh vitality into his worn body.
 
-The masterpiece achieves its immortal philosophical climax by deploying a heavily weighted historical allusion to rewrite the metrics of human utility and statecraft: **Gu lai cun lao ma, bu bi qu chang tu.** (古来存老马，不必取长途。). The "old horse" (*lao ma*) references the classic text *Han Feizi*, where the lost army of Duke Huan of Qi survived by following an aged steed that possessed an instinctual knowledge of paths (老马识途). Du Fu delivers a devastating, quiet warning to the Tang court: since ancient times, wise rulers preserve old horses for their accumulated wisdom, not to force them to gallop long distances (*bu bi qu chang tu*). Within an existential framework, this closing couplet is a profound re-conceptualization of aging. The state has discarded Du Fu because his broken body can no longer survive the linear, exhausting physical distance of bureaucratic transit. Yet, he claims a deeper, archival authority. He may be broken, but he retains the cognitive coordinates required to guide a fractured empire out of its post-rebellion darkness, proving that true wisdom is verified not by raw output, but by the quiet, directional sovereignty of survival.
+#### Final Couplet: Preserving an Old Horse Since Ancient Times Not for Long Gallops
+
+The closing couplet anchors personal pride in a celebrated classical allusion to argue for the enduring political value of an aging counselor: *gu lai cun lao ma, bu bi qu chang tu.* (古来存老马，不必取长途。) — "Since ancient times rulers have kept an old horse alive, not necessarily expecting it to cover a long road." Drawing on the *Han Feizi* (*Shuo Lin Shang*, 说林上) story of Duke Huan of Qi—whose army, lost in winter snow during a northern campaign, found its way home only by following an aged warhorse (*lao ma shi tu*, 老马识途)—Du Fu reminds the court that while he can no longer endure strenuous administrative marches, his hard-won experience can still guide the state through perilous times.
+
+### Translation Notes
+
+Rendered in rhymed verse with alternating *abab cdcd* end-rhymes, this English translation captures the concise symmetry of Du Fu's regulated form. It translates the ironic self-label *fu ru* (腐儒) vividly as "Bookworm with worldly ways in fright," preserves the defiant reversal of sunset and autumn wind in lines 5–6, and conveys the *Han Feizi* allusion of the closing couplet ("A jaded horse may not have done, / Though it cannot go a long way") with crisp epigrammatic balance.

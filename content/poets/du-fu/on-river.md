@@ -4,8 +4,9 @@ title_zh: "江上"
 poet: "du-fu"
 dynasty: "tang"
 aliases:
-  - "/dufu-poetry/on-river.html"
+- "/dufu-poetry/on-river.html"
 image: "https://static.cn-poetry.com/poem-photo.webp"
+form: "5-char Regulated"
 english: |
   Each day upon the river falls cold rain;
   The southern land in autumn looks forlorn,
@@ -26,29 +27,34 @@ chinese_traditional: |
   勳業頻看鏡，行藏獨倚樓。
   時危思報主，衰謝不能休。
 legacy_tags:
-  - "Wulü"
-  - "Autumn"
-  - "Nostalgia"
-  - "Aging"
-  - "River"
+- "Autumn"
+- "Patriotism"
+- "Aging"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Thermal Dissolution of the Late Summer: Meteorological Transition, Mythological Disorientation, and the Chronological Terror of the Festival in Du Fu's "On the River"
+### Autumn Rain Over Jing-Chu, a Worn Sable Coat, and Unyielding Loyalty in Du Fu's "Jiang Shang" (江上)
 
-#### The Thermal Dissonance and the Meteorological Threshold
+Composed in the autumn of 768 (*Dali* 3rd year, 大历三年) after Du Fu (712–770) left Kuizhou and drifted by boat through Jiangling and Gong'an in the ancient Chu heartland (*Jing-Chu*, 荆楚), *Jiang Shang* (江上)—"On the River"—compresses the poet's late-life physical frailty, unfulfilled political ambition, and undiminished devotion to a troubled empire into forty taut syllables. Cast in eight lines of five-character regulated verse (*wu yan lü shi*, 五言律诗) in the oblique-tone opening pattern without first-line rhyme, the poem sustains four somber, inward-drawing level-tone rhymes in the lower-level *you* (下平十一尤) group (*qiu*, 秋; *qiu*, 裘; *lou*, 楼; *xiu*, 休), whose rounded diphthongs echo the sigh of autumn wind and rain across the river.
 
-Du Fu's *Jiang Shang* (江上)—a High Tang *wulü* composed during the poet's Kuizhou period, a masterwork of thermal and temporal disorientation—opens with a devastating meteorological paradox that collapses the boundary between summer and autumn: **Jiang shang ri you chang, qiao bian yu yi liang.** (江上日犹长，桥边雨已凉。). The "on the river" (*jiang shang*) "days are still long" (*ri you chang*) establishes a solar persistence: the summer light has not yet surrendered its duration, and the day still stretches with the elastic temporality of the warm season. Yet the "bridge's edge" (*qiao bian*) "rain is already cool" (*yu yi liang) introduces a thermal betrayal: the rain, falling at the same latitude as the lingering sun, carries the temperature of the coming autumn. The "already" (*yi*) is the cruel temporal particle: the coolness has arrived before the subject was prepared for it, and the rain is not merely wet but cold, a hydrometeorological messenger that announces the end of the warm season. The opening couplet thus establishes a regime of thermal dissonance: the day is long but the rain is cold, and the subject is suspended between two seasons that refuse to synchronize.*
+#### First Couplet: Endless River Rain and the Rustling Autumn of Jing-Chu
 
-#### The Mythological Disorientation and the Bifurcated Geography of Memory
+The opening couplet establishes the season, weather, and historical region in ten stark words: *jiang shang ri duo yu, xiao xiao jing chu qiu.* (江上日多雨，萧萧荆楚秋。) — "Upon the river, rain falls day after day; bleak and rustling is autumn across Jing-Chu." Pairing *ri duo yu* (日多雨, ceaseless daily rain) with the onomatopoeic *xiao xiao* (萧萧, wind and rain sweeping through dry foliage) and the ancient regional name *Jing-Chu* (荆楚, echoing the exile traditions of Qu Yuan and Song Yu), Du Fu immediately surrounds his riverboat with chill dampness and southern solitude.
 
-The second couplet introduces a devastating cartographic collapse that splits the subject between two incompatible landscapes: **Gao tang mi chu xiu, bai di yi jiang xiang.** (高唐迷楚岫，白帝忆江乡。). The "high Tang" (*gao tang*) is the mythological site of Song Yu's *Gao Tang Fu*, the shamanistic terrace where the goddess of Wu Mountain descended to meet the king, and its "misting" (*mi*) the "Chu peaks" (*chu xiu*) transforms the physical landscape into a mythological vapor. The poet is not merely seeing mountains but losing them in the haze of an ancient erotic dream, a spatial disorientation that converts the Kuizhou gorges into the spectral topography of the Chu kingdom. The "White Emperor" (*bai di*) is the fortress above Kuizhou, the historical site where Gongsun Shu declared himself emperor and where Liu Bei entrusted his son to Zhuge Liang, and its "remembering" (*yi*) the "river home" (*jiang xiang*) introduces a second geographical vector. The poet looks at the White Emperor and remembers not its military history but the river village of his youth, a domestic space that has been permanently displaced by the military and mythological monuments of the present. The couplet thus establishes a bifurcated geography: the subject is lost in the mist of Chu mythology and simultaneously exiled from the Jiangnan home that the White Emperor fortress reminds him of.
+#### Second Couplet: High Winds Stripping Leaves and Gathering a Worn Sable Coat Through Long Nights
 
-#### The Arboreal Obscurity and the Avian Solitude of the Clear River
+In the second couplet (*hanlian*, 颔联), crisp parallelism pairs external tempest with intimate physical cold: *gao feng xia mu ye, yong ye lan diao qiu.* (高风下木叶，永夜揽貂裘。) — "High winds bring down the tree leaves; through the endless night I draw my sable coat tight around me." Echoing the *Nine Songs* (*Jiu Ge*, 九歌) image of falling *muye* (木叶, autumn leaves) alongside the Warring States allusion to Su Qin's threadbare *diaoqiu* (貂裘, black sable fur coat worn out from unrewarded wandering), Du Fu turns a sleepless night on the river into an emblem of neglected talent and physical chill.
 
-The third couplet scales the disorientation into a visual and kinetic regime of atmospheric density: **Gu mu cang yan he, qing jiang bai niao xing.** (古木苍烟合，清江白鸟行。). The "ancient trees" (*gu mu*) and "gray smoke" (*cang yan*) "merge" (*he*), a vegetal and atmospheric fusion that converts the forest into a single opaque mass. The trees are not individual trunks but a collective geological entity, and the smoke is not a temporary vapor but a permanent atmospheric condition that has colonized the space between the branches. The "clear river" (*qing jiang*) with the "white bird" (*bai niao*) "moving" (*xing*) introduces a chromatic and kinetic contrast: the white bird is the only visible point in the gray mass, a mobile datum of lightness against the static density of the arboreal smoke. The bird is not merely flying but "walking" or "proceeding" (*xing*), a deliberate, solitary movement that mirrors the poet's own slow traversal of the thermal threshold. The couplet thus establishes a visual regime of obscurity and solitude: the world is gray, the trees are ancient, the smoke is total, and the only movement is the white bird's lonely procession across the clear water.
+#### Third Couplet: Checking the Mirror for Unwon Deeds and Leaning Alone on a Tower Rail
 
-#### The Chronological Terror and the Festival as Mortal Diagnosis
+Turning inward from sensory chill to moral self-scrutiny, the third couplet (*jinglian*, 颈联) balances passing years against political displacement: *xun ye pin kan jing, xing cang du yi lou.* (勋业频看镜，行藏独倚楼。) — "Thinking of public achievement, I look repeatedly into the mirror; weighing service against withdrawal, I lean alone against the upper-story balustrade." By juxtaposing *pin kan jing* (频看镜, staring at white hair in the mirror and lamenting that *xunye*—meritorious service—remains undone) with *xing cang* (行藏, the Confucian choice between active office and quiet retirement from the *Analects*), Du Fu captures the restless conscience of a statesman stranded far from court.
 
-The poem achieves its terminal resolution through a devastating temporal interrogation that converts the festival into a mortality marker: **Lao fu jin ye yi, zhi kong shi chong yang.** (老夫今夜意，只恐是重阳。). The "old man" (*lao fu*) is the poet's self-designation, a gerontological confession that strips away the mythological and geographical disguises of the previous couplets. The "tonight's mood" (*jin ye yi*) is not a specific emotion but a general atmospheric condition, a nocturnal affect that the poet cannot name but only fear. The "only fearing" (*zhi kong*) that it "is the Double Ninth" (*shi chong yang*) introduces the festival not as a celebration but as a chronological trap. The Double Ninth (Chongyang, ninth day of the ninth lunar month) is the festival of climbing high to avoid misfortune, of drinking chrysanthemum wine to prolong life, and of remembering the dead. For the aging poet, the festival is not a promise of longevity but a reminder of its opposite: each Double Ninth survived is one less remaining, and the festival's rituals of survival have become rituals of statistical countdown. The poem stands as the definitive monument to the High Tang autumnal transition: the river days are long, the bridge rain is cold, the Chu peaks are misted, the White Emperor recalls the lost home, the ancient trees merge with smoke, the white bird proceeds alone, and the old man fears tonight because he knows it is the Double Ninth, the day that measures how much of his life has already been consumed by the river.
+#### Final Couplet: Longing to Serve in Perilous Times Though Worn Out in Body
+
+The closing couplet resolves every preceding image of rain, cold, and old age into an uncompromising vow of loyalty: *shi wei si bao zhu, shuai xie bu neng xiu.* (时危思报主，衰谢不能休。) — "In perilous times I still long to repay my sovereign; though withered and declining, I cannot bring myself to rest." Despite Tibetan incursions, regional warlordism, and his own failing health (*shuai xie*, 衰谢), Du Fu refuses the solace of detachment—ending the poem on *bu neng xiu* (不能休, "cannot cease"), the moral heartbeat of his late verse.
+
+### Translation Notes
+
+Rendered in rhymed iambic pentameter with alternating *abab cdcd* end-rhymes, this English translation preserves the tight formal symmetry of Du Fu's regulated verse. It renders the classical allusion *diaoqiu* (貂裘, sable fur coat) vividly as "furs outworn," interprets *xing cang* (行藏, active service versus retirement) clearly in context as "Unused for long," and matches the resonant moral finality of *shuai xie bu neng xiu* (衰谢不能休) with a rhetorical question ("Though feeble, can I give up and evade?").

@@ -1,14 +1,16 @@
 ---
 title: "Taking Leave of Friends on My Way to Huazhou"
-title_zh: "至德二载甫自京金光门出问道归凤翔乾元初从左拾遗移华州掾与亲故别因出此门有悲往事"
+title_zh: "至德二载甫自京金光门出间道归凤翔乾元初从左拾遗移华州掾与亲故别因出此门有悲往事"
 poet: "du-fu"
 dynasty: "tang"
 aliases:
-  - "/dufu-poetry/taking-leave-of-friends.html"
+- "/dufu-poetry/taking-leave-of-friends.html"
 image: "https://static.cn-poetry.com/taking-leave-of-friends.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   In the second year of Zhide, I escaped from the capital through the Gate of Golden Light and went to Fengxiang. In the first year of Qianyuan, I was appointed as official to Huazhou from my former post of Censor. Friends and relatives gathered and saw me leave by the same gate. And I wrote this poem.
   This is the road by which I fled,
@@ -27,35 +29,37 @@ chinese_simplified: |
 chinese_traditional: |
   此道昔歸順，西郊胡正繁。
   至今殘破膽，應有未招魂。
-  近得歸京邑，移官豈至尊。
+  近侍歸京邑，移官豈至尊。
   無才日衰老，駐馬望千門。
 legacy_tags:
-  - "Tang Dynasty Poetry"
-  - "Five-Character Regulated Verse"
-  - "An Lushan Rebellion"
-  - "Spatial Irony"
-  - "Demotion Literature"
-  - "Traumatic Memory"
-  - "Chang&#39;an Topography"
-  - "Geopolitical Displacement"
+- "Exile"
+- "Farewell"
+- "History"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Topology of Trauma: Spatial Irony, Bureaucratic Expulsion, and the Ghost of Rebellious Capital in Du Fu's "Jinguang Gate Elegies"
+### Passing Jinguang Gate Twice: Wartime Escape and Political Demotion in Du Fu's "Zhi De Er Zai Fu Zi Jing Jin Guang Men Chu..." (至德二载甫自京金光门出间道归凤翔乾元初从左拾遗移华州掾与亲故别因出此门有悲往事)
 
-#### The Narrative Title as Historic Inscription
+Composed in the summer of 758 (*Qianyuan* 1st year, 乾元元年), this celebrated five-character regulated verse (*wu yan lü shi*, 五言律诗) by Du Fu (712–770) bears one of the longest and most explicit historical titles in classical Chinese poetry. In the fourth lunar month of 757 (*Zhide* 2nd year, 至德二载), Du Fu risked execution to slip out of rebel-held Chang'an through its western Jinguang Gate (*Jinguangmen*, 金光门) along back roads (*jiandao*, 间道) to join Emperor Suzong's temporary court in Fengxiang, where he was appointed Left Reminder (*Zuo Shiyi*, 左拾遗). Barely a year later—having offended Suzong by defending the disgraced Chief Minister Fang Guan—he was demoted to Commissioner of Merit in Huazhou (*Huazhou Sigong Canjun*, 华州司功参军); exiting westward through the exact same Jinguang Gate with relatives and friends before turning east toward Huazhou, he wrote this poem on the painful irony of crossing one threshold twice. Cast in the oblique-tone opening pattern without first-line rhyme, the poem sustains four deep, somber level-tone rhymes in the upper-level *yuan* (上平十三元) group (*fan*, 繁; *hun*, 魂; *zun*, 尊; *men*, 门).
 
-Du Fu’s masterpiece—infamous for possessing one of the longest and most historically dense titles in the classical canon—functions as a rigorous chronological and autobiographical record. The title maps a profound structural and geographical loop: in 757 AD (Zhide 2), Du Fu risked his life to crawl out of the rebel-occupied capital via the Jinguang Gate (the western gate of Chang'an) to join Emperor Suzong’s temporary court in Fengxiang, which rewarded him with the prestigious post of Left Reminder (*Zuo Shiyi*). In 758 AD (Qianyuan 1), having alienated the sovereign by defending the disgraced Chancellor Fang Guan, he was stripped of his advisory position and demoted to a minor administrative clerk in Huazhou (*Huazhou yuan*). As he exits the capital to head east to his post, he passes through the exact same Jinguang Gate, triggering an intense rush of memory where his past heroic escape violently collides with his present political banishment.
+#### First Couplet: The Road of Former Allegiance When Rebel Horsemen Swarmed the West
 
-#### The Somatic Residue of Rebel Terror
+The opening couplet anchors the poet physically on the road outside Jinguang Gate while rewinding thirteen months to his desperate wartime flight: *ci dao xi gui shun, xi jiao hu zheng fan.* (此道昔归顺，西郊胡正繁。) — "Along this very road I once escaped to rejoin the loyal court, when rebel horsemen swarmed thick across the western suburbs." By pairing *ci dao* (此道, "this road beneath my feet") with *xi gui shun* (昔归顺, "in the past when I returned to imperial allegiance") and *hu zheng fan* (胡正繁, An Lushan's rebel troops patrolling outside Chang'an), Du Fu immediately establishes the bitter contrast between his perilous loyalty then and his dismissal now.
 
-The poem opens by instantly reactivating the sensory and psychological horror of the An Lushan Rebellion: **Ci dao xi gui shun, xi jiao hu zheng fan. Zhi jin can po dan, ji zou bu you men.** (此道昔归顺，西郊胡正繁。至今残破胆，疾走不由门。). The poet looks at the highway and recalls his desperate flight to the imperial cause when the "barbarian" rebel forces (*hu*) were thick in the western suburbs. The trauma is registered not as an abstract historical event, but as a permanent somatic injury: "To this day my gallbladder remains shattered" (*zhi jin can po dan*). The gallbladder, recognized in traditional Chinese medicine as the seat of courage and judgment, has been physically broken by the terror of occupation. The memory of running blindly across side-paths, avoiding the heavily guarded main gate (*bu you men*), establishes a baseline of pathological fear that the architecture of the capital permanently inflicts upon his body.
+#### Second Couplet: A Shattered Gallbladder and Souls Still Unrecalled
 
-#### The Irony of Transit: Reversing the Vector of Loyalty
+In the second couplet (*hanlian*, 颔联), syntactic parallelism turns the memory of that escape into lasting bodily and spiritual trauma: *zhi jin can po dan, ying you wei zhao hun.* (至今残破胆，应有未招魂。) — "Even today my shattered gallbladder still trembles with fear; surely part of my scattered soul has never been called back." Drawing on traditional physiology—which treats the gallbladder (*dan*, 胆) as the seat of courage—and the ancient Chu ritual of *zhaohun* (招魂, summoning the wandering soul of a frightened or fallen person), Du Fu captures the lingering psychological shock of surviving occupation and narrow escape.
 
-The structural pivot of the regulated verse exposes a devastating spatial and political irony: **Jie guan jin ri qu, wu ma xiang dong ben.** (解官今日去，五马向东奔。). The phrase "relieved of my office today" marks the abrupt liquidation of his metropolitan career. In 757, he entered this gate facing west, moving toward the sun and the center of restoration with supreme moral zeal; in 758, he exits the gate facing east, driven out by the very court he risked his life to defend. The image of the "five horses" (*wu ma*)—a traditional metonymy for a local official's carriage—signifies his bureaucratic demotion. He is no longer an elite imperial advisor whispering truths into the emperor's ear; he has been converted into a minor cog in the provincial machine, galloping away from the center of power into geopolitical exile.
+#### Third Couplet: Imperial Attendants Restored to the Capital, Yet Banished Outward
 
-#### The Existential Downscale: Wilderness Sovereignty and Biological Survival
+Turning from past terror to present demotion, the third couplet (*jinglian*, 颈联) balances national restoration against personal exclusion with remarkable restraint: *jin shi gui jing yi, yi guan qi zhi zun.* (近侍归京邑，移官岂至尊。) — "Close attendants have returned in triumph to the capital city; that I am transferred to a provincial post—could that really be the Emperor's own wish?" Referring to himself as a former *jinshi* (近侍, palace attendant-advisor, since *Zuo Shiyi* served directly beside the throne) and diplomatically deflecting blame away from *zhizun* (至尊, the Supreme Sovereign) onto court slanderers, Du Fu embodies the Confucian ideal of *yuan er bu nu* (怨而不怒, expressing grief without open anger).
 
-The masterpiece concludes by withdrawing completely from the dangerous theater of imperial statecraft into a state of quiet, fatalistic resignation: **Ye kuang an bei wei, shuai yan liao zi cun.** (野旷安卑位，衰颜聊自存。). The vastness of the provincial wilderness (*ye kuang*) acts as an emotional buffer against the claustrophobic factionalism of Chang'an. Du Fu declares that he will "rest content in his low position" (*an bei wei*). Having witnessed the near-total destruction of the High Tang civilization and experienced the fickle cruelty of imperial favor, the poet downscales his entire existential ledger. Ambition is relinquished. The final clause—"with a withered, aging countenance, I merely seek to preserve my own life" (*shuai yan liao zi cun*)—shifts the poem's ultimate goal from patriotic salvation to basic biological survival, proving that when the state betrays its finest moral minds, the intellectual must retreat into the quiet rhythm of the soil simply to keep the soul alive.
+#### Final Couplet: Aging Without Talent, Reining In a Horse to Gaze at the Thousand Gates
+
+The closing couplet halts the poet's departure for a lingering backward glance at the city he risked his life to save: *wu cai ri shuai lao, zhu ma wang qian men.* (无才日衰老，驻马望千门。) — "Lacking talent and growing older day by day, I rein in my horse and gaze back toward the thousand palace gates." Through ironic self-deprecation (*wu cai*, 无才, "untalented") and the quiet physical gesture *zhu ma wang qian men* (驻马望千门, pausing on horseback outside Jinguang Gate to look back at the *qianmen*, 千门, the myriad gates of the Han-Tang imperial palaces), Du Fu leaves the reader with an unforgettable image of unbroken devotion amid undeserved exile.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner formats Du Fu's long historical title as an introductory prose headnote (rendering *Zuo Shiyi*, 左拾遗, broadly as "Censor"), translates *jin shi gui jing yi* (近侍归京邑) idiomatically as "The court has come back now, filling the capital," and preserves the poignant restraint of the closing *zhu ma wang qian men* (驻马望千门) as "I rein in my horse / For one last look at the thousand gates."

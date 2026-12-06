@@ -4,11 +4,13 @@ title_zh: "月夜忆舍弟"
 poet: "du-fu"
 dynasty: "tang"
 aliases:
-  - "/dufu-poetry/remembering-my-brothers.html"
+- "/dufu-poetry/remembering-my-brothers.html"
 image: "https://static.cn-poetry.com/remembering-my-brothers.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   A wanderer hears drums portending battle.
   By the first call of autumn from a wildgoose at the border,
@@ -29,28 +31,34 @@ chinese_traditional: |
   有弟皆分散，無家問死生。
   寄書長不達，況乃未休兵。
 legacy_tags:
-  - "War"
-  - "Friendship"
-  - "Nostalgia"
-  - "Solitude"
+- "War"
+- "Family"
+- "Nostalgia"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Acoustic Partition: Military Logistics, Hydrological Dispersion, and Lunar Dislocation in Du Fu's "Moonlit Night Remembering My Younger Brothers"
+### Garrison Drums, White Dew, and Hometown Moonlight in Du Fu's "Yue Ye Yi She Di" (月夜忆舍弟)
 
-#### The Acoustic Blockade: Logistical Severance and Frontier Kinetics
+Composed in the autumn of 759 (*Qianyuan* 2nd year, 乾元二年) while Du Fu (712–770) was residing in the frontier town of Qinzhou (modern Tianshui, Gansu), *Yue Ye Yi She Di* (月夜忆舍弟)—"Remembering My Younger Brothers on a Moonlit Night"—distills the anguish of wartime family separation into forty crystalline words. Although Rebel leader An Lushan was dead, fighting between Tang forces and Shi Siming still engulfed Henan and Shandong, where Du Fu's four younger brothers (*shedi*, 舍弟) were scattered without word. Cast in eight lines of five-character regulated verse (*wu yan lü shi*, 五言律诗) in the oblique-tone opening pattern, the poem sustains four clear, resonant level-tone rhymes in the lower-level *geng* (下平八庚) group (*sheng*, 声; *ming*, 明; *sheng*, 生; *bing*, 兵; with the opening *xing*, 行, also echoing the same rhyme class), lending an austere, bell-like clarity to an autumn night of anxious longing.
 
-Du Fu’s *Yue Ye Yi She Di* (月夜忆舍弟)—composed in the autumn of 759 AD during his residency in Qinzhou, flashing against the brutal geopolitical collapse of the late An Lushan Rebellion—opens by staging an absolute logistical and acoustic blockade: **Shu gu duan ren xing, bian qiu yi yan ming.** (戍鼓断人行，边秋一雁声。). The sudden detonation of the garrison war drums (*shu gu*) acts as a violent administrative command that physically "cuts off and liquidates human transit" (*duan ren xing*) across the public highways. This mechanical state enclosure is instantly answered in the airspace by a solitary biological indicator—the cry of a single, drifting autumn goose (*yi yan ming*) slicing through the cold frontier sky. Through a structuralist framework, Cen Juyi and Du Fu’s contemporaries recognize this avian isolation as an immediate spatial marker of diaspora. The highway is emptied of human subjects, transformed instead into a heavily surveilled, militarized space where only the sounds of state violence and natural displacement can circulate.
+#### First Couplet: Garrison Drums Halting Footsteps and a Lone Autumn Goose
 
-#### The Lunar Dislocation: Physical Chilling and the Sovereignty of Localized Gaze
+The opening couplet establishes the frontier setting entirely through sound and emptiness before the moon is even mentioned: *shu gu duan ren xing, bian qiu yi yan sheng.* (戍鼓断人行，边秋一雁声。) — "Garrison drums cut off all human traffic; in the borderland autumn sounds the cry of a single wild goose." The heavy evening curfew drums (*shugu*, 戍鼓) clear the streets of travelers, leaving a vast silence pierced only by *yi yan sheng* (一雁声, the solitary call of a migrating goose—an enduring classical emblem of wandering kin and missing letters).
 
-The second couplet tracks a monumental conceptual and optical breakthrough, performing an intense re-indexing of planetary物候 (phenomenology): **Lu cong jin ye bai, yue shi gu xiang ming.** (露从今夜白，月是故乡明。). The poet records an immediate somatic and seasonal crystallization—the condensation of dew under the pressure of the autumn chill begins precisely "from this very night" (*jin ye bai*), tracking the White Dew solar node. This physical drop in temperature is instantly followed by a radical, non-objective psychological claim: the moon shining over this bleak borderland is structurally inferior; only the moon back at his ancestral home possesses absolute clarity and illumination (*gu xiang ming*). Du Fu performs an extraordinary epistemological subversion. He liquidates the objective optical status of the celestial body, weaponizing the lunar surface into a private, highly localized mirror of nostalgia that refuses to accept the cold reality of his geographic displacement.
+#### Second Couplet: Dew Turning White Tonight and the Moon Brighter at Home
 
-#### The Kinship Liquidation: Hydrological Dispersion and Administrative Silence
+In the second couplet (*hanlian*, 颔联), crisp seasonal observation pivots into one of the most celebrated lines of emotional subjectivity in Chinese literature: *lu cong jin ye bai, yue shi gu xiang ming.* (露从今夜白，月是故乡明。) — "Dew turns white starting from tonight; the moon is brightest back in my hometown." Linking the solar term *Bailu* (白露, White Dew, marking the onset of autumn chill) with *yue shi gu xiang ming* (月是故乡明), Du Fu knowingly overrides astronomical objectivity: even though the same moon shines everywhere, memory and homesickness make the moonlight over his native village feel incomparably clearer and warmer than the cold border moon overhead.
 
-The structural pivot of the regulated verse scales down from macro-lunar networks to conduct a devastating audit of the shattered family unit: **You di jie fen san, wu jia wen si sheng.** (有弟皆分散，无家问死生。). The kinship line has undergone an irreversible mechanical fracturing—all surviving brothers are completely scattered (*fen san*) across separate war zones, floating like autonomous debris on the empire's logistical tracks. Crucially, this corporeal dissolution is compounded by an absolute administrative failure: there is "no home left" (*wu jia*) to act as a secure communications center, liquidating the possibility of processing data regarding their survival or death (*wen si sheng*). The domestic sphere is thoroughly erased, leaving the biological tissue of the lineage exposed to anonymous burial beneath the wild weeds of the frontier.
+#### Third Couplet: Brothers All Scattered and No Home Left to Ask of Life or Death
 
-#### The Epistolary Deficit: The Useless Scroll and the Airborne Void
+Turning inward from sky and season to human reality, the third couplet (*jinglian*, 颈联) states the family's plight with devastating simplicity: *you di jie fen san, wu jia wen si sheng.* (有弟皆分散，无家问死生。) — "Though I have younger brothers, all are scattered apart; with no home remaining, there is nowhere to ask whether they are alive or dead." Through stark parallelism between *you di* (有弟, having brothers) and *wu jia* (无家, having no household), Du Fu captures the double wound of civil war—kin still exist in the world, yet the destruction of their ancestral home erases the very anchor needed to find one another.
 
-The masterpiece arrives at its iron-cold existential conclusion by recording a total breakdown of the empire’s postal and literate infrastructure under the pressure of rebel fire: **Ji shu chang bu da, kuang nai zhan bing jing.** (寄书长不达，况乃未兵停。). The written text—the letter (*shu*)—functions as a failed technology; the scrolls are systematically intercepted or lost, "permanently failing to reach their coordinates" (*chang bu da*). This logistical deficit is treated as an inevitable consequence of an unbound, self-generating military state—since the clashing of weapons and the deployment of troops have refused to pause or terminate (*wei bing ting*). The poem stands as the ultimate monument to wartime trauma, demonstrating that when a geopolitical cataclysm liquidates the tracks of literacy and the architecture of the home, the human subject is abandoned to a silent, un-peopled void, left to watch a cold moon circle an indifferent sky.
+#### Final Couplet: Letters Forever Failing to Arrive While Fighting Still Rages
+
+The closing couplet deepens despair by showing how even the frailest thread of contact has been severed: *ji shu chang bu da, kuang nai wei xiu bing.* (寄书长不达，况乃未休兵。) — "Letters sent off constantly fail to arrive—all the more so when warfare has not yet ceased." Using *chang* (长, pronounced in the level tone, meaning "always" or "habitually"), Du Fu notes that mail was unreliable even in calmer intervals; amid active campaigns (*wei xiu bing*, 未休兵), hope of news vanishes altogether, leaving the poet suspended in silence beneath the autumn moon.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner introduces a persona ("A wanderer") to carry the opening *shu gu duan ren xing* (戍鼓断人行), renders *White Dew* (*lu cong jin ye bai*) dynamically as "the dews tonight will be frost," and amplifies the implicit contrast in *ji shu chang bu da* (寄书长不达) into "Yet if missives in time of peace go wrong -- / What can I hope for during war?," preserving the quiet heartbreak of Du Fu's close.
