@@ -1,14 +1,16 @@
 ---
 title: "Taking Leave of Wang Wei"
-title_zh: "留别王侍御维 / 留别王维"
+title_zh: "留别王维"
 poet: "meng-haoran"
 dynasty: "tang"
 aliases:
-  - "/menghaoran-poems/taking-leave-wangwei.html"
+- "/menghaoran-poems/taking-leave-wangwei.html"
 image: "https://static.cn-poetry.com/taking-leave-wangwei.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   Slow and reluctant, I have waited
   Day after day, till now I must go.
@@ -24,33 +26,39 @@ chinese_simplified: |
   当路谁相假，知音世所稀。
   只应守寂寞，还掩故园扉。
 chinese_traditional: |
-  寂寂竟何待， 朝朝空自歸。
-  欲尋芳草去， 惜與故人違。
-  當路誰相假， 知音世所稀。
-  祗應守寂寞， 還掩故園扉。
+  寂寂竟何待，朝朝空自歸。
+  欲尋芳草去，惜與故人違。
+  當路誰相假，知音世所稀。
+  只應守寂寞，還掩故園扉。
 legacy_tags:
-  - "Regulated Verse"
-  - "Farewell"
-  - "Frustration"
-  - "Reclusion"
+- "Farewell"
+- "Frustration"
+- "Reclusion"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Topology of the Failed Courtship: The Empty Iteration of Waiting, the Botanical Escape, and the Hermetic Sealing of the Garden Gate in Meng Haoran's "Taking Leave of Wang Wei"
+### Frustrated Ambition, Fragrant Grass, and a Closed Garden Gate in Meng Haoran's "Liu Bie Wang Wei" (留别王维)
 
-#### The Iterative Vacuum: The Silence of Anticipation and the Daily Geometry of Empty Return
+Composed around 728 CE after Meng Haoran (689–740), then nearly forty, failed the imperial *jinshi* examination in Chang'an and prepared to return south to his home in Xiangyang, *Liu Bie Wang Wei* (留别王维)—also preserved in classical editions as *Liu Bie Wang Shiyu Wei* (留别王侍御维, using Wang Wei's later censorate title)—bids farewell to his closest literary friend in the capital. Written in eight lines of five-character regulated verse (*wu yan lüshi*, 五言律诗) in the oblique-opening, unrhymed-first-line pattern, the poem sustains four subdued, lingering level-tone rhymes in the upper-level *wei* (上平五微) group (*gui*, 归; *wei*, 违; *xi*, 稀; *fei*, 扉). Notably, Meng Haoran deliberately repeats the character *ji* (寂) in both the opening (*jiji*, 寂寂) and seventh (*jimo*, 寂寞) lines—a daring departure from regulated-verse convention that frames the entire poem inside an unbroken stillness.
 
-Meng Haoran's *Liu Bie Wang Shi Yu Wei* (留别王维)—a pentasyllabic regulated verse (*wuyan lüshi*) composed as a farewell letter to his closest poetic confidant, Wang Wei, on the eve of Meng's definitive withdrawal from the capital—opens with a temporal pathology that diagnoses the courtship ritual as a machine of empty repetition: **Ji ji jing he dai, zhao zhao kong zi gui.** (寂寂竟何待，朝朝空自归。). The reduplicative *ji ji* (寂寂) performs an acoustic enclosure, a silence so dense it becomes a second skin around the waiting subject. The rhetorical question "what am I waiting for" (*jing he dai*) exposes the courtship project as a structural delusion: the poet has been suspended in a state of anticipatory futility, his body occupying the capital without any productive function. The "morning after morning" (*zhao zhao*) enacts a chronometric violence of empty iteration, each dawn delivering the same "empty return" (*kong zi gui*). The *kong* (空 / empty) operates as the poem's foundational void: the return is not merely unsuccessful but ontologically hollow, the subject's footsteps leaving no trace in the political substrate. The opening couplet thus establishes the poem's central wound: the Tang examination and patronage system has consumed the poet's time without yielding even a negative response, reducing his presence in the capital to a ghostly, unacknowledged circulation.
+#### Lines 1–2: Waiting in Silence and Returning Empty-Handed Morning After Morning
 
-#### The Botanical Escape and the Friction of Friendship: The Affective Cost of Withdrawal
+The opening couplet (*shoulian*, 首联) distills the quiet humiliation of a provincial scholar lingering fruitlessly in the capital: *ji ji jing he dai, zhao zhao kong zi gui.* (寂寂竟何待，朝朝空自归。) — "In lonely silence, what am I waiting for after all? Morning after morning, I return to my lodgings empty-handed." The reduplicated *jiji* (寂寂) and *zhaozhao* (朝朝) capture days slipping away in vain hope of official recommendation, while *kong zi gui* (空自归) sums up the futility of seeking court patronage.
 
-The regulated verse's pivotal couplet introduces the two incompatible vectors that tear the subject apart: **Yu xun fang cao qu, xi yu gu ren wei.** (欲寻芳草去，惜与故人违。). The desire to "seek the fragrant grass" (*yu xun fang cao qu*) invokes the classical *Chuci* topos of the virtuous recluse pursuing the aromatic herbage of the wilderness, a botanical metaphor for moral and political withdrawal. Yet this escape trajectory is immediately blocked by the "regret" (*xi*) of "violating the old friend" (*yu gu ren wei*), the *wei* (违 / violate/part from) carrying the full juridical weight of contractual breach. The couplet thus stages a devastating affective economy: the poet cannot remain in the capital without self-annihilation, yet he cannot depart without wounding the one relationship that has sustained his sanity. Wang Wei is not merely a friend but the gravitational anchor that prevents the poet's complete dissolution into the capital's void; to leave him is to acknowledge that the courtship has failed so definitively that even friendship cannot justify continued presence. The "fragrant grass" and the "old friend" compose a structural trap in which every kinetic choice—stay or leave—entails an irreparable loss.
+#### Lines 3–4: Setting Out to Seek Fragrant Grass Yet Grieving to Part from an Old Friend
 
-#### The Patronage Vacuum and the Rare Frequency of the Confidant
+The second couplet (*hanlian*, 颔联) balances the urge to leave Chang'an against the pain of separation: *yu xun fang cao qu, xi yu gu ren wei.* (欲寻芳草去，惜与故人违。) — "I long to set off in search of fragrant grasses, yet I grieve to part from my old friend." Drawing on the *Chu Ci* (楚辞) tradition in which *fangcao* (芳草, aromatic mountain herbs) symbolizes moral integrity and eremitic withdrawal, Meng Haoran shows that only his affection for Wang Wei (*gu ren*, 故人) has held him back so long.
 
-The neck couplet delivers the political diagnosis that authorizes the withdrawal: **Dang lu shui xiang jia, zhi yin shi suo xi.** (当路谁相假，知音世所稀。). "Those who hold the road" (*dang lu*)—the power-brokers and examination officials who control the gates of bureaucratic advancement—"who would lend assistance" (*shui xiang jia*), the interrogative pronoun *shui* (谁) delivering a null set: no one. The *jia* (假 / lend/extend) exposes the patronage system as a credit economy in which the poet has been denied even a loan of recognition. The second line universalizes this personal failure into a cosmic condition: "confidants who truly understand music" (*zhi yin*)—the classical allusion to Bo Ya and Zhong Ziqi, whose musical communion defined the archetype of perfect friendship—are "rare in the world" (*shi suo xi*). The line thus constructs a double scarcity: the political market offers no credit, and the affective market offers no resonance. The poet is doubly bankrupted, his capital exhausted in both the bureaucratic and the emotional economies of the capital.
+#### Lines 5–6: None in Power to Lend a Hand and Few True Listeners in the World
 
-#### The Hermetic Contract: The Return to Solitude and the Final Closure of the Garden Gate
+In the third couplet (*jinglian*, 颈联), personal farewell widens into a clear-eyed assessment of official life: *dang lu shui xiang jia, zhi yin shi suo xi.* (当路谁相假，知音世所稀。) — "Among those who hold power along the road of advancement, who will lend a helping hand? True friends who understand one's heart are rare in this world." By pairing *danglu* (当路, influential court officials) with *zhiyin* (知音, the *Liezi* ideal of Bo Ya and Zhong Ziqi, who shared perfect musical comprehension), Meng Haoran contrasts cold political indifference with the irreplaceable bond he shares with Wang Wei.
 
-The poem's final couplet executes the terminal gesture of withdrawal, sealing the subject inside the domestic enclosure: **Zhi ying shou ji mo, hai yan gu yuan fei.** (只应守寂寞，还掩故园扉。). "Only should I guard the silence" (*zhi ying shou ji mo*), the *zhi ying* (只应 / only should) introducing a modal resignation that accepts the solitary condition not as a virtue but as a structural necessity. The "return" (*hai*) to "close the garden gate" (*yan gu yuan fei*) transforms the *yuan* (园 / garden) from an open, social space into a sealed, hermetic cell. The verb *yan* (掩 / close/cover) operates with brutal finality: it is not a temporary latch but a permanent shuttering, the wooden gate becoming a barrier that terminates all traffic with the external world. The regulated verse completes its architectural arc: from the iterative vacuum of empty waiting, through the botanical desire and the friction of friendship, past the patronage vacuum and the scarcity of confidants, into the final hermetic sealing that converts the garden from a place of cultivation into a tomb of silence. The poem stands as the definitive High Tang monument to the tragedy of the failed courtship—the recognition that the capital offers no position, no patron, and no future, and that the only remaining dignity lies in the deliberate, militant closure of the self.
+#### Lines 7–8: Content to Keep Solitude and Closing the Gate of His Old Garden
+
+The closing couplet (*weilian*, 尾联) resolves disappointment into calm, dignified self-possession: *zhi ying shou ji mo, hai yan gu yuan fei.* (只应守寂寞，还掩故园扉。) — "I ought simply to keep my solitude, returning home to close the wooden gate of my old garden." Rather than nursing bitterness, Meng Haoran accepts *jimo* (寂寞, quiet seclusion) as his true element, turning back to Xiangyang to shut *guyuan fei* (故园扉, his old garden gate) against the noise of worldly ambition.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner adapts the classical *Chu Ci* motif *fangcao* (芳草) naturally into "road-side flowers," renders *dang lu shui xiang jia* directly as "The Lords of the Realm are harsh to us," and gives the closing couplet a resolute, rhythmic cadence ("I will turn back home, I will say no more, / I will close the gate of my old garden").

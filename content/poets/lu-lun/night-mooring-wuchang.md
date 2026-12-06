@@ -4,11 +4,13 @@ title_zh: "晚次鄂州"
 poet: "lu-lun"
 dynasty: "tang"
 aliases:
-  - "/lulun-poetry/night-mooring-wuchang.html"
+- "/lulun-poetry/night-mooring-wuchang.html"
 image: "https://static.cn-poetry.com/night-mooring-wuchang.webp"
 form: "7-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   Far off in the clouds stand the walls of Hanyang,
   Another day's journey for my lone sail....
@@ -26,31 +28,37 @@ chinese_simplified: |
 chinese_traditional: |
   雲開遠見漢陽城，猶是孤帆一日程。
   估客晝眠知浪靜，舟人夜語覺潮生。
-  三湘愁鬢逢秋色，萬里歸心對月明。
+  三湘衰鬢逢秋色，萬里歸心對月明。
   舊業已隨征戰盡，更堪江上鼓鼙聲。
 legacy_tags:
-  - "Regulated Verse"
-  - "War"
-  - "Autumn"
-  - "Return"
+- "Exile"
+- "Autumn"
+- "Homesickness"
+- "War"
 ---
 
 ## Meaning & Analysis
 
-### The Cartography of the War-Refugee: Distant Visibility, Mercantile Somnolence, and the Biopolitical Soundscape of the Drum in Lu Lun's "A Night-mooring at Wuchang"
+### Distant Walls, Night Tides, and War Drums on the Yangtze in Lu Lun's "Wan Ci E Zhou" (晚次鄂州)
 
-#### The Optical Tease: The Distant City and the Carceral Interval of the Solitary Sail
+Composed around 757–758 during the upheaval of the An Lushan Rebellion when Lu Lun (c. 739–799) was driven south from his native Shanxi into exile along the middle Yangtze, *Wan Ci E Zhou* (晚次鄂州)—"Mooring at Evening by Ezhou" (modern Wuchang in Wuhan, Hubei)—captures the exhaustion and homesickness of a displaced scholar traveling alone by boat. Cast in eight lines of seven-character regulated verse (*qi yan lüshi*, 七言律诗) in the level-opening, first-line-rhyming pattern, the poem sustains five resonant level-tone rhymes in the lower-level *geng* (下平八庚) group (*cheng*, 城; *cheng*, 程; *sheng*, 生; *ming*, 明; *sheng*, 声), whose prolonged, lingering vowels echo both the open expanse of the Yangtze and the distant boom of war drums across the water.
 
-Lu Lun's *Wan Ci E Zhou* (晚次鄂州)—a heptasyllabic regulated verse (*qiyan lüshi*) composed during the poet's military wanderings amid the An Lushan Rebellion—opens with a devastating optical paradox: **Yun kai yuan jian Han yang cheng, you shi gu fan yi ri cheng.** (云开远见汉阳城，犹是孤帆一日程。). The "clouds open" (*yun kai*), dissolving the meteorological screen that has obstructed the gaze, and the speaker "distantly sees" (*yuan jian*) the "city of Hanyang" (*Han yang cheng*), a recognizable urban node on the northern bank of the Yangtze. Yet the visibility is a tease: the city is "still one day's journey by solitary sail" (*you shi gu fan yi ri cheng*), the *you* (犹 / still) introducing a cruel spatial remainder that mocks the eye's apparent conquest of distance. The "solitary sail" (*gu fan*) operates as the minimal unit of naval propulsion, a single, vulnerable canvas that must endure an entire diurnal cycle before the visible city becomes a reachable shore. The opening couplet thus establishes the poem's central topological wound: in the war-torn empire, the visible is not the attainable, and the map is a grid of optical illusions that intensify rather than alleviate the refugee's displacement.
+#### Lines 1–2: Clouds Parting to Reveal Hanyang Still a Day's Sail Away
 
-#### The Mercantile Somnolence and the Nocturnal Hydrology of the Boatman's Whisper
+The opening couplet (*shoulian*, 首联) measures the gap between what the weary traveler can see and what he can actually reach: *yun kai yuan jian han yang cheng, you shi gu fan yi ri cheng.* (云开远见汉阳城，犹是孤帆一日程。) — "The clouds part and in the distance appear the walls of Hanyang; yet for my solitary sail, it is still a full day's journey away." Looking out from his evening mooring at Ezhou toward Hanyang across the river, Lu Lun underscores his vulnerability with *gu fan* (孤帆, "solitary sail") and the quiet sigh embedded in *you shi* (犹是, "still"), turning even a glimpse of a landmark into a reminder of slow, uncertain travel.
 
-The regulated verse's pivotal couplet introduces a devastating class and temporal bifurcation: **Gu ke zhou mian zhi lang jing, zhou ren ye yu jue chao sheng.** (估客昼眠知浪静，舟人夜语觉潮生。). The "merchant" (*gu ke*) "sleeps by day" (*zhou mian*), his body so insulated by capital from the anxieties of the war refugee that he can measure the calmness of the waves (*zhi lang jing*) only through the unconscious medium of sleep. The boatman (*zhou ren*), by contrast, engages in "night speech" (*ye yu*), his laboring body attuned to the "rising tide" (*chao sheng*) through the acoustic and tactile channels of nocturnal navigation. The couplet enforces a double dialectic: day versus night, merchant versus boatman, sleep versus speech, wave-calm versus tide-rise. The poet occupies the excluded middle: he is neither the somnolent merchant who can afford unconsciousness nor the professional boatman whose labor is synchronized with the hydrological cycle. He is the sleepless passenger, the military refugee whose body has been evacuated from both the comfort of commerce and the dignity of labor, suspended in the interstitial space between the sleeping cabin and the whispering deck.
+#### Lines 3–4: Merchants Napping by Day and Boatmen Murmuring at Night
 
-#### The Chromatic Senescence and the Lunar Irradiation of the Exiled Heart
+The second couplet (*hanlian*, 颔联) achieves an intricate parallel contrast that reveals the poet's own sleepless anxiety without naming it directly: *gu ke zhou mian zhi lang jing, zhou ren ye yu jue chao sheng.* (估客昼眠知浪静，舟人夜语觉潮生。) — "Traveling merchants nap by day, knowing the waves are calm; boatmen murmur in the night, sensing the river tide rise." As classical commentators have long observed, the speaker can report both the merchants' daytime sleep (*zhou mian*, 昼眠) and the crew's midnight voices (*ye yu*, 夜语) only because worry has kept him awake around the clock—a lone passenger suspended between carefree commerce and working mariners.
 
-The neck couplet delivers a somatic and psychological diagnosis of the war-years: **San Xiang chou bin feng qiu se, wan li gui xin dui yue ming.** (三湘愁鬓逢秋色，万里归心对月明。). The "Three Xiang" region (*San Xiang*)—the lake-river system of southern Hunan—triggers the "grief-white temples" (*chou bin*), the hair pigment having been destroyed by the chronometric violence of prolonged exile. The "autumn color" (*qiu se*) is not merely a seasonal backdrop but a chromatic amplifier that superimposes vegetal senescence upon human senescence, the yellowing leaves and the whitening hair composing a unified field of biological decline. The "ten-thousand-li heart of return" (*wan li gui xin*) is "faced toward the bright moon" (*dui yue ming*), the moon functioning as a lunar mirror that reflects the refugee's desire back upon itself with unbearable clarity. Through a phenomenological lens, the couplet enacts a double exposure: the horizontal geography of the Three Xiang compresses the body into a site of chrom decay, while the vertical axis of the moon irradiates the heart with a light that reveals the impossibility of its own desire.
+#### Lines 5–6: Withered Temples in the Three Xiang and a Homesick Heart Beneath the Moon
 
-#### The Biopolitical Soundscape: The Annihilation of the Estate and the Drum as Terminal Acoustic Trauma
+In the third couplet (*jinglian*, 颈联), Lu Lun widens his gaze across vast river basins to confront aging and separation: *san xiang shuai bin feng qiu se, wan li gui xin dui yue ming.* (三湘衰鬓逢秋色，万里归心对月明。) — "Among the Three Xiang rivers, my thinning temples meet the colors of autumn; ten thousand miles away, my homesick heart faces the bright moon." Pairing the southern waterways of *Sanxiang* (三湘, the Xiang river system south of Lake Dongting—where variant editions also read *chou bin*, 愁鬓, "sorrow-whitened temples") with *wanli* (万里, the immense distance separating him from northern China), the couplet aligns seasonal decay with longing for home.
 
-The poem's final couplet executes a devastating materialist and auditory collapse: **Jiu ye yi sui zheng zhan jin, geng kan jiang shang gu pi sheng.** (旧业已随征战尽，更堪江上鼓鼙声。). The "old estate" (*jiu ye*)—the familial property, the agricultural base, the entire material infrastructure of the pre-war self—has "already been exhausted by the war campaigns" (*yi sui zheng zhan jin*), the *yi* (已 / already) marking the completion of a process that has left the subject with no territorial anchor, no economic substance, no inherited coordinate. The "moreover" (*geng*) introduces an additional, unbearable layer: the "drum and gong sound on the river" (*jiang shang gu pi sheng*), the *gu pi* (鼓鼙 / drum and gong) being the classical acoustic signature of military mobilization. The river, which should be the pathway of return, has been converted into a soundscape of perpetual war. The regulated verse completes its architectural arc: from the optical tease of the distant city and the carceral interval of the solitary sail, through the mercantile somnolence and the boatman's nocturnal hydrology, past the chromatic senescence of the autumn temples and the lunar irradiation of the exiled heart, into the final biopolitical soundscape in which the old estate is already ash and the river drums announce that the war has no terminus. The poem stands as the definitive Mid-Tang monument to the tragedy of the military refugee—the recognition that the empire's collapse has not merely displaced the body but has re-territorialized the entire sensorium into a zone of optical frustration, somatic decay, and acoustic trauma.
+#### Lines 7–8: Ancestral Estates Lost to War and the Unbearable Sound of River Drums
+
+The closing couplet (*weilian*, 尾联) brings private grief and national catastrophe into sharp collision: *jiu ye yi sui zheng zhan jin, geng kan jiang shang gu pi sheng.* (旧业已随征战尽，更堪江上鼓鼙声。) — "My family's old estate has already perished amid the campaigns of war—how can I bear the sound of war drums beating across the river tonight?" Having lost every trace of his ancestral home (*jiu ye*, 旧业) to the rebellion, Lu Lun ends on the acoustic shock of *gupi* (鼓鼙, military drums), showing that even far south along the Yangtze there is no escape from the ongoing war.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner updates Ezhou in the title to its later name Wuchang, reflects the textual reading *shuai bin* (衰鬓) in "My thin hair grows wintry," and adapts line 3 smoothly into an evening contrast ("Though a river-merchant ought to sleep in this calm weather") to heighten the speaker's nocturnal wakefulness.

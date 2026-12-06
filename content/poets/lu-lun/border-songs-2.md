@@ -4,11 +4,13 @@ title_zh: "塞下曲 · 其二"
 poet: "lu-lun"
 dynasty: "tang"
 aliases:
-  - "/lulun-poetry/border-songs-2.html"
+- "/lulun-poetry/border-songs-2.html"
 image: "https://static.cn-poetry.com/border-songs-2.webp"
-form: "Yuefu"
+form: "5-char Quatrain"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   The woods are black and a wind assails the grasses,
   Yet the general tries night archery --
@@ -19,30 +21,36 @@ chinese_simplified: |
   平明寻白羽，没在石棱中。
 chinese_traditional: |
   林暗草驚風，將軍夜引弓。
-  平明尋白羽，沒在石棱中。
+  平明尋白羽，沒在石稜中。
 legacy_tags:
-  - "Quatrain"
-  - "Night"
-  - "Archery"
-  - "Mystery"
+- "Frontier"
+- "Archery"
+- "Valor"
+- "Mid Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Nocturnal Ballistics of the Frontier: Vegetal Alarm, the Taut Body of the Archery Response, and the Lithic Terminal of the Dawn Search in Lu Lun's "Border-songs II"
+### Dark Woods, a Drawn Bow, and an Arrow Buried in Stone in Lu Lun's "Sai Xia Qu · Qi Er" (塞下曲 · 其二)
 
-#### The Vegetal Alarm: The Dark Grove and the Wind-Struck Grass as Kinetic Trigger
+Composed during the Mid-Tang era by Lu Lun (c. 739–799)—one of the "Ten Talents of the Dali Reign" (*Dali Shi Caizi*, 大历十才子) who served on the military staff of the Hezhong marshals—*Sai Xia Qu · Qi Er* (塞下曲 · 其二) is the second and most celebrated poem in his *yuefu*-titled *Frontier Songs* cycle. Adapting a famous anecdote from Sima Qian's *Records of the Grand Historian* (*Shiji*, 史记), in which the Han general Li Guang mistook a boulder in the grass for a crouching tiger and shot an arrow deep into the rock, Lu Lun compresses an entire nocturnal ambush into twenty spare syllables. Cast in the level-opening, unrhymed-first-line pattern of the five-character regulated quatrain (*wu yan jueju*, 五言绝句), the poem relies on two deep, resonant level-tone rhymes in the upper-level *dong* (上平一东) group (*gong*, 弓; *zhong*, 中) pivoted around a rising-tone third line (*yu*, 羽), giving its final syllable *zhong* the solid weight of an arrow driving home.
 
-Lu Lun's *Sai Xia Qu · Qi Er* (塞下曲 · 其二)—the second in his cycle of pentasyllabic quatrains (*wuyan jueju*) that constitute the definitive Mid-Tang archive of frontier warfare—opens with an environmental trigger that precedes human perception: **Lin an cao jing feng.** (林暗草惊风。). The "grove is dark" (*lin an*), a total optical negation in which the vegetal mass has absorbed all available lunar or stellar light, rendering the forest into a zone of absolute visual deprivation. Within this darkness, the "grass is startled by the wind" (*cao jing feng*), the verb *jing* (惊 / startle/alarm) attributing sentience to the vegetal body: the grass does not merely move but reacts, its blades registering the passage of air—or the passage of a body displacing air—with a kinetic alarm that is visible even in the absence of light. Through a military-phenomenological lens, the grass functions as the frontier's primary perimeter sensor, a biological tripwire that converts the invisible motion of the potential enemy into a visible, shuddering signal. The general does not see the intruder; he sees the grass's response to the intruder, the vegetal body serving as a prosthetic optic that extends his surveillance into the optical void.
+#### Line 1: Deep Woods and Grass Startled by the Night Wind
 
-#### The Taut Body: The General's Nocturnal Draw and the Ballistic Decision
+The opening line sets an immediate atmosphere of nocturnal tension and frontier vigilance: *lin an cao jing feng* (林暗草惊风) — "The woods lie in darkness, and the grass is startled by a sudden gust of wind." By choosing the active verb *jing* (惊, "startled"), Lu Lun animates the tall frontier grass so that it shudders as if a tiger—or an enemy scout—were creeping through the dark undergrowth.
 
-The second line delivers the somatic response to the vegetal alarm: **Jiang jun ye yin gong.** (将军夜引弓。). The "general" (*jiang jun*) "draws the bow by night" (*ye yin gong*), the verb *yin* (引 / draw/pull) describing not merely the mechanical action of stringing the arrow but the entire ballistic choreography: the shoulder's rotation, the pectoral tension, the trapezius contraction, and the final release of the stored elastic energy. The night (*ye*) is not a backdrop but a tactical condition that transforms the draw from a targeted shot into a speculative, sensory-motor reflex: in the absence of visual confirmation, the general fires at the disturbance itself, trusting the grass's alarm more than his own eyes. Through a biopolitical reading, the line exposes the frontier general's body as a machine of instantaneous response, the nervous system hardwired to convert environmental signals into lethal action without the mediation of conscious deliberation. The bow is not aimed; it is triggered, the general's body functioning as an extension of the grass's alarm system.
+#### Line 2: The General Drawing His Bow in the Dark
 
-#### The Dawn Forensics: The White-Feathered Arrow and the Search for Material Evidence
+Without a single word of explanation or command, the second line captures the commander's split-second martial reflex: *jiang jun ye yin gong* (将军夜引弓) — "In the dark of night, the general draws his bow." The juxtaposition of *ye* (夜, night) and *yin gong* (引弓, pulling the bowstring taut) conveys seasoned composure and instantaneous readiness in total darkness.
 
-The third line introduces a devastating temporal rupture that shifts the scene from night to day: **Ping ming xun bai yu.** (平明寻白羽。). "At dawn's clarity" (*ping ming*)—the precise interval in which night vision dissolves and diurnal color returns—the general "seeks the white feather" (*xun bai yu*), the *bai yu* (白羽 / white feather) referring to the fletching of the arrow, the diagnostic marker that will confirm or deny the success of the nocturnal shot. The search is not a military patrol but a forensic investigation: the general must locate the material evidence of his own ballistic act, the arrow serving as a material witness to the night's ambiguity. Through a materialist lens, the line exposes the frontier war as a regime of deferred confirmation: the night shot is fired into darkness, and its meaning is suspended until the dawn search can recover the physical projectile and read its terminal coordinates. The white feather is not merely ornamental but epistemological, its bright color designed to be legible against the earth's darker substrates, converting the arrow from a weapon into a traceable datum.
+#### Line 3: Searching at Daybreak for the White-Feathered Shaft
 
-#### The Lithic Terminal: The Stone Ridge and the Mythology of Force
+In the third line (*zhuan*, 转), Lu Lun leaps cleanly across the night to dawn, withholding the result of the shot until morning light: *ping ming xun bai yu* (平明寻白羽) — "At first light of dawn, he goes out to search for his white-plumed arrow." Using *baiyu* (白羽, white-feathered fletching) as a metonym for the arrow itself, the line shifts the mood from breathless nocturnal alertness to quiet, curious inspection at *pingming* (平明, daybreak).
 
-The quatrain's final line delivers one of the most devastating material compressions in the Chinese military poetic tradition: **Mo zai shi leng zhong.** (没在石棱中。). The arrow is "submerged" (*mo*) "within the stone ridge" (*shi leng zhong*), the verb *mo* (没 / sink/submerge) typically reserved for liquid penetration—drowning, sinking into water—here grotesquely applied to lithic material. The stone ridge (*shi leng*) is not merely a rock but a crystalline, angular formation whose hardness should deflect or shatter any wooden projectile. Yet the arrow has not merely struck but has been "submerged" within it, the force of the general's nocturnal draw having achieved a penetration that defies the material logic of wood against stone. Through an intertextual reading, the line directly invokes the *Shiji* biography of the Han general Li Guang, who, mistaking a stone for a tiger, fired an arrow with such force that its tip embedded deep into the rock. Lu Lun thus transforms the Mid-Tang frontier general into a reincarnation of the Han archer-hero, the nocturnal shot becoming a mythological event in which the distinction between human force and geological resistance is temporarily abolished. The quatrain completes its architectural arc: from the vegetal alarm in the dark grove, through the taut body of the general's ballistic response, past the dawn forensics of the white-feathered search, into the final lithic terminal where the arrow is submerged in the stone's own body. The poem stands as the definitive Mid-Tang monument to the nocturnal mystery of the frontier—the recognition that in the optical void of the forest, the general fires not at an enemy but at an environmental disturbance, and that the dawn reveals his shot to have achieved a mythological penetration that transcends the ordinary physics of warfare.
+#### Line 4: Sunk Deep Within a Sharp Ridge of Stone
+
+The closing line (*he*, 合) delivers the poem's unforgettable climax through a single verb of astonishing force: *mo zai shi leng zhong* (没在石棱中) — "It is buried deep inside the sharp edge of a boulder." Here *mo* (没, pronounced *mò*, "sunk" or "submerged") indicates that the arrow has penetrated *shileng* (石棱, an angular stone ridge) all the way to its feathers; without ever mentioning Li Guang's name or praising the commander directly, Lu Lun lets the cleft rock stand as silent proof of superhuman strength.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner preserves the stark, cinematic pacing of Lu Lun's twenty-character original across four unrhymed lines, renders *baiyu* (白羽) vividly as "white-plumed arrow," and closes with quiet understatement ("Pointed deep in the hard rock").

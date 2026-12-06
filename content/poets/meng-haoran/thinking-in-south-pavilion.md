@@ -4,11 +4,13 @@ title_zh: "夏日南亭怀辛大"
 poet: "meng-haoran"
 dynasty: "tang"
 aliases:
-  - "/menghaoran-poems/thinking-in-south-pavilion.html"
+- "/menghaoran-poems/thinking-in-south-pavilion.html"
 image: "https://static.cn-poetry.com/thinking-in-south-pavilion.webp"
 form: "5-char Ancient"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
+translation_source: "The Jade Mountain"
 english: |
   The mountain-light suddenly fails in the west,
   In the east from the lake the slow moon rises.
@@ -19,8 +21,7 @@ english: |
   I would take up my lute and I would play,
   But, alas, who here would understand?
   And so I think of you, old friend,
-  O troubler of my midnight dreams !
-  -- Poem translator: Kiang Kanghu
+  O troubler of my midnight dreams!
 chinese_simplified: |
   山光忽西落，池月渐东上。
   散发乘夕凉，开轩卧闲敞。
@@ -28,38 +29,44 @@ chinese_simplified: |
   欲取鸣琴弹，恨无知音赏。
   感此怀故人，中宵劳梦想。
 chinese_traditional: |
-  山光忽西落， 池月漸東上。
-  散髮乘夜涼， 開軒臥閑敞。
-  荷風送香氣， 竹露滴清響。
-  欲取鳴琴彈， 恨無知音賞。
-  感此懷故人， 中宵勞夢想。
+  山光忽西落，池月漸東上。
+  散髮乘夕涼，開軒臥閑敞。
+  荷風送香氣，竹露滴清響。
+  欲取鳴琴彈，恨無知音賞。
+  感此懷故人，中宵勞夢想。
 legacy_tags:
-  - "Regulated Verse"
-  - "Summer"
-  - "Longing"
-  - "Evening"
+- "Summer"
+- "Friendship"
+- "Longing"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Thermal Phenomenology of the Summer Evening: Solar Collapse, Lunar Ascent, and the Olfactory-Acoustic Bridge to the Absent Confidant in Meng Haoran's "Thinking of Xin in South Pavilion on a Summer's Day"
+### Lotus Breeze, Bamboo Dew, and a Silent Lute in Meng Haoran's "Xia Ri Nan Ting Huai Xin Da" (夏日南亭怀辛大)
 
-#### The Chronometric Rupture: The Sudden Solar Collapse and the Gradual Lunar Ascent
+Composed during a summer evening at South Pavilion near Xiangyang, *Xia Ri Nan Ting Huai Xin Da* (夏日南亭怀辛大)—"Thinking of Eldest Brother Xin in the South Pavilion on a Summer Night"—shows Meng Haoran (689–740) blending effortless naturalness with delicate sensory artistry. Written in ten lines of five-character ancient verse (*wu yan gu shi*, 五言古诗), the poem rhymes every even line on a single oblique rising-tone rhyme in the *yang* (上声二十二养) group (*shang*, 上; *chang*, 敞; *xiang*, 响; *shang*, 赏; *xiang*, 想). While preserving the unforced flow of ancient-style poetry, Meng Haoran weaves finely balanced parallel couplets (*duizhang*, 对仗) through its opening and middle lines, guiding the reader smoothly from twilight scenery to quiet midnight longing for an absent friend (addressed by Tang seniority custom as *Xin Da*, 辛大).
 
-Meng Haoran's *Xia Ri Nan Ting Huai Xin Da* (夏日南亭怀辛大)—a pentasyllabic regulated verse (*wuyan lüshi*) that constructs a precise thermal and chronometric map of the summer evening—opens with a celestial bifurcation that divides the sky into competing regimes: **Shan guang hu xi luo, chi yue jian dong shang.** (山光忽西落，池月渐东上。). The "mountain light" (*shan guang*)—the solar radiance as it strikes the western peaks—"suddenly falls" (*hu xi luo*), the adverb *hu* (忽 / suddenly) performing a temporal violence that collapses the day into a single, catastrophic instant. Simultaneously, the "pond moon" (*chi yue*) "gradually rises in the east" (*jian dong shang*), the adverb *jian* (渐 / gradually) introducing a slow, viscous chronometry that contradicts the sun's abrupt disappearance. The opening couplet thus establishes the poem's central temporal dialectic: the solar regime terminates with explosive speed, while the lunar regime inaugurates with incremental patience, and the South Pavilion is the precise topological node where these two incompatible velocities intersect.
+#### Lines 1–2: Mountain Light Vanishing Westward as the Moon Rises over the Pond
 
-#### The Corporeal Liberation: The Disheveled Hair and the Architectural Opening of the Thermal Body
+The opening couplet contrasts two distinct tempos of evening transition: *shan guang hu xi luo, chi yue jian dong shang.* (山光忽西落，池月渐东上。) — "Sunlight on the western peaks suddenly fades away, while the moon above the pond slowly rises in the east." Through the crisp pairing of *hu* (忽, "suddenly") and *jian* (渐, "gradually"), Meng Haoran captures the exact moment when brisk summer dusk yields to tranquil moonlight.
 
-The regulated verse's second couplet introduces a bodily posture that responds to the evening's thermal invitation: **San fa cheng xi liang, kai xuan wo xian chang.** (散发乘夕凉，开轩卧闲敞。). The speaker "lets down his hair" (*san fa*), a gesture of social undressing that dissolves the formal coiffure of the daytime bureaucratic subject and exposes the scalp to the evening's cooling atmosphere. The "riding of the evening cool" (*cheng xi liang*) transforms the thermal gradient into a vehicle that the body mounts and inhabits. The "opening of the window" (*kai xuan*) and the "reclining in leisure and spaciousness" (*wo xian chang*) convert the architectural frame into an extension of the body's own porous surface, the pavilion becoming a prosthetic skin that breathes with the evening rather than defending against it. Through a phenomenological lens, the couplet enacts a deliberate de-civilization: the hair is unbound, the window is unshuttered, and the body is unclothed of its social armor, all in response to the thermal promise of the dusk.
+#### Lines 3–4: Loosening Hair in the Evening Cool and Lying at Ease by an Open Window
 
-#### The Olfactory-Acoustic Bridge: The Lotus Wind and the Bamboo Dew as Synesthetic Messengers
+In the second couplet, the poet steps out of official formality into physical and mental ease: *san fa cheng xi liang, kai xuan wo xian chang.* (散发乘夕凉，开轩卧闲敞。) — "I unbind my hair to enjoy the evening coolness, and throw open the pavilion windows to lie down in spacious leisure." Removing cap and hairpins (*sanfa*, 散发) to catch *xi liang* (夕凉, the evening breeze—recorded in some editions as *ye liang*, 夜凉) and reclining in *xianchang* (闲敞, airy freedom), Meng Haoran embodies the unhurried spirit of a High Tang recluse.
 
-The neck couplet introduces a devastating cross-modal invasion that transforms the pavilion into a sensory receiver: **He feng song xiang qi, zhu lu di qing xiang.** (荷风送香气，竹露滴清响。). The "lotus wind" (*he feng*) "delivers fragrance" (*song xiang qi*), the verb *song* (送 / deliver/send) attributing postal agency to the breeze: it is not merely a meteorological current but a courier that transports the olfactory signature of the lotus blossoms to the reclining subject. Simultaneously, the "bamboo dew" (*zhu lu*) "drops with a clear sound" (*di qing xiang*), the reduplicative *di* (滴 / drip) enacting a percussive rhythm that punctuates the evening silence with liquid acoustics. The couplet enforces a synesthetic reading: the wind carries scent (olfactory), the dew carries sound (acoustic), and both converge upon the open pavilion as sensory data from the vegetal world. Through a structuralist lens, the lotus and bamboo are not passive scenery but active transmitters, their wind-borne and gravity-borne messages composing a natural postal system that anticipates the human postal system of the poem's final movement.
+#### Lines 5–6: Breezes Carrying Lotus Fragrance and Dewdrops Dripping Clear Notes from Bamboo
 
-#### The Instrumental Frustration: The Zither as Unplayed Proxy and the Class of the Unappreciated Confidant
+The third couplet stands among the most celebrated nature descriptions in classical Chinese poetry: *he feng song xiang qi, zhu lu di qing xiang.* (荷风送香气，竹露滴清响。) — "A breeze across the lotuses wafts over their fragrance; dewdrops from the bamboo drip with clear, crisp notes." Engaging both smell (*xiangqi*, 香气) and hearing (*qingxiang*, 清响), the single drop of dew falling from a bamboo leaf paradoxically deepens the stillness of the summer night.
 
-The poem's fifth and sixth lines execute a devastating psychological swerve that converts sensory plenitude into social lack: **Yu qu ming qin tan, hen wu zhi yin shang.** (欲取鸣琴弹，恨无知音赏。). The speaker "desires to take up the resonant zither and play" (*yu qu ming qin tan*), the *ming qin* (鸣琴 / resonant zither) invoking the instrument as a body that sings, a sonorous object that requires only the touch of the hand to release its acoustic voice. Yet the desire is immediately blocked by "regret that there is no confidant to appreciate" (*hen wu zhi yin shang*), the *zhi yin* (知音 / one who understands the music) directly invoking the Bo Ya-Zhong Ziqi archetype of perfect musical friendship. The *hen* (恨 / regret/hatred) operates as the emotional fulcrum: the evening's thermal, olfactory, and acoustic perfection has generated a surplus of aesthetic energy that cannot be discharged without the presence of the appreciative other. The zither remains unplayed, its strings silenced by the absence of the one ear capable of understanding their language.
+#### Lines 7–8: Longing to Play the Zither Yet Regretting No True Listener Is Near
 
-#### The Nocturnal Labor: The Affective Trigger and the Dream as Night Work
+In the fourth couplet, sensory perfection awakens an acute awareness of solitude: *yu qu ming qin tan, hen wu zhi yin shang.* (欲取鸣琴弹，恨无知音赏。) — "I want to take down my resonant zither and play, yet I grieve that there is no true listener here to appreciate the tune." Invoking the classical *Liezi* story of Bo Ya and Zhong Ziqi through *zhiyin* (知音, one who truly understands the music), Meng Haoran reveals that beauty feels incomplete without a kindred spirit to share it.
 
-The poem's final couplet delivers the terminal conversion of waking sensation into oneiric pursuit: **Gan ci huai gu ren, zhong xiao lao meng xiang.** (感此怀故人，中宵劳梦想。). "Moved by this" (*gan ci*)—by the entire concatenation of solar collapse, lunar ascent, thermal liberation, olfactory delivery, acoustic percussion, and instrumental frustration—the speaker "cherishes the old person" (*huai gu ren*), the *gu ren* (故人 / old person) being Xin Da, the absent friend whose name has been withheld until this moment of maximum affective pressure. The "middle of the night" (*zhong xiao*) is "labored by dreams and thoughts" (*lao meng xiang*), the verb *lao* (劳 / labor/toil) transforming the nocturnal rest into a form of work: the dreaming body is not at ease but is actively engaged in the manufacture of phantom encounters with the absent friend. The regulated verse completes its architectural arc: from the sudden solar collapse and gradual lunar ascent, through the corporeal liberation of the disheveled hair and open window, past the olfactory-acoustic bridge of the lotus wind and bamboo dew, into the instrumental frustration of the silent zither and the final nocturnal labor of the dream. The poem stands as the definitive High Tang monument to the summer evening as a machine of longing—the recognition that the very perfection of the dusk, its thermal and sensory abundance, generates an unbearable surplus that can only be discharged through the presence of the one who is absent.
+#### Lines 9–10: Moved by the Night to Remember an Old Friend in Restless Dreams
+
+The closing couplet brings the entire poem into emotional focus: *gan ci huai gu ren, zhong xiao lao meng xiang.* (感此怀故人，中宵劳梦想。) — "Stirred by this night, I think of my old friend, and all through midnight I toil in dreams of you." Returning directly to *gu ren* (故人, Xin Da) at *zhongxiao* (中宵, the depth of midnight), the poem transforms a quiet summer evening into a lingering tribute to friendship.
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This English version comes from *The Jade Mountain* (1929), co-translated by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954). The translators preserve the unhurried, conversational cadence of Meng Haoran's ten-line ancient verse, render the synesthetic bamboo-dew line vividly as "And bamboo-leaves drip with a music of dew," and shift into warm direct address in the closing couplet ("And so I think of you, old friend, / O troubler of my midnight dreams!").

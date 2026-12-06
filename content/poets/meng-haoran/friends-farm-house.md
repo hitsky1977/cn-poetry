@@ -4,11 +4,13 @@ title_zh: "过故人庄"
 poet: "meng-haoran"
 dynasty: "tang"
 aliases:
-  - "/menghaoran-poems/friends-farm-house.html"
+- "/menghaoran-poems/friends-farm-house.html"
 image: "https://static.cn-poetry.com/friends-farm-house.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
+translation_source: "The Jade Mountain"
 english: |
   Preparing me chicken and rice, old friend,
   You entertain me at your farm.
@@ -18,7 +20,6 @@ english: |
   To talk mulberry and hemp with our cups in our hands.
   ...Wait till the Mountain Holiday --
   I am coming again in chrysanthemum time.
-  -- Poem translator: Kiang Kanghu
 chinese_simplified: |
   故人具鸡黍，邀我至田家。
   绿树村边合，青山郭外斜。
@@ -30,28 +31,34 @@ chinese_traditional: |
   開軒面場圃，把酒話桑麻。
   待到重陽日，還來就菊花。
 legacy_tags:
-  - "Regulated Verse"
-  - "Pastoral"
-  - "Friendship"
-  - "Harvest"
+- "Pastoral"
+- "Friendship"
+- "Rural Life"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Topology of the Rural Invitation: The Gift Economy of Chicken and Millet, the Spatial Closure of the Village, and the Chrysanthemum Contract of Cyclical Return in Meng Haoran's "Stopping at a Friend's Farm-house"
+### Green Trees, Mulberry Talk, and a Double Ninth Promise in Meng Haoran's "Guo Gu Ren Zhuang" (过故人庄)
 
-#### The Gift Economy of Chicken and Millet: The Bodily Invitation and the Reversal of the Capital's Transactional Logic
+Composed during the High Tang era by Meng Haoran (689–740)—the foremost pioneer of Tang landscape and pastoral poetry (*shanshui tianyuan pai*, 山水田园派) who spent much of his life in rural seclusion near Xiangyang in modern Hubei—*Guo Gu Ren Zhuang* (过故人庄), "Visiting an Old Friend's Farmhouse," captures the warmth of an unhurried country gathering. Written in eight lines of five-character regulated verse (*wu yan lüshi*, 五言律诗) in the oblique-opening, unrhymed-first-line pattern, the poem sustains four relaxed level-tone rhymes in the lower-level *ma* (下平六麻) group (*jia*, 家; *xia*, 斜, pronounced *xiá* in classical rhyme; *ma*, 麻; *hua*, 花). Remarkably, while its two inner couplets obey the strict grammatical parallelism (*duizhang*, 对仗) of regulated verse, the diction flows with the effortless ease of everyday conversation.
 
-Meng Haoran's *Guo Gu Ren Zhuang* (过故人庄)—a pentasyllabic regulated verse (*wuyan lüshi*) universally anthologized as the definitive pastoral idyll of High Tang poetry—opens with a material transaction that inverts the entire economy of the capital: **Gu ren ju ji shu, yao wo zhi tian jia.** (故人具鸡黍，邀我至田家。). The "old friend" (*gu ren*) "prepares" (*ju*) "chicken and millet" (*ji shu*), the classical synecdoche for a humble but complete rural meal, derived from the *Analects* topos of the village elder's hospitality. The invitation is not issued through bureaucratic correspondence or social maneuvering but through the direct material preparation of food; the body is summoned not by rhetoric but by the prospect of shared consumption. The "farm-house" (*tian jia*) is not a destination but a metabolic node where the urban visitor is re-integrated into the agricultural cycle. The opening couplet thus establishes the poem's central mechanism: the capital operates through abstract credit and deferred exchange, while the rural operates through immediate bodily hospitality and the direct conversion of farm produce into social bond.
+#### Lines 1–2: Preparing Chicken and Millet to Welcome an Old Friend
 
-#### The Spatial Closure: The Green Trees as Vegetal Wall and the Blue Mountain as Tilted Horizon
+The opening couplet (*shoulian*, 首联) begins directly with genuine, unpretentious hospitality: *gu ren ju ji shu, yao wo zhi tian jia.* (故人具鸡黍，邀我至田家。) — "An old friend prepares chicken and millet, and invites me to his farmhouse." Echoing the *Analects* (*Lunyu*, 论语) motif of killing a chicken and cooking millet (*sha ji wei shu*, 杀鸡为黍) to welcome an honored guest, *jishu* (鸡黍) evokes simple, hearty country fare offered without courtly ceremony.
 
-The regulated verse's pivotal couplet constructs a precise architectural and topographical enclosure: **Lü shu cun bian he, qing shan guo wai xie.** (绿树村边合，青山郭外斜。). The "green trees" (*lü shu*) "close in" (*he*) at the "village edge" (*cun bian*), forming a vegetal wall that seals the settlement into a self-contained chromatic capsule. The "blue-green mountains" (*qing shan*) "slant" (*xie*) beyond the "outer wall" (*guo wai*), the verb *xie* (斜 / slant/tilt) introducing a spatial instability that prevents the landscape from resolving into a rigid, orthogonal grid. Through a phenomenological lens, the couplet enacts a double movement: the trees close horizontally to protect the village core, while the mountains tilt vertically to open the horizon beyond the city wall. The village is thus simultaneously enclosed and connected, a topological paradox in which the green vegetal wall guarantees internal intimacy while the slanted mountain range maintains external cosmic contact.
+#### Lines 3–4: Green Trees Encircling the Village and Blue Hills Slanting Beyond
 
-#### The Agricultural Frame: The Window as Exhibition Space and the Mulberry-Hemp Discourse
+The second couplet (*hanlian*, 颔联) steps outside to frame the surrounding countryside in two balanced brushstrokes: *lü shu cun bian he, qing shan guo wai xie.* (绿树村边合，青山郭外斜。) — "Lush green trees close in around the edge of the village; blue-green hills slant across the horizon beyond the outer wall." Moving smoothly from the intimate enclosure of *cun bian he* (村边合) to the open sweep of *guo wai xie* (郭外斜), Meng Haoran achieves the celebrated "painting within poetry" (*shi zhong you hua*, 诗中有画) quality of High Tang landscape verse.
 
-The neck couplet shifts from exterior landscape to interior social performance: **Kai xuan mian chang pu, ba jiu hua sang ma.** (开轩面场圃，把酒话桑麻。). The "opening of the window" (*kai xuan*) transforms the architectural frame into a cinematic screen that "faces" (*mian*) the "threshing ground and garden" (*chang pu*), converting the farm's productive infrastructure into a living diorama. The window is not merely a source of light but a deliberate, theatrical aperture that stages the agricultural cycle for the visitor's contemplation. The "raising of the wine-cup" (*ba jiu*) accompanies the "discussion of mulberry and hemp" (*hua sang ma*), the *sang ma* (桑麻 / mulberry and hemp) functioning as the metonymic vocabulary of rural life—the raw materials of silk and cloth that encode the entire textile economy of the Tang village. Through a structuralist reading, the couplet exposes the farm-house as an exhibition space in which the urban visitor is re-educated in the material base of survival; the wine lubricates the dialogue, and the mulberry-hemp discourse replaces the capital's topics of examination, promotion, and patronage with the elemental facts of cultivation.
+#### Lines 5–6: Opening the Window onto Threshing Ground and Talking of Mulberry and Hemp
 
-#### The Chrysanthemum Contract: The Double Ninth Appointment and the Politics of Cyclical Return
+In the third couplet (*jinglian*, 颈联), the focus shifts naturally from outdoor scenery to the convivial gathering inside: *kai xuan mian chang pu, ba jiu hua sang ma.* (开轩面场圃，把酒话桑麻。) — "We open the window facing the threshing floor and vegetable garden, and raise our wine cups as we chat about mulberry and hemp." Facing the working farmyard (*chang pu*, 场圃) and conversing about *sang ma* (桑麻, silk-mulberry and hemp—a classic Tao Yuanming shorthand for farming life), the two friends enjoy complete freedom from official ambition or worldly cares.
 
-The poem's final couplet executes a devastating temporal maneuver that converts the present visit into a future obligation: **Dai dao Chong yang ri, hai lai jiu ju hua.** (待到重阳日，还来就菊花。). "Wait until the Double Ninth day" (*dai dao Chong yang ri*), the *dai* (待 / wait) introducing a deferred fulfillment that transforms the single meal into a serial commitment. "I will come again" (*hai lai*), the *hai* (还 / again/return) operating as a kinetic promise that binds the visitor to the farm-house across the seasonal interval. The purpose is to "approach the chrysanthemum flowers" (*jiu ju hua*), the *jiu* (就 / approach/draw near) suggesting not merely viewing but a bodily intimacy with the floral body, while the chrysanthemum (*ju hua*) encodes the entire Taoist-Buddhist pharmacopeia of autumnal longevity and purification. The regulated verse completes its architectural arc: from the gift economy of chicken and millet, through the spatial closure of green trees and slanted mountains, past the agricultural frame of the open window and the mulberry-hemp discourse, into the final chrysanthemum contract that transforms a casual visit into a cyclical, ritualized return. The poem stands as the definitive High Tang monument to the pastoral alternative—not an escape from the political but a deliberate, contractual substitution of the agricultural cycle for the bureaucratic calendar.
+#### Lines 7–8: Returning on the Double Ninth to Enjoy the Chrysanthemums
+
+The closing couplet (*weilian*, 尾联) turns present enjoyment into an affectionate promise for autumn: *dai dao chong yang ri, hai lai jiu ju hua.* (待到重阳日，还来就菊花。) — "Wait until the Double Ninth Festival arrives—I will come back again to enjoy your chrysanthemums." Reading *hai* (还) as *huán* ("return"), Meng Haoran does not even wait for a second invitation; his casual pledge to return on *Chongyang* (重阳, the ninth day of the ninth lunar month, celebrated with chrysanthemum wine) seals the poem with effortless camaraderie.
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This English version comes from *The Jade Mountain* (1929), co-translated by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954). The translators render *ji shu* (鸡黍, chicken and millet) idiomatically for Western readers as "chicken and rice," gloss *Chongyang ri* (重阳日) as "the Mountain Holiday" in reference to the traditional custom of climbing hills on that festival, and preserve the conversational simplicity of Meng Haoran's original.
