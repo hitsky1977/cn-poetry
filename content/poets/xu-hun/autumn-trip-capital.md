@@ -4,11 +4,12 @@ title_zh: "秋日赴阙题潼关驿楼"
 poet: "xu-hun"
 dynasty: "tang"
 aliases:
-  - "/xuhun-poems/autumn-trip-capital.html"
+- "/xuhun-poems/autumn-trip-capital.html"
 image: "https://static.cn-poetry.com/autumn-trip-capital.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
 english: |
   Red leaves are fluttering down the twilight
   Past this arbour where I take my wine;
@@ -16,7 +17,7 @@ english: |
   And a shower is crossing the Middle Ridge.
   I can see trees colouring a distant wall.
   I can hear the river seeking the sea,
-  As I the Imperial City tomorrow --
+  As I the Imperial City tomorrow —
   But I dream of woodsmen and fishermen.
 chinese_simplified: |
   红叶晚萧萧，长亭酒一瓢。
@@ -29,29 +30,34 @@ chinese_traditional: |
   樹色隨山迥，河聲入海遙。
   帝鄉明日到，猶自夢漁樵。
 legacy_tags:
-  - "Wulu"
-  - "Autumn"
-  - "Journey"
-  - "Solitude"
-  - "Reclusion"
+- "Autumn"
+- "Journey"
+- "Reclusion"
+- "Late Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Hydrology of Ambition: Chromatic Decay, Orographic Weather, and the Oneiric Retreat from the Capital in Xu Hun's "Inscribed in The Inn At Tong Gate in An Autumn Trip To The Capital"
+### Red Leaves, Mountain-Girt Skies, and Dreams of Seclusion at Tongguan Pass in Xu Hun's "Qiu Ri Fu Que Ti Tongguan Yi Lou" (秋日赴阙题潼关驿楼)
 
-#### The Chromatic Decay and the Solitary Libation
+Composed by Late Tang poet Xu Hun (c. 791–c. 858, a native of Danyang in modern Jiangsu) while traveling westward toward Chang'an in response to a court summons, *Qiu Ri Fu Que Ti Tongguan Yi Lou* (秋日赴阙题潼关驿楼, "Inscribed on the Post-House Tower at Tongguan Pass on an Autumn Journey to the Capital") is canonized in *Three Hundred Tang Poems* (*Tangshi Sanbai Shou*, 唐诗三百首) for its expansive mountain-and-river imagery. Written in forty characters as a five-character regulated verse (*wuyan lüshi*, 五言律诗) in the oblique-opening, rhymed-first-line pattern, the poem rhymes on five open level-tone (*pingsheng*, 平声) syllables in the lower-level *xiao* (下平二萧) group (*xiao*, 萧; *piao*, 瓢; *tiao*, 条; *yao*, 遥; *qiao*, 樵), pairing grand topographical parallelism (*duizhang*, 对仗) in its middle couplets with a quiet, self-reflective close.
 
-Xu Hun's *Qiu Ri Fu Que Ti Tongguan Yi Lou* (秋日赴阙题潼关驿楼)—translated as *Inscribed in The Inn At Tong Gate in An Autumn Trip To The Capital*—opens with a synesthetic collapse of color and sound at the threshold of the imperial road: **Hong ye wan xiao xiao, chang ting jiu yi piao.** (红叶晚萧萧，长亭酒一瓢。). The "red leaves" (*hong ye*) of late autumn are rendered in the acoustic register by *xiao xiao* (萧萧)—a reduplicative onomatopoeia that simultaneously describes the sound of wind through sparse foliage and the visual trembling of detached leaves in their descent. The chromatic peak of autumnal red is thus immediately undercut by the sonic architecture of decay. The "long pavilion" (*chang ting*) is not merely an architectural rest stop but a node in the Tang postal and military infrastructure, a space designed for the surveillance and acceleration of bureaucratic transit. Within this institutional frame, the poet drinks "one gourd" (*yi piao*) of wine—a deliberately meager, almost ascetic measure of alcohol that suggests solitary fortification rather than convivial celebration. The opening couplet thus establishes the poet as a body in transit, consuming minimal sustenance at a state node while surrounded by the acoustic and chromatic collapse of the season.
+#### Lines 1–2: Rustling Red Leaves at Dusk and a Single Gourd of Wine at the Post Pavilion
 
-#### The Orographic Weather: The Western and Central Mountains as Meteorological Anchors
+The opening couplet (*shoulian*, 首联) sets a brisk, solitary autumn mood along the post road: *hong ye wan xiao xiao, chang ting jiu yi piao.* (红叶晚萧萧，长亭酒一瓢。) — "Red autumn leaves rustle down in the evening wind beside the post pavilion, where I drink from a single gourd of wine." Through the onomatopoeic reduplicative *xiaoxiao* (萧萧, whispering of wind-blown leaves) and the modest *yi piao* (一瓢, a single gourdful, recalling the frugal contentment of Confucius's disciple Yan Hui), Xu Hun captures the quiet austerity of a solitary traveler resting at *changting* (长亭, a ten-*li* roadside post station) as twilight settles over the pass.
 
-The second couplet scales the perceptual field to the massive orographic systems that frame the Tongguan pass: **Can yun gui Taihua, shu yu guo Zhongtiao.** (残云归太华，疏雨过中条。). The "remaining clouds" (*can yun*) are not scattered randomly; they "return" (*gui*) to Mount Taihua (太华)—the Western Marchmount, Hua Shan—a directional movement that suggests the clouds are seeking refuge in the mountain's vertical mass, just as the poet is seeking refuge in the capital. The second line introduces the "sparse rain" (*shu yu*) that "passes over" (*guo*) the Zhongtiao Mountains (中条山), the eastern geological barrier that separates the Yellow River basin from the Shanxi plateau. This is not a storm but a meteorological trace, a barely perceptible precipitation that moves across the mountain range without lingering. The couplet thus establishes a precise geographical and atmospheric cartography: the poet stands at the Tongguan pass, the strategic throat between the Wei River valley and the Central Plain, observing weather systems that are drawn toward or slide across the two defining mountain ranges of the region. The "residual" and "sparse" qualities of the clouds and rain establish a meteorology of diminishment appropriate to the autumnal transition and the poet's own attenuated emotional state.
+#### Lines 3–4: Lingering Clouds Returning to Mount Taihua and Sparse Rain Crossing the Zhongtiao Range
 
-#### The Hydrological Sublime: Vegetal Extension and the River's Oceanic Destination
+The chin couplet (*hanlian*, 颔联) opens out onto the dramatic mountain geography framing Tongguan Pass: *can yun gui Taihua, shu yu guo Zhongtiao.* (残云归太华，疏雨过中条。) — "Scattered clouds drift back toward Great Mount Hua; a light shower passes across the Zhongtiao Mountains." Standing at Tongguan—the strategic gorge where the Wei and Yellow Rivers converge between Mount Hua (*Taihua*, 太华) to the southwest and the Zhongtiao Range (*Zhongtiao*, 中条) across the river to the northeast—Xu Hun matches *can yun* (残云, trailing clouds) with *shu yu* (疏雨, sparse rain) and *gui* (归, returning) with *guo* (过, passing over), giving weather itself a calm, unhurried direction.
 
-The third couplet executes a radical expansion of the perceptual field into the hydrological and vegetal macro-systems: **Shu se sui shan jiong, he sheng ru hai yao.** (树色随山迥，河声入海遥。). The "color of trees" (*shu se*)—that autumnal chromatic gradient from red to ochre to grey—"follows the mountains" (*sui shan*) as they "extend into distance" (*jiong*). The visual field is not static; it is a chromatic band that stretches and attenuates with the receding geological formations. The second line introduces the acoustic sublime: the "sound of the river" (*he sheng*)—the Yellow River, which roars through the Tongguan gorge just below the pass—travels "into the sea, far away" (*ru hai yao*). The river's sound is not localized; it is a sonic vector pointing toward an oceanic terminus that lies beyond the horizon of perception. This couplet thus constructs a sensory paradox: the visual recedes into the two-dimensional extension of mountain ridges, while the sound projects forward into a three-dimensional hydrological destiny. The poet, standing at the pass, becomes the nodal point where vegetal color drains away and river sound rushes toward the sea—a body suspended between the chromatic dissolution of the land and the acoustic momentum of the water.
+#### Lines 5–6: Autumn Foliage Stretching with Distant Peaks and the Yellow River Roaring Toward the Sea
 
-#### The Oneiric Retreat: The Capital's Proximity and the Persistence of the Reclusive Body
+The neck couplet (*jinglian*, 颈联) widens the panorama still further across space and sound: *shu se sui shan jiong, he sheng ru hai yao.* (树色随山迥，河声入海遥。) — "The autumn hues of the woods stretch far away along the distant mountains; the roar of the Yellow River rolls onward toward the far-off sea." Praised by Qing critic Wang Shizhen for capturing the monumental scale of the northern frontier, the couplet pairs visual breadth (*shu se sui shan jiong*, tree colors receding into the distance, *jiong* 迥) with thunderous acoustic depth (*he sheng ru hai yao*, the river's voice surging east toward the ocean).
 
-The final couplet delivers the poem's devastating topological inversion: **Di xiang ming ri dao, you zi meng yu qiao.** (帝乡明日到，犹自梦渔樵。). "The capital" (*di xiang*)—the imperial district of Chang'an, the destination of his bureaucratic journey—will be reached "tomorrow" (*ming ri*). The temporal proximity is absolute; the spatial threshold is about to be crossed. Yet the adverbial phrase "still" or "nevertheless" (*you zi*) introduces a catastrophic discontinuity between geographical destination and psychological residence. The poet is "still dreaming of fishermen and woodcutters" (*meng yu qiao*)—the archetypal figures of reclusion, the non-bureaucratic body immersed in aquatic and arboreal labor rather than administrative transit. The dream is the crucial medium: it is not a conscious philosophical preference but an oneiric compulsion that persists despite the body's relentless movement toward the center of imperial power. The poem thus concludes with a split subject: the physical self will arrive at the capital tomorrow, but the sleeping self remains in the mountains, among the non-political laborers who do not travel to *di xiang*. The Tongguan pass, the military gateway to the empire, becomes the site where the dream of withdrawal proves more durable than the reality of advancement. The inscription on the inn's wall is not a celebration of arrival; it is a confession of irreconcilable bifurcation.
+#### Lines 7–8: Reaching the Imperial Capital Tomorrow Yet Still Dreaming of Fishermen and Woodcutters
+
+The tail couplet (*weilian*, 尾联) pivots inward from the vast landscape to the poet's divided heart: *di xiang ming ri dao, you zi meng yu qiao.* (帝乡明日到，犹自梦渔樵。) — "Tomorrow I will arrive in the imperial capital, yet even now I still dream of the life of fishermen and woodcutters." Although *dixiang* (帝乡, Chang'an, seat of the Tang court) lies only a day's journey ahead, *you zi* (犹自, still, even so) reveals that the poet's deepest longing remains with *yuqiao* (渔樵, fishermen and woodcutters—the classic emblem of carefree rural retirement), voicing the timeless tension of the Tang scholar torn between public duty and private peace.
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This unrhymed English version is by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954), published in *The Jade Mountain* (1929). Rendering Chinese geographical names literally into vivid English imagery—*Taihua* (太华) as "Great Flower Mountain," *Zhongtiao* (中条) as "Middle Ridge," and *dixiang* (帝乡) as "Imperial City"—the translators keep Xu Hun's visual clarity intact while reading *jiong* (迥, "far-stretching") in line 5 as suggesting a distant mountain wall.

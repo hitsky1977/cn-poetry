@@ -4,13 +4,14 @@ title_zh: "乡村四月"
 poet: "weng-juan"
 dynasty: "song"
 aliases:
-  - "/wengjuan-poems/countryside-april.html"
+- "/wengjuan-poems/countryside-april.html"
 image: "https://static.cn-poetry.com/countryside-april.webp"
+form: "7-char Quatrain"
 english: |
   The mountains are green, the wetlands white with the reflection of the sky.
   The cry of the cuckoos can be heard through the mist.
   In April, there are few idle hands in the village.
-  Finished with silkworm and mulberry, it’s time now to plant rice.
+  Finished with silkworm and mulberry, it's time now to plant rice.
 chinese_simplified: |
   绿遍山原白满川，子规声里雨如烟。
   乡村四月闲人少，才了蚕桑又插田。
@@ -18,29 +19,26 @@ chinese_traditional: |
   綠遍山原白滿川，子規聲裏雨如煙。
   鄉村四月閒人少，才了蠶桑又插田。
 legacy_tags:
-  - "Jueju"
-  - "Spring"
-  - "Countryside"
-  - "Labor"
-  - "Nature"
+- "Countryside"
+- "Labor"
+- "Late Spring"
+- "Nature"
 ---
 
 ## Meaning & Analysis
 
-### The Chromatic Saturation: Agro-Pastoral Space, Sensory Synesthesia, and the Labor Topology of Late Spring in Weng Juan's "April in the Countryside"
+### Lush Green Hills, Misty Cuckoo Calls, and Busy Hands in Weng Juan's "Xiangcun Siyue" (乡村四月)
 
-#### The Chromatic Saturation: Green Totalization and the White Counter-Field
+Composed by Southern Song poet Weng Juan (dates c. late 12th–early 13th century, a native of Yueqing in modern Zhejiang and one of the "Four Lings of Yongjia," *Yongjia Siling*, 永嘉四灵), *Xiangcun Siyue* (乡村四月, "The Fourth Lunar Month in the Countryside") is celebrated for its fresh, unpretentious portrait of rural life in the Jiangnan region. Cast in twenty-eight characters as a seven-character quatrain (*qiyan jueju*, 七言绝句) in the oblique-opening, rhymed-first-line pattern, the poem rhymes on three open level-tone (*pingsheng*, 平声) syllables in the lower-level *xian* (下平一先) group (*chuan*, 川; *yan*, 烟; *tian*, 田), giving its brisk couplets a bright, singing cadence. Moving seamlessly from wide-angle scenery to everyday farm work, Weng Juan captures the vitality of late spring without a trace of artificial polish.
 
-Weng Juan’s *Xiang Cun Si Yue* (乡村四月) initiates its visual regime with a totalizing color assault: **Lü bian shan yuan bai man chuan.** (绿遍山原白满川。). The verb *bian* (遍—to spread over, to permeate, to saturate) describes not a localized green but a territorial occupation. The *shan yuan* (山原—hills and plains, the undulating topography of the countryside) is entirely converted into a green surface, a vegetal skin that has swallowed the geological distinctions between elevation and flatland. This is chromatic totalization: the color green has achieved hegemony over the visible landscape. Yet the line immediately installs a counter-field: *bai man chuan* (白满川—white fills the river, the streams are white with fullness). The *bai* (white) is the chromatic opposite of green, and its presence in the river system creates a visual dialectic. The white is not snow; it is the optical effect of water—either the silver reflection of sky on flooded rice paddies, or the mist of rain dissolving into the atmosphere above the streams. The countryside is thus divided into two color regimes: the green of vegetal land, and the white of aqueous sky. The poet does not describe objects; he describes a palette that has replaced the world.
+#### Lines 1–2: Green Hills, Sky-Reflecting Flooded Fields, and Misty Drizzle Amid Cuckoo Calls
 
-#### The Sensory Synesthesia: Avian Alarm and the Particulate Rain
+The opening couplet paints a vivid, living panorama of the Jiangnan countryside at the turn of summer: *lü bian shan yuan bai man chuan, zi gui sheng li yu ru yan.* (绿遍山原白满川，子规声里雨如烟。) — "Green covers every hill and plain while white water fills the lowlands and streams; amid the calls of cuckoos, fine rain drifts like smoke." By pairing the lush green (*lü*, 绿) of wooded hills and uplands (*shanyuan*, 山原) with the bright silver-white (*bai*, 白) of flooded paddy fields and rivers (*chuan*, 川) reflecting the overcast sky, Weng Juan sets up a clean, luminous color contrast before filling the scene with the plaintive call of *zigui* (子规, the cuckoo, traditionally heard in late spring as a signal to begin planting) and gossamer drizzle (*yu ru yan*, 雨如烟).
 
-The second line introduces an acoustic-weather hybrid: **Zi gui sheng li yu ru yan.** (子规声里雨如烟。). The *zi gui* (子规—the cuckoo, the杜鹃) is the sonic signature of late spring in the Jiangnan region, its call traditionally associated with agricultural urgency and the passing of the season. The prepositional phrase *sheng li* (声里—within the sound, inside the call) transforms the bird's voice into a spatial container, a medium in which the rain occurs. The rain is not merely falling; it is happening *inside* the cuckoo's acoustic field. This is *sensory synesthesia*: the visual and the auditory have merged into a single meteorological event. The simile *yu ru yan* (雨如烟—rain like smoke) performs a material transformation. The raindrops are not discrete, ballistic objects; they are particulate, atmospheric, smoke-like. The rain has lost its liquid integrity and become a gaseous suspension, a white-gray vapor that occupies the same visual register as the *bai man chuan* of the first line. The cuckoo's call and the smoky rain are therefore not separate phenomena; they are the same event experienced through different senses. The countryside is not merely seen and heard; it is inhaled.
+#### Lines 3–4: Few Idle Villagers and Moving Directly from Sericulture to Transplanting Rice
 
-#### The Labor Topology: The Absence of Idleness and the Time of Production
+The closing couplet shifts smoothly from landscape to the human energy animating it: *xiang cun si yue xian ren shao, cai liao can sang you cha tian.* (乡村四月闲人少，才了蚕桑又插田。) — "In the countryside during the fourth month, few people stand idle: no sooner have they finished tending silkworms and mulberries than they turn to transplanting rice seedlings." Rather than portraying farming as grim toil, Weng Juan conveys brisk, purposeful momentum through the paired adverbs *cai... you...* (才……又……, "just finished... and immediately..."), showing village households moving directly from *cansang* (蚕桑, silkworm rearing and mulberry harvesting) into *chatian* (插田, setting young rice shoots into the newly flooded paddies).
 
-The third line executes a sudden demographic shift from landscape to labor: **Xiang cun si yue xian ren shao.** (乡村四月闲人少。). The temporal anchor *si yue* (四月—the fourth month, late spring/early summer) is a precise agricultural coordinate. In the Jiangnan calendar, this is the critical window between mulberry season and rice planting, a temporal bottleneck in which the entire rural population must be mobilized. The phrase *xian ren shao* (闲人少—few idle people, scarcely any who are free) is a negative demographic: the poet does not describe who is present but who is absent. The absence of the idle is the presence of the worker. The countryside is not empty; it is saturated with labor to the point where leisure has become statistically invisible. This is the *labor topology* of the poem: the landscape is not merely a visual object but a production floor, a space where every available body has been absorbed into the agricultural calendar. The "few" (*shao*) is the crucial qualifier: it admits that idleness still exists, but as a marginal, endangered category. The countryside is a machine that has consumed almost all human time.
+### Translation Notes
 
-#### The Chain of Labor: Serial Continuity and the Elimination of Rest
-
-The poem’s terminal line delivers the kinetic rhythm of this labor saturation: **Cai liao can sang you cha tian.** (才了蚕桑又插田。). The adverb *cai* (才—just now, barely, only just) introduces a temporal compression: the previous task has been completed only moments ago. The verb *liao* (了—to finish, to complete) is a terminal marker that admits no pause. The *can sang* (蚕桑—silkworm and mulberry, the sericulture complex) is the first labor node, and the conjunction *you* (又—again, then, immediately after) performs a brutal temporal concatenation. There is no interval between the first task and the second. The *cha tian* (插田—to transplant rice seedlings into the flooded fields) is the second labor node, and it begins before the first has been fully metabolized. This is the *chain of labor*: a serial continuity in which rest has been eliminated from the agricultural calendar. The poem ends not with a landscape but with a schedule, not with a color but with a sequence. The green hills and the white streams are merely the backdrop against which the human body performs its relentless, sequential tasks. The countryside is beautiful because it is productive, and it is productive because it permits no pause. The poem is a masterpiece of agricultural realism disguised as pastoral lyricism.
+This plainspoken English prose rendering preserves Weng Juan's line-by-line clarity without forcing end-rhyme. Note that *siyue* (四月) refers to the fourth month of the traditional Chinese lunar calendar—corresponding roughly to May, when early summer rains fill the paddies—and that *chuan* (川, here encompassing flooded lowland fields and waterways) is thoughtfully clarified as "wetlands white with the reflection of the sky" so English readers can visualize the optical effect at once.
