@@ -4,52 +4,61 @@ title_zh: "少年游·去年相送"
 poet: "su-shi"
 dynasty: "song"
 aliases:
-  - "/su-shi-poems/sent-you-off-in-yuhang.html"
+- "/su-shi-poems/sent-you-off-in-yuhang.html"
 image: "https://static.cn-poetry.com/sent-you-off-in-yuhang.webp"
+form: "Ci Lyric"
 english: |
-  Last year i sent you off in Yuhang,
-  snow drifted like the poplar flowers.
-  Now the spring is gonna end,
-  the poplar flowers drift like snow,
-  but you haven't returned like you promised.
+  Last year I saw you off outside Yuhang Gate,
+  Where flying snow drifted like willow catkins.
+  Now spring has reached its end,
+  And willow catkins drift like snow,
+  Yet still you have not come home.
 
-  Drinking in the tavern and ask moon to join
-  this yearning night.Wind breezes so cold.
-  We're like two parting swallows,do you watch
-  the moon in the courtyard like i do?
+  Facing wine, I roll up the curtain to invite the bright moon,
+  As cool breeze and dew seep through the window gauze.
+  It seems as though Heng'e, the moon goddess, pities the pair of swallows,
+  Shining clearly slantwise across the painted beam.
 chinese_simplified: |
-  去年相送，馀杭门外，飞雪似杨花。
+  去年相送，余杭门外，飞雪似杨花。
   今年春尽，杨花似雪，犹不见还家。
+
   对酒卷帘邀明月，风露透窗纱。
   恰似姮娥怜双燕，分明照、画梁斜。
 chinese_traditional: |
   去年相送，餘杭門外，飛雪似楊花。
   今年春盡，楊花似雪，猶不見還家。
+
   對酒捲簾邀明月，風露透窗紗。
   恰似姮娥憐雙燕，分明照、畫梁斜。
 legacy_tags:
-  - "Parting"
-  - "Melancholy"
-  - "Nostalgia"
-  - "Ci Lyrics"
+- "Parting"
+- "Longing"
+- "Spring"
+- "Northern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Chiasmus of Loss: Visual Inversion, Fraternal Pacts, and Temporal Stagnation in Su Shi's "Shaonian You"
+### Reversed Snow and Willow Catkins, Window Gauze, and Moonlit Swallows in Su Shi's "Shaonian You" (少年游·去年相送)
 
-#### The Geometric Mirror: Rhetorical Chiasmus and Sensory Inversion
+Composed in the spring of 1074 CE while Northern Song master Su Shi (1037–1101) was serving as vice-prefect of Hangzhou and traveling on official duties to Runzhou (modern Zhenjiang, Jiangsu), *Shaonian You* (少年游·去年相送)—subtitled *Runzhou Zuo, Dai Ren Ji Yuan* (润州作，代人寄远, "Written in Runzhou on Another's Behalf to Send to One Afar") in *Dongpo Yuefu*—demonstrates his effortless command of the delicate *wanyue* (婉约, graceful and restrained) lyric style. Cast in fifty characters divided into two twenty-five-character stanzas (`4, 4, 5, 4, 4, 4` in the upper stanza; `7, 5, 7, 3, 3` in the lower stanza), the lyric rhymes throughout on four open level-tone (*pingsheng*, 平声) syllables in the tenth rhyme group (*ma*, 麻韵) of *Cilin Zhengyun* (词林正韵): *hua* (花) and *jia* (家) in the upper stanza, continuing into *sha* (纱) and *xie* (斜, read *xia* in classical rhyme) in the lower stanza. Adopting the voice of a woman waiting in Hangzhou for an absent traveler, Su Shi turns a simple reversal of seasonal imagery into an enduring portrait of patient longing.
 
-Su Shi’s *Shaonian You* (少年游·去年相送)—composed during his early official tenure in Hangzhou—opens by deploying a stunning, symmetrical visual chiasmus that compresses a full calendar year into two opposing lines: **Qu nian xiang song, Yu hang men wai, fei xue si yang hua. Jin nian chun jin, yang hua si xue, you bu jian hai jia.** (去年相送，余杭门外，飞雪似杨花。今年春尽，杨花似雪，犹不见还家。). In the winter of the previous year, the bitter "flying snow resembles willow catkins" (*fei xue si yang hua*); at the end of spring this year, the drifting "willow catkins resemble snow" (*yang hua si xue*). Through a structuralist lens, this optical inversion operates as a closed temporal trap. Nature completely flips its physical vocabulary—ice becomes flora, and flora mirrors ice—yet the human equation remains devastatingly unchanged: the traveler has "still not returned home" (*you bu jian hai jia*). The landscape undergoes a complete seasonal rotation, mocking the absolute paralysis of the one who waits.
+#### Stanza 1, Lines 1–3: Bidding Farewell Outside Yuhang Gate Amid catkin-Like Snow
 
-#### The Topography of Transit: Yuhang Gate as an Existential Threshold
+The upper stanza (*shangpian*, 上片) opens by anchoring memory in a concrete place and winter scene: *qu nian xiang song, yu hang men wai, fei xue si yang hua.* (去年相送，余杭门外，飞雪似杨花。) — "Last year when I saw you off outside Yuhang Gate, swirling snowflakes drifted just like willow catkins." Naming *Yuhang Men* (余杭门, the northwestern city gate of Hangzhou), the speaker recalls watching winter snow fall at the moment of parting, its light, floating flakes already resembling spring *yanghua* (杨花, willow or poplar catkins).
 
-The geographic anchoring at the **余杭门 (Yuhang Gate)**—the northern gate of Hangzhou facing the Grand Canal—establishes the city wall as a brutal mechanism of bureaucratic and personal displacement. This gate is the precise vector through which loved ones are launched into exile or recalled to the capital. By tracking the visual decay of spring right at this threshold, Su Shi strips the landscape of any pleasant, decorative tourism. The vast drifting clouds of catkins act as a heavy atmospheric barrier that blurs the road, representing the chaotic, un-navigable realities of political life in the Northern Song Dynasty where communication infrastructure frequently fractures, leaving families stranded in a state of permanent mnemonic panic.
+#### Stanza 1, Lines 4–6: Late-Spring Catkins Like Snow and a Traveler Still Unreturned
 
-#### The Broken Accord: The Nocturnal Rain and the Fraternal Anchor
+In the second half of the upper stanza, Su Shi completes a famous rhetorical chiasmus (*huihuan*, 回环) that spans a full turn of the seasons: *jin nian chun jin, yang hua si xue, you bu jian hai jia.* (今年春尽，杨花似雪，犹不见还家。) — "This year at spring's end, willow catkins drift just like snow, yet still there is no sign of your return home." By inverting *fei xue si yang hua* (飞雪似杨花) into *yang hua si xue* (杨花似雪) as *chun jin* (春尽, late spring) arrives, the lyric shows nature completing its annual cycle while the speaker remains suspended at the same point of waiting.
 
-The structural pivot of the second stanza shifts from the wide horizontal transit of the canal gates to a claustrophobic, agonizing nocturnal interior: **Dui chuang ye yu ting xiao se. Hen gu mian、fu yu xi hua ren.** (对床夜雨听萧瑟。恨孤眠、付与惜花人。). The invocation of "listening to the rustling night rain on twin beds" (*dui chuang ye yu*) triggers the supreme, lifelong emotional anchor shared between Su Shi and his brother Su Che—their sacred covenant to retire together from imperial politics and spend their final years listening to the autumn rain in domestic peace. By contrasting this idealized fraternal sanctuary with the raw, present reality of "hating the solitary sleep" (*hen gu mian*), the lyric documents a profound psychological fracture. The pact is unfulfilled. The night rain is converted from a sound of healing into an aggressive acoustic assault that forces the isolated subject to confront his worldly displacement.
+#### Stanza 2, Lines 7–8: Rolling Up the Curtain to Invite the Moon as Breeze and Dew Enter
 
-#### The Extinction of Youth: The Domestic Cost of Imperial Transit
+The lower stanza (*xiapian*, 下片) shifts indoors to a quiet late-spring night: *dui jiu juan lian yao ming yue, feng lu tou chuang sha.* (对酒卷帘邀明月，风露透窗纱。) — "Facing wine alone, I roll up the curtain to invite the bright moon, while night wind and dew seep through the window gauze." Echoing Li Bai's famous gesture of inviting the moon to share his cup (*yao mingyue*, 邀明月), the speaker raises her bamboo blind only to feel the chill of *feng lu* (风露, evening breeze and dew) penetrating *chuangsha* (窗纱, the thin silk window screen).
 
-The masterpiece terminates by surrendering its final syllables to the tragic custody of the "flower-cherisher" (*xi hua ren*), casting a long elegiac shadow over the entire performance. To be a cherisher of blossoms during the terminal phase of spring is to bear direct witness to decay. The catkins and falling petals signify more than a botanical shift; they represent the irreversible expenditure of human youth and emotional capital drained away by the linear demands of the imperial state machine. The poem stands as an immortal monument to psychological realism, proving that when geopolitical distance breaks the domestic circle, the mind re-enacts its trauma through the recursive, agonizing loops of the natural calendar, watching the seasons change while the body remains frozen at the gate of departure.
+#### Stanza 2, Lines 9–11: The Moon Goddess Pitying Twin Swallows on the Painted Beam
+
+The closing lines resolve the lyric with a tender, understated mythological conceit: *qia si heng e lian shuang yan, fen ming zhao, hua liang xie.* (恰似姮娥怜双燕，分明照、画梁斜。) — "It is just as if Heng'e, the moon goddess, takes pity on the pair of swallows, shining clearly slantwise upon the painted roof beam." Observing the moonlight slant across *hualiang* (画梁, the painted crossbeam) where *shuangyan* (双燕, a pair of swallows) nest together, the speaker imagines *Heng'e* (姮娥, an ancient form of Chang'e, who dwells alone in the lunar palace) looking down with gentle sympathy upon the paired birds—a quiet contrast that deepens her own unspoken solitude.
+
+### Translation Notes
+
+In this English rendering, *yanghua* (杨花) is translated as "willow catkins" (the downy white fluff released by willow and poplar trees in late spring) to preserve the visual parallel with falling snow, while *Heng'e* (姮娥) is glossed as "the moon goddess" to clarify the classical allusion behind her compassion for the paired swallows (*shuangyan*, 双燕).

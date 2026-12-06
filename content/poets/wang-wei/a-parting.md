@@ -4,15 +4,15 @@ title_zh: "山中送别"
 poet: "wang-wei"
 dynasty: "tang"
 aliases:
-  - "/wangwei-poems/a-parting.html"
+- "/wangwei-poems/a-parting.html"
 image: "https://static.cn-poetry.com/a-parting.webp"
 form: "5-char Quatrain"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
 english: |
   In hills I saw you off today quite late;
-  At dust I came back and closed my wood gate.
-  When in next spring the grass turn green again,
+  At dusk I came back and closed my wood gate.
+  When in next spring the grass turns green again,
   Would you, my lord, return, too, from the plain?
 chinese_simplified: |
   山中相送罢，日暮掩柴扉。
@@ -21,29 +21,26 @@ chinese_traditional: |
   山中相送罷，日暮掩柴扉。
   春草明年綠，王孫歸不歸？
 legacy_tags:
-  - "Jueju"
-  - "Farewell"
-  - "Solitude"
-  - "Return"
-  - "Nature"
+- "Farewell"
+- "Solitude"
+- "Nature"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Post-Parting Void: The Twilight Closure, the Cyclical Vegetal Contract, and the Interrogative Abandonment of the Noble Exile in Wang Wei's "A Parting"
+### Closing a Brushwood Gate at Dusk and Awaiting Next Spring in Wang Wei's "Shan Zhong Song Bie" (山中送别)
 
-#### The Post-Parting Void: The Mountain as the Aftermath of Severance
+Composed during the secluded mountain years of High Tang poet-painter Wang Wei (c. 701–761)—and canonized in *Three Hundred Tang Poems* (*Tangshi Sanbai Shou*, 唐诗三百首)—*Shan Zhong Song Bie* (山中送别, "Parting in the Mountains," also titled *Song Bie*, 送别, in some editions) distills the ache of farewell into twenty understated characters. Written as a five-character quatrain (*wuyan jueju*, 五言绝句) in the level-opening, unrhymed-first-line pattern, the poem rhymes its even lines on two open level-tone (*pingsheng*, 平声) syllables in the upper-level *wei* (上平五微) group (*fei*, 扉; *gui*, 归). Instead of staging a tearful goodbye on the road, Wang Wei begins after the departure has already taken place, letting quiet domestic gestures and the turning of the seasons carry the full weight of friendship.
 
-Wang Wei's *Shan Zhong Song Bie* (山中送别)—translated as *A Parting*—opens not with the spectacle of departure but with its exhausted residue: **Shan zhong xiang song ba.** (山中相送罢。). The phrase *xiang song ba* (相送罢)—"having sent each other off," "the mutual farewell is done"—establishes a temporal aftermath. The poem begins after the event that would normally constitute its subject. The "mountain" (*shan* 山) is not a scenic backdrop but a spatial enclosure that has absorbed the act of parting and now contains only the poet. The mountain's interior is the negative space of the departed friend, a topological cavity that the poet inhabits alone. The opening line thus performs a radical phenomenological reduction: the drama of waving, of last words, of the receding figure on the path, has already occurred. What remains is the mountain without the friend, and the poet without the act of accompaniment. The farewell is not narrated; it is assumed as a completed trauma that has left the speaker in a state of post-event suspension.
+#### Lines 1–2: Returning After Farewell and Shutting the Brushwood Gate at Dusk
 
-#### The Twilight Closure: The Bramble Gate and the Architecture of Solitude
+The opening couplet skips the moment of parting itself and opens in its quiet aftermath: *shan zhong xiang song ba, ri mu yan chai fei.* (山中相送罢，日暮掩柴扉。) — "Having seen you off in the mountains, at dusk I close my rustic brushwood gate." By beginning with *xiang song ba* (相送罢, "having finished seeing you off"), Wang Wei leaves the reader to imagine the shared walk along the mountain path, focusing instead on the solitary return at *ri mu* (日暮, twilight) and the simple, unhurried act of pulling shut the *chaifei* (柴扉, woven brushwood gate)—a gesture that seals the cottage in stillness once the guest has gone.
 
-The second line introduces the sole kinetic act of the poem, a gesture of domestic sealing that is also an emotional diagnosis: **Ri mu yan chai fei.** (日暮掩柴扉。). "At sunset, closing the bramble gate." The *ri mu* (日暮)—sunset, dusk, the day's terminal threshold—is not merely temporal but chromatic and thermal: the light is withdrawing, the temperature is dropping, and the visual field is contracting into obscurity. The poet does not light a lamp or prepare a meal; he performs the single act of *yan* (掩)—closing, covering, concealing—the *chai fei* (柴扉), the gate of woven bramble and brushwood. This is not a formal door but a permeable, vegetal boundary that belongs to the mountain's material economy. The act of closing it is not defensive; it is a ritual acknowledgment that the domestic cell is now complete in its solitude, that no further traffic will cross the threshold until the next dawn. The gate, which had been left open during the departure (perhaps to facilitate the friend's exit, or to prolong the moment of shared sight), is now shut against the twilight. The line thus transforms the cottage from a site of hospitality into a sealed unit, and the poet's hand upon the bramble weave is the first physical acknowledgment that the parting is irreversible.
+#### Lines 3–4: Next Year's Green Spring Grass and an Open Question of Return
 
-#### The Cyclical Vegetal Contract: The Green Grass and the Annual Promise
+The closing couplet looks ahead from the gathering dusk to the following year through a celebrated classical allusion: *chun cao ming nian lü, wang sun gui bu gui?* (春草明年绿，王孙归不归？) — "When the spring grass turns green again next year, will you, my noble friend, return or not?" Echoing the *Zhao Yin Shi* (招隐士, "Summons for a Recluse") in the *Chu Ci* (楚辞)—which laments that "the noble scion wanders and does not return, while spring grass grows lush and green" (*wang sun you xi bu gui, chun cao sheng xi qi qi*, 王孙游兮不归，春草生兮萋萋)—Wang Wei uses *wangsun* (王孙, "noble scion") as a warm, respectful term for his departing friend and ends on the gentle, lingering question *gui bu gui* (归不归, "will you return or not?"), transforming conventional parting sorrow into quiet hope.
 
-The third line introduces the only temporal hope in the poem's architecture, and it is a hope that belongs to the natural world rather than to human intention: **Chun cao ming nian lv.** (春草明年绿。). "The spring grass, next year, will be green." The *chun cao* (春草)—spring grass—is the vegetal ground-cover that will regenerate regardless of human presence or absence. The *ming nian* (明年)—next year—is the annual cycle of the botanical calendar, a temporal rhythm that is guaranteed by solar physics and soil chemistry. The *lv* (绿)—green—is the chromatic signature of this renewal, the color that will return to the mountain slopes with the certainty of seasonal law. The line thus establishes a contract between the poet and the landscape: the grass will be green again, and the poet will be here to see it. Yet this contract is devastating because it contains no human variable. The grass's return is assured; the friend's is not. The line is a masterpiece of emotional displacement: the poet cannot promise his own return to the friend, nor can he promise the friend's return to himself. He can only promise that the mountain will remain green, and that the greenness will be indifferent to the absence it frames. The spring grass is thus both a consolation and a rebuke: it will outlast the parting, and it will not mourn it.
+### Translation Notes
 
-#### The Interrogative Abandonment: The Noble Exile and the Uncertainty of Return
-
-The final line delivers the poem's devastating interrogative conclusion: **Wang sun gui bu gui?** (王孙归不归？). The *wang sun* (王孙)—"king's grandson," "noble scion"—is the classical appellation for the departing friend, derived from the *Chu Ci · Zhao Yin Shi* (楚辞·招隐士): "The noble scion wanders and does not return; the spring grass grows lush and green" (王孙游兮不归，春草生兮萋萋). Wang Wei activates this intertext with surgical precision: the spring grass that the *Chu Ci* associated with the absent nobleman is now the poet's own temporal marker, and the question of return is no longer a lament but a direct interrogation. The reduplication of *gui* (归)—"return, return?"—is not a stutter but a grammatical intensification: the first *gui* is the verb, the second is the potential complement, and together they form a question that asks not merely whether the friend will return but whether the category of return is still applicable to him. The line is devastating because it is addressed to no one: the friend is already gone, the mountain is sealed, the twilight has fallen, and the question is spoken into the vegetal silence of the spring grass that has not yet grown. The poem thus ends with an interrogative that cannot be answered, a question that the mountain will ask again next year when the grass turns green, and the year after, and every year until the poet himself ceases to be present to pose it. The *wang sun* is thus not merely a friend but a structural absence, a noble exile whose return is perpetually deferred by the very landscape that promises its own annual renewal.
+In this rhyming English rendering, two earlier transcription errors have been corrected: "At dust" in line 2 has been restored to "At dusk" to match *ri mu* (日暮), and "grass turn" in line 3 has been standardized to "grass turns." Following an AABB rhyme scheme (`late / gate`, `again / plain`) to mirror the concise symmetry of the five-character quatrain, the translator renders *wangsun* (王孙) respectfully as "my lord" and supplies "from the plain" to complete the final rhyme while preserving the *Chu Ci* allusion.

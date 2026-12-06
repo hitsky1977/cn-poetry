@@ -4,16 +4,18 @@ title_zh: "临江仙·夜归临皋"
 poet: "su-shi"
 dynasty: "song"
 aliases:
-  - "/su-shi-poems/riverside-daffodils.html"
+- "/su-shi-poems/riverside-daffodils.html"
 image: "https://static.cn-poetry.com/riverside-daffodils.webp"
+form: "Ci Lyric"
 english: |
   Drinking at Eastern Slope by night,
   I sober, then get drunk again.
   When I come back, it's near midnight,
-  I bear the thunder of my houseboy's snore;
+  I hear the thunder of my houseboy's snore;
   I knock but no one answers the door.
   What can I do but, leaning on my cane,
   Listen to the river's refrain?
+
   I long regret I am not master of my own.
   When can I ignore the hums of up and down?
   In the still night the soft winds quiver
@@ -24,6 +26,7 @@ chinese_simplified: |
   夜饮东坡醒复醉，归来仿佛三更。
   家童鼻息已雷鸣。
   敲门都不应，倚杖听江声。
+
   长恨此身非我有，何时忘却营营？
   夜阑风静縠纹平。
   小舟从此逝，江海寄余生。
@@ -31,36 +34,39 @@ chinese_traditional: |
   夜飲東坡醒復醉，歸來仿佛三更。
   家童鼻息已雷鳴。
   敲門都不應，倚杖聽江聲。
+
   長恨此身非我有，何時忘卻營營？
   夜闌風靜縠紋平。
   小舟從此逝，江海寄餘生。
 legacy_tags:
-  - "Ci"
-  - "Nocturnal Dissolution"
-  - "Existential Liminality"
-  - "Aquatic Escape"
+- "Exile"
+- "Yangtze River"
+- "Detachment"
+- "Northern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Nocturnal Dissolution: Drunken Oscillation, Acoustic Exclusion, and the Aquatic Theology of Escape in Su Shi's "Lin Jiang Xian: Returning to Lingao at Night"
+### Midnight River Sounds, Silk-Smooth Ripples, and Worldly Detachment in Su Shi's "Lin Jiang Xian: Ye Gui Lin Gao" (临江仙·夜归临皋)
 
-#### The Alcoholic Oscillation: Temporal Blur and the Dissolution of Consciousness
+Composed in the autumn of 1082 CE during the political exile of Northern Song master Su Shi (1037–1101) in Huangzhou (modern Huanggang, Hubei), *Lin Jiang Xian: Ye Gui Lin Gao* (临江仙·夜归临皋, "Returning to Lingao Pavilion at Night"—also widely indexed by its opening line as *Lin Jiang Xian: Ye Yin Dongpo Xing Fu Zui*, 临江仙·夜饮东坡醒复醉) distills an ordinary late-night mishap into one of the most celebrated expressions of spiritual freedom in Chinese literature. Written to the sixty-character tune pattern *Lin Jiang Xian* ("Immortal by the River"), the lyric is divided into two symmetrical thirty-character stanzas (`7, 6, 5, 5, 5` characters each) and rhymes throughout on six open level-tone (*pingsheng*, 平声) syllables in the eleventh rhyme group of *Cilin Zhengyun* (词林正韵): *geng* (更), *ming* (鸣), and *sheng* (声) in the upper stanza, followed by *ying* (营), *ping* (平), and *sheng* (生) in the lower stanza. According to Southern Song scholar Ye Mengde's *Bishu Luhua* (避暑录话), when the final lines circulated the next morning, the local prefect panicked—fearing Su Shi had absconded in violation of his exile—only to rush to Lingao Pavilion and find the poet snoring peacefully in bed.
 
-Su Shi’s *Lin Jiang Xian* (临江仙) initiates with a somatic regime in which consciousness is not stable but cyclical: **Ye yin Dongpo xing fu zui.** (夜饮东坡醒复醉。). The verb phrase *xing fu zui* (醒复醉—to sober up and get drunk again) describes not a linear progression from sobriety to intoxication, but an oscillation, a loop in which the subject perpetually crosses and re-crosses the threshold of awareness. The night drink (*ye yin*) is not a social event but a private chemistry, and *Dongpo* (东坡) is not merely a geographic location but a branded space of Su Shi’s exile economy—a farm, a slope, a site of agricultural and alcoholic self-sufficiency outside the administrative center. The temporal marker that follows is equally unstable: **Gui lai fang fu san geng.** (归来仿佛三更。). The adverb *fang fu* (仿佛—seemingly, approximately, as if) introduces a profound cognitive uncertainty. The poet does not know the time; he estimates it, guesses it, dreams it. The night has dissolved the precision of the clock. In this state of alcoholic suspension, the subject returns to his dwelling not as a master but as a somnambulist, uncertain whether he is awake or still dreaming.
+#### Stanza 1, Lines 1–2: Drinking at Eastern Slope and Returning Near Midnight
 
-#### The Acoustic Exclusion: Servant Sovereignty and the Politics of the Unanswered Door
+The upper stanza (*shangpian*, 上片) opens with an unhurried, lightly humorous account of an evening spent at the hillside plot Su Shi had recently reclaimed for farming: *ye yin Dongpo xing fu zui, gui lai fang fu san geng.* (夜饮东坡醒复醉，归来仿佛三更。) — "Drinking at Eastern Slope by night, I sobered up only to grow tipsy again; by the time I returned, it seemed near the third watch of midnight." Naming *Dongpo* (东坡, "Eastern Slope," from which he took his famous literary sobriquet *Dongpo Jushi*) alongside *fang fu san geng* (仿佛三更, roughly midnight), Su Shi establishes an easygoing detachment from clock-bound routine.
 
-The poem’s second stanza performs a devastating social micro-drama: **Jia tong bi xi yi lei ming. Qiao men dou bu ying.** (家童鼻息已雷鸣。敲门都不应。). The servant boy’s snoring (*bi xi*) is magnified through the simile *lei ming* (雷鸣—thunder) into a meteorological event. The domestic interior is not silent; it is dominated by the acoustic sovereignty of the sleeping servant. The poet, returning from his night of exile-autonomy at Dongpo, finds himself acoustically excluded from his own home. The act of knocking (*qiao men*) receives no response (*dou bu ying*)—a catastrophic inversion of the master-servant relationship. The door is not merely closed; it is socially deaf. The poet is not refused entry by malice; he is refused by sleep, by the biological priority of the servant’s rest over the master’s return. This is the *nocturnal dissolution* of social hierarchy: in the deep night, the snoring body of the subordinate has greater territorial power than the conscious, knocking hand of the master. The poet is rendered homeless within his own home.
+#### Stanza 1, Lines 3–4: A Houseboy's Thunderous Snore and Listening to the Yangtze Alone
 
-#### The Prosthetic Ear: The Staff as Limb and the River as White Noise
+The second half of the upper stanza pivots seamlessly from domestic comedy to expansive quietude: *jia tong bi xi yi lei ming. qiao men dou bu ying, yi zhang ting jiang sheng.* (家童鼻息已雷鸣。敲门都不应，倚杖听江声。) — "My houseboy's snores were already rumbling like thunder. Though I knocked repeatedly, no one answered the door; so I leaned on my walking staff and listened to the sound of the river." Rather than fuming at being locked out of his riverside residence at Lingao, Su Shi simply rests on his cane (*yizhang*, 倚杖) and lets the vast, steady rush of the Yangtze (*jiangsheng*, 江声) fill the night.
 
-Deprived of entry, the poet performs a radical reorientation of his sensory apparatus: **Yi zhang ting jiang sheng.** (倚杖听江声。). The staff (*zhang*) is not merely a walking aid; it is a prosthetic extension of the body, a third limb that allows the poet to remain upright while his consciousness continues to dissolve. The verb *ting* (听—to listen) redirects the entire poem from the visual to the acoustic register. The *jiang sheng* (江声—river sound) is not music; it is white noise, the sonic baseline of the universe. In the absence of human response, the poet turns to the river as the only interlocutor that never sleeps. The river does not judge his drunkenness; it does not refuse his knock. It simply continues, offering a continuous, indifferent acoustic presence that replaces the social world with the natural world. The poet is not listening *for* something; he is listening *to* the absence of human meaning. This is the threshold moment of *existential liminality*: the human subject, excluded from his domestic sphere, finds himself in a state of pure, unsupported listening, suspended between the door he cannot enter and the river that will not stop.
+#### Stanza 2, Lines 5–6: Regretting a Borrowed Body and Yearning to Forget Worldly Bustle
 
-#### The Body as Alien Property: Bureaucratic Anxiety and the Taoist Crisis
+The lower stanza (*xiapian*, 下片) deepens that moment of solitary listening into a lucid philosophical reflection: *chang hen ci shen fei wo you, he shi wang que ying ying?* (长恨此身非我有，何时忘却营营？) — "I have long regretted that this body is not truly my own; when can I ever forget all the petty bustling of the world?" Echoing two classic passages from the *Zhuangzi*—that one's physical body is merely entrusted by heaven and earth (*ci shen fei wo you*, 此身非我有) and that peace comes from abandoning anxious striving (*yingying*, 营营)—Su Shi recognizes how official ambition binds human life to forces beyond one's control.
 
-The lower stanza detonates the poem’s philosophical core: **Chang hen ci shen fei wo you, he shi wang que ying ying.** (长恨此身非我有，何时忘却营营。). The phrase *ci shen fei wo you* (此身非我有—this body is not mine) is a direct echo of Zhuangzi’s declaration that the body is a borrowed vessel, a temporary lodging for the spirit. Yet Su Shi transforms this Taoist abstraction into a specific bureaucratic pathology. The body is not merely not his; it has been confiscated by the administrative machine. The reduplicative *ying ying* (营营—bustling, scheming, toiling) is the sound of bureaucratic time, the endless, insect-like activity of official life. The poet does not merely dislike his job; he experiences it as a confiscation of his ontological sovereignty. The question *he shi* (何时—when) is not rhetorical; it is a genuine temporal inquiry, a cry for the exact date of liberation. The stanza transforms the poem from a night of drunken inconvenience into a full *existential crisis*: the poet realizes that his exclusion from his own house is a microcosm of his exclusion from his own life, which has been mortgaged to the Tang-Song administrative state.
+#### Stanza 2, Lines 7–8: Silk-Smooth Ripples at Night's End and Vanishing into Rivers and Seas
 
-#### The Aquatic Theology: Silk-Water, Stasis, and the Eschatology of the Boat
+The closing lines resolve that longing in an image of serene release: *ye lan feng jing hu wen ping. xiao zhou cong ci shi, jiang hai ji yu sheng.* (夜阑风静縠纹平。小舟从此逝，江海寄余生。) — "As the night wears late and the wind falls still, the river's silk-crinkled ripples flatten smooth. Would that a small boat might vanish from here, entrusting the rest of my life to open rivers and seas." Comparing the calming water to *hu wen* (縠纹, fine crinkled silk gauze), Su Shi imagines slipping away in a *xiaozhou* (小舟, skiff) into *jianghai* (江海, rivers and seas—the traditional emblem of retirement from public life), achieving in spirit the absolute freedom his circumstances denied.
 
-The poem’s terminal movement introduces a visual and kinetic resolution of extraordinary density: **Ye lan feng jing hu wen ping.** (夜阑风静縠纹平。). *Ye lan* (夜阑—the night’s end, the deepest hour) marks the terminal phase of the nocturnal cycle. The wind has ceased (*feng jing*), and the water has achieved a state of absolute stillness. The noun *hu wen* (縠纹—the fine wrinkles of silk) is the poem’s most exquisite material metaphor: the river surface is not merely calm; it is a sheet of silk, a textile smoothness that replaces the chaotic acoustic of the earlier *jiang sheng* with a visual hush. This is the *aquatic theology* of the poem: the water becomes a sacramental surface, a baptismal font ready to receive the subject. The final line delivers the eschatological verdict: **Xiao zhou cong ci shi, jiang hai ji yu sheng.** (小舟从此逝，江海寄余生。). The small boat (*xiao zhou*) is not a vehicle; it is an escape apparatus, a coffin and a cradle in one. The adverb *cong ci* (从此—from this moment) performs a radical temporal severance, cutting the future away from the past with a single stroke. The verb *shi* (逝—to depart, to die, to vanish) carries funereal weight. The boat does not merely sail; it disappears, dies, dissolves into the *jiang hai* (江海—rivers and seas), the infinite aqueous space that becomes the poet’s new domicile. *Ji yu sheng* (寄余生—to lodge the remainder of life) transforms the ocean from a place of travel into a place of residence. The poet does not die; he is re-baptized in water, his余生 (remaining life) entrusted to the river that has been his only faithful listener. The poem ends not with a plan, but with a conversion—a religious turn from the terrestrial bureaucracy of *ying ying* to the aquatic theology of the boat.
+### Translation Notes
+
+The English title "Riverside Daffodils" is a poetic rendering of the traditional *cipai* (词牌, tune title) *Lin Jiang Xian* (临江仙, literally "Immortal by the River") rather than a topical heading supplied by Su Shi. In the translation above, an earlier transcription error in line 4 ("I bear") has been restored to "I hear" to match *jia tong bi xi yi lei ming* (家童鼻息已雷鸣). Using tight paired end-rhymes throughout (`night / midnight`, `snore / door`, `cane / refrain`, `own / down`, `quiver / river`, `boat / float`), the translator keeps *Dongpo* literal as "Eastern Slope" while rendering the Daoist term *yingying* (营营) idiomatically as "the hums of up and down."

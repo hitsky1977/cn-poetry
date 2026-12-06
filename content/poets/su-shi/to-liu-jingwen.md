@@ -4,8 +4,9 @@ title_zh: "赠刘景文 / 冬景"
 poet: "su-shi"
 dynasty: "song"
 aliases:
-  - "/su-shi-poems/to-liu-jingwen.html"
+- "/su-shi-poems/to-liu-jingwen.html"
 image: "https://static.cn-poetry.com/to-liu-jingwen.webp"
+form: "7-char Quatrain"
 english: |
   Lotuses put up no umbrellas to the rain;
   Yet frost-proof branches of chrysanthemum remain.
@@ -18,29 +19,26 @@ chinese_traditional: |
   荷盡已無擎雨蓋，菊殘猶有傲霜枝。
   一年好景君須記，正是橙黃橘綠時。
 legacy_tags:
-  - "Jueju"
-  - "Winter"
-  - "Friendship"
-  - "Encouragement"
-  - "Harvest"
+- "Early Winter"
+- "Friendship"
+- "Encouragement"
+- "Harvest"
 ---
 
 ## Meaning & Analysis
 
-### The Late-Season Resilience: Botanical Decay, Chromatic Maturity, and the Encouragement Topology of Su Shi's "To Liu Jingwen"
+### Frost-Defying Chrysanthemums and Golden Harvest in Su Shi's "Zeng Liu Jingwen" (赠刘景文)
 
-#### The Collapse of the Canopy: Summer's Architectural Liquidation
+Composed in the early winter of 1090 CE while Northern Song master Su Shi (1037–1101) was serving his second term as prefect of Hangzhou, *Zeng Liu Jingwen* (赠刘景文, "Presented to Liu Jingwen"—also widely anthologized as *Dong Jing*, 冬景, "Winter Scene") was written for his friend Liu Jisun (courtesy name Jingwen, 1033–1092), a scholarly military officer then nearly sixty who had spent decades in modest local posts. Written in twenty-eight characters as a seven-character quatrain (*qiyan jueju*, 七言绝句) in the level-opening, unrhymed-first-line pattern, the poem rhymes its even lines on two open level-tone (*pingsheng*, 平声) syllables in the upper-level *zhi* (上平四支) group (*zhi*, 枝; *shi*, 时). Rather than lamenting late-autumn decline, Su Shi celebrates the enduring resilience and ripe abundance of early winter to honor his friend's integrity and lift his spirits.
 
-Su Shi’s *Zeng Liu Jingwen* (赠刘景文)—also widely anthologized under the title *Dong Jing* (冬景)—opens with a precise inventory of vegetal bankruptcy: **He jin yi wu qing yu gai.** (荷尽已无擎雨盖。). The *he jin* (荷尽—lotus exhausted, lotus spent) announces the terminal phase of the summer aesthetic regime. The lotus leaf, which in its prime served as a *qing yu gai* (擎雨盖—an umbrella that holds up the rain), is now structurally dissolved. The verb *wu* (无—to lack, to be without) is absolute; it does not suggest scarcity but total absence. The rain-canopy, that vast green architectural roof of the summer pond, has been liquidated. The season is not merely transitioning; it has undergone a structural collapse. The poet does not mourn this loss; he records it as a forensic accountant, establishing the baseline of decay against which the subsequent lines will perform their chromatic rescue.
+#### Lines 1–2: Withered Lotus Leaves and Frost-Defying Chrysanthemum Stems
 
-#### The Arrogance of the Stem: Frost Resistance and the Botany of Defiance
+The opening couplet sets up a crisp, balanced parallelism (*duizhang*, 对仗) between two emblematic plants: *he jin yi wu qing yu gai, ju can you you ao shuang zhi.* (荷尽已无擎雨盖，菊残犹有傲霜枝。) — "The lotuses are spent and no longer hold up their rain-shielding canopies; the chrysanthemums are fading, yet still keep their frost-defying branches." By contrasting *he jin* (荷尽, withered summer lotuses whose broad leaves once acted as *qing yu gai*, 擎雨盖, "umbrellas holding up the rain") with *ju can* (菊残, lingering chrysanthemums) that retain their sturdy *ao shuang zhi* (傲霜枝, "frost-defying stems"), Su Shi turns a seasonal observation into a quiet tribute to Liu Jingwen's unyielding moral character in advancing years.
 
-The second line introduces a counter-agent to the summer's total collapse: **Ju can you you ao shuang zhi.** (菊残犹有傲霜枝。). The *ju can* (菊残—chrysanthemum remnants) acknowledges that the autumn flower, too, is in its terminal phase. Yet the adverb *you you* (犹有—still has, yet retains) installs a crucial differential: while the lotus has lost everything, the chrysanthemum retains something. That something is the *ao shuang zhi* (傲霜枝—branch that arrogantly defies frost). The adjective *ao* (傲—proud, arrogant, haughty, defiant) is the poem's emotional fulcrum. It transforms the botanical remnant into a political actor. The branch is not merely surviving the frost; it is performing a posture of contempt toward it. This is *late-season resilience* not as passive endurance but as active, almost aggressive, botanical sovereignty. The chrysanthemum branch is the aristocrat of decay, refusing to bow even as its petals have fallen. It provides the structural bridge between the total loss of summer and the chromatic plenitude that the poem will soon declare.
+#### Lines 3–4: Remembering the Finest Scene of the Year Amid Golden Oranges and Green Tangerines
 
-#### The Temporal Command: Mnemonic Investment and the Affective Economy of Friendship
+The closing couplet shifts from visual contrast to warm, direct encouragement: *yi nian hao jing jun xu ji, zheng shi cheng huang ju lü shi.* (一年好景君须记，正是橙黄橘绿时。) — "You must remember the finest scene of the whole year: it is right now, when oranges turn golden yellow and tangerines are rich green." Addressing his friend directly as *jun* (君, "you") and urging him to take heart (*xu ji*, 须记), Su Shi redefines early winter—widely preserved in *Qianjia Shi* (千家诗) with the variant *zui shi* (最是, "most of all") in place of *zheng shi* (正是)—not as a time of loss, but as the peak season of harvest when citrus fruits ripen into vibrant yellow and green.
 
-The third line executes a sudden shift from botanical observation to interpersonal injunction: **Yi nian hao jing jun xu ji.** (一年好景君须记。). The phrase *yi nian hao jing* (一年好景—the best scene of the year) is a temporal judgment that defies conventional seasonal hierarchy. The poet does not locate the "best" in spring's blossom or summer's fullness; he locates it in the present moment of decay and transition. The address *jun* (君—you, sir) transforms the poem from a landscape into a letter, and the modal verb *xu ji* (须记—must remember) is an imperative, a command issued from one friend to another. This is the *encouragement topology* of the poem: Su Shi is not merely describing a scene to Liu Jingwen; he is prescribing a mnemonic investment. The "best scene" is not self-evident; it requires the friend's active commitment to remember it. The poem becomes a contractual document in which the poet transfers his own perception of winter's value to the recipient, demanding that Liu Jingwen adopt this counter-intuitive seasonal aesthetics as a form of emotional and philosophical resilience.
+### Translation Notes
 
-#### The Chromatic Maturity: The orange-Green Regime and the Ontology of the Fruit
-
-The poem’s terminal line delivers its chromatic and ontological verdict: **Zui shi cheng huang ju lü shi.** (最是橙黄橘绿时。). The superlative *zui shi* (最是—it is precisely, it is most of all) performs a definitive selection from the field of seasonal possibilities. The color compound *cheng huang ju lü* (橙黄橘绿—orange-yellow and tangerine-green) is the poem’s masterpiece of *chromatic maturity*. It is not a single color but a palette, a mature spectrum that replaces the monochromatic peaks of spring (pink/white blossoms) and summer (green canopy). The orange and the green are the colors of fruit, not flower; of interior, not surface; of harvest, not display. The *shi* (时—time, moment, season) transforms this palette into a temporal window, a precise season within the season when the fruit achieves its maximum chromatic density. The poet is arguing that the "best scene" is not the moment of blooming but the moment of ripening, not the opening of the petal but the saturation of the peel. The orange and tangerine are the botanical proof that decay is not the end but the precondition for a deeper, more durable beauty. The poem ends not with consolation but with a chromatic argument: the best of the year is precisely now, in the orange-yellow and the tangerine-green, when the world has learned to turn its flowers into fruit.
+The English rendering follows an AABB rhyme scheme (`rain / remain`, `scene / green`) to echo the brisk clarity of the seven-character quatrain. It preserves Su Shi's concrete visual metaphors by translating *qing yu gai* (擎雨盖) literally as "umbrellas to the rain" and *ao shuang zhi* (傲霜枝) as "frost-proof branches of chrysanthemum," while retaining the bright seasonal contrast of *cheng huang ju lü* (橙黄橘绿) in the closing line.

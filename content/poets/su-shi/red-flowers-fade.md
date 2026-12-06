@@ -4,13 +4,15 @@ title_zh: "蝶恋花·春景"
 poet: "su-shi"
 dynasty: "song"
 aliases:
-  - "/su-shi-poems/red-flowers-fade.html"
+- "/su-shi-poems/red-flowers-fade.html"
 image: "https://static.cn-poetry.com/red-flowers-fade.webp"
+form: "Ci Lyric"
+translator: "Xu Yuanchong"
 english: |
   Red flowers fade and green apricots are still small
   When swallows pass
   Over blue water which surrounds the garden wall.
-  Most willow catkins have been blown away,alas!
+  Most willow catkins have been blown away, alas!
   But there is no place where will not grow sweet green grass.
 
   Without the wall there's a path within there's a swing.
@@ -30,48 +32,39 @@ chinese_traditional: |
   花褪殘紅青杏小。
   燕子飛時，綠水人家繞。
   枝上柳綿吹又少，天涯何處無芳草！
+
   牆裡鞦韆牆外道。
   牆外行人，牆裡佳人笑。
   笑漸不聞聲漸悄，多情卻被無情惱。
 legacy_tags:
-  - "Ci"
-  - "Decaying Florality"
-  - "Auditory Erotics"
-  - "Liminal Geography"
+- "Late Spring"
+- "Longing"
+- "Nature"
+- "Northern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Chromatic Recession: Botanical Succession, Acoustic Erotics, and the Paradox of Boundless Longing in Su Shi's "Die Lian Hua: Spring Scenery"
+### Fading Blossoms, Distant Laughter, and Restless Longing in Su Shi's "Die Lian Hua: Chun Jing" (蝶恋花·春景)
 
-#### The Chromatic Recession: Floral Liquidation and the Ontological Rise of the Fruit
+Composed during the later years of Northern Song literary master Su Shi (1037–1101)—often associated by Song commentators with his southern exile in Huizhou, where his devoted companion Zhaoyun is said to have wept while singing its lines—*Die Lian Hua: Chun Jing* (蝶恋花·春景, also known by its opening line *Hua Tui Can Hong Qing Xing Xiao*, 花褪残红青杏小) is one of the most celebrated song lyrics (*ci*, 词) in Chinese literature. Written to the sixty-character tune pattern *Die Lian Hua* ("Butterfly in Love with Flowers"), the lyric is structured in two symmetrical thirty-character stanzas (`7, 4, 5, 7, 7` characters each) and rhymes throughout on eight rising-tone (*shangsheng*, 上声) syllables in the eighth rhyme group of *Cilin Zhengyun* (词林正韵): *xiao* (小), *rao* (绕), *shao* (少), and *cao* (草) in the upper stanza, followed by *dao* (道), *xiao* (笑), *qiao* (悄), and *nao* (恼) in the lower stanza. This consistent rising-tone cadence gives the entire lyric a lingering, wistful inflection that moves seamlessly from late-spring landscape to a timeless meditation on unrequited feeling.
 
-Su Shi’s *Die Lian Hua* (蝶恋花) initiates its vegetal regime with a precise colorimetric diagnosis: **Hua tui can hong qing xing xiao.** (花褪残红青杏小。). The verb *tui* (褪—to fade, to peel off, to recede) is not a violent falling but a slow chromatic recession, a withdrawal of the red pigment from the surface of the blossom. *Can hong* (残红—remaining red, residual crimson) describes the last, uneven patches of color, the visual evidence of a dying aesthetic capital. Yet the poem does not mourn this loss; it immediately installs the replacement: *qing xing xiao* (青杏小—small green apricot). The tiny, unripe fruit is the ontological successor to the flower, a shift from reproductive display to reproductive potential. This is the *botanical succession* encoded in the poem’s opening: the red is not merely gone; it has been metabolized into green. The smallness (*xiao*) of the apricot is crucial—it is not yet a commodity, not yet edible, but a promise held in suspension. The poet observes the market correction of spring: the flashy, ephemeral stock of blossoms has been liquidated, and the hard, green currency of fruit has taken its place.
+#### Stanza 1, Lines 1–3: Fading Red Petals, Green Apricots, and Swallows Circling Green Waters
 
-#### The Circulatory Enclosure: Avian Flight and the Hydrological Loop
+The upper stanza (*shangpian*, 上片) opens with a crisp, understated sketch of late spring turning toward early summer: *hua tui can hong qing xing xiao. yan zi fei shi, lü shui ren jia rao.* (花褪残红青杏小。燕子飞时，绿水人家绕。) — "Blossoms shed their last faded red while tiny green apricots form. As swallows dart past, clear green waters wind around village homes." Rather than dwelling solely on the loss of spring flowers (*can hong*, 残红), Su Shi balances decay with fresh vitality: *qing xing xiao* (青杏小, small green apricots) signals quiet renewal, while *lü shui ren jia rao* (绿水人家绕) frames rural dwellings inside a tranquil ribbon of green streams and swooping swallows.
 
-The next couplet introduces a kinetic counter-system to the static vegetal decay: **Yan zi fei shi, lü shui ren jia rao.** (燕子飞时，绿水人家绕。). The swallow (*yan zi*) operates as a circulatory agent, its flight (*fei*) tracing repetitive, seasonal arcs that return to the same coordinates. Unlike the linear recession of the red petals, the swallow’s motion is cyclical, a promise of return that mitigates the trauma of floral loss. The second line anchors this motion to a hydrological enclosure: *lü shui ren jia rao* (绿水人家绕—green water encircling the human settlement). The verb *rao* (绕—to encircle, to wind around) transforms the river into a liquid boundary, a moat that defines the domestic sphere. The water is not merely green; it is a chromatic match for the green apricot, establishing a unified green regime that has replaced the earlier red. The human settlement (*ren jia*) is thus protected by a double enclosure: the cyclical return of the swallow and the liquid embrace of the river. This is a closed thermodynamic system, a spring garden that appears to have successfully managed its own seasonal transition.
+#### Stanza 1, Lines 4–5: Drifting Willow Catkins and Fragrant Grass Across the Horizon
 
-#### The Fibrous Evacuation: Willow Cotton and the Tactile Dissolution of the Boundary
+The second half of the upper stanza pairs a sigh over passing time with an expansive burst of philosophical perspective: *zhi shang liu mian chui you shao, tian ya he chu wu fang cao!* (枝上柳绵吹又少，天涯何处无芳草！) — "On the branches, willow catkins are blown sparser once again—yet to the very ends of the earth, where is there no fragrant grass?" While the dwindling *liumian* (柳绵, willow floss) evokes the swift slipping away of spring and youth, the famous exclamation *tian ya he chu wu fang cao* (天涯何处无芳草) opens the horizon outward: beauty, renewal, and kindred beauty are never confined to a single garden, even if the exile's heart still feels the ache of distance.
 
-The structural pivot of the upper stanza introduces a material that destabilizes the enclosure: **Zhi shang liu mian chui you shao.** (枝上柳绵吹又少。). *Liu mian* (柳绵—willow cotton, willow floss) is a fibrous, airborne substance that the wind detaches from the branch and disperses into the atmosphere. Unlike the swallow, which returns, or the water, which circulates, the willow cotton is pure evacuation. The adverb *you* (又—again, once more) encodes a temporal repetition: this is not the first dispersal, but an ongoing, incremental loss. The willow cotton is the tactile fossil of the willow tree’s reproductive attempt, a soft, white, almost invisible material that refuses to stay within the garden’s hydrological boundary. It is the poem’s first true escape artist, and it prepares the spatial logic of the line that follows.
+#### Stanza 2, Lines 6–8: A Swing Inside the Wall, a Traveler Outside, and Ringing Laughter
 
-#### The Spatial Paradox: Boundless Longing and the Topology of the Horizon
+The lower stanza (*xiapian*, 下片) shifts from broad landscape to a vivid, dramatic vignette of human longing: *qiang li qiu qian qiang wai dao. qiang wai xing ren, qiang li jia ren xiao.* (墙里秋千墙外道。墙外行人，墙里佳人笑。) — "Inside the wall is a swing; outside the wall runs a road. Outside the wall walks a traveler; inside the wall a fair maiden laughs." Through interlocking repetition (*dingzhen*, 顶真) of *qiang li* (墙里, "inside the wall") and *qiang wai* (墙外, "outside the wall"), Su Shi draws a sharp boundary between two worlds: the passerby (*xingren*, 行人) cannot see over the garden wall, yet the carefree laughter (*jiaren xiao*, 佳人笑) of a woman on a swing drifts effortlessly across it to stir his imagination.
 
-The upper stanza’s terminal line detonates the poem’s most famous paradox: **Tian ya he chu wu fang cao.** (天涯何处无芳草。). The noun *tian ya* (天涯—the horizon, the edge of the sky, the extremity of the world) is a spatial maximum, the point where terrestrial vision fails. The interrogative-rhetorical *he chu wu* (何处无—where is there not) performs a logical inversion: it appears to assert ubiquity, to claim that fragrant grass (*fang cao*) is everywhere, that loss is impossible because replacement is universal. Yet in the context of the poem’s emotional trajectory, this apparent *philosophical generosity* is revealed as *spatial desperation*. The poet is not comforted by the ubiquity of grass; he is haunted by it. If fragrant grass is everywhere, then the specific loss he suffers is not unique, not special, and therefore not recoverable. The horizon is not a space of hope but a space of infinite, undifferentiated substitution. The line is the masterpiece of *liminal geography*: it transforms the boundless landscape into a prison of equivalence, where every point on the horizon is as unsatisfying as every other.
+#### Stanza 2, Lines 9–10: Fading Laughter and the Ache of Unanswered Feeling
 
-#### The Acoustic Screen: The Wall as Erotic Barrier and Sonic Filter
+The closing couplet traces the gradual fading of that sound into an unforgettable psychological insight: *xiao jian bu wen sheng jian qiao, duo qing que bei wu qing nao.* (笑渐不闻声渐悄，多情却被无情恼。) — "Gradually the laughter fades out of hearing and the sound grows still; a heart brimming with feeling is troubled instead by one wholly unaware." As the parallel cadence of *xiao jian bu wen* (笑渐不闻) and *sheng jian qiao* (声渐悄) dies away into silence, the final line captures a universal human paradox: *duo qing* (多情, deep sensitivity) suffers not from cruelty, but from *wu qing* (无情)—the innocent, oblivious lightness of someone who never even knew a passerby was listening.
 
-The lower stanza introduces a vertical architecture that partitions the visual and acoustic fields: **Qiang li qiu qian qiang wai dao.** (墙里秋千墙外道。). The wall (*qiang*) is not merely a physical barrier; it is an *acoustic screen* and an *erotic boundary*. Inside the wall (*qiang li*) is the domestic sphere, the space of women and children, the *guo* where the swing (*qiu qian*) operates as a leisure apparatus. Outside the wall (*qiang wai*) is the public road (*dao*), the space of male transit, the bureaucratic corridor from which the poet observes. The wall creates a fundamental asymmetry: the insider can see out, but the outsider cannot see in. The poet is trapped in a position of partial knowledge, able to hear but not to see, able to imagine but not to verify. This is the spatial foundation of the poem’s erotic tension: desire is generated not by access but by prohibition, not by presence but by the acoustic trace of presence.
+### Translation Notes: Xu Yuanchong
 
-#### The Sonic Penetration: Laughter as Weapon and the Kinetics of the Swinging Body
-
-The next couplet executes the poem’s most devastating acoustic event: **Qiang wai xing ren, qiang li jia ren xiao.** (墙外行人，墙里佳人笑。). The *xing ren* (行人—traveler, passerby) is a figure of pure transit, a body in motion without a destination. The *jia ren* (佳人—beautiful woman) is a figure of pure interiority, a body at play within the domestic sphere. The wall prevents visual contact, but it fails to prevent sonic penetration. The laughter (*xiao*) travels through the air, over the wall, and strikes the traveler with a precision that vision cannot achieve. The laughter is not merely sound; it is the acoustic signature of a body in motion, the sonic trace of the swing’s arc. The poet, standing outside, hears what he cannot see, and this partial knowledge is more erotically charged than full visibility would be. The laughter is a weapon of exclusion: it confirms that pleasure exists within the wall, and that the traveler is permanently outside it. This is the *auditory erotics* of the poem: desire is intensified by the wall’s acoustic permeability and visual impermeability.
-
-#### The Acoustic Decay Curve: From Laughter to Silence and the Physics of Disappointment
-
-The poem’s penultimate line introduces a precise temporal physics: **Xiao jian bu wen sheng jian qiao.** (笑渐不闻声渐悄。). The reduplicative structure *xiao jian... sheng jian* (laughter gradually... sound gradually) establishes a parallel decay curve. The laughter does not stop abruptly; it fades, diminishes, loses its acoustic density. The adverb *qiao* (悄—quiet, silent, still) is the terminal state of this decay, the point where sonic energy has been fully dissipated. The traveler, who has been standing still, listening, now finds himself in a state of absolute acoustic deprivation. The silence is not peaceful; it is the catastrophic aftermath of pleasure’s withdrawal. The line is a masterclass in *acoustic physics*: it tracks the exact moment when the erotic object ceases to emit signals, leaving the observer in a state of sensory starvation. The wall has not changed; the woman has not left. She has simply stopped laughing, and the traveler is left with the devastating realization that his entire emotional economy was dependent on a sound he could not control and did not produce.
-
-#### The Affective Asymmetry: Emotional Surplus and the Ontology of the "Unfeeling"
-
-The poem’s terminal line delivers the affective verdict: **Duo qing que bei wu qing nao.** (多情却被无情恼。). The *duo qing* (多情—the one with abundant feeling, the passionate subject) is the traveler-poet, the man who has invested his entire perceptual apparatus in the acoustic trace of a stranger. The *wu qing* (无情—the one without feeling, the unfeeling object) is not the woman as a person; it is the woman as a structural position, a body inside the wall that does not know it is being heard and does not care. The verb *nao* (恼—to annoy, to vex, to torment) is the crucial inversion. The poet is not merely sad; he is *tormented* by the very structure of his own emotional excess. The "unfeeling" is not an act of malice; it is an ontological default. The woman inside the wall is not refusing to love the traveler; she does not know he exists. The poem’s final tragedy is therefore not romantic rejection but *affective asymmetry*: the traveler has constructed an entire emotional edifice on a sound that was never intended for him, and the cessation of that sound leaves him with nothing but the self-inflicted wound of his own "abundant feeling." The wall stands, the river circulates, the apricots grow, and the traveler remains outside, tormented by the silence where laughter once was.
+This rhyming English version is by Chinese translator Xu Yuanchong (1921–2021). Adopting a paired `AABBA` stanzaic rhyme scheme (`small / pass / wall / alas / grass` and `swing / passer-by / ring / by and by / sigh`) to mirror the musical symmetry of *Die Lian Hua*, Xu preserves the spatial contrast of the garden wall in line 6 ("Without the wall there's a path, within there's a swing") and distills Su Shi's famous closing antithesis (*duo qing* vs. *wu qing*) into the epigrammatic final line: "For the enchantress the enchant'd can only sigh."

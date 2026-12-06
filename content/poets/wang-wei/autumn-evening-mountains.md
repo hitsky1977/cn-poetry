@@ -4,11 +4,12 @@ title_zh: "山居秋暝"
 poet: "wang-wei"
 dynasty: "tang"
 aliases:
-  - "/wangwei-poems/autumn-evening-mountains.html"
+- "/wangwei-poems/autumn-evening-mountains.html"
 image: "https://static.cn-poetry.com/autumn-evening-mountains.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
 english: |
   After rain the empty mountain
   Stands autumnal in the evening,
@@ -25,32 +26,38 @@ chinese_simplified: |
   随意春芳歇，王孙自可留。
 chinese_traditional: |
   空山新雨後，天氣晚來秋。
-  明月鬆間照，清泉石上流。
+  明月松間照，清泉石上流。
   竹喧歸浣女，蓮動下漁舟。
   隨意春芳歇，王孫自可留。
 legacy_tags:
-  - "Regulated Verse"
-  - "Autumn"
-  - "Tranquility"
-  - "Moonlight"
+- "Autumn"
+- "Reclusion"
+- "Tranquility"
+- "Moonlight"
 ---
 
 ## Meaning & Analysis
 
-### The Phenomenology of the Vacant Mountain: Hydrological Purity, Acoustic Counter-Rhythm, and the Hermetic Validation of Autumn in Wang Wei's "An Autumn Evening in the Mountains"
+### Pine-Filtered Moonlight, Flowing Springs, and Quiet Reclusion in Wang Wei's "Shan Ju Qiu Ming" (山居秋暝)
 
-#### The Spatial Vacuum and the Seasonal Re-indexing
+Composed during the secluded later years of High Tang poet-painter Wang Wei (c. 701–761) at his country retreat in the Zhongnan Mountains and Wangchuan Valley, *Shan Ju Qiu Ming* (山居秋暝, "Autumn Dusk in a Mountain Dwelling")—canonized in *Three Hundred Tang Poems* (*Tangshi Sanbai Shou*, 唐诗三百首)—epitomizes Northern Song critic Su Shi's famous observation that "there is painting in Wang Wei's poetry, and poetry in his painting" (*shizhong you hua, huazhong you shi*, 诗中有画，画中有诗). Cast in forty characters as a five-character regulated verse (*wuyan lüshi*, 五言律诗) in the level-opening, unrhymed-first-line pattern, the poem rhymes its even lines on four open level-tone (*pingsheng*, 平声) syllables in the lower-level *you* (下平十一尤) group (*qiu*, 秋; *liu*, 流; *zhou*, 舟; *liu*, 留), balancing strict syntactic parallelism (*duizhang*, 对仗) in its two middle couplets with effortless natural grace.
 
-Wang Wei's *Shan Ju Qiu Ming* (山居秋暝)—a canonical pentasyllabic regulated verse universally anthologized as the definitive masterpiece of Tang landscape poetry—opens with a radical evacuation of the mountain's social density: **Kong shan xin yu hou, tian qi wan lai qiu.** (空山新雨后，天气晚来秋。). The "empty mountain" (*kong shan*) is not merely unpopulated; it is ontologically hollowed, a spatial vacuum that has been pressure-washed by the "fresh rain" (*xin yu*) into a state of absolute phenomenological clarity. The "evening arrival of autumn" (*wan lai qiu*) operates as a temporal re-indexing: the poem does not lament the passing of spring but inaugurates a cooler, more crystalline regime of perception. The opening couplet establishes the mountain not as a static backdrop but as a self-purifying system that resets its own atmospheric and chromatic coordinates.
+#### Lines 1–2: A Secluded Mountain After Fresh Rain and the Arrival of Autumn Dusk
 
-#### The Optics of Lithic Hydrology: Lunar Penetration and Fluid Transparency
+The opening couplet (*shoulian*, 首联) sets the atmosphere of time, weather, and quietude in ten unhurried words: *kong shan xin yu hou, tian qi wan lai qiu.* (空山新雨后，天气晚来秋。) — "In the tranquil mountain after fresh rain, the air turns crisp with autumn as evening falls." Here *kongshan* (空山, "empty mountain") evokes not barrenness, but serene seclusion far removed from worldly noise, where an afternoon shower (*xinyu*, 新雨) has washed the air clean and ushered in the cool clarity of *wan lai qiu* (晚来秋, autumn arriving at dusk).
 
-The regulated verse's pivotal couplet executes a visual reduction to elemental substances: **Ming yue song jian zhao, qing quan shi shang liu.** (明月松间照，清泉石上流。). The "bright moon" (*ming yue*) performs an act of interstitial penetration—its light filtered through the pine needles (*song jian*) into a dappled, granular luminosity that transforms the forest into a breathing optical chamber. Simultaneously, the "clear spring" (*qing quan*) executes a lithic passage across the stones (*shi shang liu*), its transparency asserting a hydrological purity that refuses sedimentation. This couplet is not mere pictorialism; it is a manifesto of Chan Buddhist materialism. Wang Wei reduces the landscape to its essential media—light, water, stone, resin—stripping away all narrative and social accretion to expose the *suchness* (tathata) of the non-human world.
+#### Lines 3–4: Bright Moonlight Through Pines and Clear Spring Water Over Stones
 
-#### The Kinetic Counter-Rhythm: Bamboo Acoustics and the Aquatic Labor of Return
+The chin couplet (*hanlian*, 颔联) narrows the focus to two exquisitely balanced images of light and water: *ming yue song jian zhao, qing quan shi shang liu.* (明月松间照，清泉石上流。) — "Bright moonlight shines down among the pines; clear spring water flows over the stones." Every word forms a tight parallel—*mingyue* (明月, bright moon) paired with *qingquan* (清泉, clear spring), *songjian* (松间, among the pines) with *shishang* (石上, over the stones), and the quiet verb *zhao* (照, shines) with *liu* (流, flows)—creating a luminous, motionless upper plane of silver light above a murmuring stream below.
 
-The neck couplet introduces a sudden, calibrated intrusion of human kinetic energy that paradoxically intensifies the mountain's stillness: **Zhu xuan gui huan nu, lian dong xia yu zhou.** (竹喧归浣女，莲动下渔舟。). The "bamboo noise" (*zhu xuan*) announces the returning washerwomen (*gui huan nu*), while the "lotus movement" (*lian dong*) traces the descent of the fishing boat (*xia yu zhou*). This is the classical Taoist-Wang-Wei technique of *yi dong chen jing* (using motion to highlight stillness): the brief, localized human trajectories are so fully integrated into the vegetal and aquatic matrices that they register not as social disruption but as natural events. The women and the fisherman do not conquer the landscape; they are swallowed by its bamboo and lotus architectures, their labor indistinguishable from the mountain's own metabolic processes.
+#### Lines 5–6: Rustling Bamboo of Returning Washerwomen and Parting Lotuses Beneath a Fishing Boat
 
-#### The Renunciation of Spring and the Hermetic Validation of Autumnal Dwelling
+The neck couplet (*jinglian*, 颈联) introduces fleeting traces of human life that deepen, rather than disturb, the mountain calm: *zhu xuan gui huan nü, lian dong xia yu zhou.* (竹喧归浣女，莲动下渔舟。) — "Bamboos rustle with chatter as washerwomen return home; lotus leaves sway as a fishing boat glides downstream." Using subtle syntactic inversion (*daozhuang*, 倒装), Wang Wei records perception before cause—first the sound of *zhu xuan* (竹喧, rustling bamboo) and the motion of *lian dong* (莲动, swaying lotuses), followed by the appearance of *gui huan nü* (归浣女, returning laundry maids) and *xia yu zhou* (下渔舟, a descending skiff)—a classic demonstration of *yi dong chen jing* (以动衬静, using gentle sound and motion to accentuate stillness).
 
-The poem executes its final ideological pivot by explicitly rejecting the floral economy of spring: **Sui yi chun fang xie, wang sun zi ke liu.** (随意春芳歇，王孙自可留。). The "spring fragrance" (*chun fang*) is allowed to wither (*xie*) without regret—a radical departure from the conventional poetic mourning of seasonal decay. The "princely descendant" (*wang sun*), an intertextual allusion to the *Chuci* *Zhao Yinshi* ("The Recluse should return—one cannot linger long in the mountains"), is here structurally inverted: Wang Wei declares that the nobleman may, indeed must, remain. The autumnal mountain is not a place of exile but a site of elective hermetic fulfillment. The regulated verse thus completes its architectural arc: from the rain-cleansed vacuum, through the elemental optics of moon and spring, past the kinetic absorption of human labor, into the philosophical validation of permanent autumnal residence.
+#### Lines 7–8: Letting Spring Blossoms Fade While Choosing to Remain in the Mountains
+
+The tail couplet (*weilian*, 尾联) resolves the landscape into a quiet statement of personal conviction: *sui yi chun fang xie, wang sun zi ke liu.* (随意春芳歇，王孙自可留。) — "Let the fragrant blossoms of spring fade as they will; a noble recluse can still contentedly stay." Directly inverting the *Zhao Yin Shi* (招隐士, "Summons for a Recluse") in the *Chu Ci* (楚辞)—which urged the *wangsun* (王孙, noble scion) to abandon the wilderness once spring plants withered—Wang Wei declares that autumn in the hills holds more than enough beauty and peace to make mountain retirement a lasting home.
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This unrhymed English version is by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954), published in *The Jade Mountain* (1929). Using clean, measured cadences to preserve the visual symmetry of Wang Wei's parallel couplets ("Moonlight in its groves of pine, / Stones of crystal in its brooks"), the translators render the *Chu Ci* term *wangsun* (王孙) warmly as "O Prince of Friends," framing the closing line as an intimate invitation to shared tranquility.
