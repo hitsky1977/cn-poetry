@@ -1,17 +1,18 @@
 ---
-title: "Silver candle"
+title: "Silver Candle"
 title_zh: "转应曲·银烛"
 poet: "yang-shen"
 dynasty: "ming"
 aliases:
-  - "/yang-shen-poems/silver-candle.html"
+- "/yang-shen-poems/silver-candle.html"
 image: "https://static.cn-poetry.com/silver-candle.webp"
+form: "Ci Lyric"
 english: |
-  Silver candle,silver candle.
+  Silver candle, silver candle.
   I'm lonely in the bedroom,
   saddest love is soundless.
-  Here i listen to the rain and wind squall,
-  close the door,but i just couldn't close the yearning to you.
+  Here I listen to the rain and wind squall,
+  close the door, but I just couldn't close the yearning to you.
 chinese_simplified: |
   银烛。银烛。
   锦帐罗帏影独。
@@ -25,29 +26,30 @@ chinese_traditional: |
   細雨斜風掩門。
   門掩，門掩，數盡寒城更點。
 legacy_tags:
-  - "Ci"
-  - "Candle"
-  - "Solitude"
-  - "Parting"
-  - "Night"
+- "Solitude"
+- "Longing"
+- "Night"
+- "Ming Dynasty"
 ---
 
 ## Meaning & Analysis
 
-### The Metallurgy of Solitude: Iterative Luminescence, Textile Opulence, and the Silent Dissolution of the Soul in Yang Shen's "Silver Candle"
+### Flickering Candlelight, Slanting Rain, and Counting Night Watches in Yang Shen's "Zhuan Ying Qu · Yin Zhu" (转应曲·银烛)
 
-#### The Iterative Hail and the Metallic Self-Address of the Flame
+Composed by Ming dynasty scholar-poet Yang Shen (1488–1559, style name Yongxiu, sobriquet Sheng'an, the famed first-place palace examinee of 1511 who spent over three decades in distant Yunnan exile), *Zhuan Ying Qu · Yin Zhu* (转应曲·银烛, "Tune of Turning Echoes: Silver Candle") revives the antique Tang-era *xiaoling* (小令, short lyric) form with poignant emotional immediacy. Written to the single-stanza, thirty-two-character tune pattern *Zhuan Ying Qu* (转应曲, also known as *Diaoxiao Ling*, 调笑令), the lyric derives its haunting musicality from interlocking rhyme shifts and echoic repetition: its opening two-character refrain and second line rhyme on clipped entering-tone (*rusheng*, 入声) syllables in the *wo* (入声二沃) group (*zhu*, 烛; *du*, 独), the middle two lines shift to level-tone (*pingsheng*, 平声) rhymes in the upper-level *yuan* (上平十三元) group (*hun*, 魂; *men*, 门), and the final line inverts the closing words of line 4 into a doubled refrain before landing on a rising-tone (*shangsheng*, 上声) rhyme in the *jian* (上声二十八俭) group (*dian*, 点).
 
-Yang Shen's *Zhuan Ying Qu* (转应曲)—a Ming dynasty *ci* in the musical mode of iterative response—opens with a devastating act of onomastic repetition that converts the light source into a self-haunting voice: **Yin zhu. Yin zhu.** (银烛。银烛。). The "silver candle" (*yin zhu*) is not merely a wax cylinder with a wick; it is a metallurgical luminescence, a flame whose light has been chromatically qualified as cold, white, and precious. The repetition is not rhetorical ornament but a structural necessity of the *zhuan ying qu* form, a musical requirement that the poet converts into a psychological event. The candle is hailed twice because it is the only interlocutor present, the only entity that can receive the speaker's address. The silver light is thus a mirror as much as a lamp: it illuminates the room and reflects the speaker's own solitude back to her. The opening lines establish a regime of metallic isolation: the flame burns with a cold wealth, and the only conversation in the chamber is the speaker's iterative call to the object that cannot answer.
+#### Lines 1–2: Calling to the Silver Candle Beside a Lonely Shadow in Silk Curtains
 
-#### The Textile Opulence and the Singular Shadow of the Enclosed Body
+The lyric opens with an intimate, hushed invocation in the quiet bedchamber: *yin zhu, yin zhu, jin zhang luo wei ying du.* (银烛。银烛。锦帐罗帏影独。) — "Silver candle, silver candle—inside the brocade canopy and silk gauze curtains, only a single shadow remains." By addressing *yinzhu* (银烛, the tall silver-white candle) twice in succession, the speaker turns the flickering flame into her sole companion; the luxurious surroundings of *jinzhang luowei* (锦帐罗帏, embroidered bed-hangings and sheer curtains) only sharpen the isolation of *ying du* (影独, a solitary shadow cast upon the wall).
 
-The second line introduces a devastating contrast between material luxury and existential poverty: **Jin zhang luo wei ying du.** (锦帐罗帏影独。). The "brocade canopy" (*jin zhang*) and "gauze curtains" (*luo wei*) are the textile architecture of the elite bedchamber, a woven environment of sensual and social prestige. The "brocade" is heavy, ornate, and aristocratic; the "gauze" is light, translucent, and erotic. Together they construct a chamber designed for conjugality, a space of woven intimacy that now serves only to frame the "solitary shadow" (*ying du*). The shadow is the only body present, a two-dimensional projection of the speaker on the textile surface, and its solitude is intensified by the very luxury of the fabrics that surround it. The brocade and gauze do not comfort; they accuse. Their opulence is a memorial to the absent body that should be sharing the chamber, and the solitary shadow is the ghost of a conjugality that has been reduced to a silhouette. The line thus establishes a cruel economics: the more luxurious the textile prison, the more acute the solitude of the prisoner.
+#### Lines 3–4: Speechless Grief at Parting and Shutting the Door Against Wind and Fine Rain
 
-#### The Speechless Departure and the Meteorological Seal
+The middle lines move from inward sorrow to the chill weather outside: *li ren wu yu xiao hun, xi yu xie feng yan men.* (离人无语消魂。细雨斜风掩门。) — "The one left behind is speechless, overwhelmed with grief; fine rain and slanting wind beat against the closed door." Alluding subtly to Jiang Yan's classic *Bie Fu* (别赋, "Rhapsody on Parting")—which declares that nothing overwhelms the soul (*xiaohun*, 消魂) like separation—Yang Shen pairs the silent ache of *liren* (离人, the parted lover) with the bleak evening chill of *xiyu xiefeng* (细雨斜风, fine drizzle driven by a slanting wind), prompting the solitary occupant to shut the chamber door (*yan men*, 掩门).
 
-The third and fourth lines introduce the absent subject and the atmospheric mechanism of his departure: **Li ren wu yu xiao hun. Xi yu xie feng yan men.** (离人无语消魂。细雨斜风掩门。). The "departing person" (*li ren*) is "without words" (*wu yu*), a silence that is not peaceful but traumatic. The speechlessness indicates that the departure has exceeded the capacity of language, or that language has already been exhausted by previous farewells. The "soul-dissolving" (*xiao hun*) is a direct citation of Jiang Yan's *Bie Fu* ("黯然销魂者，唯别而已矣"), the supreme literary intertext of Chinese parting, and it transforms the departure from a social event into an ontological dissolution. The "fine rain" (*xi yu*) and "slanting wind" (*xie feng*) are not meteorological scenery but active agents of separation, a hydrometeorological force that "covers" or "closes" (*yan*) the "door" (*men*). The weather performs the final act of sealing, drawing a meteorological curtain between the interior and the departing figure. The door is not merely shut by a hand; it is shut by the rain and wind, as if nature itself has conspired to enforce the separation.
+#### Line 5: The Echoing Refrain of the Closed Door and Counting Every Watch of the Cold Night
 
-#### The Double Seal and the Thermal-Olfactory Dissolution
+The closing line delivers the signature echo of *Zhuan Ying Qu*, turning physical closure into sleepless vigil: *men yan, men yan, shu jin han cheng geng dian.* (门掩，门掩，数尽寒城更点。) — "The door is shut, the door is shut—and I count away every watch-beat of the cold city night." Reversing *yan men* (掩门) into the doubled refrain *men yan, men yan* (门掩，门掩), Yang Shen shows that shutting out the wind and rain cannot shut out longing; wide awake until dawn, the speaker listens to *hancheng gengdian* (寒城更点, the drum-and-clepsydra beats marking the five watches of the night across the wintry town), counting every stroke until the night is spent.
 
-The poem achieves its terminal resolution through a devastating repetition of the closure and a sensory collapse that extends from the thermal to the olfactory: **Men yan. Men yan. Qin leng lan xin xiang qian.** (门掩。门掩。衾冷兰心香浅。). The "door covered" (*men yan*) is repeated twice, a structural echo of the opening "silver candle" hail that now converts the door into the second interlocutor of the poem. The door is addressed because it is the final membrane between the speaker and the world, and its double closure is a ritual of absolute foreclosure. The "quilt cold" (*qin leng*) is a thermal catastrophe: the bedcover, which should retain the warmth of the absent body, has instead absorbed the cold of the empty chamber, and its chill is a material index of the departed's permanent absence. The "orchid heart" (*lan xin*) with its "fragrance shallow" (*xiang qian*) completes the sensory dissolution: the *lan* (orchid) is the classical emblem of feminine virtue and sensual refinement, and its "heart" is both the reproductive center of the flower and the emotional core of the speaker. The fragrance has grown "shallow"—not extinct, but diminished, a fading olfactory trace that mirrors the fading memory of the departed. The poem stands as the definitive monument to the Ming dynasty chamber grief: the silver candle is hailed, the brocade shadow is alone, the departing soul is dissolved in silence, the door is doubly sealed by rain, and the only remaining warmth is the cold quilt and the shallow scent of the orchid's dying heart.
+### Translation Notes
+
+This free-verse English rendering preserves the opening echo ("Silver candle, silver candle") and conversational directness of Yang Shen's short lyric while smoothing out punctuation and capitalization for readability. In the closing line, rather than translating *shu jin han cheng geng dian* (数尽寒城更点, "counting through every night-watch beat of the cold city") literally, the translator paraphrases the echoed *men yan* (门掩) into an emotional contrast: shutting the door easily enough, yet finding it impossible to shut out longing.
