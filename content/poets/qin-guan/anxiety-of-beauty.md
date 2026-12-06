@@ -4,17 +4,18 @@ title_zh: "虞美人·碧桃天上栽和露"
 poet: "qin-guan"
 dynasty: "song"
 aliases:
-  - "/qinguan-poems/anxiety-of-beauty.html"
+- "/qinguan-poems/anxiety-of-beauty.html"
 image: "https://static.cn-poetry.com/anxiety-of-beauty.webp"
+form: "Ci Lyric"
 english: |
-  Peach blossom planted and exposed in heaven,
-  Is not [like] the typical flowers found on earth.
-  In the depths of the chaotic mountains, [a stream of] water lingers,
-  Unfortunately, such picturesque view, for whom has it blossomed for?
-  What limits the affection of slightly cold weather and drizzling rain holds!
-  Unable to prevent the passing of spring.
-  What harm is there in getting drunk for one’s lord,
-  Only afraid when sobered up, the heartbreak that follows.
+  Jade peach blossoms planted in heaven amidst the dew
+  Are not numbered among ordinary earthly blooms.
+  Deep within tangled mountains where waters wind and linger,
+  Alas, this single branch, lovely as a painting—for whom does it open?
+  Light chill and fine drizzle stir feelings without bound;
+  Little do they care how hard it is to hold back spring.
+  What harm is there in getting deeply drunk for you?
+  I only fear the heartbreak when the wine wears off.
 chinese_simplified: |
   碧桃天上栽和露，不是凡花数。
   乱山深处水萦回，可惜一枝如画为谁开？
@@ -22,32 +23,38 @@ chinese_simplified: |
   为君沉醉又何妨，只怕酒醒时候断人肠。
 chinese_traditional: |
   碧桃天上栽和露，不是凡花數。
-  亂山深處水縈迴，可惜一枝如畫爲誰開？
+  亂山深處水縈迴，可惜一枝如畫為誰開？
   輕寒細雨情何限！不道春難管。
-  爲君沉醉又何妨，只怕酒醒時候斷人腸。
+  為君沉醉又何妨，只怕酒醒時候斷人腸。
 legacy_tags:
-  - "Parting"
-  - "Melancholy"
-  - "Ci Lyrics"
-  - "Nostalgia"
+- "Exile"
+- "Allegory"
+- "Melancholy"
+- "Northern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Celestial Exile: Elite Aesthetics, Spatial Concealment, and the Tragedy of Unwitnessed Brilliance in Qin Guan's "Yu Mei Ren"
+### Celestial Peach Blossoms, Tangled Mountains, and a Bitter Awakening in Qin Guan's "Yu Mei Ren" (虞美人·碧桃天上栽和露)
 
-#### The Heavenly Extraction: Mythological Capital and Exclusive Aesthetics
+Composed during the late years of Northern Song master Qin Guan (1049–1100)—one of the "Four Scholars of Su Shi's Circle" (*Su Men Si Xueshi*, 苏门四学士) who suffered repeated political banishments to the far south after 1094—*Yu Mei Ren* (虞美人·碧桃天上栽和露) weaves personal sorrow and political allegory into one of the most poignant song lyrics (*ci*, 词) of his corpus. Written to the classic fifty-six-character tune pattern *Yu Mei Ren* (two symmetrical stanzas of twenty-eight characters each), the lyric alternates four times between oblique (*ze*, 仄) and level (*ping*, 平) rhymes under the *Cilin Zhengyun* (词林正韵) system: opening on departing-tone rhymes (*lu*, 露; *shu*, 数) before shifting to level rhymes (*hui*, 回; *kai*, 开) in the upper stanza, then returning to rising-tone rhymes (*xian*, 限; *guan*, 管) before closing on resonant level rhymes (*fang*, 妨; *chang*, 肠) in the lower stanza. This rhythmic rise and fall mirrors the speaker's oscillation between quiet pride, helpless longing, and reckless self-abandon.
 
-Qin Guan’s *Yu Mei Ren* (虞美人·碧桃天上栽和露)—a stunningly elegant, allegorical masterpiece of the Northern Song Dynasty’s late romantic corpus—opens by establishing an absolute, transcendent origin for its central botanical subject: **Bi tao tian shang zai he lu. Bu shi fan hua shu.** (碧桃天上栽和露。不是凡花数。). The jade peach blossom (*bi tao*) is explicitly framed as being cultivated in the celestial realms, nourished by heavenly dew (*he lu*). Through a structuralist framework, this opening acts as a deployment of mythological capital. The flower is instantly insulated from the common, vulgar category of terrestrial flora—it is "not of the ordinary number of blossoms" (*bu shi fan hua shu*). Within the sociopolitical context of the Song scholar-elite, this celestial pedigree serves as an unassailable allegory for high intellectual purity, exquisite talent, and a refined moral baseline that refuses to compromise with the mundane bureaucratic machinery of the court.
+#### Stanza 1, Lines 1–2: Heavenly Jade Peach Blossoms Set Apart from Common Blooms
 
-#### The Topographical Trap: Labyrinthine Confinement and Hidden Splendor
+The upper stanza (*shangpian*, 上片) opens by establishing an exalted, otherworldly origin for its central emblem: *bi tao tian shang zai he lu, bu shi fan hua shu.* (碧桃天上栽和露，不是凡花数。) — "Jade peach blossoms planted in heaven amidst the dew do not belong to the rank of ordinary earthly flowers." In classical Daoist lore, *bitao* (碧桃, double-flowering ornamental peach) grows in the celestial orchards of the Queen Mother of the West; by stressing that it was cultivated in heaven and nourished by *lu* (露, celestial dew), Qin Guan subtly figures his own refined literary gift and moral integrity as something wholly distinct from vulgar court careerism.
 
-The lyric executes a violent geographical displacement in its next couplet, plunging this pristine celestial asset into a chaotic, terrestrial labyrinth: **Luan shan shen chu shui ying hui. Ke xi yi zhi ru hua wei shui kai.** (乱山深处水萦回。可惜一枝如画为谁开。). The jade peach is discovered marooned "deep within chaotic mountains where the waters twist and wind" (*shui ying hui*). This complex, inaccessible terrain operates as a physical prison that isolates and hides the subject's brilliance. The stanza arrives at its devastating epistemological climax with an unanswerable rhetorical sigh: "Pity that this single branch, beautiful as a painting, opens for whom?" The phrase **可惜 (ke xi)** registers a profound structural sorrow. The flower’s absolute aesthetic luxury is rendered completely useless by its geographic exile; its brilliance is a performance executed in an absolute human void, documenting the ultimate tragedy of unrecognized genius buried at the margins of the empire.
+#### Stanza 1, Lines 3–4: A Picture-Perfect Branch Blooming Unseen in Tangled Mountains
 
-#### The Atmospheric Weightedness: Seasonal Friction and Mnemonic Erosion
+In the second half of the upper stanza, that celestial blossom is suddenly displaced into remote wilderness: *luan shan shen chu shui ying hui, ke xi yi zhi ru hua wei shui kai?* (乱山深处水萦回，可惜一枝如画为谁开？) — "Deep within tangled mountains where streams wind and linger, alas, this single branch as lovely as a painting—for whom does it open?" Surrounded by chaotic peaks and circuitous waters (*luan shan shen chu shui ying hui*, 乱山深处水萦回), the solitary branch (*yi zhi ru hua*, 一枝如画) wastes its beauty unseen—an unmistakable self-portrait of a gifted scholar exiled to distant southern prefectures far from any discerning patron or ruler.
 
-The structural pivot of the second stanza shifts from wide spatial dislocation to record a highly localized, micro-sensory atmospheric pressure: **Qing han xi yu qing he xian. Bu dao chun jiang ban.** (轻寒细雨情何限。不道春将半。). The presence of a subtle chill and a thin, relentless spring rain (*qing han xi yu*) functions as a physical dampener that amplifies the internal boundaries of grief, leaving the speaker to wander through "boundless, infinite emotion" (*qing he xian*). Time operates here as a silent, stealthy erosion. The sudden realization that "unbeknownst to the subject, spring is already half spent" (*bu dao chun jiang ban*) introduces a terrifying sense of temporal acceleration. The natural calendar is liquidating its seasonal capital, mirroring the irreversible expenditure of the exile’s youth and physical vitality while trapped behind a wall of regional neglect.
+#### Stanza 2, Lines 5–6: Light Chill, Fine Drizzle, and Spring Slipping Out of Reach
 
-#### The Recursive Departure: The Geometry of Separation and the Domestic Sigh
+The lower stanza (*xiapian*, 下片) shifts from spatial isolation to the quiet pressure of passing time: *qing han xi yu qing he xian! bu dao chun nan guan.* (轻寒细雨情何限！不道春难管。) — "A light chill and fine drizzle stir feelings without limit—little do they care how impossible it is to hold back spring!" Rather than raging storms, Qin Guan chooses the lingering dampness of late-spring mist (*qing han xi yu*, 轻寒细雨) to evoke inescapable melancholy, while *bu dao chun nan guan* (不道春难管) laments both the fading season and the swift slipping away of life's prime.
 
-The masterpiece terminates by surrendering its final cadences to the painful mechanics of human transit and domestic fracture: **Cai jiang xin hen miao shuang dai, you shi bie li shi hou、lan hui gui.** (才将新恨描双黛，又是别离时候、懒回归。). The act of drawing the eyebrows (*miao shuang dai*)—the reconstruction of a beautiful public mask—is instantly poisoned by the immediate deposit of "new resentment or fresh grief" (*xin hen*). The text collapses into a cyclical trap: no sooner has the subject attempted to process their emotional trauma than the logistical wheel of the empire commands another departure—"once again, it is the hour of separation" (*you shi bie li shi hou*). The final paralysis—being "too listless or reluctant to return" (*lan hui gui*)—proves that long-distance longing has successfully colonized the subject's agency. The poem stands as an immortal monument to psychological realism, demonstrating that when geopolitical displacement breaks the linear continuity of love, the mind becomes an echo chamber of permanent mourning, watching its inner beauty fade away unseen in the deep recesses of a broken world.
+#### Stanza 2, Lines 7–8: Drinking Deeply Without Regret, Yet Dreading the Sobering Hour
+
+The closing lines deliver an unforgettable emotional twist that strips away any illusion of easy consolation: *wei jun chen zui you he fang, zhi pa jiu xing shihou duan ren chang.* (为君沉醉又何妨，只怕酒醒时候断人肠。) — "What harm is there in getting deeply drunk for you? I only fear the heartbreak when the wine wears off." Whether *jun* (君) is read as an absent beloved, a sympathetic friend, or the distant sovereign, Qin Guan's willingness to lose himself in wine (*chenzui*, 沉醉) is immediately undercut by clear-eyed realism: intoxication only postpones grief, leaving *jiu xing shihou* (酒醒时候, the moment of sobering up) to break the heart all over again.
+
+### Translation Notes
+
+The English title "Anxiety Of A Beauty" translates the traditional *cipai* (词牌, tune title) *Yu Mei Ren* (虞美人, "Consort Yu," named after the devoted companion of the Western Chu warlord Xiang Yu) rather than a topical title supplied by Qin Guan. In the translation above, *zai he lu* (栽和露) is rendered directly as "planted in heaven amidst the dew," while *wei jun* (为君) is translated as "for you" to preserve both the intimate lyrical voice of the song and its traditional allegorical resonance of loyalty to one's lord.

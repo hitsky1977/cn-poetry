@@ -4,20 +4,21 @@ title_zh: "鹊桥仙·纤云弄巧"
 poet: "qin-guan"
 dynasty: "song"
 aliases:
-  - "/qinguan-poems/colourful-cloud-drifts.html"
+- "/qinguan-poems/colourful-cloud-drifts.html"
 image: "https://static.cn-poetry.com/colourful-cloud-drifts.webp"
+form: "Ci Lyric"
 english: |
-  Colourful cloud drifts,
-  shooting stars strike the sky.
-  Tonight i sneak into the Milky way,
-  Encountering you in the dewy autumn,
-  it's the happiest thing in my life.
+  Delicate clouds weave intricate patterns,
+  Shooting stars carry messages of longing,
+  Across the vast Silver River they secretly cross.
+  One meeting amid autumn's golden wind and jade dew
+  Surpasses countless earthly encounters.
 
-  Your tenderness is like water,
-  we've had a fairylike dream.
-  Part from each other on Magpie Bridge.
-  Don't worry,baby,as long as we truly love,
-  time can't defeat the yearning between you and me.
+  Tenderness flows like water,
+  This cherished rendezvous passes like a dream—
+  How can they bear to look back at the homeward path across Magpie Bridge?
+  If two hearts are truly bound for eternity,
+  Why must they cling together morning and night?
 chinese_simplified: |
   纤云弄巧，飞星传恨，银汉迢迢暗度。
   金风玉露一相逢，便胜却人间无数。
@@ -29,28 +30,34 @@ chinese_traditional: |
   柔情似水，佳期如夢，忍顧鵲橋歸路。
   兩情若是久長時，又豈在朝朝暮暮。
 legacy_tags:
-  - "Love"
-  - "Parting"
-  - "Ci Lyrics"
-  - "Philosophy"
+- "Love"
+- "Qixi Festival"
+- "Parting"
+- "Northern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Transcendental Chronotope: Cosmic Kinetics, Alchemical Conjunction, and the Deconstruction of Linear Time in Qin Guan's "Que Qiao Xian"
+### Silver River Crossings, Golden Autumn Winds, and Timeless Love in Qin Guan's "Que Qiao Xian" (鹊桥仙·纤云弄巧)
 
-#### The Cosmic Tapestry: Optical Kinetics and Mnemonic Saturation
+Composed for *Qixi* (七夕, the Double Seventh Festival on the seventh night of the seventh lunar month), *Que Qiao Xian* (鹊桥仙·纤云弄巧) by Northern Song master Qin Guan (1049–1100) elevates the ancient folk legend of the Cowherd (*Niulang*, 牛郎) and Weaver Girl (*Zhinü*, 织女)—two star-crossed lovers separated by the Milky Way (*Yin Han*, 银汉) and allowed to meet only once a year across a bridge of magpies—into one of the most celebrated meditations on love in Chinese literature. Written to the fifty-six-character tune pattern *Que Qiao Xian* ("Immortals at the Magpie Bridge"), the lyric is divided into two symmetrical twenty-eight-character stanzas (`4, 4, 6, 7, 7` characters each) and rhymes throughout on four resonant departing-tone (*qusheng*, 去声) syllables in the fourth group of *Cilin Zhengyun* (词林正韵): *du* (度), *shu* (数), *lu* (路), and *mu* (暮). By breaking away from the conventional self-pity of earlier *Qixi* laments, Qin Guan transforms a tale of annual separation into a triumphant affirmation of enduring devotion.
 
-Qin Guan’s *Que Qiao Xian* (鹊桥仙·纤云弄巧)—universally recognized as the philosophical zenith of the Chinese romantic lyric tradition—opens by projecting human emotional trauma onto a vast, hyper-animated stellar canvas: **Xian yun nong qiao, fei xing chuan hen, yin han tiao tiao an du.** (纤云弄巧，飞星传恨，银汉迢迢暗度。). The delicate wisps of autumn clouds are described as "manipulating or weaving intricate skills" (*nong qiao*), while shooting stars actively "transmit resentment and grief" (*chuan hen*) across the void. Through a structuralist framework, the universe is treated not as a passive background, but as a living, kinetic semiotic network that actively processes the lovers' separation. The crossing of the boundless Milky Way in secret darkness (*an du*) establishes a severe geographical barrier, converting the astronomical map into an infrastructure of permanent emotional exile.
+#### Stanza 1, Lines 1–3: Delicate Clouds, Shooting Stars, and a Secret Crossing of the Silver River
 
-#### The Alchemical Conjunction: Exploding the Value of Mundane Duration
+The upper stanza (*shangpian*, 上片) sets a luminous celestial stage for the lovers' annual reunion: *xian yun nong qiao, fei xing chuan hen, yin han tiao tiao an du.* (纤云弄巧，飞星传恨，银汉迢迢暗度。) — "Delicate wisps of cloud weave intricate patterns, shooting stars carry messages of year-long longing, and across the vast Silver River they secretly cross." The phrase *nong qiao* (弄巧, "displaying skillful artistry") evokes both the Weaver Girl's heavenly loom and the traditional *Qixi* custom of praying for needlework skill (*qiqiao*, 乞巧), while *fei xing chuan hen* (飞星传恨) animates the night sky as an active witness to their quiet journey across *Yin Han* (银汉, the Milky Way).
 
-The lyric achieves its first monumental breakthrough by re-defining the relationship between temporal quantity and emotional quality: **Jin feng yu lu yi xiang feng,便胜却人间无数。** (金风玉露一相逢，便胜却人间无数。). The convergence of the "golden wind" of autumn and the "jade dew" of night (*jin feng yu lu*) represents a perfect alchemical conjunction of natural elements. Qin Guan stages a radical comparative hierarchy—this single, momentary intersection (*yi xiang feng*) completely devalues and surpasses the infinite, mundane contact of the mortal world (*sheng que ren jian wu shu*). He introduces a profound anti-utilitarian logic: true relational value is determined not by the continuous accumulation of linear hours, but measured through the absolute intensity and metaphysical alignment of a singular moment of pure recognition.
+#### Stanza 1, Lines 4–5: One Meeting Amid Golden Wind and Jade Dew Surpassing Countless Earthly Encounters
 
-#### The Oneiric Trap: Fluvial Fluidity and the Traumatic Recoil of Return
+In the second half of the upper stanza, Qin Guan introduces an immediate value judgment that overturns ordinary measures of time: *jin feng yu lu yi xiang feng, bian sheng que ren jian wu shu.* (金风玉露一相逢，便胜却人间无数。) — "One meeting amid autumn's golden wind and jade dew far surpasses countless encounters in the mortal world." Pairing *jin feng* (金风, the crisp autumn breeze of the seventh lunar month) with *yu lu* (玉露, pure white dew), the poet contrasts the rare, untainted purity of their single annual union (*yi xiang feng*, 一相逢) against endless, commonplace pairings on earth (*ren jian wu shu*, 人间无数).
 
-The structural pivot of the second stanza shifts from cosmic synthesis back to the agonizing, fluid realities of human perception: **Rou qing si shui, jia qi ru meng, ren gu que qiao gui lu.** (柔情似水，佳期如梦，忍顾鹊桥归路。). The internal tenderness of the lovers is externalized as "resembling un-graspable, running water" (*si shui*), while the long-awaited reunion is flattened into the fragile, fleeting texture of a dream (*ru meng*). Through a psychoanalytic lens, these metaphors reveal extreme cognitive instability—the water flows away, and the dream must inevitably crack. The physical sight of the "return path across the magpie bridge" (*que qiao gui lu*) operates as a site of intense trauma. The word **忍顾 (ren gu — bearing to look back)** registers a violent somatic resistance; looking back at the mechanism of separation forces the subject to confront the immediate re-imposition of their geographical exile.
+#### Stanza 2, Lines 6–8: Tenderness Like Flowing Water, a Dreamlike Rendezvous, and the Homeward Path Across Magpie Bridge
 
-#### The Metaphysical Liberation: Eternalizing Affection Beyond the Daily Horizon
+The lower stanza (*xiapian*, 下片) shifts from celestial majesty to intimate human vulnerability as the brief night draws toward dawn: *rou qing si shui, jia qi ru meng, ren gu que qiao gui lu.* (柔情似水，佳期如梦，忍顾鹊桥归路。) — "Tenderness flows like water, this cherished rendezvous passes like a dream—how can they bear to look back at the homeward path across Magpie Bridge?" Through the twin similes *rou qing si shui* (柔情似水, affection as deep and continuous as flowing water) and *jia qi ru meng* (佳期如梦, a precious meeting as fleeting as a dream), Qin Guan builds emotional tension to a poignant pause in *ren gu que qiao gui lu* (忍顾鹊桥归路), capturing the reluctance to glance back toward the bridge that marks their parting.
 
-The masterpiece arrives at its immortal, world-historical philosophical axiom by completely overthrowing the tyranny of physical space and temporal proximity: **Liang qing ruo shi jiu chang shi, you qi zai chao chao mu mu.** (两情若是久长时，又岂在朝朝暮暮。). If the emotional bond possesses structural durability across deep cosmic time (*jiu chang shi*), it is fundamentally liberated from the micro-cycles of the daily calendar—it "has no need to depend on the physical presence of every morning and evening" (*chao chao mu mu*). Qin Guan performs an extraordinary act of philosophical deconstruction. He strips love of its reliance on physical proximity, transforming a painful regional banishment into a site of absolute spiritual sovereignty. The lyric stands as the ultimate monument to rationalist romance, proving that when the mind is anchored in eternal truth, it can confidently withstand total physical dislocation, converting the vastness of a fractured planet into a unified, timeless temple of devotion.
+#### Stanza 2, Lines 9–10: Enduring Love Beyond Morning and Evening Proximity
+
+Rather than ending in tears, the closing couplet rises to a famous philosophical resolution that redeems the entire myth: *liang qing ruo shi jiu chang shi, you qi zai chao chao mu mu.* (两情若是久长时，又岂在朝朝暮暮。) — "If two hearts are truly bound for eternity, why must they cling together morning and night?" Directly addressing the separated lovers—and every reader parted by distance or exile—Qin Guan asserts that authentic love (*liang qing*, 两情) is measured by lifelong fidelity (*jiu chang shi*, 久长时) rather than daily physical proximity (*chao chao mu mu*, 朝朝暮暮).
+
+### Translation Notes
+
+In this English rendering, *Yin Han* (银汉) is translated literally as "Silver River"—the classical Chinese name for the Milky Way—to preserve the mythic resonance of the *Qixi* story, while *jin feng yu lu* (金风玉露) is kept close to the original imagery as "autumn's golden wind and jade dew." The closing rhetorical question retains the idiomatic contrast of *chao chao mu mu* (朝朝暮暮, "morning and night") to echo the proverbial force of Qin Guan's final line.

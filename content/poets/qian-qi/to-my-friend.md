@@ -4,11 +4,13 @@ title_zh: "赠阙下裴舍人"
 poet: "qian-qi"
 dynasty: "tang"
 aliases:
-  - "/qianqi-poetry/to-my-friend.html"
+- "/qianqi-poetry/to-my-friend.html"
 image: "https://static.cn-poetry.com/to-my-friend.webp"
 form: "7-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
+translation_source: "The Jade Mountain"
 english: |
   Finches flash yellow through the Imperial Grove
   Of the Forbidden City, pale with spring dawn;
@@ -18,7 +20,6 @@ english: |
   Who would be like a cloud upholding the Light of Heaven,
   Yet whose poems, ten years refused, are shaming
   These white hairs held by the petalled pin.
-  Poem translator: Kiang Kanghu
 chinese_simplified: |
   二月黄莺飞上林，春城紫禁晓阴阴。
   长乐钟声花外尽，龙池柳色雨中深。
@@ -30,26 +31,34 @@ chinese_traditional: |
   陽和不散窮途恨，霄漢長懷捧日心。
   獻賦十年猶未遇，羞將白髮對華簪。
 legacy_tags:
-  - "Lüshi"
-  - "Spring"
-  - "Palace"
-  - "Sorrow"
-  - "Ambition"
-  - "Friendship"
+- "Spring"
+- "Palace"
+- "Patronage"
+- "Mid Tang"
 ---
 
 ## Meaning & Analysis
 
-### A Poem Dressed in Spring, Hiding a Winter Heart: Qian Qi's Letter to Secretary Pei
+### Palace Willows, a Dead-End Road, and White Hair Before an Official Hairpin in Qian Qi's "Zeng Que Xia Pei She Ren" (赠阙下裴舍人)
 
-#### The Palace That Only Pei Can See
+Composed in Chang'an prior to Qian Qi's eventual *jinshi* examination success in 751 CE, *Zeng Que Xia Pei She Ren* (赠阙下裴舍人)—"Presented to Secretariat Drafter Pei at the Palace Gate"—is one of the most graceful *gan'ye* (干谒, verse letters seeking court recommendation) poems of the Mid-Tang era. Addressed to an old acquaintance serving as *Zhongshu Sheren* (中书舍人) inside the imperial secretariat, the poem is cast in eight lines of seven-character regulated verse (*qi yan lüshi*, 七言律诗) in the oblique-opening, first-line-rhyming pattern. It sustains five resonant level-tone rhymes in the lower-level *qin* (下平十二侵) group (*lin*, 林; *yin*, 阴; *shen*, 深; *xin*, 心; *zan*, 簪), wrapping an urgent plea for patronage inside serene images of spring at the imperial court.
 
-Qian Qi's *Zeng Que Xia Pei She Ren* (赠阙下裴舍人) is a five-character regulated verse (*lüshi*) written during the poet's years of failing the imperial examination. It is a "letter-poem" sent to a powerful friend at court. The first four lines paint a picture of spring inside the palace walls—beautiful, calm, and out of reach: **Er yue huang ying fei shang lin, chun cheng zi jin xiao yin yin.** (二月黄莺飞上林，春城紫禁晓阴阴。) In the second month, yellow orioles fly through the Upper Forest Park. The spring city of the Forbidden Palace lies in soft morning shadow. **Chang le zhong sheng hua wai jin, long chi liu se yu zhong shen.** (长乐钟声花外尽，龙池柳色雨中深。) The bells of Chang Le Palace fade beyond the flowers; the willows by Dragon Pool grow deep and green in the rain. Every image is a place where Secretary Pei walks every day, and the poet is reminding him: you live in a world of beauty that I can only imagine.
+#### Lines 1–2: Yellow Orioles in Shanglin Park and Morning Mist over the Forbidden City
 
-#### The Sun That Cannot Warm a Cold Road
+The opening couplet (*shoulian*, 首联) sets the scene inside the imperial precincts at the height of spring: *er yue huang ying fei shang lin, chun cheng zi jin xiao yin yin.* (二月黄莺飞上林，春城紫禁晓阴阴。) — "In the second lunar month, yellow orioles dart through Shanglin Park, while the spring capital and Forbidden Palace lie veiled in soft morning shade." Using the Han imperial park *Shanglin* (上林) and *Zijin* (紫禁, the Forbidden City) to evoke Tang Chang'an, Qian Qi paints a tranquil dawn world (recorded in some editions as *xiao chenchen*, 晓沉沉) in which Secretary Pei moves every day.
 
-Then the poem turns to the poet himself, and the spring suddenly feels cold: **Yang he bu san qiong tu hen, xiao han chang huai peng ri xin.** (阳和不散穷途恨，霄汉长怀捧日心。) The warm spring sun cannot melt the hatred of a dead-end road. Yet high in the sky, his heart still holds the sun—he is still loyal, still ready to serve. The word "qiong tu" (穷途) means a road with no way out. Qian Qi is not angry; he is simply tired of walking a path that leads nowhere. But he wants Pei to know that his heart has not turned dark. He still wishes to hold up the daylight for the emperor.
+#### Lines 3–4: Changle Bells Fading Beyond Flowers and Dragon Pond Willows Deepening in Rain
 
-#### White Hair Against a Golden Hairpin
+The second couplet (*hanlian*, 颔联) refines the palace vista through an intricate pairing of sound and color: *chang le zhong sheng hua wai jin, long chi liu se yu zhong shen.* (长乐钟声花外尽，龙池柳色雨中深。) — "The chime of bells from Changle Palace fades away beyond the blossoms; the green of willows beside Dragon Pond deepens in the spring rain." By joining the distant tolling of *Changle* (长乐, a classical name for the imperial palace) with the rain-washed willows of *Longchi* (龙池, Dragon Pond in Chang'an's Xingqing Palace), Qian Qi subtly flatters his friend's proximity to imperial favor without a word of overt praise.
 
-The final lines bring the request into the open with a gentle, sad honesty: **Xian fu shi nian you wei yu, xiu jiang bai fa dui hua zan.** (献赋十年犹未遇，羞将白发对华簪。) For ten years he has offered his poems and his talent, and still no one has answered. Now he is ashamed to stand before Pei with white hair, while Pei wears the golden hairpin of high office. The word "xiu" (羞) means shame, but it is not the shame of a crime. It is the quiet embarrassment of a man who has grown old waiting for a chance, now asking a friend for help. The poem is wrapped in spring flowers and palace bells, but inside is a simple cry: I am still here, I am still good, and I am running out of time.
+#### Lines 5–6: Spring Warmth Failing to Dispel Dead-End Grief and a Loyal Heart Holding Up the Sun
+
+In the third couplet (*jinglian*, 颈联), the poem pivots sharply from palace splendor to the poet's own stalled career: *yang he bu san qiong tu hen, xiao han chang huai peng ri xin.* (阳和不散穷途恨，霄汉长怀捧日心。) — "Yet the warm breath of spring cannot dispel my sorrow at reaching a dead-end road, though toward the high heavens I still cherish a heart that longs to hold up the sun." Alluding to Ruan Ji weeping at *qiongtu* (穷途, a road with no way forward) alongside Cheng Yu's auspicious dream of *peng ri* (捧日, supporting the sun, a classic emblem of loyalty to the sovereign), Qian Qi balances bitter frustration with steadfast devotion to public service.
+
+#### Lines 7–8: Ten Years of Unrewarded Verses and Shame Facing a High Official's Hairpin with White Hair
+
+The closing couplet (*weilian*, 尾联) states the poet's appeal with dignified modesty: *xian fu shi nian you wei yu, xiu jiang bai fa dui hua zan.* (献赋十年犹未遇，羞将白发对华簪。) — "For ten years I have presented my literary compositions without yet meeting recognition; I feel ashamed to bring this white hair face-to-face with your ornate official hairpin." Contrasting his aging *baifa* (白发) after a decade of *xianfu* (献赋, submitting poetic works to the court) against Secretary Pei's *huazan* (华簪, the jeweled hairpin fastening a high official's court cap), Qian Qi turns self-deprecation into a poignant reminder that time is running out.
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This English version comes from *The Jade Mountain* (1929), co-translated by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954). The translators render *Changle* (长乐) evocatively as "Palace of Bliss," heighten the emotional pivot at line 5 ("But spring is no help to a man bewildered"), and reshape the closing contrast between white hair and Secretary Pei's court pin into a single poignant image ("These white hairs held by the petalled pin").

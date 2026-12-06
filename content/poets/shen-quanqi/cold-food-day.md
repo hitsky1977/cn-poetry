@@ -4,8 +4,9 @@ title_zh: "寒食"
 poet: "shen-quanqi"
 dynasty: "tang"
 aliases:
-  - "/shenquanqi-poems/cold-food-day.html"
+- "/shenquanqi-poems/cold-food-day.html"
 image: "https://static.cn-poetry.com/cold-food-day.webp"
+form: "5-char Quatrain"
 english: |
   All flames are put out all over the sky;
   On the ground no smoke can be seen.
@@ -18,28 +19,26 @@ chinese_traditional: |
   普天皆滅焰，匝地盡藏煙。
   不知何處火，來就客心然。
 legacy_tags:
-  - "Early Tang Poetry"
-  - "Five-Character Quatrain"
-  - "Festival Poetry"
-  - "Exile Literature"
-  - "Imagery: Fire"
-  - "Imagery: Smoke"
-  - "Traveler Sorrow"
-  - "Cold Food Festival"
+- "Cold Food Festival"
+- "Exile"
+- "Homesickness"
+- "Early Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Fireless Cosmos: Ritual Extinction, Internal Ignition, and the Architecture of Exile in Shen Quanqi's "Cold Food Festival"
+### Extinguished Hearths and an Unseen Inner Flame in Shen Quanqi's "Han Shi" (寒食)
 
-#### The Ritual Blank: Political Mandate and Universal Extinction
+Composed during the exile of Early Tang poet Shen Quanqi (c. 656–714)—who, alongside Song Zhiwen, helped codify the tonal regulations of Tang regulated verse (*lüshi*, 律诗) before being banished to the far southern frontier of Huanzhou in 705 CE—*Han Shi* (寒食, "The Cold Food Festival") turns an empire-wide ritual prohibition into an unforgettable image of homesick grief. Observed on the day before Qingming to honor the Spring and Autumn period loyalist Jie Zitui, the Cold Food Festival required every household across the realm to extinguish its cooking fires and eat cold food. Written in twenty characters as a five-character quatrain (*wu yan jueju*, 五言绝句) in the oblique-opening, unrhymed-first-line pattern, the poem rhymes its even lines on two level-tone syllables in the lower-level *xian* (下平一先) group (*yan*, 烟; *ran*, 然), setting a stark contrast between a chilled, fireless world outside and a heart burning with longing within.
 
-Shen Quanqi’s *Han Shi* (寒食) operates within the strict, state-mandated temporal matrix of the Cold Food Festival—the traditional three-day period preceding Qingming when all domestic fires were extinguished across the empire to honor the ancient subaltern martyr Jie Zitui. The poem opens by documenting a absolute, omnidirectional erasure of heat and light: **pu tian jie mie huo, da di jin wu yan** (普天皆灭火，大地尽无烟). Through a structuralist framework, this couplet charts the total victory of ritual law over the physical ecosystem. From the vaulted sky (*pu tian*) down to the boundless earth (*da di*), the landscape is completely drained of combustion and smoke (*wu yan*). Fire, the foundational technology of human civilization and domestic comfort, is liquidated by imperial decree, leaving the planet in a state of artificial, shivering coldness that mirrors the structural vulnerability of the human subjects caught within it.
+#### Lines 1–2: Flames Extinguished Under Heaven and Smoke Hidden Across the Earth
 
-#### The Emotional Paradox: Internal Ignition Amidst Cosmic Cold
+The opening couplet uses tight grammatical parallelism (*duizhang*, 对仗) to sweep across the entire physical world: *pu tian jie mie yan, za di jin cang yan.* (普天皆灭焰，匝地尽藏烟。) — "Everywhere under heaven all flames have been put out; across the whole compass of the earth every wisp of smoke is hidden away." By pairing *putian* (普天, "under the entire sky") with *zadi* (匝地, "all across the earth") and choosing *yan* (焰, "flame") rather than *huo* (火, "fire") in the first line, Shen Quanqi evokes an eerie, universal stillness while reserving the word *huo* for its dramatic arrival in the third line.
 
-The internal movement of the quatrain executes a brilliant psychological inversion, pivoting from universal coldness to an untraceable internal fire: **bu zhi he chu huo, lai zhao ke xin ran** (不知何处火，来照客心燃). While the objective macrocosm is perfectly smoke-free and cold, the subjective microcosm of the traveler’s heart (*ke xin*) is suddenly ignited and illuminated (*ran*). Shen Quanqi introduces a profound cognitive dissonance through the phrase **不知何处 (bu zhi he chu)**—"I know not from where." In a world where no physical match can be struck, the fire burning inside the poet is unlocatable by secular authorities. Through a psychoanalytic reading, this spectral flame is the unquenchable friction of nostalgia, political anxiety, and existential displacement. The colder the empire becomes, the more intensely the fever of exile rages within the unmoored subject, transforming the heart into a hidden, illegal furnace of grief.
+#### Lines 3–4: An Unseen Spark Kindling Inside a Traveler's Heart
 
-#### The Stylistic Transition: From Courtly ornament to Visceral Exile
+The closing couplet pivots sharply from external coldness to inward distress: *bu zhi he chu huo, lai jiu ke xin ran.* (不知何处火，来就客心然。) — "I do not know from where a fire has come, drawing near to burn inside this traveler's heart." Using *ran* (然, the classical graph for 燃, "to kindle or burn") and the verb *lai jiu* (来就, "coming to settle upon"), Shen Quanqi creates a poignant paradox: though imperial custom has banished physical fire from every hearth in the land, an invisible flame of homesickness and political sorrow still finds its way into the exile's breast (*kexin*, 客心).
 
-Beneath its minimalist vocabulary, the text marks a critical historical pivot in Early Tang literary development. Shen Quanqi, alongside his contemporary Song Zhiwen, is historically celebrated as the master technician who codified the rigid tonal and structural metrics of Tang regulated verse. However, much of their early career was spent composing hyper-decorative, effeminate poetry for Empress Wu Zetian’s court. This quatrain represents the profound artistic transformation triggered by Shen's subsequent political downfall and brutal exile to the malaria-ridden southern frontiers of Huanzhou. Stripped of courtly cushions, the poet abandons ornate parallelisms and esoteric mythological vocabulary. He reduces his art to a stark, raw confrontation with geographic isolation, demonstrating that the ultimate refinement of poetic structure is achieved not by piling up linguistic jewels, but by using a minimal twenty-character grid to capture the crushing gravity of a displaced soul.
+### Translation Notes
+
+The English version adopts a compact ABAB rhyme scheme (`sky / seen / by / keen`) that echoes the twenty-character economy of the *jueju*. While *cang yan* (藏烟, literally "smoke tucked away") is smoothed into "no smoke can be seen," the closing lines preserve Shen Quanqi's central contrast between an extinguished world and the unseen spark lighting a traveler's heart.
