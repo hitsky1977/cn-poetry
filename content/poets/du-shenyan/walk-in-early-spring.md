@@ -1,57 +1,63 @@
 ---
-title: "On a Walk in the Early Spring Harmonizing a Poem By My Friend Lu Stationed at Changzhou"
+title: "On a Walk in the Early Spring Harmonizing a Poem by My Friend Lu Stationed at Changzhou"
 title_zh: "和晋陵陆丞早春游望"
 poet: "du-shenyan"
 dynasty: "tang"
 aliases:
-  - "/dushenyan-poems/walk-in-early-spring.html"
+- "/dushenyan-poems/walk-in-early-spring.html"
 image: "https://static.cn-poetry.com/walk-in-early-spring.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
 english: |
   Only to wanderers can come
   Ever new the shock of beauty,
   Of white cloud and red cloud dawning from the sea,
-  Of spring in the wild-plum and river-willow....
+  Of spring in the wild-plum and river-willow...
   I watch a yellow oriole dart in the warm air,
-  And a green water- plant reflected by the sun.
+  And a green water-plant reflected by the sun.
   Suddenly an old song fills
   My heart with home, my eyes with tears.
 chinese_simplified: |
   独有宦游人，偏惊物候新。
   云霞出海曙，梅柳渡江春。
   淑气催黄鸟，晴光转绿蘋。
-  忽闻歌古调，归思欲沾巾。(巾 一作：襟)
+  忽闻歌古调，归思欲沾巾。
 chinese_traditional: |
   獨有宦遊人，偏驚物候新。
   雲霞出海曙，梅柳渡江春。
   淑氣催黃鳥，晴光轉綠蘋。
   忽聞歌古調，歸思欲沾巾。
 legacy_tags:
-  - "Lüshi"
-  - "Spring"
-  - "Exile"
-  - "Nature"
-  - "Nostalgia"
+- "Spring"
+- "Nostalgia"
+- "Nature"
+- "Early Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Bureaucratic Phenomenology of Spring: Seasonal Shock, Marine Cartography, and the Acoustic Trigger of Return in Du Shenyan's "On a Walk in the Early Spring Harmonizing a Poem By My Friend Lu Stationed at Changzhou"
+### Sea-Born Dawn, River-Crossing Spring, and Sudden Homesickness in Du Shenyan's "He Jinling Lu Cheng Zaochun Youwang" (和晋陵陆丞早春游望)
 
-#### The Exceptional Wanderer and the Traumatic Novelty of the Phenological Calendar
+Composed by Early Tang poet Du Shenyan (c. 645–708, courtesy name Bijian, grandfather of Du Fu) while serving in an official post south of the Yangzi River far from his northern home in Henan, *He Jinling Lu Cheng Zaochun Youwang* (和晋陵陆丞早春游望, "Harmonizing with Assistant Magistrate Lu of Jinling's 'Gazing Out on an Early Spring Excursion'") was hailed by Ming critic Hu Yinglin as the finest five-character regulated verse (*wuyan lüshi*, 五言律诗) of the Early Tang. Replying to a poem by his friend Lu, who served as assistant magistrate (*cheng*, 丞) in Jinling (modern Changzhou, Jiangsu), Du Shenyan casts forty characters in the oblique-opening, unrhymed-first-line pattern, rhyming its even lines on four level-tone (*pingsheng*, 平声) syllables in the upper-level *zhen* (上平十一真) group (*xin*, 新; *chun*, 春; *pin*, 蘋; *jin*, 巾). Through luminous parallelism in its two central couplets and a sudden emotional pivot at the close, the poem turns an admiring portrait of Jiangnan spring into a poignant confession of homesickness.
 
-Du Shenyan's *He Jin Ling Lu Cheng Zao Chun You Wang* (和晋陵陆丞早春游望)—a foundational Early Tang *lüshi* that establishes the template for the bureaucrat's seasonal alienation—opens with a devastating sociological diagnosis of the exile's sensory privilege: **Du you huan you ren, pian jing wu hou xin.** (独有宦游人，偏惊物候新。). The "only" (*du you*) establishes the bureaucratic wanderer (*huan you ren*) as a structural exception, a human type produced by the Tang administrative system of appointment and transfer. The "especially" or "perversely" (*pian*) "shocked" (*jing*) transforms the encounter with spring from a pleasant recognition into a traumatic event. The "phenological novelty" (*wu hou xin*) is not merely the arrival of spring; it is the updated natural calendar that the local population absorbs unconsciously while the wanderer experiences as a violent temporal dislocation. The opening couplet thus establishes the poem's governing phenomenology: the bureaucrat is the only subject who reads the season as a text, because the season is the only calendar that reminds him he is not where he belongs.
+#### Lines 1–2: Only the Traveling Official Is Startled by the Fresh Signs of Spring
 
-#### The Marine and Fluvial Migration of Dawn and Spring
+The opening couplet (*shoulian*, 首联) sets the traveler apart from local residents who take seasonal shifts in stride: *du you huan you ren, pian jing wu hou xin.* (独有宦游人，偏惊物候新。) — "Only an official serving far from home is startled above all others by the fresh signs of the changing season." By pairing *du you* (独有, alone among all) with *pian jing* (偏惊, uniquely struck or startled), Du Shenyan shows that every new bud and warmer breeze reminds the exile of another year spent away from his native land.
 
-The second couplet executes one of the most celebrated spatial migrations in Tang regulated verse: **Yun xia chu hai shu, mei liu du jiang chun.** (云霞出海曙，梅柳渡江春。). The "clouds and rosy clouds" (*yun xia*) "emerge from the sea" (*chu hai*) and bring the "dawn" (*shu*), establishing the ocean as the birthplace of light. The sea is not a scenic backdrop but a luminous factory, a hydrographic source from which the diurnal cycle is manufactured. The "plum and willow" (*mei liu*) "cross the river" (*du jiang*) and bring "spring" (*chun*), establishing the botanical kingdom as a migratory agent that ferries the season across the water. The couplet's masterful parallelism creates a cartographic poetics in which light and season are both fluids that traverse aquatic boundaries. The river is not a barrier but a conveyor, and the plum and willow are not stationary flora but vessels of seasonal transport. The couplet thus transforms the Jiangnan landscape into a dynamic hydro-meteorological system in which the bureaucrat stands still while the elements move.
+#### Lines 3–4: Rosy Clouds Rising Out of the Sea at Dawn and Plums and Willows Crossing the River with Spring
 
-#### The Thermal Acceleration of the Avian Voice and the Optical Rotation of the Aquatic Plant
+The chin couplet (*hanlian*, 颔联) animates the arrival of spring across sea and river through two celebrated dynamic verbs: *yun xia chu hai shu, mei liu du jiang chun.* (云霞出海曙，梅柳渡江春。) — "Rosy clouds emerge from the eastern sea to bring the dawn; blossoming plums and greening willows cross the Yangzi River to usher in spring." Using *chu* (出, emerging) and *du* (渡, ferrying across), Du Shenyan makes sunrise and vernal renewal feel like living travelers moving across the coast and riverways of Jiangnan.
 
-The third couplet introduces a sensory acceleration that converts the thermal environment into sound and light: **Shu qi cui huang niao, qing guang zhuan lu pin.** (淑气催黄鸟，晴光转绿蘋。). The "gentle air" (*shu qi*) is a thermal catalyst that "hastens" or "urges" (*cui*) the "yellow bird" (*huang niao*), converting temperature into acoustic productivity. The bird does not merely sing; it is sung by the climate, its voice extracted from its body by the atmospheric pressure of spring. The "clear light" (*qing guang*) "turns" or "rotates" (*zhuan*) upon the "green duckweed" (*lu pin*), an optical event in which the sun's rays perform a kinetic dance across the aquatic surface. The couplet establishes a chromatic and acoustic regime: yellow against green, sound against light, and both generated by the thermal and optical physics of the season. The bureaucrat's eye and ear are flooded with this sensory plenitude, yet the plenitude itself is the trauma—it is the spring of the south, not the spring of home.
+#### Lines 5–6: Gentle Warmth Coaxing Yellow Orioles and Clear Sunlight Shimmering on Green Water-Clover
 
-#### The Ancient Tune and the Textile Absorption of Return-Thought
+The neck couplet (*jinglian*, 颈联) shifts from sweeping horizons to intimate garden and riverside life: *shu qi cui huang niao, qing guang zhuan lü pin.* (淑气催黄鸟，晴光转绿蘋。) — "Gentle spring warmth urges the yellow orioles into song; bright sunlight glints and shifts across the green water-clover." Balancing sound against light and golden plumage against fresh aquatic green, the couplet fills the senses with the vitality of early spring.
 
-The poem achieves its terminal resolution through an acoustic trigger that collapses the entire sensory apparatus into grief: **Hu wen ge gu diao, gui si yu zhan jin.** (忽闻歌古调，归思欲沾巾。). The "suddenly hearing" (*hu wen*) is a rupture in the phenomenological sequence, an auditory event that bypasses the visual and thermal registers and strikes directly at the memory. The "singing an ancient tune" (*ge gu diao*)—likely the poem received from Lu Cheng or a traditional melody of the region—functions as a historical acoustic, a sound from the past that carries the weight of all previous springs. The "return-thought" (*gui si*) is not a choice but a reflex, and the "about to soak the towel" (*yu zhan jin*) is a pre-traumatic report: the tears have not yet fallen, but the textile is already prepared to receive them. The poem stands as the definitive monument to the Early Tang bureaucrat's spring: he is the only one who sees the phenological novelty, the only one who tracks the marine dawn and the river-crossing spring, the only one who hears the birds and sees the duckweed, and therefore the only one who cannot survive the ancient tune without dissolving into the hydromelancholic economy of the handkerchief.
+#### Lines 7–8: Suddenly Hearing an Old-Style Song and Thoughts of Home Nearly Soaking the Kerchief
+
+The tail couplet (*weilian*, 尾联) turns this vibrant scenery inward with a sudden pang of nostalgia: *hu wen ge gu diao, gui si yu zhan jin.* (忽闻歌古调，归思欲沾巾。) — "Suddenly hearing your poem sung in the noble antique mode, thoughts of returning home well up and nearly soak my kerchief." Referencing Lu's lofty, classicizing verse (*gudiao*, 古调) and closing on *yu zhan jin* (欲沾巾, where *jin*, "kerchief," appears in some editions as *jin*, 襟, "lapel"), Du Shenyan reveals that the lovelier the southern spring grows, the more acutely it awakens longing for home.
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This unrhymed English version is by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954), published in *The Jade Mountain* (1929). Using clean, lyrical cadences that mirror the progression from outward spectacle to inward emotion, the translators render *pian jing* (偏惊) idiomatically as "the shock of beauty," unpack *yunxia* (云霞) into "white cloud and red cloud," and close with the balanced antithesis "My heart with home, my eyes with tears" (note that minor transcription spacing in "water-plant" and the three-dot ellipsis in line 4 have been regularized here).
