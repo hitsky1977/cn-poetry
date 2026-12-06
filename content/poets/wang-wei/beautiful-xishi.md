@@ -4,11 +4,13 @@ title_zh: "西施咏"
 poet: "wang-wei"
 dynasty: "tang"
 aliases:
-  - "/wangwei-poems/beautiful-xishi.html"
+- "/wangwei-poems/beautiful-xishi.html"
 image: "https://static.cn-poetry.com/beautiful-xishi.webp"
 form: "5-char Ancient"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   Since beauty is honoured all over the Empire,
   How could Xi Shi remain humbly at home? --
@@ -34,35 +36,41 @@ chinese_simplified: |
   持谢邻家子，效颦安可希。
 chinese_traditional: |
   豔色天下重，西施寧久微。
-  朝爲越溪女，暮作吳宮妃。
-  賤日豈殊衆，貴來方悟稀。
+  朝仍越溪女，暮作吳宮妃。
+  賤日豈殊眾，貴來方悟稀。
   邀人傅香粉，不自著羅衣。
   君寵益嬌態，君憐無是非。
   當時浣紗伴，莫得同車歸。
   持謝鄰家子，效顰安可希。
 legacy_tags:
-  - "Old Style Verse"
-  - "Beauty"
-  - "Fortune"
-  - "History"
+- "History"
+- "Satire"
+- "Social Mobility"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Political Economy of Beauty: Temporal Compression, Scarcity Illusion, and the Commodification of the Female Subject in Wang Wei's "The Beautiful Xi Shi"
+### Morning Brook, Palace Silk, and a Neighbor's Imitated Frown in Wang Wei's "Xi Shi Yong" (西施咏)
 
-#### The Aesthetic Currency: Beauty as Market Capital and the Impossibility of Obscurity
+Composed during Wang Wei's youth around age nineteen or twenty, *Xi Shi Yong* (西施咏)—"Song of Xi Shi"—retells the Spring and Autumn legend of the peasant silk-washer from Yue who became the favored consort of King Fuchai of Wu, transforming a historical romance into a sharp reflection on fickle worldly judgment and sudden reversals of fortune. Cast in fourteen lines of five-character ancient verse (*wu yan gu shi*, 五言古诗), the poem sustains a single, clear level-tone rhyme scheme in the upper-level *wei* (上平五微) group across all seven couplets (*wei*, 微; *fei*, 妃; *xi*, 稀; *yi*, 衣; *fei*, 非; *gui*, 归; *xi*, 希), whose smooth, effortless cadence underscores how rapidly obscurity gives way to imperial favor.
 
-Wang Wei's *Xi Shi Yong* (西施咏)—a pentasyllabic old-style verse (*wuyan gushi*) that weaponizes the Spring-and-Autumn beauty myth into a structural critique of Tang gendered political economy—opens with a brutal market axiom: **Yan se tian xia zhong, Xi Shi ning jiu wei.** (艳色天下重，西施宁久微。). "Beautiful color" (*yan se*) is not merely appreciated; it is "heavily weighted" (*zhong*) by the entire world-system, establishing beauty as a hard currency whose value is indexed by collective demand. The rhetorical question "how could Xi Shi remain obscure for long" (*ning jiu wei*) does not celebrate her ascent but exposes the iron law of aesthetic capitalism: exceptional beauty cannot be contained within the lower class; it must be extracted, circulated, and consumed by the ruling apparatus. The opening couplet frames the poem as a materialist analysis of the female body as a speculative asset whose value appreciates until it is seized by the palace.
+#### Lines 1–4: Morning by the Yue Stream and Evening in the Palace of Wu
 
-#### The Temporal Compression: Dawn-to-Dusk Class Mutation and the Erasure of Origin
+The opening four lines compress Xi Shi's dramatic rise into the span of a single day: *yan se tian xia zhong, xi shi ning jiu wei. chao reng yue xi nü, mu zuo wu gong fei.* (艳色天下重，西施宁久微。朝仍越溪女，暮作吴宫妃。) — "Radiant beauty is prized throughout the world—how could Xi Shi remain humble for long? At dawn she was still a village girl washing silk by a Yue stream; by dusk she had become a royal consort inside the palace of Wu." By juxtaposing *chao reng* (朝仍, "still at dawn"—recorded in some Song editions as *chao wei*, 朝为) against *mu zuo* (暮作, "become by dusk"), Wang Wei dramatizes the dizzying speed with which fame transforms a life.
 
-The narrative executes a violent chronological collapse that liquefies social mobility into a single diurnal cycle: **Chao reng Yue xi nü, mu zuo Wu gong fei.** (朝仍越溪女，暮作吴宫妃。). In the morning (*chao*) she remains the "Yue stream girl" (*Yue xi nü*), a manual laborer defined by hydrological and regional specificity; by evening (*mu*) she has mutated into the "Wu palace consort" (*Wu gong fei*), a node within the enemy state's reproductive-political elite. The "still" (*reng*) and "becomes" (*zuo*) operate as a temporal hinge that compresses decades of potential social climbing into twelve hours. This is not biography but topology: the poem maps the absolute permeability of the class boundary when the female body carries sufficient aesthetic capital. The Yue stream is not mourned; it is simply erased as a coordinate, demonstrating that under the political economy of beauty, origin has no memorial rights.
+#### Lines 5–6: Unnoticed in Obscurity, Celebrated Once Exalted
 
-#### The Scarcity Illusion and the Dissolution of Corporeal Autonomy
+At the poem's thematic center, a pointed epigram exposes the snobbery of public opinion: *jian ri qi shu zhong, gui lai fang wu xi.* (贱日岂殊众，贵来方悟稀。) — "In her humble days, how did she look any different from the crowd? Only after she rose to high rank did everyone suddenly realize how rare she was." Here Wang Wei turns Xi Shi's story into a mirror of court society: true merit or beauty goes unrecognized until power stamps it with approval.
 
-The poem's middle register introduces a devastating epistemological reversal that exposes the social construction of value: **Jian ri qi zhong zhong, gui lai fang wu xi.** (贱日岂殊众，贵来方悟稀。). When she was lowly (*jian ri*), she was "not different from the masses" (*qi zhong zhong*); only upon becoming noble (*gui lai*) did people "realize her rarity" (*fang wu xi*). The poem thus diagnoses the "scarcity illusion" (*xi* / 稀) as a post-facto ideological secretion of the aristocratic gaze—beauty is not an intrinsic property but a retroactive attribution that requires the frame of power to become legible. The subsequent couplet documents the systematic liquidation of bodily autonomy: **Yao ren fu zhi fen, bu zi zhuo luo yi.** (邀人傅脂粉，不自著罗衣。). She invites others to apply her cosmetics (*fu zhi fen*) and no longer dresses herself in silk robes (*luo yi*). The subject is fully exteriorized; her own hands no longer touch her own skin or garments. The female body becomes a passive surface upon which the palace's laboring others inscribe the signs of imperial favor.
+#### Lines 7–10: Attendants Applying Powder and Royal Favor Erasing Right and Wrong
 
-#### The Power-Symbiosis and the Prohibition of Mimetic Class Traversal
+The next four lines trace how elevation alters both daily ritual and moral judgment: *yao ren fu xiang fen, bu zi zhuo luo yi. jun chong yi jiao tai, jun lian wu shi fei.* (邀人傅香粉，不自著罗衣。君宠益娇态，君怜无是非。) — "She summons attendants to dust her face with scented powder and no longer puts on her own silk robes; the ruler's favor makes her every gesture all the more enchanting, and in his infatuation there is no longer right or wrong." From *bu zi zhuo luo yi* (不自著罗衣, no longer dressing herself) to *jun lian wu shi fei* (君怜无是非, royal infatuation blinding judgment—foreshadowing the fall of Wu), Wang Wei captures the intoxicating atmosphere of unchecked court favor.
 
-The poem's final movement exposes the cognitive pathology of the despot-beauty dyad: **Jun chong yi jiao tai, jun lian wu shi fei.** (君宠益娇态，君怜无是非。). The sovereign's favor (*chong*) intensifies her coquettish posture (*jiao tai*), while his affection (*lian*) abolishes the category of right and wrong (*wu shi fei*). The palace becomes a moral vacuum in which the consort's actions are de-indexed from ethical judgment. The poem concludes with a brutal enforcement of class apartheid: **Dang shi huan sha ban, mo de tong che gui. Chi xie lin jia zi, xiao pin an ke xi.** (当时浣纱伴，莫得同车归。持谢邻家子，效颦安可希。). The former washing companions are forbidden to "return in the same carriage" (*tong che gui*), a vehicular segregation that literalizes the irreversibility of class extraction. The final address to the "neighbor's daughter" (*lin jia zi*) who "imitates the frown" (*xiao pin*)—the Dong Shi myth—declares that such mimesis is "not to be hoped for" (*an ke xi*). The old-style verse thus completes its architectural arc: from the market axiom of beauty, through the temporal compression of class mutation, past the scarcity illusion and the liquidation of autonomy, into the final prohibition against lower-class mimicry. The poem stands as the definitive Tang diagnosis of beauty as a structural trap that promises elevation while delivering total alienation.
+#### Lines 11–14: Former Companions Left Behind and the Futility of Imitating Her Frown
+
+The closing four lines widen the contrast between those lifted by fortune and those left behind: *dang shi huan sha ban, mo de tong che gui. chi xie lin jia zi, xiao pin an ke xi.* (当时浣纱伴，莫得同车归。持谢邻家子，效颦安可希。) — "The companions who once washed silk beside her can no longer ride home in the same carriage. Let me send word to the girl next door: how can you hope to match her by imitating her frown?" Alluding to the famous *Zhuangzi* parable of Dong Shi (*xiao pin*, 效颦, the neighbor girl who mimicked Xi Shi's knitted brow only to frighten away the villagers), Wang Wei concludes with wry realism that external imitation cannot manufacture grace or destiny.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner translates the geographical contrast of Yue and Wu smoothly as "by a southern lake" and "in a palace of the north," captures the political warning of *jun lian wu shi fei* ("Blinding him away from wisdom"), and renders the *Zhuangzi* allusion *xiao pin* clearly as "By pursing their brows could copy her beauty."

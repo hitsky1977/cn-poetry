@@ -1,15 +1,16 @@
 ---
 title: "Song of Sunrise and Sunset"
-title_zh: "日出行 / 日出入行"
+title_zh: "日出行"
 poet: "li-bai"
 dynasty: "tang"
 aliases:
-  - "/libai-poetry/sunrise-sunset-song.html"
+- "/libai-poetry/sunrise-sunset-song.html"
 image: "https://static.cn-poetry.com/sunrise-sunset-song.webp"
+form: "Yuefu"
 english: |
   From the east the sun comes around;
   It seems to rise from underground.
-  Crossing the sky,it sinks in the sea of the west.
+  Crossing the sky, it sinks in the sea of the west.
   Where could the six dragons driving it take their rest?
   It never changes from beginning to end.
   Man is not a spirit,
@@ -17,7 +18,7 @@ english: |
   As a dear friend?
   Grass will not for its growth thank the spring breeze;
   Leaves won't complain of autumn when fallen from trees.
-  Who could drive summer and winter,autumn and spring?
+  Who could drive summer and winter, autumn and spring?
   Nature rules over rise and fall of everything.
   O Driver of the Sun,
   What on the boundless waves have you done?
@@ -46,33 +47,34 @@ chinese_traditional: |
   逆道違天，矯誣實多。
   吾將囊括大塊，浩然與溟涬同科。
 legacy_tags:
-  - "Gushi"
-  - "Sun"
-  - "Myth"
-  - "Nature"
-  - "Daoism"
+- "Daoism"
+- "Nature"
+- "Mythology"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Solar Ontology and the Mythological Deconstruction: Subterranean Origin, Hydrological Cosmology, and the Naturalist Refutation of Divine Agency in Li Bai's "Song of Sunrise and Sunset"
+### Six Dragons, Fallen Charioteers, and Primordial Vapor in Li Bai's "Ri Chu Xing" (日出行)
 
-#### The Subterranean Origin and the Absence of the Dragon Chariot's Garage
+Modeled on the ancient Han *yuefu* ritual hymn *Ri Churu Xing* (日出入行, "Song of the Sun's Rising and Setting")—an alternate title preserved in many editions—Li Bai's *Ri Chu Xing* (日出行) turns an archaic ceremonial ballad into a sweeping Daoist meditation on cosmic inevitability, mortality, and self-sovereignty (*ziran*, 自然). Unlike the Han original's conventional prayer for imperial longevity, Li Bai (701–762) rejects both immortality seekers and mythic attempts to halt time. Cast in free, irregular *yuefu* meter ranging from four-character invocations to nine-character rhetorical questions, the poem moves through three distinct level-tone rhyme shifts: opening on broad, open *hui* (上平十灰) rhymes (*wei*, 隈; *lai*, 来; *zai*, 哉; *huai*, 徊) to trace the sun's endless arc; shifting to crisp *xian* (下平一先) rhymes (*tian*, 天; *ran*, 然) as it affirms the spontaneous cycle of the seasons; and culminating in resonant *ge* (下平五歌) rhymes (*bo*, 波; *ge*, 戈; *duo*, 多; *ke*, 科) as the poet dismisses solar myths and embraces the boundless universe.
 
-Li Bai's *Ri Chu Xing* (日出行)—a High Tang *gushi* that operates as a systematic demolition of Han dynasty solar mythology—opens with a devastating geological reorientation of the celestial body: **Ri chu dong fang wei, si cong di di lai. Li tian you ru hai, liu long suo she an zai zai?** (日出东方隈，似从地底来。历天又入海，六龙所舍安在哉？). The "eastern corner" (*dong fang wei*) is not a horizon but a topographical recess, a geological fold from which the sun appears to be "excavated" from the earth's interior. This subterranean origin destabilizes the entire solar cosmology: the star does not merely rise but is pulled from the mineral depths, its light a byproduct of geological extraction. The traversal "across the sky and into the sea" (*li tian you ru hai*) completes a diurnal circuit that returns the sun to its liquid grave, a hydro-terrestrial loop that mocks the mythological narrative of celestial residence. The "six dragons" (*liu long*)—the celestial team that pulls the solar chariot in Han mythology—are interrogated by the devastating question: "where is their stable?" (*suo she an zai zai*). The garage is missing. The dragons have no depot, no rest station, no architectural proof of their existence. The opening thus establishes a solar phenomenology stripped of its mythological infrastructure: the sun moves, but the movers are unverifiable, and the chariot has no parking place.
+#### Lines 1–6: The Sun's Endless Circuit and Human Mortality
 
-#### The Vitalist Continuum and the Human Exclusion from Perpetual Motion
+The opening section questions ancient solar mythology while confronting the gap between cosmic permanence and human brevity: *ri chu dong fang wei, si cong di di lai. li tian you ru hai, liu long suo she an zai zai. qi shi yu zhong gu bu xi, ren fei yuan qi an de yu zhi jiu pei huai.* (日出东方隈，似从地底来。历天又入海，六龙所舍安在哉。其始与终古不息，人非元气安得与之久裴徊。) — "The sun rises from the eastern corner, seeming to emerge from beneath the earth; crossing the sky, it sinks once more into the sea—where then is the resting lodge of the six dragons? From beginning to end it never pauses through all eternity; mortals are not primordial *qi*, so how could we linger beside it forever?" Alluding to the *Chu Ci* (楚辞) myth of the solar chariot drawn by six dragons (*liu long*, 六龙), Li Bai asks where such mythical beasts could possibly stable at night—exposing the sun's motion as an impersonal, perpetual force that humans, unlike *yuanqi* (元气, the primal cosmic breath), cannot outlast (*jiu pei huai*, 久裴徊, an archaic orthography for *paihuai*, 徘徊).
 
-The second stanza introduces a devastating ontological audit of the human subject's metabolic inadequacy: **Qi shi yu zhong gu bu xi, ren fei yuan qi, an de yu zhi jiu pai huai?** (其始与终古不息，人非元气，安得与之久徘徊？). The "beginning and end" (*qi shi yu zhong*) that "from antiquity never rests" (*gu bu xi*) establishes a temporal regime of absolute continuity, a mechanical perpetuity that mocks the human incapacity for endurance. The "humans are not primordial vapor" (*ren fei yuan qi*) is the ontological death sentence: the human subject is composed of perishable matter, not the undying *yuanqi* that fuels the solar engine. The "how can they" (*an de*) "long linger and pace with it" (*yu zhi jiu pai huai*) is not a rhetorical question but a biological verdict. The human body lacks the metabolic substrate to synchronize with the solar cycle; we are temporary passengers who must disembark while the sun continues its route. The stanza thus establishes a vitalist hierarchy: the sun operates on cosmic *qi*, and the human operates on borrowed *qi*, and the debt must be paid in death.
+#### Lines 7–10: Grass, Trees, and the Spontaneous Rhythm of the Four Seasons
 
-#### The Vegetal Amorality and the Absence of the Cosmic Driver
+In the middle four lines, Li Bai turns from celestial mechanics to terrestrial nature, articulating a classic Zhuangzian vision of non-purposive transformation: *cao bu xie rong yu chun feng, mu bu yuan luo yu qiu tian. shui hui bian ce qu si yun, wan wu xing xie jie zi ran.* (草不谢荣于春风，木不怨落于秋天。谁挥鞭策驱四运，万物兴歇皆自然。) — "Grass never thanks the spring breeze for its green flourishing, nor do trees resent the autumn sky when their leaves fall. Who wields a whip and goad to drive the four seasons onward? The rise and rest of all ten thousand things happen wholly of themselves." By stripping nature of anthropomorphic gratitude, grievance, or a celestial charioteer cracking a whip over *siyun* (四运, the four seasonal rotations), Li Bai establishes *ziran* (自然, "being so of itself") as the sole law governing growth and decay.
 
-The third stanza delivers the poem's masterful naturalist ethics: **Cao bu xie rong yu chun feng, mu bu yuan luo yu qiu tian. Shui hui bian ce qu si yun? Wan wu xing xie jie zi ran.** (草不谢荣于春风，木不怨落于秋天。谁挥鞭策驱四运？万物兴歇皆自然。). The "grass does not thank" (*cao bu xie*) its "flourishing in the spring wind" (*rong yu chun feng*), and the "trees do not resent" (*mu bu yuan*) their "falling in autumn days" (*luo yu qiu tian*). The vegetal world operates without gratitude or grievance, without the moral accounting that humans impose on the seasons. The grass does not owe the spring a debt, and the trees do not file a complaint against autumn. The "who" (*shui*) that "wields the whip and staff" (*hui bian ce*) to "drive the four seasons" (*qu si yun*) is a rhetorical demolition of teleology: there is no driver, no charioteer, no divine administrator behind the seasonal rotation. The "ten thousand things' rise and rest" (*wan wu xing xie*) are "all natural" (*jie zi ran*), a spontaneous operation that requires no external authorization. The stanza thus establishes a Daoist cosmology in which nature is self-authorizing, and the search for a cosmic driver is a category error.
+#### Lines 11–16: Rebuking Xihe and Duke Luyang for Defying Heaven's Course
 
-#### The Drowning of the Solar Goddess and the Deconstruction of the Heroic Stay
+Next, the poem erupts into dramatic, four-character apostrophes that overturn two famous solar legends: *xi he xi he, ru xi gu mo yu huang yin zhi bo. lu yang he de, zhu jing hui ge. ni dao wei tian, jiao wu shi duo.* (羲和羲和，汝奚汩没于荒淫之波。鲁阳何德，驻景挥戈。逆道违天，矫诬实多。) — "O Xihe, Xihe! Why have you sunk drowned in boundless, turbulent waves? What virtue had Duke Luyang, that he should brandish his halberd to halt the sun's light? Defying the Dao and violating Heaven, such fabrications are full of deceit!" Here Li Bai indicts both Xihe (羲和, the mythical charioteer of the sun, helplessly submerged at sunset in *huangyin zhi bo*, vast waters) and Duke Luyang (鲁阳公, who in the *Huainanzi* supposedly waved his spear to turn back the setting sun during battle), condemning all fantasies of commanding time—an implicit critique of Emperor Xuanzong's late-reign obsession with Daoist alchemists and longevity rituals.
 
-The fourth stanza performs a double demolition of solar mythology: **Xi he! Xi he! Ru xi gu mo yu huang yin zhi bo? Lu yang he de, zhu jing hui ge? Ni dao wei tian, jiao wu shi duo.** (羲和！羲和！汝奚汩没于荒淫之波？鲁阳何德，驻景挥戈？逆道违天，矫诬实多。). The apostrophe "Xi He! Xi He!" is a direct address to the solar goddess, the driver of the sun chariot, and the question "why have you submerged and drowned" (*ru xi gu mo*) in the "vast and dissolute waves" (*huang yin zhi bo*) transforms the mythological figure from a celestial administrator into a hydrological victim. The goddess has drowned in the very waves she was supposed to navigate, her agency dissolved by the ocean she sought to cross. The "Lu Yang" reference—the legendary general who waved his spear at the sun to halt its descent and gain time for battle—is subjected to a devastating ethical audit: "what virtue" (*he de*) did he possess to "stop the light and brandish his spear" (*zhu jing hui ge*)? The answer is none. The act is "against the way, violating heaven" (*ni dao wei tian*), a "forced falsehood" (*jiao wu*) that "is truly manifold" (*shi duo*). The stanza thus exposes both the solar driver and the solar stopper as frauds: the goddess is drowned, and the hero is a criminal against cosmic law.
+#### Lines 17–18: Encompassing the Great Clod and Merging with Primordial Chaos
 
-#### The Cosmic Enclosure and the Identification with Primordial Chaos
+In the towering closing couplet, Li Bai transcends personal mortality not by resisting nature, but by expanding his spirit to match the cosmos itself: *wu jiang nang guo da kuai, hao ran yu ming xing tong ke.* (吾将囊括大块，浩然与溟涬同科。) — "I will gather the whole Great Clod within my embrace, and in vast, effortless freedom become one with primordial chaos." Borrowing *dakuai* (大块, the vast earth/universe) from the *Zhuangzi* and *mingxing* (溟涬, the undifferentiated natural vapor before heaven and earth parted), Li Bai concludes that true immortality lies in dissolving the narrow ego into the boundless flow of the Dao.
 
-The poem achieves its terminal resolution through a devastating gesture of cosmic appropriation and ontological dissolution: **Wu jiang nang guo da kuai, hao ran yu ming xing tong ke.** (吾将囊括大块，浩然与溟涬同科。). The "I will" (*wu jiang*) "encompass and contain" (*nang guo*) the "great clod" (*da kuai*)—the entire terrestrial mass—is a gesture of total cosmic seizure. The poet does not merely observe the sun but claims the earth itself as his domain. The "vast and flowing" (*hao ran*) identification with the "primordial chaos" (*ming xing*) is the ultimate Daoist dissolution of the subject. The *mingxing* is the pre-cosmic soup, the undifferentiated vapor before heaven and earth separated, and to be "of the same class" (*tong ke*) as it is to abandon the human form and merge with the undying substrate. The closing line thus establishes the poet's ultimate response to solar perpetuity: if he cannot outlast the sun as a human, he will outlast it as chaos, as vapor, as the primordial medium that precedes and survives all celestial mechanics. The poem stands as the definitive monument to the High Tang solar deconstruction: the sun rises from the earth, the dragons have no stable, the humans are not vapor, the grass feels no gratitude, the driver has drowned, the hero was a fraud, and the only remaining option is to become the chaos that contains them all.
+### Translation Notes
+
+Rendered in brisk rhymed couplets, this English version reshapes Li Bai's irregular *yuefu* lines into an accessible philosophical poem. It preserves the *Chu Ci* allusion to the "six dragons," renders Xihe simply as "Driver of the Sun" and Duke Luyang as "Herculean Son," and distills the dense Zhuangzian terms *dakuai* (大块) and *mingxing* (溟涬) into the clear closing declaration: "I would embrace the universe / To be one with Nature for better or for worse."

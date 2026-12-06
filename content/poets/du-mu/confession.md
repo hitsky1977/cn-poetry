@@ -4,11 +4,13 @@ title_zh: "遣怀"
 poet: "du-mu"
 dynasty: "tang"
 aliases:
-  - "/dumu-poetry/confession.html"
+- "/dumu-poetry/confession.html"
 image: "https://static.cn-poetry.com/confession.webp"
 form: "7-char Quatrain"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   With my wine-bottle, watching by river and lake
   For a lady so tiny as to dance on my palm,
@@ -18,32 +20,37 @@ chinese_simplified: |
   落魄江湖载酒行，楚腰纤细掌中轻。
   十年一觉扬州梦，赢得青楼薄幸名。
 chinese_traditional: |
-  落魄江南載酒行，楚腰纖細掌中輕。
+  落魄江湖載酒行，楚腰纖細掌中輕。
   十年一覺揚州夢，贏得青樓薄倖名。
 legacy_tags:
-  - "Jueju"
-  - "Regret"
-  - "Memory"
-  - "Yangzhou"
-  - "Irony"
+- "Regret"
+- "Memory"
+- "Irony"
+- "Late Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Drifting Confession: Sensory Economy, Oneiric Temporality, and the Politics of Reputational Irony in Du Mu's "A Confession"
+### Wine Flagons, Slender Waists, and a Ten-Year Dream in Du Mu's "Qian Huai" (遣怀)
 
-#### The Liquid Drift: Bureaucratic Failure and the Alcoholization of Mobility
+Composed in the early 840s after Du Mu (803–852) had passed through roughly a decade of provincial staff appointments across Yangzhou, Xuanzhou, and Huzhou, *Qian Huai* (遣怀)—"Unburdening My Heart" or "A Confession"—looks back with wry, bittersweet clarity on the bohemian excess of his youth in the prosperous southern metropolis of Yangzhou. Cast in four lines of seven-character regulated quatrain (*qi yan jueju*, 七言绝句) in the level-tone opening pattern with first-line rhyme, the poem threads three crisp, resonant level-tone rhymes in the lower-level *geng* (下平八庚) group (*xing*, 行; *qing*, 轻; *ming*, 名) around an unrhymed, abruptly waking third line (*meng*, 梦), allowing the bright, ringing vowels of *xing* and *qing* to collapse into the self-mocking irony of *ming* at the close.
 
-Du Mu’s *Qian Huai* (遣怀) opens with a devastating autobiographical ledger: **Luo po Jiangnan zai jiu xing.** (落魄江南载酒行。). The predicate *luo po* (落魄: fallen, destitute, down-and-out) is not a modest understatement; it is a precise socioeconomic diagnosis. In Tang bureaucratic discourse, *luo po* describes the state of a man who has exhausted his political capital, his familial networks, and his upward mobility. The geographic modifier *Jiangnan* (江南) does not merely locate the scene; it designates a spatial regime of sensory indulgence, a southern counter-space to the northern court’s administrative severity. The verb phrase *zai jiu xing* (载酒行: to travel loaded with wine) transforms alcohol from a beverage into a vehicular apparatus. The poet does not merely drink; he uses wine as the liquid fuel for a drifting existence. The line establishes the poem’s governing materialism: this is a confession not of spiritual failure, but of a specific economic and geographic condition—an official who has been reduced to a mobile consumption unit, wandering the pleasure circuits of the south with wine as his only consistent companion.
+#### Line 1: Down-and-Out Across Rivers and Lakes Carrying Wine
 
-#### The Aesthetic Capital: Corporeal Lightness and the Commodification of the Female Form
+The opening line sets the tone of Bohemian wandering and frustrated ambition: *luo po jiang hu zai jiu xing* (落魄江湖载酒行) — "Down on my luck across rivers and lakes, traveling with flagons of wine." While early editions of Du Mu's collected works (*Fanchuan Wenji*, 樊川文集) preserve the variant *Jiangnan* (江南, south of the Yangtze), the widely anthologized reading *jianghu* (江湖, "rivers and lakes") widens the sense of rootless drift. Alluding wryly to the Han scholar Yang Xiong—whose admirers brought wine (*zai jiu*, 载酒) to his door while he remained poor and neglected at court—Du Mu frames his youthful dissipation as the refuge of a sidelined talent.
 
-The second line performs a precise calibration of the poet’s sensory expenditures: **Chu yao xian xi zhang zhong qing.** (楚腰纤细掌中轻。). The *Chu yao* (楚腰: Chu waist) invokes the ancient aesthetic regime of the Chu kingdom, where female slenderness was cultivated as a political and erotic virtue. The adjective *xian xi* (纤细: slender, fine) operates as a dimensional measurement, reducing the female body to a linear index of desirability. The phrase *zhang zhong qing* (掌中轻: light enough to fit in the palm) directly references the legendary Zhao Feiyan (赵飞燕), the Han dynasty consort so slight she could dance on a palm. Through this allusion, Du Mu reveals the full logic of the *sensory economy*: the female body is not merely admired; it is miniaturized, lightened, and rendered portable. The poet confesses to having been a consumer and connoisseur of this aesthetic capital, treating women as weightless commodities within the pleasure quarter’s transactional topology. The line is not romantic; it is a cold inventory of the sensory inventory available to a man with wine and time.
+#### Line 2: Chu-Slender Waists Light Enough to Dance on a Palm
 
-#### The Oneiric Compression: Temporal Violence and the Dream Structure of Yangzhou
+The second line condenses the sensual allure of Yangzhou's singing houses into a single, dazzling visual image: *chu yao xian xi zhang zhong qing* (楚腰纤细掌中轻) — "Chu-slender waists, delicate and light enough to dance upon a palm." Fusing two classical allusions—King Ling of Chu's celebrated preference for slender waists (*Chuyao*, 楚腰) and the Han empress Zhao Feiyan, reputedly so lithe she could dance on an outstretched palm (*zhang zhong wu*, 掌中舞)—Du Mu captures the intoxicating grace of Yangzhou's entertainers with effortless economy.
 
-The structural pivot of the quatrain delivers the poem’s most famous temporal calculation: **Shi nian yi jue Yangzhou meng.** (十年一觉扬州梦。). The temporal span *shi nian* (十年: ten years) represents the full duration of Du Mu’s Yangzhou posting—a decade of bureaucratic youth dissipated into the city’s pleasure infrastructure. The verb *yi jue* (一觉: one sleep, one awakening) performs a violent compression of this duration into a single nocturnal unit. The ten years are not experienced as progressive time; they are retroactively revealed as a dream, a continuous hallucination from which the poet has only now awakened. The noun *meng* (梦: dream) transforms Yangzhou from a geographic city into a *oneiric topology*—a space where reality and illusion were indistinguishable, where administrative time was suspended in favor of sensory time. This is not mere nostalgia; it is the traumatic recognition that an entire decade of life has been spent in a state of unconsciousness, and the awakening itself is the catastrophe.
+#### Line 3: Waking at Once from a Ten-Year Dream of Yangzhou
 
-#### The Ironic Brand: Self-Commodification and the Politics of the "Fickle" Name
+In the third line (*zhuan*, 转), the poem's pivot snaps shut like an awakening from sleep: *shi nian yi jue yang zhou meng* (十年一觉扬州梦) — "Ten years pass in a single waking from my Yangzhou dream." Although Du Mu's actual service on Niu Sengru's staff in Yangzhou lasted a little over two years (833–835), *shi nian* (十年) encompasses the entire decade of his southern wandering; the Buddhist-tinged phrase *yi jue ... meng* (一觉……梦, "one waking from a dream") compresses years of nightly banquets and youthful illusion into a vanished instant.
 
-The poem’s terminal line delivers its devastating reputational verdict: **Ying de qing lou bo xing ming.** (赢得青楼薄幸名。). The verb *ying de* (赢得: to win, to obtain) is a masterpiece of *reputational irony*. In standard usage, "winning" is a positive acquisition; here, it is a structural trap. The poet has "won" a name (名) within the *qing lou* (青楼: pleasure quarters, brothels)—but the modifier *bo xing* (薄幸: fickle, unfaithful, cold-hearted) transforms this name into a scar. In the Tang entertainment economy, *bo xing* was a specific brand category: the handsome, talented, but ultimately unreliable patron who leaves emotional debts unpaid. Du Mu’s confession is therefore a double-edged irony. On the surface, he admits to being a heartless seducer; structurally, he indicts the system that reduced a capable bureaucrat to nothing more than a branded pleasure-quarter type. The "fickle name" is the only form of immortality available to a man whom the state refused to employ seriously. The poem ends not with repentance, but with the bitter recognition that in a world where political talent is wasted, the only lasting reputation is the one earned in bed.
+#### Line 4: Winning Only a Name for Fickleness in the Blue Houses
+
+The final line (*he*, 合) seals the quatrain with a sting of self-deprecating irony: *ying de qing lou bo xing ming* (赢得青楼薄幸名) — "Winning nothing more than a reputation for fickleness in the blue-painted pleasure houses." By pairing the triumphant verb *ying de* (赢得, "to win" or "to earn") with *bo xing ming* (薄幸名, "a name for heartless inconstancy"), Du Mu mocks both his romantic vanity and his stunted political career—masking deeper regret over unfulfilled statesmanship behind the rueful smile of an aging libertine.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner follows the text reading *jianghu* (江湖, "by river and lake"), unpacks the Zhao Feiyan allusion naturally into "a lady so tiny as to dance on my palm," and translates *qinglou* (青楼) literally as "the Street of Blue Houses," preserving the dry, self-ironic cadence of Du Mu's closing line.
