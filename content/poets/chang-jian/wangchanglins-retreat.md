@@ -1,14 +1,16 @@
 ---
-title: "At Wang Changlin's Retreat"
+title: "At Wang Changling's Retreat"
 title_zh: "宿王昌龄隐居"
 poet: "chang-jian"
 dynasty: "tang"
 aliases:
-  - "/changjian-poems/wangchanglins-retreat.html"
+- "/changjian-poems/wangchanglins-retreat.html"
 image: "https://static.cn-poetry.com/wangchanglins-retreat.webp"
 form: "5-char Ancient"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   Here, beside a clear deep lake,
   You live accompanied by clouds;
@@ -25,32 +27,38 @@ chinese_simplified: |
   余亦谢时去，西山鸾鹤群。
 chinese_traditional: |
   清溪深不測，隱處唯孤雲。
-  鬆際露微月，清光猶爲君。
+  松際露微月，清光猶爲君。
   茅亭宿花影，藥院滋苔紋。
-  餘亦謝時去，西山鸞鶴羣。
+  余亦謝時去，西山鸞鶴群。
 legacy_tags:
-  - "Nature"
-  - "Solitude"
-  - "Reclusion"
-  - "Friendship"
+- "Reclusion"
+- "Nature"
+- "Friendship"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Topography of Absence: Fluvial Enclosures, Materialist Traces, and the Celestial Dedication in Chang Jian's "Staying at Wang Changling's Hermitage"
+### Unfathomable Streams, Pine-Filtered Moonlight, and Daoist Seclusion in Chang Jian's "Su Wang Changling Yin Ju" (宿王昌龄隐居)
 
-#### The Epistemological Boundary: Fluvial Depth and Cloud Isolation
+Composed during the High Tang Kaiyuan era by Chang Jian (c. 708–c. 765), *Su Wang Changling Yin Ju* (宿王昌龄隐居)—"Staying Overnight at Wang Changling's Hermitage"—records a night spent at the mountain retreat of his close friend and fellow *jinshi* graduate of 727, the renowned poet Wang Changling (c. 698–c. 756). Classified as an eight-line five-character ancient verse (*wu yan gu shi*, 五言古诗) rather than a strict regulated poem because its tonal alternations remain unrestrained even while its middle two couplets employ parallel syntax, the poem sustains a single, serene level-tone rhyme across all four even lines in the upper-level *wen* (上平十二文) group (*yun*, 云; *jun*, 君; *wen*, 纹; *qun*, 群), evoking an atmosphere of pure, unhurried detachment.
 
-Chang Jian’s *Su Wang Changling Yin Ju* (宿王昌龄隐居)—a flawless testament to High Tang Dynasty landscape philosophy and the literature of reclusion—opens by drawing an absolute, un-navigable boundary between the secular administrative grid and the hermit's sanctuary: **Qing xi shen bu ce, yin chu wei gu yun.** (清溪深不测，隐处唯孤云。). The "clear creek" (*qing xi*) surrounding the estate is qualified through an infinite physical dimension—it is "deep beyond measurement" (*shen bu ce*). Within a structuralist framework, this hydraulic depth functions as a protective moat, liquidating any casual access by worldly seekers. This terrestrial barrier is instantly mirrored in the sky by a singular atmospheric marker: the "solitary cloud" (*gu yun*) drifting over the dwelling. The cloud acts as a floating architectural flag of Daoist detachment, announcing that the resident has evacuated the socio-political arena to live inside a self-contained cosmic capsule.
+#### First Couplet: Deep Waters and a Solitary Cloud
 
-#### The Celestial Intimacy: Pine-Line Optics and the Private Spotlight
+The opening couplet sketches the remote topography of Wang Changling's retreat in two spare, evocative strokes: *qing xi shen bu ce, yin chu wei gu yun.* (清溪深不测，隐处唯孤云。) — "The clear mountain stream runs deep beyond sounding; where you dwell in seclusion, only a solitary cloud keeps company." Setting the transparent yet unfathomable stream (*qing xi shen bu ce*, 清溪深不测) below against a lone drifting cloud (*gu yun*, 孤云) above, Chang Jian defines the hermitage not by walls or gates, but by natural purity and height—a place separated from worldly clamor by deep water and drifting mist.
 
-The second couplet shifts to a localized optical phenomenon, tracing how the cosmic order actively honors the absent hermit: **Song ji lu wei yue, qing guang you wei jun.** (松际露微月，清光犹为君。). A delicate, sliver crescent moon (*wei yue*) reveals itself precisely along the sharp skeletal boundary of the pine canopy (*song ji*). Crucially, the poet notes that this pristine, cooling moonlight (*qing guang*) functions as a highly targeted, intentional projection—it shines "still exclusively for you" (*you wei jun*). Chang Jian executes a brilliant anthropomorphic inversion. The solar system refuses to act as a blind, indifferent system; instead, it tracks the coordinates of the hermit's home, weaponizing its light into a private, celestial tribute to Wang Changling's sovereign spiritual purity, even in his physical absence.
+#### Second Couplet: Faint Moonlight Through the Pines Shines Still for You
 
-#### Materialist Traces: Haptic Overnighting and Botanical Colonization
+As night settles over the mountain, the second couplet turns to the subtle interplay of light and friendship: *song ji lu wei yue, qing guang you wei jun.* (松际露微月，清光犹为君。) — "Along the edge of the pines appears a faint crescent moon; its clear radiance still shines solely for you." Even though Chang Jian notably repeats the character *qing* (清, "clear") from the opening line—a freedom characteristic of ancient-style verse—the effect feels wholly unforced: filtering delicately through pine needles (*song ji*, 松际), the modest moonlight (*wei yue*, 微月) seems loyal to the hermit's quiet integrity, illuminating the retreat whether its owner is present or away.
 
-The structural pivot of the regulated verse scales down to execute an exquisite, micro-sensory audit of the domestic architecture, tracking the material realities of a temporary overnight stay: **Mao ting xu hua yi, yao yuan zi tai wen.** (茅亭宿花影，药院滋苔纹。). Inside the thatched pavilion (*mao ting*), the poet sleeps not alongside human companions, but is instead wrapped and "overnighted by the sliding shadows of flora" (*xu hua yi*). Outside in the herbal courtyard (*yao yuan*), the soil undergoes an unstoppable botanical colonization, nurturing thick, velvety patterns of emerald moss (*zi tai wen*). Through a material realism lens, these lines demonstrate that when human ambition is evacuated from a domestic space, nature immediately reclaims the architecture. The shadows and the moss function as a gentle, tactile ledger, proving that reclusion is a site of living, breathing organic growth rather than stagnant decay.
+#### Third Couplet: Flower Shadows in the Thatched Pavilion and Moss in the Herb Garden
 
-#### The Existential Yield: Embracing the Vine and the Definitive Step Off the Grid
+The third couplet shifts to close, intimate observation of the hermitage grounds during the poet's overnight stay: *mao ting su hua ying, yao yuan zi tai wen.* (茅亭宿花影，药院滋苔纹。) — "In the thatched pavilion, flower shadows lodge for the night; across the medicinal herb courtyard, dew nourishes patterns of moss." Through compact, resonant verbs—*su* (宿, "to lodge overnight," echoing the poem's title) and *zi* (滋, "to moisten and nourish")—Chang Jian shows human habitation seamlessly absorbed into nature: blossoms cast their shifting silhouettes across the rustic pavilion, while undisturbed stone paths grow rich with emerald moss.
 
-The masterpiece terminates by mounting a definitive personal resolution, converting an objective landscape description into a radical act of self-transformation: **Yi zhi gu shan hao, ying zhu wo luo qun.** (亦知故山好，应逐卧萝群。). Acknowledging the absolute existential supremacy of his "ancestral mountains" (*gu shan hao*), the speaker announces his decision to step off the administrative tracks entirely. The phrase **应逐卧萝群 (ying zhu wo luo qun)** captures a deep somatic yield—he vows to chase after and collapse into the creeping, wild vine clusters (*luo qun*) where the hermits sleep. The vines are treated as a literal green blanket of liberation. The poem stands as an unassailable monument to landscape escapism, demonstrating that the ultimate defense against dynastic disillusionment is found by dissolving the body into the creeping flora of the peaks, converting an isolated hermitage into an eternal temple of sovereign peace.
+#### Final Couplet: Bidding Farewell to the World to Join Phoenixes and Cranes
+
+In the closing couplet, contemplation of his friend's sanctuary inspires the poet's own vow of renunciation: *yu yi xie shi qu, xi shan luan he qun.* (余亦谢时去，西山鸾鹤群。) — "I too shall take leave of this worldly age and depart, to join the flocks of phoenixes and cranes in the western hills." Using *xie shi* (谢时, bidding farewell to contemporary politics and official ambition) and evoking *Xishan* (西山, the western mountains associated with Daoist immortals and lofty recluses) alongside *luan he* (鸾鹤, mythical simurghs and cranes symbolizing transcendent freedom), Chang Jian turns an overnight visit into a shared spiritual manifesto.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain* (where the title originally printed Wang Changling's name without its final *g*). Bynner renders *qing xi* (清溪, "clear stream") as "clear deep lake" and translates *luan he qun* (鸾鹤群) literally as "phoenixes and cranes," preserving the quiet intimacy and serene cadence of Chang Jian's eight lines.

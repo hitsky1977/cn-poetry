@@ -4,11 +4,13 @@ title_zh: "观公孙大娘弟子舞剑器行"
 poet: "du-fu"
 dynasty: "tang"
 aliases:
-  - "/dufu-poetry/dagger-dancing-song.html"
+- "/dufu-poetry/dagger-dancing-song.html"
 image: "https://static.cn-poetry.com/dagger-dancing-song.webp"
 form: "7-char Ancient"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   On the 19th of the Tenth-month in the second year of Dali, I saw, in the house of the Kueifu official Yuante, a girl named Li from Lingying dancing with a dagger. I admired her skill and asked who was her teacher. She named Lady Gongsun. I remembered that in the third year of Kaiyuan at Yancheng, when I was a little boy, I saw Lady Gongsun dance. She was the only one in the Imperial Theatre who could dance with this weapon. Now she is aged and unknown, and even her pupil has passed the heyday of beauty. I wrote this poem to express my wistfulness. The work of Zhang Xu of the Wu district, that great master of grassy writing, was improved by his having been present when Lady Gongsun danced in the Yeh district. From this may be judged the art of Gongsun.
   There lived years ago the beautiful Gongsun,
@@ -53,107 +55,49 @@ chinese_simplified: |
   玳筵急管曲复终，乐极哀来月东出。
   老夫不知其所往，足茧荒山转愁疾。
 chinese_traditional: |
+  大曆二年十月十九日，夔府別駕元持宅見臨潁李十二孃舞劍器，壯其蔚跂。問其所師，曰︰「余公孫大孃弟子也。」開元三載，余尚童稚，記於郾城觀公孫氏舞劍器渾脫。瀏漓頓挫，獨出冠時。自高頭宜春梨園二伎坊內人，洎外供奉，曉是舞者，聖文神武皇帝初，公孫一人而已。玉貌錦衣，況余白首！今茲弟子亦匪盛顏。既辨其由來，知波瀾莫二。撫事慷慨，聊爲《劍器行》。昔者吳人張旭善草書書帖，數嘗於鄴縣見公孫大孃舞西河劍器，自此草書長進，豪蕩感激。即公孫可知矣！
   昔有佳人公孫氏，一舞劍器動四方。
   觀者如山色沮喪，天地爲之久低昂。
-  霍如羿射九日落，矯如羣帝驂龍翔。
-  來如雷霆收震怒，罷如江海凝清光。
+  霍如羿射九日落，矯如群帝驂龍翔。
+  來如雷霆收震怒，罷如江海凝青光。
   絳脣珠袖兩寂寞，晚有弟子傳芬芳。
   臨潁美人在白帝，妙舞此曲神揚揚。
-  與餘問答既有以，感時撫事增惋傷。
+  與余問答既有以，感時撫事增惋傷。
   先帝侍女八千人，公孫劍器初第一。
   五十年間似反掌，風塵澒洞昏王室。
   梨園弟子散如煙，女樂餘姿映寒日。
-  金粟堆南木已拱，瞿唐石城草蕭瑟。
+  金粟堆南木已拱，瞿塘石城草蕭瑟。
   玳筵急管曲復終，樂極哀來月東出。
   老夫不知其所往，足繭荒山轉愁疾。
 legacy_tags:
-  - "Art"
-  - "Tragedy"
-  - "History"
-  - "War"
+- "Dance"
+- "History"
+- "Memory"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### A Dance Remembered Across Half a Century
+### A Sword-Dance Remembered Across Half a Century in Du Fu's "Guan Gongsun Daniang Dizi Wu Jianqi Xing" (观公孙大娘弟子舞剑器行)
 
-#### I. A Memory from the High Tang: The Dance That Moved the Four Quarters
+Composed on the nineteenth day of the tenth lunar month in 767 (*Dali* 2nd year, 大历二年) while Du Fu (712–770) was living in exile in Kuizhou (modern Fengjie, Chongqing), *Guan Gongsun Daniang Dizi Wu Jianqi Xing* (观公孙大娘弟子舞剑器行)—"A Song on Watching a Disciple of Lady Gongsun Dance the *Jianqi*"—is one of the greatest meditations on art, historical memory, and dynastic decline in Chinese literature. As the poet's prose preface records, watching Lady Li the Twelfth from Lingying perform the vigorous *Jianqi* martial dance at a banquet in Kuizhou carried Du Fu back fifty-two years to 715 (*Kaiyuan* 3rd year, 开元三载), when as a young boy in Yancheng (modern Henan) he had seen the peerless court dancer Lady Gongsun perform *Jianqi Huntun* (剑器浑脱), a dazzling art that also inspired the cursive-script calligrapher Zhang Xu (张旭). Structurally, the twenty-six lines of seven-character ancient verse (*qi yan gu shi*, 七言古诗) hinge on a dramatic single rhyme shift: the first fourteen lines sustain open, ringing level-tone rhymes in the lower-level *yang* (下平七阳) group (*fang*, 方; *ang*, 昂; *xiang*, 翔; *guang*, 光; *fang*, 芳; *yang*, 扬; *shang*, 伤) to match the radiant memory of High Tang glory, before snapping abruptly at line 15 into clipped, percussive entering-tone rhymes in *zhi* (入声四质: *yi*, 一; *shi*, 室; *ri*, 日; *se*, 瑟; *chu*, 出; *ji*, 疾) as civil war, royal tombs, and aging close in.
 
-Du Fu wrote *On Watching a Disciple of Lady Gongsun Dance the Sword-Profile* (观公孙大娘弟子舞剑器行) in 767, while living in exile in Kuizhou. The preface explains how it came about: in an official's house he watched a performer called Li Shier-niang dance with a sword, admired her skill, and learned that her teacher had been Lady Gongsun, the dance-master of the Kaiyuan era whom the poet had seen as a small boy in Yancheng. The poem therefore holds two moments at once—the remembered glory of the open reign and the ruined present—joined by a single surviving pupil.
+#### Lines 1–8: The Dance That Moved the Four Quarters and Four Immortal Similes
 
-It opens by calling back that vanished world:
+The verse opens by summoning Lady Gongsun at the zenith of the Kaiyuan reign, measuring her art first by its overwhelming hold on crowd and cosmos: *xi you jia ren gong sun shi, yi wu jian qi dong si fang. guan zhe ru shan se ju sang, tian di wei zhi jiu di ang.* (昔有佳人公孙氏，一舞剑器动四方。观者如山色沮丧，天地为之久低昂。) — "In days of old there lived the fair Lady Gongsun; a single performance of her *Jianqi* dance stirred all four quarters. Spectators packed like mountain ranges paled in awe, and heaven and earth seemed to rise and dip long after her movements." Du Fu then crystallizes her choreography in four celebrated similes: *huo ru yi she jiu ri luo, jiao ru qun di can long xiang. lai ru lei ting shou zhen nu, ba ru jiang hai ning qing guang.* (㸌如羿射九日落，矫如群帝骖龙翔。来如雷霆收震怒，罢如江海凝青光。) — "Flashing like the archer Yi shooting down nine suns from the sky; soaring lithely like assembled deities driving harnessed dragons; advancing like thunderbolts gathering in their wrath; ceasing like rivers and seas congealing into pure emerald light." Moving from blinding speed to absolute stillness, these four lines remain the classical touchstone for describing Chinese kinetic art.
 
-**昔有佳人公孙氏，一舞剑器动四方**
-（xi you jia ren gong sun shi, yi wu jian qi dong si fang）
+#### Lines 9–14: Red Lips Vanished and a Pupil Dancing at White Emperor City
 
-When Lady Gongsun danced, the poem says, the whole realm turned to look. The effect on the crowd is given in equally physical terms:
+From distant brilliance the poem turns back to the autumn banquet hall in Kuizhou, where Lady Gongsun's legacy survives in a single aging disciple: *jiang chun zhu xiu liang ji mo, wan you di zi chuan fen fang. lin ying mei ren zai bai di, miao wu ci qu shen yang yang. yu yu wen da ji you yi, gan shi fu shi zeng wan shang.* (绛唇珠袖两寂寞，晚有弟子传芬芳。临颍美人在白帝，妙舞此曲神扬扬。与余问答既有以，感时抚事增惋伤。) — "Crimson lips and pearl-trimmed sleeves both lie silent now, yet late in life a disciple still transmits her fragrance. This beauty from Lingying, here in White Emperor City, dances the same melody marvelously with lifted spirit. Once she and I had exchanged questions and learned the lineage, reflecting on the times and past events only deepened my sorrow." Here *Baidi* (白帝, White Emperor City overlooking the Qutang Gorge) anchors the exiled poet in the far southwest while conversation bridges half a century.
 
-**观者如山色沮丧，天地为之久低昂**
-（guan zhe ru shan se ju sang, tian di wei zhi jiu di ang）
+#### Lines 15–22: Fifty Years Turned Like a Palm and Trees Grown Thick by the Imperial Tomb
 
-Spectators packed like mountain ridges are struck dumb; heaven and earth seem to rise and fall with her movements. Du Fu does not itemize steps or costume—he measures the dance by its hold on everyone watching and on the space around them.
+Switching to harsh entering-tone rhymes, Du Fu compresses the rise and collapse of the Tang golden age into eight stark lines: *xian di shi nv ba qian ren, gong sun jian qi chu di yi. wu shi nian jian si fan zhang, feng chen hong dong hun wang shi. li yuan di zi san ru yan, nv le yu zi ying han ri. jin su dui nan mu yi gong, qu tang shi cheng cao xiao se.* (先帝侍女八千人，公孙剑器初第一。五十年间似反掌，风尘澒洞昏王室。梨园弟子散如烟，女乐馀姿映寒日。金粟堆南木已拱，瞿塘石城草萧瑟。) — "Among the late Emperor's eight thousand palace ladies, Gongsun's *Jianqi* dance stood first from the start. Fifty years have passed like turning over a palm; swirling dust of war has darkened the royal house. Disciples of the Pear Garden have scattered like smoke; lingering graces of female musicians catch only a chilly winter sun. South of Golden Grain Mound, tomb trees have grown thick enough to clasp with both hands, while by Qutang's stone walls autumn grass rustles bleakly." Contrasting Emperor Xuanzong's *Liyuan* (梨园, the famed Pear Garden conservatory) with the An Lushan Rebellion (*feng chen*, 风尘) and *Jinsu Dui* (金粟堆, Mount Jinsu in Shaanxi, site of Xuanzong's Tailing Mausoleum where planted trees are already an arm-span thick, *mu yi gong*, 木已拱), Du Fu turns personal nostalgia into national elegy.
 
-#### II. Four Images of the Dance: Flash, Flight, Thunder, Still Water
+#### Lines 23–26: Music Ending at the Banquet and Calloused Feet on Wild Hills
 
-The heart of the poem is a sequence of similes that carry the movement from blinding energy to perfect calm:
+In the final four lines, the banquet music stops and leaves the aging poet alone under the rising moon: *dai yan ji guan qu fu zhong, le ji ai lai yue dong chu. lao fu bu zhi qi suo wang, zu jian huang shan zhuan chou ji.* (玳筵急管曲复终，乐极哀来月东出。老夫不知其所往，足茧荒山转愁疾。) — "At the tortoiseshell-inlaid banquet, rapid pipes finish the melody once more; at joy's peak sorrow arrives as the moon rises in the east. An old man, I do not know where my path leads; with calloused feet upon barren hills, I grow ever more weighed down by grief and illness." Echoing the ancient adage *le ji ai lai* (乐极哀来, "when joy reaches its height, sorrow follows"), Du Fu closes not with theatrical despair, but with the quiet, aching weight of an exile whose body is worn out by wandering.
 
-**㸌如羿射九日落，矫如群帝骖龙翔**
-（huo ru yi she jiu ri luo, jiao ru qun di can long xiang）
+### Translation Notes: Witter Bynner
 
-First the blade flashes like the archer Yi bringing down the nine suns, then it soars like gods driving chariots drawn by dragons. The couplet that follows catches the moment the dance stops:
-
-**来如雷霆收震怒，罢如江海凝青光**
-（lai ru lei ting shou zhen nu, ba ru jiang hai ning qing guang）
-
-She comes on like thunder gathering its anger to a close, and when she finishes all is still, like rivers and seas settling into a single cold light. The praise is also praise of a line of teaching: red lips and jewelled sleeves are long gone,
-
-**绛唇珠袖两寂寞，晚有弟子传芬芳**
-（jiang chun zhu xiu liang ji mo, wan you di zi chuan fen fang）
-
-and the one who still carries that old fame is the beauty from Lingying, dancing here at White Emperor City:
-
-**临颍美人在白帝，妙舞此曲神扬扬**
-（lin ying mei ren zai bai di, miao wu ci qu shen yang yang）
-
-#### III. Fifty Years Between: Scattering and the Cold Sun
-
-Their questions and answers revive the reason for memory, and with it grief:
-
-**与余问答既有以，感时抚事增惋伤**
-（yu yu wen da ji you yi, gan shi fu shi zeng wan shang）
-
-Du Fu then sets the lost golden age against the disaster that followed it. Of the old emperor's court he says:
-
-**先帝侍女八千人，公孙剑器初第一**
-（xian di shi nv ba qian ren, gong sun jian qi chu di yi）
-
-and of the years since:
-
-**五十年间似反掌，风尘澒洞昏王室**
-（wu shi nian jian si fan zhang, feng chen hong dong hun wang shi）
-
-Fifty years have turned over like a palm; war and disorder—swirling dust and wind—have darkened the imperial house. The consequence is written on the performers themselves:
-
-**梨园弟子散如烟，女乐馀姿映寒日**
-（li yuan di zi san ru yan, nv le yu zi ying han ri）
-
-The Pear Garden musicians have scattered like smoke, and a few surviving women-musicians only throw their fading grace against a cold winter sun.
-
-#### IV. Old Trees and a Rising Moon: Joy's End in Sorrow
-
-The present closes the circle on death and emptiness. At the late emperor's grave:
-
-**金粟堆南木已拱，瞿塘石城草萧瑟**
-（jin su dui nan mu yi gong, qu tang shi cheng cao xiao se）
-
-the trees over Jinshui mound are now tall enough to clasp in one's arms, while at Qutang's stone walls the grass rustles dry. The song at the banquet must end as all songs do:
-
-**玳筵急管曲复终，乐极哀来月东出**
-（dai yan ji guan qu fu zhong, le ji ai lai yue dong chu）
-
-When the fast pipes fall silent, pleasure reaches its top and sorrow turns up with the moon rising in the east. The poem ends on the poet himself, with nowhere to go:
-
-**老夫不知其所往，足茧荒山转愁疾**
-（lao fu bu zhi qi suo wang, zu jian huang shan zhuan chou ji）
-
-An old man with calloused feet on wild hills, he only grows more wretched as he hurries on. This is the poem's real subject: a single dance remembered across half a century becomes a way of writing the fall of an entire world, and of measuring how little of it is left in one tired body and one surviving pupil.
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner translates both the prose preface and the verse, rendering *Jianqi* (剑器, an ancient martial dance name, though performers sometimes wielded double swords or ribbons) as "dagger," Zhang Xu's *caoshu* (草书, cursive calligraphy) literally as "grassy writing," *Baidi* (白帝, White Emperor City) as "Town of the White God," and *Jinsu Dui* (金粟堆, Xuanzong's mausoleum) as "the Emperor's Golden Tomb," faithfully preserving the sweeping arc from Kaiyuan splendor to Kuizhou twilight.

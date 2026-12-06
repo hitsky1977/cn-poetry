@@ -4,11 +4,13 @@ title_zh: "行经华阴"
 poet: "cui-hao"
 dynasty: "tang"
 aliases:
-  - "/cuihao-poetry/passing-through-huayin.html"
+- "/cuihao-poetry/passing-through-huayin.html"
 image: "https://static.cn-poetry.com/passing-through-huayin.webp"
 form: "7-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
+translation_source: "The Jade Mountain"
 english: |
   Lords of the capital, sharp, unearthly,
   The Great Flower's three points pierce through heaven.
@@ -18,40 +20,45 @@ english: |
   Whence roads and trails lead downward into China.
   ...O pilgrim of fame, O seeker of profit,
   Why not remain here and lengthen your days?
-  -- Poem translator: Kiang Kanghu
 chinese_simplified: |
   岧峣太华俯咸京，天外三峰削不成。
   武帝祠前云欲散，仙人掌上雨初晴。
   河山北枕秦关险，驿路西连汉畤平。
   借问路旁名利客，何如此处学长生？
 chinese_traditional: |
-  岧嶢太華俯鹹京，天外三峯削不成。
+  岧嶢太華俯咸京，天外三峰削不成。
   武帝祠前雲欲散，仙人掌上雨初晴。
-  河山北枕秦關險，驛樹西連漢畤平。
-  借問路傍名利客，無如此處學長生。
+  河山北枕秦關險，驛路西連漢畤平。
+  借問路旁名利客，何如此處學長生？
 legacy_tags:
-  - "Travel"
-  - "Border"
-  - "Philosophy"
-  - "Nature"
+- "Landscape"
+- "Travel"
+- "Daoism"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Geological Overlord: Transcendental Geopolitics, Optical Cleansing, and the Liquidation of Worldly Ambition in Cui Hao's "Passing by Huayin"
+### Sheer Granite Peaks, Clearing Mountain Rains, and Immortal Seclusion in Cui Hao's "Xing Jing Hua Yin" (行经华阴)
 
-#### The Vertical Hegemony: Mount Hua's Sovereignty over the Capital Space
+Composed during the High Tang Kaiyuan or Tianbao era by Cui Hao (c. 704–754)—best known for his celebrated *Yellow Crane Tower* (黄鹤楼)—*Xing Jing Hua Yin* (行经华阴)—"Passing Through Huayin"—captures the awe-inspiring grandeur of Mount Hua (Taihua, 太华), the Sacred Peak of the West, seen from the highway town of Huayin (in modern Shaanxi) along the road linking Luoyang and Chang'an. Cast in eight lines of seven-character regulated verse (*qi yan lü shi*, 七言律诗) in the level-tone opening pattern with first-line rhyme, the poem sustains five resonant level-tone rhymes in the lower-level *geng* (下平八庚) group (*jing*, 京; *cheng*, 成; *qing*, 晴; *ping*, 平; *sheng*, 生), its broad, ringing finals matching the sheer vertical scale of the granite massif.
 
-Cui Hao’s *Hang Jing Hua Yin* (行经华阴)—a high-purity masterpiece of High Tang Dynasty landscape philosophy and political topography—opens by staging an intense vertical domination over the imperial center: **Tiao yao tai hua fu xian jing, tian xian guan xiong shou guo bing.** (迢峣太华俯咸京，天险关雄守国兵。). The towering, skeletal ridges of Mount Hua (*tai hua*) do not merely stand; they execute a deliberate, sweeping action of downward surveillance, physically "overlooking" the sovereign capital of Chang'an (*fu xian jing*). Through a structuralist framework, this establishes a permanent geological hierarchy over human administrative structures. The natural barrier merges with the legendary defenses of Tongguan Pass, where the imperial garrison troops (*shou guo bing*) are transformed into minor mechanical pieces pinned within a massive, divinely fortified landscape. The text immediately humbles human statecraft beneath the absolute physical authority of the mountain.
+#### First Couplet: Towering Mount Hua Overlooking the Imperial Capital
 
-#### The Divine Armor of Statecraft: Cosmic Protection and Institutional Amnesia
+The opening couplet establishes the monumental height and supernatural geometry of Mount Hua in two sweeping strokes: *tiao yao tai hua fu xian jing, tian wai san feng xiao bu cheng.* (岧峣太华俯咸京，天外三峰削不成。) — "Lofty Mount Taihua gazes down upon the imperial capital of Xianjing; beyond the sky its three peaks rise as though no chisel could ever carve them." Using the classical capital name *Xianjing* (咸京, referring to the Qin-Han capital region around Chang'an) and the vivid negation *xiao bu cheng* (削不成, "cannot be hewn by human art"), Cui Hao presents Mount Hua's three famous summits—Lotus (Lianhua), Jade Maiden (Yunü), and Morning Star (Mingxing)—as cosmic monoliths towering above secular power.
 
-The second couplet tracks the integration of mountain worship into the security logistics of the dynasty: **Xi yue zhang shen an she ji, gong gao bu de fu sheng ling.** (西岳仗神安社稷，功高不德抚生灵。). As the "Sacred Peak of the West" (*Xi yue*), Mount Hua functions as the literal cosmic anchor that stabilizes the altars of state and soil (*an she ji*). Cui Hao attributes a profound, non-human agency to the mountain god—its historical labor of protecting the empire’s population (*fu sheng ling*) is executed through the Daoist axiom of **不德 (bu de — acting without asserting virtue or demanding rewards)**. This cosmic humility stands in sharp, quiet contrast to the aggressive vanity of courtly politics, suggesting that the true source of national equilibrium operates entirely outside the noisy, performative economy of imperial honors.
+#### Second Couplet: Parting Clouds at Emperor Wu's Shrine and Fresh Sunlight on the Immortal's Palm
 
-#### The Optical Breakthrough: Cloud Cleansing and the Visionary Bridge
+In the second couplet (*hanlian*, 颔联), syntactic and tonal parallelism brings the mountain's shifting weather and mythic landmarks into sharp focus: *wu di ci qian yun yu san, xian ren zhang shang yu chu qing.* (武帝祠前云欲散，仙人掌上雨初晴。) — "Before Emperor Wu's shrine, mountain clouds begin to disperse; atop the Immortal's Palm, rain has just cleared to sunshine." Pairing *Wudi Ci* (武帝祠, the Jiling Palace built at the foot of Mount Hua by Emperor Wu of Han to pray to mountain deities) with *Xianren Zhang* (仙人掌, the colossal pale granite cliff face resembling a giant open hand, mythically attributed to the river god Juling splitting Mount Hua from Mount Shouyang), Cui Hao animates the peak with fleeting light and historic memory.
 
-The structural pivot of the regulated verse executes a stunning visual and auditory breakthrough, clearing the atmospheric screen to connect the transient traveler with both the court and the cosmos: **Yun kai yuan jian han gong shu, shan jing yao wen ju feng ming.** (云开远见汉宫树，山静遥闻聚凤鸣。). The sudden parting of the mountain clouds (*yun kai*) triggers a high-velocity long-distance optical corridor, allowing the speaker to catch a distant glimpse of the dense trees surrounding the imperial palaces (*han gong shu*). This visual extension is instantly answered by an exquisite acoustic vector—inside the absolute silence of the mountain valleys (*shan jing*), the traveler’s ear intercepts the echoing cry of a nesting phoenix (*feng ming*). The landscape functions as a giant metaphysical amplifier, bridging the material architecture of human power with the mythical, auspicious signs of celestial approval.
+#### Third Couplet: Backing on the Yellow River and Tongguan Pass, Stretching West Toward Han Altars
 
-#### The Existential Pivot: Deconstructing the Highway of Secular Ambition
+The third couplet (*jinglian*, 颈联) widens the lens to survey the strategic military and imperial geography anchoring the Guanzhong heartland: *he shan bei zhen qin guan xian, yi lu xi lian han zhi ping.* (河山北枕秦关险，驿路西连汉畤平。) — "Rivers and mountains pillow northward against the perilous stronghold of Qin Pass; the post road stretches level westward toward the ancient sacrificial altars of Han." Contrasting the natural fortification of the Yellow River, Zhongtiao Mountains, and *Qin Guan* (秦关, Tongguan Pass) to the north with the flat imperial highway (*yi lu*, 驿路—transmitted in some early editions as *yi shu*, 驿树, "post-road trees") running west toward *Han zhi* (汉畤, the sacred altars at Yong where Han emperors offered state sacrifices), the couplet balances rugged strategic defense with imperial order.
 
-The masterpiece terminates by mounting a direct, conversational assault on the travelers navigating the dusty roads below the peaks: **Jie wen lu bang ming li ke, he ru ci di xue chang sheng.** (借问路傍名利客，何如此地学长生。). Turning his gaze toward the "fame-and-profit seekers" (*ming li ke*) scurrying along the highway, the poet delivers a radical existential challenge: "Why not abandon your frantic transit and learn the art of longevity right here?" (*xue chang sheng*). Through a psychoanalytic lens, the highway is exposed as a claustrophobic trap of endless psychological lack and social competition. By positioning Mount Hua as an open, timeless temple of alchemical liberation, Cui Hao liquidates the value of secular careerism. The poem stands as an unassailable monument to transcendental realism, leaving the worldly riders to chase vanishing administrative shadows while the mountain offers an infinite, immovable sanctuary of sovereign peace.
+#### Final Couplet: Questioning Seekers of Fame and Profit Along the Roadside
+
+Having contrasted eternal nature and transient human ambition across the preceding six lines, the closing couplet turns directly to the travelers hurrying along the Chang'an road below: *jie wen lu pang ming li ke, he ru ci chu xue chang sheng?* (借问路旁名利客，何如此处学长生？) — "Allow me to ask you seekers of fame and profit along the roadside: how can that compare with staying right here to learn the Daoist art of longevity?" Recorded in some early anthologies with *wu ru* (无如, "nothing compares to") for *he ru* (何如), Cui Hao's parting question echoes the mountain's reputation as a home of immortals, gently exposing the futility of official striving beneath Mount Hua's timeless peaks.
+
+### Translation Notes: Witter Bynner
+
+This English version is by American poet Witter Bynner (1881–1968), prepared in collaboration with Kiang Kang-hu for their 1929 anthology *The Jade Mountain*. Bynner renders *Taihua* (太华) and *Xianren Zhang* (仙人掌) literally as "the Great Flower" and "the Giant's Palm," while interpreting the opening *fu Xianjing* (俯咸京, "overlooking the capital") loosely as "Lords of the capital" and condensing *Han zhi* (汉畤, Han sacrificial altars) into "downward into China," yet faithfully capturing the poem's crisp progression from mountain majesty to Daoist reflection.
