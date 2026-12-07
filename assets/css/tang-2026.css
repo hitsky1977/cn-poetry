@@ -82,7 +82,8 @@ a:hover {
   font-family: var(--font-serif);
 }
 
-[lang="zh-Hans"] {
+[lang="zh-Hans"],
+[lang="zh-Hant"] {
   font-family: var(--font-zh);
 }
 
@@ -130,9 +131,11 @@ a:hover {
 }
 
 /* ============================================================
-   3. 顶部导航栏 (左 LOGO + 居中主导航 + 右苍岩绿 Wiki)
+   3. 顶部导航栏 (左 LOGO + 居中主导航 + 右苍岩绿 Wiki + 移动端悬浮菜单)
    ============================================================ */
 .site-navbar {
+  position: relative;
+  z-index: 30;
   background-color: #ffffff;
   border-bottom: 1px solid var(--border-light);
   min-height: 4.5rem;
@@ -187,6 +190,37 @@ a:hover {
 
 .site-navbar .navbar-end .tales-wiki-link:hover {
   color: var(--bamboo-dark) !important;
+}
+
+/* 移动端展开菜单改为悬浮层，不挤压下方主体 */
+@media screen and (max-width: 1023px) {
+  .site-navbar > .container {
+    position: static;
+  }
+
+  .site-navbar .navbar-menu.is-active {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    background-color: #ffffff;
+    border-top: 1px solid #eef2ef;
+    border-bottom: 1px solid #e2e8e4;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+    padding: 0.5rem 1.25rem 0.85rem;
+  }
+
+  .site-navbar .navbar-menu.is-active .navbar-item {
+    padding: 0.55rem 0.35rem;
+    font-size: 1rem;
+  }
+
+  .site-navbar .navbar-menu.is-active .navbar-end {
+    border-top: 1px solid #f0f2f0;
+    margin-top: 0.35rem;
+    padding-top: 0.4rem;
+  }
 }
 
 /* ============================================================
@@ -1475,7 +1509,7 @@ a.tag-pill:hover {
 }
 
 /* ============================================================
-   12. 诗人名录页卷首导读 (Poets Directory Header)
+   12. 诗人名录页卷首导读与大家 FAQ 手风琴 (Poets Directory & FAQ)
    ============================================================ */
 .directory-hero-inner {
   margin: 0 auto;
@@ -1509,6 +1543,45 @@ a.tag-pill:hover {
   .directory-manifesto {
     padding: 1.5rem 1.35rem;
   }
+}
+
+.poet-faq-list details {
+  transition: border-color 0.2s ease;
+}
+
+.poet-faq-list details[open] {
+  border-color: #cfd9d1 !important;
+}
+
+.poet-faq-list summary {
+  display: flex;
+  align-items: baseline;
+  list-style: none;
+  user-select: none;
+}
+
+.poet-faq-list summary > span:first-child {
+  flex-shrink: 0;
+}
+
+.poet-faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.poet-faq-list summary::after {
+  content: "+";
+  flex-shrink: 0;
+  margin-left: auto;
+  padding-left: 1rem;
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--bamboo-green);
+  line-height: 1;
+}
+
+.poet-faq-list details[open] summary::after {
+  content: "−";
 }
 
 /* ============================================================
@@ -2051,6 +2124,7 @@ a.tag-pill:hover {
   padding-top: 1rem;
   border-top: 1px dashed #ecefed;
 }
+
 /* 诗节留白与现代诗详情页细节 */
 .verse-stanza {
   margin-bottom: 1.15rem;
@@ -2107,4 +2181,87 @@ a.tag-pill:hover {
 
 .is-mao-collection .sticky-sidebar-card {
   border-left-color: var(--mao-cinnabar);
+}
+
+/* 诗人全集实时筛选框（增强对比度与图标引导） */
+.anthology-filter-wrap {
+  flex: 1 1 260px;
+  max-width: 340px;
+}
+
+.anthology-filter-box {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #ffffff;
+  border: 1.5px solid #b4c3b7;
+  border-radius: 6px;
+  padding: 0.42rem 0.75rem;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.05);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.anthology-filter-box:hover {
+  border-color: var(--bamboo-green);
+}
+
+.anthology-filter-box:focus-within {
+  border-color: var(--bamboo-green);
+  box-shadow: 0 0 0 3px rgba(74, 103, 65, 0.13);
+}
+
+.anthology-filter-icon {
+  flex-shrink: 0;
+  color: var(--bamboo-green);
+}
+
+.anthology-filter-input,
+.anthology-filter-input:focus,
+.anthology-filter-input:focus-visible {
+  flex: 1;
+  min-width: 0;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  color: var(--ink-dark);
+}
+
+.anthology-filter-input::placeholder {
+  color: #6f7e75;
+}
+
+.anthology-filter-input::-webkit-search-cancel-button,
+.anthology-filter-input::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.anthology-filter-clear {
+  flex-shrink: 0;
+  border: none;
+  background: #eef2ef;
+  color: var(--ink-muted);
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  font-size: 0.95rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.anthology-filter-clear[hidden] {
+  display: none;
+}
+
+.anthology-filter-clear:hover {
+  background-color: var(--bamboo-green);
+  color: #ffffff;
 }

@@ -34,12 +34,28 @@
 
 <script>
 document.addEventListener('DOMContentLoaded', () => {
+  const navbar = document.querySelector('.site-navbar');
   const burger = document.querySelector('.navbar-burger');
   const menu = document.getElementById('mainNavbarMenu');
+
   if (burger && menu) {
-    burger.addEventListener('click', () => {
-      burger.classList.toggle('is-active');
-      menu.classList.toggle('is-active');
+    const closeMenu = () => {
+      burger.classList.remove('is-active');
+      menu.classList.remove('is-active');
+      burger.setAttribute('aria-expanded', 'false');
+    };
+
+    burger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = burger.classList.toggle('is-active');
+      menu.classList.toggle('is-active', isOpen);
+      burger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    document.addEventListener('click', (e) => {
+      if (menu.classList.contains('is-active') && navbar && !navbar.contains(e.target)) {
+        closeMenu();
+      }
     });
   }
 });
