@@ -1,14 +1,15 @@
 ---
 title: "A Solitary Wildgoose"
-title_zh: "孤雁-其二"
+title_zh: "孤雁 · 其二"
 poet: "cui-tu"
 dynasty: "tang"
 aliases:
-  - "/cuitu-poems/solitary-wildgoose.html"
+- "/cuitu-poems/solitary-wildgoose.html"
 image: "https://static.cn-poetry.com/solitary-wildgoose.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
 english: |
   Line after line has flown back over the border.
   Where are you headed all by yourself?
@@ -29,29 +30,34 @@ chinese_traditional: |
   渚雲低暗度，關月冷相隨。
   未必逢矰繳，孤飛自可疑。
 legacy_tags:
-  - "Wulü"
-  - "Solitude"
-  - "Exile"
-  - "Danger"
-  - "Night"
+- "Solitude"
+- "Exile"
+- "Wandering"
+- "Late Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Avian Thanatopolitics of the Lost Formation: Migratory Annihilation, Hydrometeorological Suspicion, and the Ballistic Paranoia of the Solitary Subject in Cui Tu's "A Solitary Wildgoose"
+### Evening Rain, Cold Moonlight, and the Unease of Solitary Flight in Cui Tu's "Gu Yan · Qi Er" (孤雁·其二)
 
-#### The Dissolved Formation and the Interrogative Ontology of the Straggler
+Composed by Late Tang poet Cui Tu (c. 854–?, *jinshi* 888), who spent much of his life wandering far from his native Jiangnan across Sichuan, Gansu, and the middle Yangtze region during the final decades of the Tang dynasty, *Gu Yan · Qi Er* (孤雁·其二, "A Solitary Wild Goose, No. 2," often anthologized simply as *Gu Yan*, 孤雁) is one of classical Chinese poetry's finest exercises in *yongwu* (咏物, verse on objects) as veiled self-portraiture. Without once mentioning a human traveler, the poet projects the insecurity of life on the road onto a single straggler separated from its migrating flock. Cast in forty characters as a five-character regulated verse (*wuyan lüshi*, 五言律诗) in the oblique-opening, unrhymed-first-line pattern, the poem rhymes lines 2, 4, 6, and 8 on four subdued level-tone (*pingsheng*, 平声) syllables in the upper-level *zhi* (上平四支) group (*zhi*, 之; *chi*, 迟; *sui*, 随; *yi*, 疑), sustaining an intimate, anxious undertone from start to finish.
 
-Cui Tu's *Gu Yan* (孤雁)—a canonical Late Tang *wulü* that transforms the ornithological allegory into a full-scale phenomenology of exile—opens with the catastrophic terminus of the migratory collective: **Ji hang gui sai jin, nian er du he zhi.** (几行归塞尽，念尔独何之。). The "several rows" (*ji hang*) that have "returned to the frontier" (*gui sai*) and "exhausted themselves" (*jin*) are the V-formation of wild geese, the aerodynamic architecture that guarantees survival through collective navigation. Their disappearance is not merely a visual event but a social death: the straggler is expelled from the migratory contract, the biological insurance policy that the flock provides. The poet's "thinking of you" (*nian er*) introduces an apostrophic address to the solitary bird, and the question "alone, where to?" (*du he zhi*) is not a geographical inquiry but an ontological interrogation. The *he zhi* (where to) is the cry of the exile who has lost the coordinates of home, the bureaucrat who has been severed from the administrative network, the soldier who has fallen behind the marching column. The opening couplet thus establishes the poem's governing condition: the subject exists only as a remainder, a statistical anomaly left behind after the collective has completed its migration.
+#### Lines 1–2: Formations Gone Back Beyond the Frontier and One Straggler Left Behind
 
-#### The Hydrometeorological Assault and the Kinetic Paralysis of the Landing
+The opening couplet (*shoulian*, 首联) establishes the contrast between collective order and individual isolation: *ji hang gui sai jin, nian er du he zhi.* (几行归塞尽，念尔独何之。) — "Several formations have already flown back toward the frontier passes until none remain; I think of you—where are you heading all alone?" Watching the orderly V-formations (*ji hang*, 几行) disappear toward *sai* (塞, the northern borderlands), the speaker addresses the lone bird directly as *er* (尔, "you"), turning the question *du he zhi* (独何之, "where do you go alone?") into an expression of shared rootlessness.
 
-The second couplet introduces the sensory and motor catastrophe of the solitary flight: **Mu yu xiang hu shi, han tang yu xia chi.** (暮雨相呼失，寒塘欲下迟。). The "evening rain" (*mu yu*) is not a passive meteorological backdrop but an active acoustic solvent, a hydrometeorological assault that dissolves the "mutual calling" (*xiang hu*) through which the flock maintains its cohesion. The goose has "lost" (*shi*) its companions not through visual separation alone but through the acoustic drowning of their calls in the percussive noise of the rain. The "cold pond" (*han tang*) is the potential landing site, a thermal trap that offers rest but demands vulnerability. The "desiring to descend" (*yu xia*) is countered by the "delay" (*chi*), a kinetic paralysis in which the instinct to land wars with the fear of exposure. The pond is cold because the season is cold, because the rain is cold, and because the absence of companions removes the thermal comfort of the huddle. The couplet thus establishes a body suspended between flight and rest, unable to commit to either state.
+#### Lines 3–4: Calling Out in Evening Rain and Hesitating Above a Cold Pond
 
-#### The Low Cloud and the Cold Moon: The Atmospheric and Celestial Surveillance of the Frontier
+Celebrated by traditional critics for its psychological delicacy, the chin couplet (*hanlian*, 颔联) traces the bird's confusion and caution at dusk: *mu yu xiang hu shi, han tang yu xia chi.* (暮雨相呼失，寒塘欲下迟。) — "In the evening rain you call out for your companions and lose them; above the cold pond you linger, hesitant to alight." Through *xiang hu shi* (相呼失, calling into the rain only to hear no reply) and *yu xia chi* (欲下迟, wanting to rest yet holding back in fear), Cui Tu captures the instinctual wariness of a creature stripped of the flock's protection.
 
-The third couplet scales the solitary journey into a spatial and thermal regime of absolute hostility: **Zhu yun di an du, guan yue leng xiang sui.** (渚云低暗度，关月冷相随。). The "islet clouds" (*zhu yun*) are low (*di*), a vertical compression of the atmospheric ceiling that reduces the goose's flight corridor to a claustrophobic tunnel. The "darkly crossing" (*an du*) transforms the flight into a covert operation, a movement that must hide itself from the visible sky. The "pass-moon" (*guan yue*)—the moon above the frontier pass—is "cold" (*leng*), a celestial body that provides light without warmth, surveillance without protection. The "mutually accompanying" (*xiang sui*) is bitterly ironic: the moon is the only companion, and its accompaniment is a cold, indifferent tracking that exposes the goose's silhouette to all watchers below. The couplet thus establishes a dual surveillance system: the low clouds compress the horizontal space, and the cold moon illuminates the vertical, leaving the solitary subject nowhere to hide.
+#### Lines 5–6: Low Clouds Drifting Darkly Across Sandbars and a Chill Frontier Moon Following Behind
 
-#### The Ballistic Paranoia and the Self-Suspicion of the Unaffiliated Body
+The neck couplet (*jinglian*, 颈联) widens the nocturnal setting through tightly balanced parallel imagery: *zhu yun di an du, guan yue leng xiang sui.* (渚云低暗度，关月冷相随。) — "Low clouds over the river islets drift darkly past; a cold moon above the frontier pass follows silently behind." Pairing *zhu yun* (渚云, sandbar clouds) with *guan yue* (关月, pass moon) and *di an du* (低暗度, moving low in the dark) with *leng xiang sui* (冷相随, trailing chill and silent), the couplet surrounds the lone bird with damp gloom below and indifferent moonlight above.
 
-The poem achieves its terminal resolution through a devastating psychological twist that internalizes the threat: **Wei bi feng zeng jiao, gu fei zi ke yi.** (未必逢矰缴，孤飞自可疑。). The "not necessarily" (*wei bi*) encountering the "arrow and string" (*zeng jiao*)—the ballistic apparatus of the hunter—introduces a statistical possibility rather than a certainty. The goose may not be shot. But the closing line delivers the poem's crushing verdict: the "solitary flight" (*gu fei*) is "itself suspicious" (*zi ke yi*), a self-generating threat that requires no external hunter. The *ke yi* (suspicious, doubtful, dangerous) is not a description of the environment but a property of the solitary body itself. The goose has become suspicious by the mere fact of flying alone, and the hunter's arrow is merely the external confirmation of a danger that the body already carries within it. The poem stands as the definitive monument to the Late Tang exile's paranoia: the flock has gone, the rain has fallen, the pond is cold, the clouds are low, the moon is cold, and the only remaining certainty is that the solitary body is structurally guilty of its own vulnerability.
+#### Lines 7–8: Not Necessarily Meeting the Fowler's Arrow, Yet Alarmed Simply by Flying Alone
+
+The tail couplet (*weilian*, 尾联) distills the poem's moral and emotional insight into a quiet epigram: *wei bi feng zeng jiao, gu fei zi ke yi.* (未必逢矰缴，孤飞自可疑。) — "You may not necessarily encounter the hunter's corded arrow, yet flying all alone is itself enough to arouse alarm." Referring to *zeng jiao* (矰缴, pronounced *zēng zhuó*—an arrow tethered to a silk cord used for fowling in ancient texts), Cui Tu observes that danger need not take physical form; simply being *gu fei* (孤飞, flying unaccompanied) breeds constant apprehension (*zi ke yi*, 自可疑, both feeling anxious and standing out as vulnerable), a truth familiar to every lone wayfarer in a turbulent age.
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This unrhymed English version is by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954), published in *The Jade Mountain* (1929). Retaining the sympathetic second-person address (*nian er*, 念尔) throughout, the translators render the classical fowling term *zeng jiao* (矰缴) concretely as "in a net or with a shot," and reshape the quiet assertion of the closing line (*gu fei zi ke yi*) into a poignant rhetorical question ("Would it be worse than flying alone?").

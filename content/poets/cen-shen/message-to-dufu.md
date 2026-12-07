@@ -4,11 +4,12 @@ title_zh: "寄左省杜拾遗"
 poet: "cen-shen"
 dynasty: "tang"
 aliases:
-  - "/censhen-poetry/message-to-dufu.html"
+- "/censhen-poetry/message-to-dufu.html"
 image: "https://static.cn-poetry.com/message-to-dufu.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
 english: |
   Together we officials climbed vermilion steps,
   To be parted by the purple walls....
@@ -18,7 +19,6 @@ english: |
   Or blue clouds envy a lilting bird;
   But this reign is of heaven, nothing goes wrong,
   There have been almost no petitions.
-  -- Poem translator: Kiang Kanghu
 chinese_simplified: |
   联步趋丹陛，分曹限紫微。
   晓随天仗入，暮惹御香归。
@@ -30,29 +30,34 @@ chinese_traditional: |
   白髮悲花落，青雲羨鳥飛。
   聖朝無闕事，自覺諫書稀。
 legacy_tags:
-  - "Regulated Verse"
-  - "Court"
-  - "Irony"
-  - "Ambition"
-  - "Friendship"
+- "Court"
+- "Friendship"
+- "Irony"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Kinetic Choreography of Bureaucratic Confinement and the Olfactory Residue of Imperial Power: Ritual Surveillance, Chromatic Senescence, and the Rhetoric of Silent Dissent in Cen Shen's "A Message to Censor Du Fu at His Office in the Left Court"
+### Divided Bureaus, Palace Incense, and Subtle Irony in Cen Shen's "Ji Zuosheng Du Shiyi" (寄左省杜拾遗)
 
-#### The Kinetic Choreography of Bureaucratic Confinement and the Topography of Divided Counsel
+Composed in the spring of 758 CE (the first year of Emperor Suzong's Qianyuan era) in newly recovered Chang'an, *Ji Zuosheng Du Shiyi* (寄左省杜拾遗, "Sent to Left Reminder Du Fu in the Left Chancellery") is addressed to Cen Shen's close friend Du Fu (712–770) during their brief tenure together as palace advisory officials. At the time, Cen Shen (c. 715–770) served as Right Reminder (*You Buque*, 右补阙) in the Secretariat (*Zhongshu Sheng*, 中书省, known as the Right Court, *Yousheng*, 右省, west of Xuanzheng Hall), while Du Fu served as Left Reminder (*Zuo Shiyi*, 左拾遗) in the Chancellery (*Menxia Sheng*, 门下省, the Left Court, *Zuosheng*, 左省, east of the hall). Cast in forty characters as a five-character regulated verse (*wuyan lüshi*, 五言律诗) in the oblique-opening, unrhymed-first-line pattern, the poem rhymes lines 2, 4, 6, and 8 on four delicate level-tone (*pingsheng*, 平声) syllables in the upper-level *wei* (上平五微) group (*wei*, 微; *gui*, 归; *fei*, 飞; *xi*, 稀), moving gracefully from ceremonial splendor to quiet political disillusionment.
 
-Cen Shen's *Ji Zuo Sheng Du Shi Yi* (寄左省杜拾遗)—composed circa 757-758 during the chaotic aftermath of the An Lushan Rebellion, when Cen Shen served as Right Reminder (*You Bu Que*, 右补阙) in the Secretariat (Zhongshu Sheng, 中书省) and Du Fu served as Left Reminder (*Zuo Shi Yi*, 左拾遗) in the Chancellery (Menxia Sheng, 门下省), a period of temporary bureaucratic reintegration when both poets—who had endured the rebellion's devastation—found themselves confined to the ritual machinery of the restored Tang court—opens with a devastating kinetic and topographical inventory of bureaucratic submission: **Lian bu qu dan bi, fen cao xian zi wei.** (联步趋丹陛，分曹限紫微。). The "linked steps" (*lian bu*) that "hurry toward the cinnabar steps" (*qu dan bi*) constitute a kinetic choreography of collective submission: the "hurrying" (*qu*) is not mere walking but a small-stepped gait of ritual deference, a physical grammar that reduces the official body to a synchronized component of the imperial procession. The "cinnabar steps" (*dan bi*) are not merely architectural features but a chromatic topography of absolute power—the red pigment marking the threshold beyond which the bureaucratic body must perform its subordination. The "dividing into bureaus" (*fen cao*) that are "limited by the Purple Microcosm" (*xian zi wei*) is the poem's masterful spatial gesture: the Purple Microcosm (*zi wei*) refers to the polar star constellation that symbolized the emperor's residence, and the "limitation" (*xian*) establishes a regime of architectural segregation. The Secretariat and Chancellery were positioned on opposite sides of the Xuanzheng Hall—the Right Reminder on the west, the Left Reminder on the east—and the "limit" is both a physical barrier and a political partition that prevents the two censors from standing in unified counsel. The opening couplet thus establishes a regime of bureaucratic confinement: the bodies are synchronized in their submission, the steps are chromatically coded by imperial power, and the bureaus are astronomically segregated by the very symbol of the throne they serve.
+#### Lines 1–2: Walking Together Toward the Vermilion Steps, Divided by the Purple Precinct
 
-#### The Temporal Architecture of Ritual Surveillance and the Olfactory Residue of Imperial Power
+The opening couplet (*shoulian*, 首联) sketches the daily court routine that brings the two friends together at dawn only to separate them into opposite wings of the palace: *lian bu qu dan bi, fen cao xian zi wei.* (联步趋丹陛，分曹限紫微。) — "Side by side we hasten up the vermilion palace steps, then part into our separate bureaus divided by the Purple Precinct." Pairing *lian bu* (联步, walking step in step) with *fen cao xian zi wei* (分曹限紫微, separating into distinct offices on either side of the central imperial hall, named after *Ziwei*, the celestial Purple Forbidden Enclosure around Polaris), Cen Shen introduces both camaraderie and institutional distance.
 
-The second couplet delivers a devastating temporal and sensory audit of the official's daily incarceration within the court's ritual cycle: **Xiao sui tian zhang ru, mu re yu xiang gui.** (晓随天仗入，暮惹御香归。). The "dawn following the celestial guard" (*xiao sui tian zhang ru*) is a temporal architecture of surveillance: the official's day begins not with personal agency but with the insertion of his body into the imperial procession, the "celestial guard" (*tian zhang*)—the emperor's ceremonial weaponry—serving as both protection and threat, a martial frame that compels the official's presence. The "evening attracting the imperial fragrance" (*mu re yu xiang gui*) is the poem's masterful olfactory pathology: the "attracting" (*re*) implies not deliberate contact but accidental contamination, the official's clothing and skin absorbing the incense burned in the imperial hall as a passive residue of his day's imprisonment. The "returning" (*gui*) at evening is not a homecoming but an evacuation, the body leaving the court carrying only the olfactory trace of its subordination. The "dawn" (*xiao*) and "evening" (*mu*) establish a regime of diurnal repetition: the official enters with the guard, exits with the fragrance, and the entire day has produced no counsel, no policy, no governance—only the sensory residue of ritual attendance. The couplet thus establishes a regime of temporal surveillance: the day is measured by imperial processions, the body is marked by incense rather than achievement, and the return home is merely the transfer of olfactory subordination from the palace to the domestic sphere.
+#### Lines 3–4: Entering at Dawn Behind the Imperial Guard, Returning at Dusk Scented with Court Incense
 
-#### The Chromatic Pathology of Senescence and the Aerodynamic Envy of Avian Escape
+Celebrated by traditional critics for its understated elegance, the chin couplet (*hanlian*, 颔联) distills an entire day of attendance at court into two sensory moments: *xiao sui tian zhang ru, mu re yu xiang gui.* (晓随天仗入，暮惹御香归。) — "At dawn we enter in the train of the imperial ceremonial guard; at dusk we return home with palace incense clinging to our robes." Beneath the outward dignity of *tian zhang* (天仗, the emperor's honor guard) and *yu xiang* (御香, incense burned inside the throne hall), the verb *re* (惹, catching or picking up fragrance in passing) hints that their long hours in court yield little beyond ceremonial attendance.
 
-The third couplet abandons the ritual description and plunges into the poet's somatic and chromatic crisis: **Bai fa bei hua luo, qing yun xian niao fei.** (白发悲花落，青云羡鸟飞。). The "white hair grieving the flower's fall" (*bai fa bei hua luo*) is a chromatic pathology of senescence: the white of the hair and the falling of the flowers are chromatically and structurally homologous—both represent the terminal phase of biological and botanical cycles, and the "grieving" (*bei*) is not merely emotional but a chromatic mourning for the loss of color itself. The poet's body has become a white monument to wasted time, and the flowers that fall in the palace courtyard serve as botanical mirrors of his own decay. The "blue clouds envying the bird's flight" (*qing yun xian niao fei*) is the poem's devastating aerodynamic gesture: the "blue clouds" (*qing yun*) are the traditional metaphor for high official advancement, yet the poet does not aspire to them but envies the birds that fly through them. The birds are not symbols of official success but of escape, their flight a trajectory that transcends the very bureaucratic hierarchy the clouds represent. The "envy" (*xian*) is a confession of failed aspiration: the poet who once rode across the Central Asian frontier now envies the simplest avian mobility because his own body is imprisoned by the cinnabar steps and the celestial guard. The couplet thus establishes a regime of chromatic and aerodynamic despair: the hair has whitened in the service of falling flowers, the clouds have become a prison rather than a destination, and the only remaining desire is the flight of birds that owe no allegiance to the Tang court.
+#### Lines 5–6: White Hair Grieving Over Falling Blossoms, High Rank Envying Free-Flying Birds
 
-#### The Paradox of Perfect Governance and the Epistemology of Silent Dissent
+The neck couplet (*jinglian*, 颈联) turns inward through crisp parallel contrast between aging ambition and natural freedom: *bai fa bei hua luo, qing yun xian niao fei.* (白发悲花落，青云羡鸟飞。) — "With graying hair I grieve to see spring blossoms fall; amid the blue clouds of court rank I envy the birds flying free." Juxtaposing *bai fa* (白发, advancing age spent in idle routine) against *qing yun* (青云, a classical metaphor for elevated official standing) and *hua luo* (花落, fading spring) against *niao fei* (鸟飞, unbound flight), Cen Shen confesses that court prestige feels more like confinement than fulfillment.
 
-The poem achieves its terminal resolution through a devastating rhetorical paradox that encodes the entire poem's political logic: **Sheng chao wu que shi, zi jue jian shu xi.** (圣朝无阙事，自觉谏书稀。). The "sacred dynasty without deficient affairs" (*sheng chao wu que shi*) is the poem's masterful exercise in ironic hyperbole: the "sacred" (*sheng*) is a liturgical designation that should command reverence, yet the "without deficient affairs" (*wu que shi*) is an ontological impossibility in the aftermath of the An Lushan Rebellion, when the empire was fractured, the capitals devastated, and the military apparatus in catastrophic disarray. The "deficiency" (*que*) is a technical term of censorial duty—the Reminder and the Supplementary Censor were literally appointed to "remind" the throne of its oversights and to "supplement" its deficiencies—so the assertion that there are no deficiencies is a professional self-annihilation, a declaration that the censor's office has become obsolete. The "self-aware" (*zi jue*) that "memorials of remonstrance are sparse" (*jian shu xi*) is the poem's epistemological climax: the "self-awareness" is not satisfaction but a devastating recognition that the censor has internalized his own impotence, that the silence of remonstrance is not a sign of perfect governance but of perfect repression. The poem thus concludes as a manifesto of silent dissent: the dynasty claims perfection, the censor accepts his own redundancy, and the only remaining action is the poem itself—a covert transmission to a fellow censor across the Purple Microcosm's divide that encodes the truth the court forbids them to speak. The poem stands as the definitive document of the Tang loyalist's bureaucratic imprisonment: the steps are red, the bureaus are divided, the days are measured by incense, the hair has whitened, the birds are envied, and the remonstrance has been reduced to a single poem passed between two censors who know that the dynasty's only deficiency is its refusal to acknowledge its deficiencies.
+#### Lines 7–8: In a Sage Reign Without Omissions, Memorials of Remonstrance Naturally Grow Sparse
+
+The tail couplet (*weilian*, 尾联) closes with a masterstroke of restrained irony aimed directly at the title of Cen Shen's office: *sheng chao wu que shi, zi jue jian shu xi.* (圣朝无阙事，自觉谏书稀。) — "In so sage a reign there are no omissions to mend; naturally I find my memorials of remonstrance growing rare." Since a *buque* (补阙, literally "rectifier of omissions") was appointed specifically to point out imperial oversights, declaring *sheng chao wu que shi* (圣朝无阙事, "the sacred dynasty has no omissions") amid the unresolved turmoil following the An Lushan Rebellion politely masks frustration over a court increasingly unreceptive to candid counsel.
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This unrhymed English version is by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954), published in *The Jade Mountain* (1929). Using clean, conversational phrasing, the translators render *danbi* (丹陛) as "vermilion steps" and *ziwei* (紫微) as "the purple walls," preserve the parallel contrast of "Grey heads" (*baifa*, 白发) and "blue clouds" (*qingyun*, 青云), and convey the dry irony of the final couplet without heavy-handed commentary ("But this reign is of heaven, nothing goes wrong, / There have been almost no petitions.").
