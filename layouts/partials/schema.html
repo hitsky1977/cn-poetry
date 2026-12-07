@@ -112,25 +112,44 @@
   {{- end -}}
   {{- $graph = $graph | append $poemNode -}}
 
-{{- /* 4B. 单个诗人主页 -> Person */ -}}
+{{- /* 4B. 单个诗人主页 -> ProfilePage（内嵌 Person 作为 mainEntity） */ -}}
 {{- else if $isPoetProfile -}}
+  {{- $altNames := slice -}}
+  {{- with .Params.title_zh -}}
+    {{- $altNames = $altNames | append . -}}
+  {{- end -}}
+  {{- with .Params.aka -}}
+    {{- $altNames = $altNames | append . -}}
+  {{- end -}}
+
   {{- $personNode := dict
     "@type" "Person"
     "@id" (printf "%s#person" .Permalink)
     "name" .Title
     "url" .Permalink
-    "mainEntityOfPage" .Permalink
   -}}
-  {{- with .Params.title_zh -}}
-    {{- $personNode = merge $personNode (dict "alternateName" .) -}}
+  {{- if gt (len $altNames) 0 -}}
+    {{- $personNode = merge $personNode (dict "alternateName" $altNames) -}}
   {{- end -}}
-  {{- with (.Description | default .Params.epithet) -}}
-    {{- $personNode = merge $personNode (dict "description" .) -}}
+  {{- with (.Description | default .Summary | default .Params.epithet) -}}
+    {{- $personNode = merge $personNode (dict "description" (. | plainify | truncate 200)) -}}
   {{- end -}}
   {{- with (.Params.portrait | default .Params.image) -}}
     {{- $personNode = merge $personNode (dict "image" (. | absURL)) -}}
   {{- end -}}
-  {{- $graph = $graph | append $personNode -}}
+
+  {{- $profileNode := dict
+    "@type" "ProfilePage"
+    "@id" (printf "%s#profilepage" .Permalink)
+    "url" .Permalink
+    "name" .Title
+    "isPartOf" (dict "@id" $webId)
+    "mainEntity" $personNode
+  -}}
+  {{- if not .Lastmod.IsZero -}}
+    {{- $profileNode = merge $profileNode (dict "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")) -}}
+  {{- end -}}
+  {{- $graph = $graph | append $profileNode -}}
 
 {{- /* 4C. 诗人总名录 / 意象专题 / 朝代列表 -> CollectionPage */ -}}
 {{- else if not .IsHome -}}
