@@ -1,58 +1,66 @@
 ---
-title: "A Cicada"
-title_zh: "蝉"
-poet: "li-shangyin"
+title: "On Qiantang Lake in Spring"
+title_zh: "钱塘湖春行"
+poet: "bai-juyi"
 dynasty: "tang"
+index_show: true
 aliases:
-  - "/lishangyin-poetry/a-cicada.html"
-image: "https://static.cn-poetry.com/a-cicada.webp"
-form: "5-char Regulated"
+- "/baijuyi-poems/qiantang-lake-in-spring.html"
+image: "https://static.cn-poetry.com/qiantang-lake-in-spring.webp"
+form: "7-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Xu Yuanchong"
+vibes:
+- "chinese-spring-poems"
 english: |
-  Pure of heart and therefore hungry,
-  All night long you have sung in vain --
-  Oh, this final broken indrawn breath
-  Among the green indifferent trees!
-  Yes, I have gone like a piece of driftwood,
-  I have let my garden fill with weeds....
-  I bless you for your true advice
-  To live as pure a life as yours.
-  Poem translator:Xu Yuan-chong (许渊冲)
+  West of Jia Pavilion and north of Lonely Hill,
+  Water brims level with the bank and clouds hang low.
+  Disputing for sunny trees, early orioles trill;
+  Pecking vernal mud in, young swallows come and go.
+  A riot of blooms begins to dazzle the eye;
+  Amid short grass the horse hoofs can barely be seen.
+  I love best the east of the lake under the sky;
+  The bank paved with white sand is shaded by willows green.
 chinese_simplified: |
-  本以高难饱，徒劳恨费声。
-  五更疏欲断，一树碧无情。
-  薄宦梗犹泛，故园芜已平。
-  烦君最相警，我亦举家清。
+  孤山寺北贾亭西，水面初平云脚低。
+  几处早莺争暖树，谁家新燕啄春泥。
+  乱花渐欲迷人眼，浅草才能没马蹄。
+  最爱湖东行不足，绿杨阴里白沙堤。
 chinese_traditional: |
-  本以高難飽，徒勞恨費聲。
-  五更疏欲斷，一樹碧無情。
-  薄宦梗猶泛，故園蕪已平。
-  煩君最相警，我亦舉家清。
+  孤山寺北賈亭西，水面初平雲腳低。
+  幾處早鶯爭暖樹，誰家新燕啄春泥。
+  亂花漸欲迷人眼，淺草才能沒馬蹄。
+  最愛湖東行不足，綠楊陰裏白沙堤。
 legacy_tags:
-  - "Wulü"
-  - "Summer"
-  - "Solitude"
-  - "Poverty"
-  - "Bureaucracy"
+- "Spring"
+- "West Lake"
+- "Nature"
+- "Mid-Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Acoustic Economics of Hunger: Arboreal Isolation, Botanical Indifference, and the Mirror of Poverty in Li Shangyin's "A Cicada"
+### Early Orioles, Shallow Grass, and the White Sand Embankment in Bai Juyi's "Qiantang Hu Chun Xing" (钱塘湖春行)
 
-#### The Acoustic Economics: Height as Hunger and the Wasted Expenditure of Sound
+Composed around 823 or 824 CE during Bai Juyi's (772–846) tenure as Prefect of Hangzhou—an appointment famous for his restoration of West Lake's dikes and irrigation channels—*Qiantang Hu Chun Xing* (钱塘湖春行, "A Spring Ride Along Qiantang Lake") traces an unhurried horseback circuit along the northern and eastern shores of the lake (then widely called Qiantang Lake). Rather than describing spring at its lush peak, the poem captures the exact threshold of *zaochun* (早春, early spring), registering subtle signs of seasonal awakening with effortless clarity. Cast in fifty-six characters as a seven-character regulated verse (*qiyan lüshi*, 七言律诗) in the level-opening, rhymed-first-line pattern, it rhymes lines 1, 2, 4, 6, and 8 on five bright level-tone (*pingsheng*, 平声) syllables in the upper-level *qi* (上平八齐) rhyme group (*xi*, 西; *di*, 低; *ni*, 泥; *ti*, 蹄; *di*, 堤), lending a buoyant, walking-pace cadence to the entire itinerary.
 
-Li Shangyin’s *Chan* (蝉) initiates its biological regime with a structural paradox: **Ben yi gao nan bao, tu lao hen fei sheng.** (本以高难饱，徒劳恨费声。). The *ben yi* (本以—originally because, fundamentally taking) introduces a causal logic that is immediately inverted. The cicada occupies the *gao* (高—high, elevated, the upper branches), a position of classical moral prestige in Chinese poetics. Yet this elevation produces not satisfaction but *nan bao* (难饱—difficulty in becoming full, structural hunger). The high branch is a food desert; the moral altitude is a nutritional deficit. The second line delivers the acoustic consequence: *tu lao* (徒劳—in vain, futilely, to no avail) modifies the *hen* (恨—resentment, hatred, grief) that drives the *fei sheng* (费声—to expend sound, to waste voice). The cicada’s song is not merely an expression; it is a consumption, a depletion of the body’s limited energy reserves. The sound is *fei* (wasted, spent, consumed) because it produces no return. There is no audience, no response, no nutritional or social profit. This is the *acoustic economics* of the poem: the cicada sings itself hungrier, and its high moral position is identical to its high metabolic cost. The poet, who will later identify himself with the insect, has already established the terms of the analogy: to be elevated is to be hungry, and to speak is to waste what little remains.
+#### Lines 1–2: North of Gushan Temple and West of Jia Pavilion, Where High Water Meets Low Clouds
 
-#### The Acoustic Decay and the Chromatic Indifference: The Tree as Green Wall
+The opening couplet (*shoulian*, 首联) anchors the ride in specific Hangzhou landmarks while setting the lake's early-spring horizon: *Gu shan si bei Jia ting xi, shui mian chu ping yun jiao di.* (孤山寺北贾亭西，水面初平云脚低。) — "North of Gushan Temple and west of Jia Pavilion, the lake's surface has just risen level with its banks, and trailing clouds hang low." Setting out from the northern side of Solitary Hill (*Gushan*, 孤山) and passing west of *Jia Ting* (贾亭, a lakeside pavilion built by earlier Hangzhou Prefect Jia Quan), the rider looks across a basin freshly filled by spring rains and hill runoff (*shui mian chu ping*, 水面初平), where low-hanging mist and rain clouds (*yun jiao di*, 云脚低) seem to touch the water's edge.
 
-The second couplet performs the poem’s most devastating sensory reduction: **Wu geng shu yu duan, yi shu bi wu qing.** (五更疏欲断，一树碧无情。). The *wu geng* (五更—the fifth watch, the hour before dawn, the terminal phase of the night) is the temporal coordinate of exhaustion. The cicada’s sound, already a wasteful expenditure, now enters its terminal phase: *shu yu duan* (疏欲断—sparse, about to break, thinning toward silence). The acoustic density is diminishing; the song is not merely ending but *breaking*, as if the sound itself were a physical filament that has been stretched to its tensile limit. The second line delivers the visual verdict: *yi shu bi* (一树碧—one tree of green, the entire canopy of jade color) is the chromatic environment, and *wu qing* (无情—without feeling, heartless, indifferent) is its moral judgment. The tree is not cruel; it is simply *bi* (green), and the green is a color that has no acoustic receptor, no capacity to hear or respond. The tree is a *green wall*, a vegetal surface that absorbs the cicada’s sound without echo. The cicada’s tragedy is not that it is hated but that it is ignored by the very environment that sustains it. The tree feeds the insect but refuses to listen to it, and this botanical indifference is the poem’s most precise definition of solitude.
+#### Lines 3–4: Early Orioles Vying for Sunlit Trees and Newly Arrived Swallows Pecking Spring Mud
 
-#### The Bureaucratic Drift: The Peachwood Figure and the Erased Homestead
+Celebrated for its vivid observation, the chin couplet (*hanlian*, 颔联) captures spring's arrival through small, scattered bursts of avian activity: *ji chu zao ying zheng nuan shu, shei jia xin yan zhuo chun ni.* (几处早莺争暖树，谁家新燕啄春泥。) — "In a few spots early orioles vie for sun-warmed trees; at whose eaves do newly returned swallows peck at damp spring mud?" Every modifier underscores how early the season still is: the orioles are *zao ying* (早莺, early arrivals) jostling for *nuan shu* (暖树, sunny branches still scarce in cool air) in only *ji chu* (几处, "a few places"), while *xin yan* (新燕, newly migrated swallows) gather soft mud (*zhuo chun ni*, 啄春泥) to build nests under *shei jia* (谁家, "whose house?"), inviting the rider's curious, affectionate glance.
 
-The third couplet detonates the human allegory: **Bo huan geng you fan, gu yuan wu yi ping.** (薄宦梗犹泛，故园芜已平。). The *bo huan* (薄宦—meager office, thin bureaucratic rank, the low-level official) is the poet’s self-designation, and the *geng* (梗—stem, branch, the peachwood figure from the Zhuangzi fable) is the metaphorical vehicle. The allusion refers to the story of the peachwood figure (桃梗) that is floated across the river: a rootless object, carried by currents, without agency or destination. The *you fan* (犹泛—still floating, continuing to drift) describes the permanent condition of the minor official, who is tossed between postings by the administrative currents of the Tang state. The second line delivers the domestic catastrophe: *gu yuan* (故园—old garden, native estate, the homestead) is the spatial correlate of identity, and *wu yi ping* (芜已平—weeds have already leveled it, overgrowth has erased the boundaries) is the verdict of abandonment. The garden is not merely untended; it has been *leveled* by vegetation, its walls and paths dissolved into a uniform field of green. The poet’s bureaucratic drift has produced a domestic extinction: he floats like the peachwood figure while his home is erased by the entropy he is not present to combat. This is the *bureaucratic drift* as a spatial pathology: the official’s body is moved by the state, and his home is destroyed by the absence that the state has imposed.
+#### Lines 5–6: Wild Blossoms Beginning to Dazzle the Eye and Young Grass Barely Covering a Horse's Hooves
 
-#### The Mirror of Poverty: The Cicada as Alarm and the Household of Clear Emptiness
+The neck couplet (*jinglian*, 颈联) calibrates plant growth directly against the rider's eyes and mount: *luan hua jian yu mi ren yan, qian cao cai neng mo ma ti.* (乱花渐欲迷人眼，浅草才能没马蹄。) — "Scattered wild blossoms are just beginning to dazzle the eye; shallow young grass is only just tall enough to cover a horse's hooves." Through the twin temporal adverbs *jian yu* (渐欲, "gradually starting to") and *cai neng* (才能, "only just able to"), Bai Juyi catches nature mid-transformation—wildflowers (*luan hua*, 乱花) are not yet an unbroken carpet, and fresh turf (*qian cao*, 浅草) has only just risen high enough to brush a horse's hooves (*mo ma ti*, 没马蹄).
 
-The poem’s terminal couplet delivers the devastating identification: **Fan jun zui xiang jing, wo yi ju jia qing.** (烦君最相警，我亦举家清。). The *fan jun* (烦君—troubling you, bothering you, the polite formula that conceals a deeper dependency) addresses the cicada directly, transforming the insect from an observed object into an interlocutor. The *zui xiang jing* (最相警—most mutually alerting, the most reciprocal warning) describes a strange solidarity: the cicada’s sound is an alarm that the poet receives, and the poet’s poverty is an alarm that the cicada echoes. The cicada is not merely a metaphor for the poet; it is a *mirror*, a reflective surface that returns the poet’s own condition in acoustic form. The final line *wo yi ju jia qing* (我亦举家清—I too, my entire household, am clear/pure/empty) is the poem’s most devastating admission. The *ju jia* (举家—the whole family, the entire household) extends the condition beyond the individual to the domestic collective. The *qing* (清—clear, pure, clean, but also empty, destitute, cold) is the final semantic collapse: the poet claims moral purity, but the word simultaneously confesses material emptiness. To be *qing* is to be without surplus, without storage, without the thermal or nutritional reserves that would make survival comfortable. The poet and the cicada share this *qing*: the insect is clear because it is hungry, and the household is clear because it is poor. The poem ends not with a lament but with a declaration of mutual recognition: the cicada has been warning the poet all along, and the poet has finally understood that the warning was not about the insect but about himself. The household is clear because it has been emptied by the same acoustic economics that emptied the cicada: high position, wasted voice, and the green indifference of a world that feeds but does not hear.
+#### Lines 7–8: Lingering Tirelessly East of the Lake Along the Willow-Shaded White Sand Embankment
+
+The tail couplet (*weilian*, 尾联) gathers the entire excursion into a single favorite stretch of shoreline: *zui ai hu dong xing bu zu, lü yang yin li bai sha di.* (最爱湖东行不足，绿杨阴里白沙堤。) — "Most of all I love strolling endlessly along the east side of the lake, beneath the shade of green willows on the White Sand Embankment." Confessing *xing bu zu* (行不足, "never able to walk enough of it"), the poet turns onto *Baisha Di* (白沙堤, the White Sand Embankment running along the eastern shore of West Lake toward Broken Bridge, distinct from the later Su Causeway), closing on a crisp visual pairing of tender green willow shade (*lü yang yin li*, 绿杨阴里) and pale, clean sand.
+
+### Translation Notes: Xu Yuanchong
+
+This rhymed English rendering is by Chinese translator Xu Yuanchong (许渊冲, 1921–2021), published in his *300 Tang Poems* (*Tangshi Sanbai Shou*, 唐诗三百首). Structured as an *ABABCDCD* cross-rhymed octet ("Hill / trill," "low / go," "eye / sky," "seen / green"), Xu's version preserves the exact West Lake landmarks ("Jia Pavilion," "Lonely Hill," "bank paved with white sand") and faithfully reproduces the measured restraint of the middle couplets ("begins to dazzle," "can barely be seen").
