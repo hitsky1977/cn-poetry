@@ -41,7 +41,7 @@
 
     {{/* 2. 朝代头部导读与封面图 */}}
     <header class="columns is-variable is-7 is-vcentered mb-6">
-      <div class="column {{ if .Params.image }}is-9{{ else }}is-12{{ end }}">
+      <div class="column {{ if .Params.image }}is-8{{ else }}is-12{{ end }}">
         <h1 class="title is-2 serif mb-2">
           {{ $displayTitle }}
           {{- with .Params.title_zh -}}
@@ -64,8 +64,8 @@
       </div>
 
       {{- with .Params.image -}}
-      <div class="column is-3 has-text-centered">
-        <figure class="image is-inline-block" style="max-width: 240px;">
+      <div class="column is-4 has-text-centered">
+        <figure class="image is-inline-block">
           <img src="{{ . }}" alt="{{ $displayTitle }}" style="border-radius: 6px; box-shadow: 0 6px 20px rgba(0,0,0,0.08);">
         </figure>
       </div>

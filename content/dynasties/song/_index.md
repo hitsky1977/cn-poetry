@@ -7,7 +7,7 @@ keywords:
   - "Song Poetry in English"
   - "Song Ci"
 description: "A Collection of Classical Chinese Poetry and Ci Lyrics of the Song Dynasty of China in English."
-image: "https://static.cn-poetry.com/songci.webp"
+image: "https://static.cn-poetry.com/img/songci.avif"
 aliases:
   - "/song-poetry/"
 timeline:

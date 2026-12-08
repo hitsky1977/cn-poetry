@@ -9,6 +9,7 @@ keywords:
   - "Chu Ci"
   - "Qu Yuan Poems"
 description: "A Collection of Classical Chinese Poetry from the Pre-Qin Era (c. 11th Century–221 BC), featuring the Book of Songs (Shijing) and the Songs of Chu (Chu Ci) in English."
+image: "https://static.cn-poetry.com/img/pre-qin.avif"
 aliases:
   - "/pre-qin-poetry/"
 timeline:

@@ -3,7 +3,7 @@ title: "Tang Dynasty Poetry: The Golden Age of Chinese Literature"
 title_zh: "唐诗"
 years: "618–907 AD"
 description: "A Collection of Famous Tang Poetry in English Written in China's Tang Dynasty."
-image: "https://static.cn-poetry.com/tangshi.webp"
+image: "https://static.cn-poetry.com/img/tangshi.avif"
 aliases:
   - "/tang-poetry/"
 timeline:
