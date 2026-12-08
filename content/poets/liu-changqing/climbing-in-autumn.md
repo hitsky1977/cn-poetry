@@ -4,11 +4,12 @@ title_zh: "秋日登吴公台上寺远眺"
 poet: "liu-changqing"
 dynasty: "tang"
 aliases:
-  - "/liuchangqing-poetry/climbing-in-autumn.html"
+- "/liuchangqing-poetry/climbing-in-autumn.html"
 image: "https://static.cn-poetry.com/climbing-in-autumn.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
 english: |
   So autumn breaks my homesick heart....
   Few pilgrims venture climbing to a temple so wild,
@@ -23,34 +24,39 @@ chinese_simplified: |
   夕阳依旧垒，寒磬满空林。
   惆怅南朝事，长江独自今。
 chinese_traditional: |
-  古臺搖落後，秋日望鄉心。
-  野寺來人少，雲峯隔水深。
+  古臺搖落後，秋入望鄉心。
+  野寺來人少，雲峰隔水深。
   夕陽依舊壘，寒磬滿空林。
   惆悵南朝事，長江獨至今。
 legacy_tags:
-  - "Lüshi"
-  - "Autumn"
-  - "Nostalgia"
-  - "Ruins"
-  - "Solitude"
+- "Autumn"
+- "Nostalgia"
+- "Historical Ruins"
+- "Mid-Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Archaeology of Autumnal Decay: Vegetal Collapse, Hydraulic Obstruction, and the Sonic Monument of Ruin in Liu Changqing's "Climbing in Autumn for a View From the Temple on the Terrace of General Wu"
+### Setting Sun on Old Ramparts and the Unchanging Yangtze in Liu Changqing's "Qiuri Deng Wugong Taishang Si Yuantiao" (秋日登吴公台上寺远眺)
 
-#### The Vegetal Collapse and the Chromatic Invasion of Homesickness
+Composed by Mid-Tang master Liu Changqing (c. 726–c. 790)—celebrated by contemporaries as the "Great Wall of Five-Character Verse" (*Wuyan Changcheng*, 五言长城)—*Qiuri Deng Wugong Taishang Si Yuantiao* (秋日登吴公台上寺远眺, "Gazing into the Distance in Autumn from the Temple Atop General Wu's Terrace") blends personal homesickness with historical meditation (*huaigu*, 怀古). The site lies northwest of Yangzhou (Jiangsu): originally raised as an earthen fortification by the Liu-Song general Shen Qingzhi in 459 CE and later repaired by the Chen-dynasty general Wu Mingche (吴明彻, 512–578)—from whom the terrace took its name—the elevated ramparts later housed a quiet Buddhist temple (*taishang si*, 台上寺) overlooking the broad Yangtze River. Cast in forty characters as a five-character regulated verse (*wuyan lüshi*, 五言律诗) in the oblique-opening, unrhymed-first-line pattern, the poem rhymes lines 2, 4, 6, and 8 on four level-tone (*pingsheng*, 平声) syllables in the lower-level *qin* (下平十二侵) group (*xin*, 心; *shen*, 深; *lin*, 林; *jin*, 今), whose closed nasal finals lend a subdued, inward-turning cadence to the entire reflection.
 
-Liu Changqing's *Qiu Ri Deng Wu Gong Tai Shang Si Yuan Tiao* (秋日登吴公台上寺远眺)—a canonical Mid-Tang *lüshi* composed at a pivotal historical site—opens with a catastrophic vegetal diagnosis that immediately triggers a psychological invasion: **Gu tai yao luo hou, qiu ru wang xiang xin.** (古台摇落后，秋入望乡心。). The "ancient terrace" (*gu tai*) is the material residue of the Southern Dynasties military engineering, but it is defined not by its stonework but by what has fallen from it: the "shaking and dropping" (*yao luo*) of foliage, a direct intertextual citation of Song Yu's *Jiubian* ("悲哉秋之为气也，萧瑟兮草木摇落而变衰"). This is not mere autumn scenery; it is a literary-historical code that activates the entire tradition of southern Chinese elegiac discourse. The second line performs a devastating syntactic inversion: autumn does not merely surround the poet; it "enters" (*ru*) the "heart that gazes toward home" (*wang xiang xin*). The season is an aggressive, chromatic fluid that infiltrates the cardiac space, dissolving the boundary between external landscape and internal emotion. The terrace is thus a double ruin: an architectural remnant of the Chen dynasty and a vegetal skeleton stripped of its summer integument.
+#### Lines 1–2: Stripped Foliage on the Ancient Terrace and Autumn Entering a Homesick Heart
 
-#### The Hydraulic and Meteorological Fortification: The Absence of Pilgrims and the Density of Distance
+The opening couplet (*shoulian*, 首联) links seasonal decay directly to inward longing: *gu tai yao luo hou, qiu ru wang xiang xin.* (古台摇落后，秋入望乡心。) — "After the ancient terrace has shed its autumn leaves, the chill of the season steals into a homesick heart." Echoing Song Yu's classic autumn elegy *Jiubian* (《九辩》, where trees and grasses "shake and drop their leaves," *yaoluo*, 摇落), Liu Changqing pairs the bare historical monument with the celebrated verb *ru* (入, "enters" or "penetrates"), portraying autumn not merely as surrounding scenery but as a quiet chill seeping straight into the traveler's thoughts of home (*wang xiang xin*, 望乡心).
 
-The second couplet conducts a spatial audit of the temple's isolation through the metrics of human absence and geological obstruction: **Ye si lai ren shao, yun feng ge shui shen.** (野寺来人少，云峰隔水深。). The "wild temple" (*ye si*) is not a religious center but a marginal outpost, and its defining characteristic is the paucity of human traffic (*lai ren shao*). This is not the celebrated solitude of the recluse; it is the structural abandonment of a site that has lost its liturgical and social function. The second line escalates the isolation into a cartographic impossibility: the "cloud peaks" (*yun feng*) and the "deep water" (*shui shen*) collaborate as a dual-layered fortification—meteorological above, hydraulic below—that severs the poet from any navigable route home. The water is not merely deep; it is a separator (*ge*), a liquid wall that transforms the landscape into a prison of aqueous and vaporous density. The couplet establishes that the poet is not merely looking at scenery; he is reading a map of his own captivity.
+#### Lines 3–4: Few Visitors at the Rustic Temple and Cloud-Capped Peaks Across Deep Water
 
-#### The Solar and Acoustic Fossils: Sunset on the Old Fort and the Cold Bell Filling the Empty Forest
+The chin couplet (*hanlian*, 颔联) widens the spatial perspective through balanced parallel phrasing: *ye si lai ren shao, yun feng ge shui shen.* (野寺来人少，云峰隔水深。) — "Few visitors climb to this rustic hilltop temple; cloud-wrapped peaks rise far across the deep river waters." Setting the quiet, rarely visited sanctuary (*ye si lai ren shao*, 野寺来人少) against distant southern hills veiled in mist beyond the wide expanse of the Yangtze (*yun feng ge shui shen*, 云峰隔水深), the couplet heightens the speaker's sense of physical and emotional isolation.
 
-The third couplet introduces two sensory fossils that record the passage of historical time through non-human media: **Xi yang yi jiu lei, han qing man kong lin.** (夕阳依旧垒，寒磬满空林。). The "setting sun" (*xi yang*) "still" (*yi*) illuminates the "old fortification" (*jiu lei*), establishing a temporal paradox: the solar cycle continues its indifferent regularity while the military architecture it lights has been obsolete for centuries. The sun is not a romantic sunset but a forensic lamp, exposing the stonework of a dead empire. The "cold bell" (*han qing*) operates as an acoustic fossil, a metallic voice that "fills" (*man*) the "empty forest" (*kong lin*). The bell is cold not merely in temperature but in emotional frequency; its sound is the only human artifact that persists, and yet it persists as a hollow vibration in a space emptied of worshippers. The forest is not silent; it is saturated with a sonic residue that testifies to a liturgical presence that has already vanished. The couplet transforms the temple into a museum of expired time, where light and sound are the only curators.
+#### Lines 5–6: Lingering Sunset on Worn Ramparts and a Chill Temple Chime Filling Empty Woods
 
-#### The Southern Dynasties and the Hydrological Indifference: Historical Melancholy and the Yangtze's Solo Present
+Celebrated for its sensory restraint, the neck couplet (*jinglian*, 颈联) pairs fading light with solitary sound: *xi yang yi jiu lei, han qing man kong lin.* (夕阳依旧垒，寒磬满空林。) — "The setting sun still lingers over the old earthen ramparts; the chill sound of a temple chime fills the empty woods." Visual warmth clings momentarily to the weathered military earthworks (*xi yang yi jiu lei*, 夕阳依旧垒), while the resonant, crisp ring of the monastic stone or bronze chime (*han qing*, 寒磬) spreads through leaf-bare trees (*man kong lin*, 满空林), capturing the stillness of twilight at a historic ruin.
 
-The poem achieves its terminal resolution through a devastating collision between historical consciousness and geological permanence: **Chou chang nan chao shi, chang jiang du zi jin.** (惆怅南朝事，长江独自今。). The "melancholy" (*chou chang*) is directed not at personal loss but at the entire "Southern Dynasties affair" (*nan chao shi*)—the succession of Chen, Qi, and Liang regimes that once animated this terrace with military and courtly energy. The poet does not narrate these events; he indexes them as a bulk historical datum, a mass of expired politics that weighs upon the present. The closing line delivers one of the most chilling formulations in Tang historical poetry: the "Yangtze River" (*chang jiang*) is "alone" (*du zi*) in reaching "today" (*jin*). The river is the sole survivor of the Southern Dynasties; it has outlasted every general, every emperor, every terrace builder. The word "alone" transforms the river from a scenic waterway into a historical agent, a liquid witness that has absorbed all the blood and ambition of the southern kingdoms and now flows past the poet with absolute indifference. The poem stands as the definitive monument to the archaeology of autumnal ruins: the terrace has shed its leaves, the temple has shed its visitors, the empire has shed its power, and only the river remains, carrying the present away from the past with hydrological relentlessness.
+#### Lines 7–8: Melancholy Over the Southern Dynasties While the Yangtze Flows Alone into the Present
+
+The tail couplet (*weilian*, 尾联) lifts the poem from personal nostalgia to sweeping historical reflection: *chou chang Nan Chao shi, Changjiang du zi jin.* (惆怅南朝事，长江独自今。) — "Saddened by the vanished deeds of the Southern Dynasties, I watch the Yangtze River flow on alone into the present." Contemplating the rise and fall of the short-lived Southern Dynasties (*Nan Chao shi*, 南朝事) that once contended along these banks, Liu Changqing closes with the stark, timeless contrast of *Changjiang du zi jin* (长江独自今)—dynasties and generals pass away, while the great river continues its solitary course unchanged into today.
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This unrhymed English version is by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954), published in *The Jade Mountain* (1929). Condensing the forty-character octet into seven spare free-verse lines (folding the bare autumn terrace of line 1 into "So autumn breaks my homesick heart...."), the translators render the temple's *han qing* (寒磬, chill ritual chime) vividly as "A stone gong shivers," and heighten the dramatic contrast of the closing couplet through an explicit question and answer ("Of the Southern Dynasty, what remains? / Nothing but the great River.").

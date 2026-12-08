@@ -4,11 +4,12 @@ title_zh: "金缕衣"
 poet: "du-qiuniang"
 dynasty: "tang"
 aliases:
-  - "/duqiuniang-poems/gold-threaded-robe.html"
+- "/duqiuniang-poems/gold-threaded-robe.html"
 image: "https://static.cn-poetry.com/gold-threaded-robe.webp"
 form: "Yuefu"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
 english: |
   Covet not a gold-threaded robe,
   Cherish only your young days!
@@ -21,25 +22,26 @@ chinese_traditional: |
   勸君莫惜金縷衣，勸君惜取少年時。
   花開堪折直須折，莫待無花空折枝。
 legacy_tags:
-  - "Jueju"
-  - "Youth"
-  - "Time"
-  - "Wealth"
-  - "Advice"
+- "Youth"
+- "Transience"
+- "Advice"
+- "Mid-Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Material Renunciation: Temporal Capitalism, Floral Action, and the Disaster of Delay in Du Qiuniang's "The Gold-threaded Robe"
+### Gold-Threaded Robes, Opening Blossoms, and the Urgency of Youth in Du Qiuniang's "Jin Lü Yi" (金缕衣)
 
-#### The Temporal Arbitrage: Wealth vs. Time and the Economics of Renunciation
+Attributed to the Mid-Tang poet and singer Du Qiuniang (杜秋娘, fl. early 9th century) of Jinling (modern Nanjing, Jiangsu), *Jin Lü Yi* (金缕衣, "The Gold-Threaded Robe") is one of the most celebrated *carpe diem* lyrics in classical Chinese literature, chosen by the Qing anthologist Sun Zhu to close *Three Hundred Tang Poems* (*Tangshi Sanbai Shou*, 唐诗三百首). According to Late Tang poet Du Mu's biographical ballad *Du Qiu Niang Shi* (《杜秋娘诗》), Du Qiuniang sang this piece at banquets in the household of Li Qi (李锜, d. 807), Military Governor of Zhenhai, before her own dramatic turn of fortune carried her into the imperial palace and later back to Jinling in poverty. Cast in twenty-eight characters as a seven-character *yuefu* quatrain (*qiyan jueju*, 七言绝句) in the oblique-opening, rhymed-first-line pattern, the poem rhymes lines 2 and 4 on level-tone (*pingsheng*, 平声) syllables in the upper-level *zhi* (上平四支) group (*shi*, 时; *zhi*, 枝)—with line 1's *yi* (衣) drawn from the adjacent upper-level *wei* (上平五微) group, a standard Tang license for rhymed opening lines—while harnessing folk-ballad repetition to achieve unmistakable musical momentum.
 
-Du Qiuniang’s *Jin Lü Yi* (金缕衣) initiates its economic regime with a double imperative that performs a radical value inversion: **Quan jun mo xi jin lü yi, quan jun xi xi shao nian shi.** (劝君莫惜金缕衣，劝君须惜少年时。). The reduplicative *quan jun* (劝君—I urge you, I counsel you) establishes a pedagogical authority, a voice that claims the right to instruct. The first imperative is negative: *mo xi* (莫惜—do not cherish, do not spare) the *jin lü yi* (金缕衣—gold-threaded robe, the most luxurious textile garment of the Tang aristocracy). The gold-threaded robe is not merely clothing; it is the ultimate signifier of material wealth, a wearable treasury, a body-covering currency. To renounce it is to perform an economic heresy. Yet the second imperative immediately installs the replacement capital: *xi xi* (须惜—must cherish, must spare) the *shao nian shi* (少年时—youth time, the temporal interval of early life). The poem performs a *temporal arbitrage*: it liquidates the position in material wealth and reinvests everything in temporal capital. The gold-threaded robe is expensive but replaceable; youth is priceless and non-renewable. The poet does not merely advise thrift; she advises a complete portfolio reallocation, a divestment from the tangible and an acquisition of the intangible. The robe is the enemy of youth because the labor required to acquire it consumes the very time it should be traded for.
+#### Lines 1–2: Weighing a Gold-Threaded Robe Against Fleeting Youth
 
-#### The Floral Action: Opportunistic Topology and the Imperative of Immediate Seizure
+The opening couplet delivers a direct, earnest exhortation built on parallel repetition: *quan jun mo xi jin lü yi, quan jun xi qu shao nian shi.* (劝君莫惜金缕衣，劝君惜取少年时。) — "I urge you not to cling to a gold-threaded robe; I urge you to cherish your prime of youth." By repeating *quan jun* (劝君, "I counsel you") at the head of both lines and contrasting *mo xi* (莫惜, "do not begrudge or obsess over") with *xi qu* (惜取, "hold fast to and treasure," where *qu* functions as a Tang vernacular emphatic complement), the speaker sets *jinlü yi* (金缕衣, a sumptuous garment woven with gold thread representing wealth and official rank) against *shaonian shi* (少年时, the irreplaceable years of youth), declaring worldly luxury secondary to living time.
 
-The second couplet transforms the abstract economic argument into a botanical allegory: **Hua kai kan zhe zhi xu zhe.** (花开堪折直须折。). The *hua kai* (花开—flowers open, blossoms bloom) is the moment of maximum aesthetic and reproductive availability, the peak of the floral cycle. The modal *kan zhe* (堪折—may be plucked, are fit to be picked) introduces a window of opportunity, a finite interval in which the flower is both available and valuable. The crucial adverb is *zhi xu* (直须—directly must, immediately ought to, without hesitation). This is not gentle suggestion; it is a command issued in the imperative mode. The *zhi* (directly, straightaway) eliminates the possibility of deliberation, consultation, or delay. The flower is not to be admired, photographed, or philosophically contemplated; it is to be *zhe* (折—to snap, to break, to pluck, to seize by force). The verb is violent and abrupt, a single gesture that terminates the flower's independence and converts it into property. This is the *opportunistic topology* of the poem: the world is a field of perishable assets, and the only rational response is immediate seizure. The flower does not wait for the connoisseur; it waits for no one. The poet transforms the aesthetic appreciation of nature into a manual of aggressive acquisition.
+#### Lines 3–4: Plucking the Flower in Full Bloom Before Only a Bare Branch Remains
 
-#### The Disaster of Delay: Empty Action and the Void of the Missed Opportunity
+In the closing couplet, moral counsel crystallizes into a vivid, proverbial image: *hua kai kan zhe zhi xu zhe, mo dai wu hua kong zhe zhi.* (花开堪折直须折，莫待无花空折枝。) — "When the blossom opens and is ripe for plucking, you must pluck it right away; do not wait until no flowers remain to snap a bare branch in vain." Echoing the character *zhe* (折, "to pluck" or "to snap") four times across two lines, the verse moves swiftly from *hua kai kan zhe* (花开堪折, the brief window when a flower reaches full bloom) and the decisive *zhi xu zhe* (直须折, "pluck it without hesitation") to the cautionary image of *wu hua kong zhe zhi* (无花空折枝, grasping an empty twig after the petals have fallen), elevating a banquet song into a timeless reminder against hesitation and regret.
 
-The poem’s terminal line delivers the catastrophic alternative: **Mo dai wu hua kong zhe zhi.** (莫待无花空折枝。). The prohibitive *mo dai* (莫待—do not wait for, do not await) is the temporal warning, the acknowledgment that delay is the default human tendency. The *wu hua* (无花—without flowers, no flowers) is the post-peak condition, the landscape after the bloom has passed, the body after youth has expired. The terminal phrase *kong zhe zhi* (空折枝—to snap a branch in vain, to break a twig emptily) is the poem’s masterpiece of *void action*. The hand performs the same gesture—<*zhe* (to snap)—but the object has changed from a flower to a bare branch, and the result has changed from acquisition to emptiness. The *kong* (empty, in vain, hollow) is the adverb that transforms the identical physical action into its opposite: the plucking of a flower is fulfillment; the snapping of a bare branch is failure. The branch is not merely flowerless; it is the fossil of the missed opportunity, the skeletal remainder of what was once available. The poem ends with a vision of the aged hand, still reaching, still snapping, but grasping only wood and air. The *disaster of delay* is not a moral failing; it is a structural catastrophe, the inevitable result of a physics in which time flows in one direction and flowers do not bloom twice.
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This unrhymed English version is by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954), published as the closing selection of *The Jade Mountain* (1929). Condensing the repeated address *quan jun* (劝君) into a brisk pair of contrasting imperatives ("Covet not... / Cherish only..."), the translators render *shaonian shi* (少年时) warmly as "your young days," soften the decisive *hua kai kan zhe zhi xu zhe* (花开堪折直须折) into a gentle conditional ("If a bud open, gather it"), and preserve the stark final contrast in "an empty bough" (*kong zhe zhi*, 空折枝).

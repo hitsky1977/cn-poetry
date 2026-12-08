@@ -4,11 +4,12 @@ title_zh: "溪居"
 poet: "liu-zongyuan"
 dynasty: "tang"
 aliases:
-  - "/liuzongyuan-poems/stream-dwelling.html"
+- "/liuzongyuan-poems/stream-dwelling.html"
 image: "https://static.cn-poetry.com/stream-dwelling.webp"
 form: "5-char Ancient"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
 english: |
   I had so long been troubled by official hat and robe
   That I am glad to be an exile here in this wild southland.
@@ -24,34 +25,39 @@ chinese_simplified: |
   晓耕翻露草，夜榜响溪石。
   来往不逢人，长歌楚天碧。
 chinese_traditional: |
-  久爲簪組累，幸此南夷謫。
+  久為簪組束，幸此南夷謫。
   閒依農圃鄰，偶似山林客。
   曉耕翻露草，夜榜響溪石。
   來往不逢人，長歌楚天碧。
 legacy_tags:
-  - "Gushi"
-  - "Exile"
-  - "Irony"
-  - "Solitude"
-  - "Labor"
+- "Exile"
+- "Solitude"
+- "Nature"
+- "Mid-Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Theater of Exilic Ease: Bureaucratic Embodiment, Agrarian Performance, and the Acoustic Void of the Chu Sky in Liu Zongyuan's "Dwelling By a Stream"
+### Irony, Solitude, and the Blue Sky of Chu in Liu Zongyuan's "Xi Ju" (溪居)
 
-#### The Inscribed Body and the Cynical Grace of Banishment
+Composed during his decade-long political banishment (805–815 CE) in Yongzhou (modern Hunan) following the collapse of the Yongzhen Reform, Mid-Tang prose and poetry master Liu Zongyuan's (773–819) *Xi Ju* (溪居, "Dwelling by a Stream") describes his life beside Ran Stream—a waterway he famously renamed Yu Stream (*Yuxi*, 愚溪, "Foolish Stream") after himself. Beneath its surface portrayal of tranquil rural leisure runs a sharp current of bitter irony (*fan'an*, 反案): by calling his humiliating exile a stroke of good fortune, Liu Zongyuan exposes how deeply his political talents had been stifled. Although its middle couplets employ neat grammatical parallelism, the poem is classified as a five-character ancient-style verse (*wuyan gushi*, 五言古诗) because lines 2, 4, 6, and 8 rhyme on clipped entering-tone (*rusheng*, 入声) syllables in the *mo* (入声十一陌) rhyme group (*zhe*, 谪; *ke*, 客; *shi*, 石; *bi*, 碧), giving each couplet an abrupt, echoing closure.
 
-Liu Zongyuan's *Xi Ju* (溪居)—a five-character *gushi composed during his Yongzhou exile—opens with a devastating act of bureaucratic self-recognition masked as gratitude: **Jiu wei zan zu shu, xing ci nan yi zhe.** (久为簪组束，幸此南夷谪。). The "hairpin and ribbon" (*zan zu*) are not merely official regalia; they are the material instruments of bodily inscription, the metallic and textile threads that have "bound" (*shu*) the poet's body for "long" (*jiu*). The verb *shu* (to bind, tie, constrain) transforms the bureaucratic career into a sustained physical torture, an orthopedic imprisonment of the civic body. The second line executes a masterful rhetorical inversion: the poet declares himself "fortunate" (*xing*) to have been "demoted" (*zhe*) to this "southern barbarian" (*nan yi*) territory. This is not sincere gratitude but the most corrosive form of irony—the poet thanks the political machine for releasing him into a punishment that is, by the logic of the line, preferable to the normality of official life. The "southern barbarian" designation is not a neutral toponym but a racialized cartographic slur that the imperial center applied to the Yongzhou frontier; the poet's "fortune" is thus measured in the currency of his own civilizational degradation. The opening couplet establishes the poem's governing tone: a performance of exilic contentment so exaggerated that it exposes the structural violence of the bureaucracy it claims to have escaped.*
+#### Lines 1–2: Released from Official Regalia into Southern Exile
 
-#### The Agrarian Masquerade: Neighborly Proximity and the Occasional Recluse
+The opening couplet sets the poem's paradoxical tone through deliberate understatement: *jiu wei zan zu shu, xing ci nan yi zhe.* (久为簪组束，幸此南夷谪。) — "Long bound by official hairpin and ribbon, I count myself lucky in this banishment to the southern frontier." Using *zanzu* (簪组, the hatpin and silk seal-cord worn by court officials; some editions of *Liu Hedong Ji* read *lei*, 累, "burdened," in place of *shu*, 束, "bound") to symbolize bureaucratic constraint, Liu Zongyuan turns the shock of demotion on its head with the single word *xing* (幸, "fortunate"), feigning gratitude for being cast out to *nan yi* (南夷, the distant southern borderlands).
 
-The second couplet introduces the poet's adopted rural persona through a grammar of hesitation and theatrical distance: **Xian yi nong pu lin, ou si shan lin ke.** (闲依农圃邻，偶似山林客。). The "leisurely" (*xian*) leaning against the "farmers and gardeners" (*nong pu*) is a posture of studied relaxation, a bodily quotation of the recluse's stance. But the critical qualifier is "occasionally resembling" (*ou si*)—the poet does not claim to be a "mountain-forest guest" (*shan lin ke*); he only occasionally resembles one. This is not false modesty but an ontological confession: the agrarian identity is a costume, a temporary resemblance assumed in the interstices of demotion. The "mountain-forest guest" is a stock figure of the High Tang reclusion topos, and Liu Zongyuan's admission that he only "occasionally" occupies this role exposes the gap between literary fantasy and carceral reality. The poet is not farming by choice; he is performing leisure because the political system has stripped him of productive office. The couplet thus deconstructs the very genre of reclusion poetry from within, revealing the exiled official's rustic life as a compulsory masquerade rather than a voluntary retreat.
+#### Lines 3–4: Living Beside Farmers and Seeming a Guest of Mountains and Woods
 
-#### The Tactile and Acoustic Regime of Exilic Labor
+In the second couplet, the speaker describes his rustic surroundings while subtly signaling his distance from a true recluse: *xian yi nong pu lin, ou si shan lin ke.* (闲依农圃邻，偶似山林客。) — "At leisure I live beside farmers and gardeners, looking at times like a guest of the mountains and woods." While *xian yi nong pu lin* (闲依农圃邻) records genuine daily proximity to village neighbors, the qualifying adverb *ou si* (偶似, "occasionally resembling") quietly concedes that his rustic life is an accident of disgrace rather than a freely chosen retreat.
 
-The third couplet shifts from persona to praxis, documenting the sensory textures of the poet's daily survival: **Xiao geng fan lu cao, ye bang xiang xi shi.** (晓耕翻露草，夜榜响溪石。). The "morning plowing" (*xiao geng*) "turns over" (*fan*) the "dew-covered grass" (*lu cao*)—a tactile event in which the moisture of the frontier soil transfers to the poet's hands, marking the shift from ink to earth. The night "boating" (*ye bang*) introduces an acoustic signature: the oar or pole "sounds" (*xiang*) against the "stream stones" (*xi shi*). This is not the romantic soundscape of the recluse; it is the percussive noise of manual labor, the geological resistance of the riverbed asserting itself against the human tool. The couplet establishes a strict diurnal alternation—daytime earth, nighttime water—and a sensory economy in which the exiled body is constantly in contact with the elemental resistance of the Yongzhou landscape. The poet does not contemplate nature; he wrestles with it, and the "sound" of stone against wood is the acoustic record of this struggle.
+#### Lines 5–6: Plowing Dewy Grass at Dawn and Striking Stream Stones by Oar at Night
 
-#### The Absolute Solitude and the Acoustic Monologue Toward the Blue Sky
+The third couplet shifts to concrete physical motion from morning into night: *xiao geng fan lu cao, ye bang xiang xi shi.* (晓耕翻露草，夜榜响溪石。) — "At dawn I plow, turning over dew-wet grass; at night I row my boat, waking echoes off the stream's stones." Pairing the quiet sight of damp soil overturned at daybreak (*fan lu cao*, 翻露草) with the crisp sound of an oar or boat pole (*bang*, 榜) striking submerged rocks in the dark (*xiang xi shi*, 响溪石), Liu Zongyuan captures both the sensory immediacy of Yongzhou's landscape and the restless, solitary energy of a sidelined statesman.
 
-The poem achieves its terminal resolution through a devastating admission of social annihilation and a final, desperate projection of voice into the atmospheric void: **Lai wang bu feng ren, chang ge chu tian bi.** (来往不逢人，长歌楚天碧。). The "coming and going" (*lai wang*) without "encountering people" (*bu feng ren*) is not the celebrated solitude of the Taoist hermit; it is the structural isolation of the political exile, stripped of the literati network that once constituted his social world. The "not encountering" is a negative social fact, an absence of the ritual greetings and bureaucratic exchanges that once structured his days. The closing line transforms this isolation into a sonic event: the "long song" (*chang ge*) is launched toward the "Chu sky" (*chu tian*) in its "blue" (*bi*) vastness. The Chu sky is not a local sky but a historical and cultural sky—the sky of the ancient kingdom that the Tang empire had absorbed and provincialized. The poet's song is thus directed at a vanished political entity, a blue atmospheric graveyard of southern sovereignty. The song has no audience, no echo, and no response; it is absorbed into the color blue, dissolving into the chromatic indifference of the sky. The poem stands as the definitive monument to the exiled official's double consciousness: performing agrarian ease by day, and howling into the blue void of history by night.
+#### Lines 7–8: Coming and Going Alone While Singing Beneath a Clear Chu Sky
+
+The closing couplet strips away the illusion of carefree pastoral contentment in two stark lines: *lai wang bu feng ren, chang ge Chu tian bi.* (来往不逢人，长歌楚天碧。) — "Coming and going I meet no one along the way; I sing a long song beneath the clear blue sky of Chu." Having claimed in line 3 to live beside friendly neighbors, the speaker now admits *lai wang bu feng ren* (来往不逢人)—total intellectual isolation in an unfamiliar province—releasing his pent-up grief in a solitary *changge* (长歌, "drawn-out chant") that vanishes into the vast, indifferent blue sky of ancient Chu (*Chu tian bi*, 楚天碧).
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This unrhymed English version is by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954), published in *The Jade Mountain* (1929). Drawing on the traditional textual variant *lei* (累, "burdened") in line 1 ("troubled by official hat and robe"), the translators render *nan yi* (南夷) vividly as "this wild southland," and freely adapt *ye bang* (夜榜, "rowing or poling a boat by night") as "tie my fisher-boat," while preserving the stark contrast between human absence and the open sky at the close.

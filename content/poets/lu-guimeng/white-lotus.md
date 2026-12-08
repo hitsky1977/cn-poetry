@@ -3,8 +3,10 @@ title: "White Lotus"
 title_zh: "白莲"
 poet: "lu-guimeng"
 dynasty: "tang"
+form: "7-char Quatrain"
+translator: "Xu Yuanchong"
 aliases:
-  - "/lu-guimeng-poems/white-lotus.html"
+- "/lu-guimeng-poems/white-lotus.html"
 image: "https://static.cn-poetry.com/white-lotus.webp"
 english: |
   White lotus blooms are often outweighed by red flowers;
@@ -18,28 +20,26 @@ chinese_traditional: |
   素蘤多蒙別豔欺，此花端合在瑤池。
   無情有恨何人覺，月曉風清欲墮時。
 legacy_tags:
-  - "Late Tang Poetry"
-  - "Seven-Character Quatrain"
-  - "Yongwu Shi"
-  - "Purity and Isolation"
-  - "Imagery: Lotus"
-  - "Imagery: Moonlight"
-  - "Melancholy"
-  - "Exile and Reclusion"
+- "Lotus"
+- "Solitude"
+- "Purity"
+- "Late Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Monochromatic Exile: Aesthetic Defiance, Emotional Inversion, and the Liminal Dawn in Lu Guimeng's "White Lotus"
+### Jade Pools, Unspoken Grief, and Dawn Moonlight in Lu Guimeng's "Bai Lian" (白莲)
 
-#### The Monochromatic Defiance: Rejecting Vulgar Splendor for Celestial Spaces
+Composed by Late Tang poet Lu Guimeng (c. 836–c. 881)—who withdrew to a quiet life among the lakes and reed marshes of Fuli (near modern Suzhou) after failing the imperial examinations—*Bai Lian* (白莲, "White Lotus") is a classic *yongwu* (咏物, verse on objects) quatrain that turns a pale water blossom into an emblem of quiet integrity. Rather than describing leaves, stems, or fragrance directly, the poem captures the flower's temperament and dignity in twenty-eight characters. Cast as a seven-character quatrain (*qiyan jueju*, 七言绝句) in the oblique-opening, rhymed-first-line pattern, it rhymes lines 1, 2, and 4 on three lingering level-tone (*pingsheng*, 平声) syllables in the upper-level *zhi* (上平四支) rhyme group (*qi*, 欺; *chi*, 池; *shi*, 时), giving the verse a measured, elegiac resonance. Traditional editions also preserve well-known textual variants for the first three lines (*su hua*, 素花, for *su wei*, 素蘤; *he xiang yue zhong yi*, 合向月中移, "ought to be moved into the moon," for *duan he zai Yaochi*, 端合在瑶池; and *he ren jian*, 何人见, for *he ren jue*, 何人觉).
 
-Lu Guimeng’s *Bai Lian* (白莲) serves as a supreme artifact of Late Tang **Yongwu Shi** (咏物诗), weaponizing the biological properties of a flower to deliver a fierce critique of courtly opportunism. The poem opens by establishing a structural conflict of color and value: **su hua duo meng bie yan qi, ci hua he xiang yue zhong yi** (素花多蒙别艳欺，此花合向月中移). The "white or plain blossom" (*su hua*) is described as being routinely bullied, outshone, or "outweighed by other flamboyant colors" (*bie yan*)—a direct allegory for the red and pink blossoms of spring. In the political lexicon of the Late Tang, these flamboyant flowers represented the vulgar, unprincipled officials who compromised their integrity to secure rapid administrative promotions. Lu Guimeng, who spent his life as an uncorrupted recluse in the water networks of Suzhou, immediately demands a spatial evacuation. He declares that this compromised white flower "rightfully belongs to be transplanted into the moon" (*yue zhong yi*). By moving the lotus from the muddy, competitive earth to the pristine, cosmic isolation of the lunar palace, the poet frames social marginalization not as a defeat, but as a mandatory ascension into absolute moral purity.
+#### Lines 1–2: Pale Petals Overshadowed by Showier Blooms and Worthy of the Jade Pool
 
-#### The Affective Inversion: The Secret Vitality of "Hen"
+The opening couplet contrasts the white lotus's understated poise with the crowd of brighter flowers around it: *su wei duo meng bie yan qi, ci hua duan he zai Yaochi.* (素蘤多蒙别艳欺，此花端合在瑶池。) — "Pale petals are often outshone by showier blooms; this flower rightly belongs in the mythical Jade Pool." Using *su wei* (素蘤, unadorned white blossoms) to stand for uncompromised character and *bie yan qi* (别艳欺, crowded or overshadowed by garish colors) to suggest worldly rivalry, Lu Guimeng declares that such pure beauty belongs not in an ordinary pond but in *Yaochi* (瑶池, the celestial Jade Pool of the Queen Mother of the West—or, in the variant reading *yue zhong*, 月中, the cold serenity of the Moon Palace).
 
-The internal movement of the quatrain executes a spectacular psychological and linguistic pivot: **wu qing you hen he ren jian** (无情有恨何人见)—"Heartless they seem, but they have deep grief or resentment that no one can perceive." To the casual, superficial observer, the cold white lotus appears entirely detached, stoic, and "heartless" (*wu qing*). Yet, Lu Guimeng diagnoses an unseen, subterranean current of intense emotional trauma—**恨 (hen)**, a profound, lingering existential regret or grief. Through a psychoanalytic reading, this line collapses the boundary between the plant and the displaced intellectual. The poet projects his own psychological survival strategy onto the flower: the defensive shell of aloof indifference worn by the hermit is merely a protective armor designed to conceal a volcanic, uncompensated grief over the decaying dynastic order. The question "who can see it?" transforms the lotus into a private, insular monument of sorrow, locked away from the uninitiated gaze of the world.
+#### Lines 3–4: Quiet Sorrow Beneath Apparent Aloofness as the Dawn Breeze Rises
 
-#### The Moonlight Dissolve: Fragility as the Supreme Romantic Exit
+In the closing couplet, the poet looks past the flower's cool exterior to reveal an inner life observed at daybreak: *wu qing you hen he ren jue, yue xiao feng qing yu duo shi.* (无情有恨何人觉，月晓风清欲堕时。) — "Seeming passionless yet harboring deep sorrow that no one perceives, it trembles on the verge of falling when the moon pales at dawn and a clear breeze blows." Celebrated for the paradox of *wu qing you hen* (无情有恨, outwardly detached yet inwardly sorrowful), line 3 bridges flower and scholar—both wear a calm reserve that conceals quiet grief from careless eyes. Line 4 then suspends the blossom at its purest moment (*yu duo shi*, 欲堕时, poised to shed its petals), framed by fading moonlight (*yue xiao*, 月晓) and crisp morning air (*feng qing*, 风清) rather than slow decay.
 
-The masterpiece achieves its breathtaking, elegiac resolution by capturing the exact moment of physical disintegration under the morning sky: **yue xiao feng qing yu duo shi** (月晓风清欲堕时). The translation localizes this with beautiful fidelity: "See them fall in moonlight when the morning wind blows." The scene is set at the liminal threshold of dawn (*yue xiao*)—the precise, freezing intersection where the moon is fading and the clear morning wind (*feng qing*) begins to sweep across the lake. The lotus is caught at its absolute limit—**欲堕 (yu duo)**, trembling on the verge of falling and shattering its petals. Within the framework of Late Tang aesthetics, which consistently favored fading light, twilight, and decaying structures, this closing image is devastatingly beautiful. The white lotus refuses to wither slowly or rot in the mud; instead, it chooses to dissolve into pure moonlight and clean air. The poem stands as a comforting philosophical manifesto for the unbending scholar, proving that it is infinitely better to break and fall while enveloped in cosmic purity than to endure a long, compromised life surrounded by the vulgar colors of a dying empire.
+### Translation Notes: Xu Yuanchong
+
+This rhymed English version is by Chinese translator Xu Yuanchong (许渊冲, 1921–2021). Set in four-beat lines rhyming *AABB* ("flowers / bowers," "knows / blows"), the rendering preserves the poem's contrast between modest white petals and vivid red rivals, while following the well-known textual variant *ci hua he xiang yue zhong yi* (此花合向月中移) in line 2 ("They'd rather be transplanted before lunar bowers") to highlight the lotus's cool, moonlit solitude.
