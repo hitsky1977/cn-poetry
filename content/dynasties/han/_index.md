@@ -8,7 +8,7 @@ keywords:
   - "Yuefu Ballads"
   - "Jian'an Poetry"
 description: "A Collection of Famous Han Poetry in English Written in China's Han Dynasty."
-image: "https://static.cn-poetry.com/han-poetry.jpg"
+image: "https://static.cn-poetry.com/img/han-poetry.avif"
 aliases:
   - "/han-poetry/"
 timeline:
