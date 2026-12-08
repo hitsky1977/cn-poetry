@@ -8,7 +8,7 @@ keywords:
   - "Yuan Qu"
   - "Sanqu Songs"
 description: "A Collection of Classical Chinese Poetry and Sanqu Lyric Songs of the Yuan Dynasty of China in English."
-image: "https://static.cn-poetry.com/yuanqu.png"
+image: "https://static.cn-poetry.com/img/yuanqu.avif"
 aliases:
   - "/yuan-poetry/"
 timeline:
