@@ -1,11 +1,13 @@
 ---
 title: "How deeply shrouded her courtyard had been"
-title_zh: "临江仙·庭院深深深几许"
+title_zh: "临江仙 · 庭院深深深几许"
 poet: "li-qingzhao"
 dynasty: "song"
 aliases:
-  - "/liqingzhao-poems/deeply-courtyard.html"
+- "/liqingzhao-poems/deeply-courtyard.html"
 image: "https://static.cn-poetry.com/deeply-courtyard.webp"
+form: "Ci"
+translator: "Gordon Osing & Julia Min"
 english: |
   How deeply shrouded her courtyard had been,
   the windows clouded with mist, chambers shut.
@@ -32,37 +34,31 @@ chinese_traditional: |
   雲窗霧閣常扃。
   柳梢梅萼漸分明。
   春歸秣陵樹，人老建康城。
+
   感月吟風多少事，如今老去無成。
   誰憐憔悴更凋零。
   試燈無意思，踏雪沒心情。
 legacy_tags:
-  - "Song Dynasty Poetry"
-  - "Ci Lyrics"
-  - "Exile Literature"
-  - "Southern Song Transition"
-  - "Imagery: Courtyard"
-  - "Nostalgia"
-  - "Aging"
-  - "Lantern Festival"
-  - "Intertextual Homage"
+- "Nostalgia"
+- "Aging"
+- "Lantern Festival"
+- "Southern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Architecture of Loss: Spatial Claustrophobia, Dynastic Ruin, and Psychological Paralysis in Li Qingzhao's "Lin Jiang Xian"
+### Shut Windows, Returning Spring in Jiankang, and Quiet Weariness in Li Qingzhao's "Linjiangxian · Tingyuan Shenshen Shen Jixu" (临江仙·庭院深深深几许)
 
-#### The Layered Vault: Intertextual Homage and Spatial Claustrophobia
+Composed during her later years of displacement in Jiankang (建康, modern Nanjing, Jiangsu) after the fall of the Northern Song capital Bianjing in 1127 and the death of her husband Zhao Mingcheng in 1129, *Linjiangxian · Tingyuan Shenshen Shen Jixu* (临江仙·庭院深深深几许, "To the Tune of *Linjiangxian*: How Deep, How Deep Is the Courtyard?") carries a brief authorial preface explaining its origin: admiring Northern Song master Ouyang Xiu's famous opening line in *Die Lian Hua* ("How deep, how deep is the courtyard?"), Li Qingzhao (1084–c. 1155) borrowed those exact words to compose a cycle of lyrics set to the older sixty-character variant of *Linjiangxian* (临江仙). Divided into two symmetrical thirty-character stanzas (`7, 6, 7, 5, 5` / `7, 6, 7, 5, 5`), the lyric sustains six level-tone (*pingsheng*, 平声) rhymes in the eleventh group of *Cilin Zhengyun* (*jiong*, 扃; *ming*, 明; *cheng*, 城 in the upper stanza; *cheng*, 成; *ling*, 零; *qing*, 情 in the lower stanza), moving seamlessly from refined classical parallelism to unvarnished colloquial candor.
 
-Li Qingzhao’s *Lin Jiang Xian* (临江仙·庭院深深深几许)—prefaced by her famous declaration of love for Ouyang Xiu’s iconic line—opens by deploying a profound spatial labyrinth: **Ting yuan shen shen shen ji xu, yun chuang wu ge chang jiong.** (庭院深深深几许，云窗雾阁常扃。). The repetition of "deep" (*shen*) three times cascades downward, establishing an absolute structural containment. The "cloudy windows and misty pavilions" are permanently "locked" or barred (*chang jiong*). Through a structuralist framework, this architecture operates on two distinct levels. While it mimics the physical layout of an aristocratic residence, it functions primarily as an externalization of her psychological trauma following her flight to the south after the Jingkang Incident. The locked doors do not protect luxury; they freeze her within a claustrophobic exile, transforming her living space into a private mausoleum of memory cut off from the historical currents of the lost northern capital.
+#### Upper Stanza: Barred Mist-Veiled Chambers and Spring Returning to Moling While the Poet Ages in Jiankang
 
-#### The Topological Friction: Ecological Vitality vs. Somatic Rot
+The opening stanza (*shangpian*, 上片) sets the quiet enclosure of exile against the arrival of early spring: *ting yuan shen shen shen ji xu? yun chuang wu ge chang jiong. liu shao mei e jian fen ming. chun gui Moling shu, ren lao Jiankang cheng.* (庭院深深深几许？云窗雾阁常扃。柳梢梅萼渐分明。春归秣陵树，人老建康城。) — "How deep, how deep is this secluded courtyard? Its mist-shrouded windows and cloud-veiled chambers remain perpetually bolted. Yet willow tips and plum calyxes grow clearer day by day: spring has returned to the trees of Moling, while I grow old in the city of Jiankang." Reworking Ouyang Xiu's triple repetition of *shen* (深, "deep") to evoke a widow's secluded residence behind closed shutters (*chang jiong*, 常扃), Li Qingzhao notes how new buds on willows and plum trees quietly announce the season's turn. In the celebrated parallel couplet that closes the stanza, she pairs two historical names for Nanjing—*Moling* (秣陵, its Qin and Han designation) and *Jiankang* (建康, capital of the Six Dynasties)—to sharpen the contrast between nature's annual renewal (*chun gui*, 春归) and irreversible human aging far from home (*ren lao*, 人老).
 
-The first stanza moves toward its geographic and existential anchor by tracking a brutal friction between nature and the aging refugee: **Liu shao mei e jian fen ming. Chun gui Mo ling shu, ren lao Jian kang cheng.** (柳梢梅萼渐分明。春归秣陵树，人老建康城。). The external ecosystem is awakening; the willow tips and plum calyxes are becoming visually distinct (*jian fen ming*) under the touch of spring. Yet, this vernal renewal only exacerbates her internal decay. In the legendary parallel clause, spring returns to the trees of "Moling" (Nanjing), while the human subject rots and ages within the walls of "Jiankang" (Nanjing). By utilizing ancient, heavily weighted historical toponyms like *Moling* and *Jiankang*, the poet evokes a landscape saturated with dynastic fall and tragic displacement. Spring possesses an immortal, cyclical capital, whereas the exiled widow is caught in a linear, unrepeatable trajectory of physical and national ruin.
+#### Lower Stanza: Memories of Moon and Breeze, and No Heart for Festival Lanterns or Fresh Snow
 
-#### The Deficit of Legacy: Fading Winds and Existential Bankruptcy
+The closing stanza (*xiapian*, 下片) turns inward from the courtyard garden to weigh a lifetime of literary joy against present isolation: *gan yue yin feng duo shao shi, ru jin lao qu wu cheng. shei lian qiao cui geng diao ling. shi deng wu yi si, ta xue mei xin qing.* (感月吟风多少事，如今老去无成。谁怜憔悴更凋零。试灯无意思，踏雪没心情。) — "How many past occasions there were of singing to the wind and gazing at the moon; now I have grown old with nothing accomplished. Who is left to pity me, haggard and withering away? I have no inclination to test the festival lanterns, and no heart to step out into the fresh snow." Recalling her earlier years of companionship and poetic exchange (*gan yue yin feng*, 感月吟风) before war scattered her household and rare bronze-and-stone collection, she concludes with two stark, spoken-idiom lines: *shi deng wu yi si, ta xue mei xin qing* (试灯无意思，踏雪没心情). Refusing ornate lament, the plainspoken phrases *wu yi si* ("no interest" in trying out lanterns ahead of the Lantern Festival) and *mei xin qing* ("no mood" for strolling in winter snow) capture the quiet exhaustion of grief with unforgettable directness.
 
-The structural pivot of the second stanza glances backward, conducting a cold balance sheet of her literary and personal life: **Gan yue yin feng duo shao shi, ru jin lao qu wu cheng. Shei lian qiao cui geng diao ling.** (感月吟风多少事，如今老去无成。谁怜憔悴更凋零。). Her past career—once defined by the elite, romantic production of poetry centered on the moon and the wind—is reduced to a vague cloud of "so many matters" (*duo shao shi*). Her present state is diagnosed as an absolute existential bankruptcy: "now aged, with zero accomplishments" (*wu cheng*). The loss of her husband Zhao Mingcheng, the vaporization of their colossal bronze and stone antiquities collection, and her marginalization by the southern court leave her entirely uncompensated. The rhetorical question "Who pities me as I wither and shatter?" strips her position of all romantic cushioning, presenting the raw, visceral isolation of a displaced intellectual facing historical oblivion.
+### Translation Notes: Gordon Osing & Julia Min
 
-#### The Festival Paralysis: The Death of Ritual and Total Anhedonia
-
-The masterpiece achieves its devastating climax by confronting the supreme festive ritual of the Southern Song state—the Shangyuan (Lantern) Festival: **Shi deng wu yi si, ta xue mei xin qing.** (试灯无意思，踏雪没心情。). The act of "testing the lanterns" (*shi deng*) and "treading the snow" (*ta xue*) were the foundational cultural performances of capital solidarity, luxury, and communal joy. For Li Qingzhao, these activities are completely hollowed out; they possess "zero meaning" (*wu yi si*) and evoke "no mood or spirit" (*mei xin qing*). This clinical presentation of absolute anhedonia demonstrates that her psychological paralysis is complete. The glittering light of the lanterns and the pristine purity of the snow cannot penetrate her sensory field. The poem stands as a definitive monument to the traumatized subject, proving that when an empire collapses and personal attachment is destroyed, the external rituals of state celebration turn into a hostile, mocking theater that the soul must completely refuse to enter.
+This unrhymed English version is by American poet Gordon Osing and Chinese scholar Julia Min (闵晓红). Casting the lyric in a reflective third-person perspective ("her courtyard," "no one pitying her"), the translators retain the classical place name "Moling" while abbreviating *Jiankang* (建康) as "J.K. City," and echo the understated colloquial cadence of the closing lines ("too glum for the festival lanterns of Spring, / unable to go out in the fresh snow fallen").
