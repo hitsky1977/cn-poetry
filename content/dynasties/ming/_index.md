@@ -8,6 +8,7 @@ keywords:
   - "Classical Chinese Poems"
   - "Tang Yin Poems"
 description: "A Collection of Classical Chinese Poetry of the Ming Dynasty (1368–1644) in English Translation."
+image: "https://static.cn-poetry.com/img/ming--poetry.avif"
 aliases:
   - "/min-poetry/"
   - "/ming-poetry/"
