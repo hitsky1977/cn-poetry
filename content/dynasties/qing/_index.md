@@ -9,7 +9,7 @@ keywords:
   - "Cao Xueqin Poems"
   - "Zheng Xie Bamboo and Rock"
 description: "A Collection of Classical Chinese Poetry and Ci Lyrics of the Qing Dynasty (1644–1912) in English Translation."
-image: "https://static.cn-poetry.com/img/tangshi.avif"
+image: "https://static.cn-poetry.com/img/qing-poetry.avif"
 aliases:
   - "/qing-poetry/"
 timeline:
