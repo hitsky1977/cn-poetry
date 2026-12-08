@@ -9,6 +9,7 @@ keywords:
   - "Fields and Gardens Poetry"
   - "Classical Chinese Poetry in English"
 description: "A Collection of Classical Chinese Poetry from the Six Dynasties Era (Wei, Jin, Southern & Northern Dynasties, 220–589 AD) in English Translation."
+image: "https://static.cn-poetry.com/img/six-dynasties.avif"
 aliases:
   - "/six-dynasties-poetry/"
 timeline:
