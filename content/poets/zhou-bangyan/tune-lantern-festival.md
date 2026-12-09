@@ -3,9 +3,10 @@ title: "To the Tune of [Chieh yü hua] - Lantern Festival"
 title_zh: "解语花·元宵"
 poet: "zhou-bangyan"
 dynasty: "song"
+draft: true
 aliases:
   - "/zhoubangyan-poems/tune-lantern-festival.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   The candle flames redden the breeze;
   The lotus lanterns seem to freeze.
