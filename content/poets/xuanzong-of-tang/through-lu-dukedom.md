@@ -3,19 +3,20 @@ title: "I Pass Through the Lu Dukedom With a Sigh and a Sacrifice for Confucius"
 title_zh: "经邹鲁祭孔子而叹之"
 poet: "xuanzong-of-tang"
 dynasty: "tang"
-aliases:
-  - "/tangxuanzong-poems/through-lu-dukedom.html"
-image: "https://static.cn-poetry.com/through-lu-dukedom.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
+aliases:
+- "/tangxuanzong-poems/through-lu-dukedom.html"
+image: "https://static.cn-poetry.com/through-lu-dukedom.webp"
 english: |
   O Master, how did the world repay
   Your life of long solicitude? --
   The Lords of Zou have misprized your land,
   And your home has been used as the palace of Lu....
   You foretold that when phoenixes vanished, your fortunes too would end,
-  You knew that the captured unicorn would be a sign of the dose of your teaching....
+  You knew that the captured unicorn would be a sign of the close of your teaching....
   Can this sacrifice I watch, here between two temple pillars,
   Be the selfsame omen of death you dreamed of long ago?
 chinese_simplified: |
@@ -24,34 +25,39 @@ chinese_simplified: |
   叹凤嗟身否，伤麟怨道穷。
   今看两楹奠，当与梦时同。
 chinese_traditional: |
-  夫子何爲者，棲棲一代中。
+  夫子何為者，棲棲一代中。
   地猶鄹氏邑，宅即魯王宮。
   嘆鳳嗟身否，傷麟怨道窮。
   今看兩楹奠，當與夢時同。
 legacy_tags:
-  - "Wulu"
-  - "History"
-  - "Ritual"
-  - "Philosophy"
-  - "Empire"
+- "Confucius"
+- "History"
+- "Ritual"
+- "Philosophy"
 ---
 
 ## Meaning & Analysis
 
-### The Imperial Gaze on the Sage: Spatial Palimpsest, Bestiary Prophecy, and the Mortuary Architecture of Doctrine in Emperor Xuanzong's "I Pass Through the Lu Dukedom With a Sigh and a Sacrifice for Confucius"
+### Restless Travels, Classical Omens, and a Dream Fulfilled in Emperor Xuanzong's "Jing Zou Lu Ji Kongzi Er Tan Zhi" (经邹鲁祭孔子而叹之)
 
-#### The Itinerant Body of the Sage: The Question of Purpose and the Exhaustion of a Generation
+Composed in the eleventh lunar month of 725 CE (the thirteenth year of the Kaiyuan era) by Emperor Xuanzong of Tang (唐玄宗李隆基, 685–762, r. 712–756)—who stopped in Qufu in the ancient region of Zou and Lu (modern Shandong) to offer imperial sacrifices at the Temple of Confucius while returning from the grand *Fengshan* rites at Mount Tai—*Jing Zou Lu Ji Kongzi Er Tan Zhi* (经邹鲁祭孔子而叹之, "Passing Through Zou and Lu, Offering Sacrifice to Confucius, and Sighing") blends royal reverence with genuine sympathy for the sage's lifelong frustration. Drawing directly on canonical Confucian texts (*Analects*, *Spring and Autumn Annals*, *Book of Rites*, and *Book of Han*), the emperor meditates on the stark contrast between Confucius's unheeded wanderings in life and the solemn imperial honors now paid to him centuries later. Cast in forty characters as a five-character regulated verse (*wuyan lüshi*, 五言律诗) in the level-opening, unrhymed-first-line pattern, it rhymes lines 2, 4, 6, and 8 on four deep level-tone (*pingsheng*, 平声) syllables in the upper-level *dong* (上平一东) rhyme group (*zhong*, 中; *gong*, 宫; *qiong*, 穷; *tong*, 同), lending the poem a dignified, ceremonial cadence.
 
-Emperor Xuanzong's *Jing Zou Lu Ji Kongzi Er Tan Zhi* (经邹鲁祭孔子而叹之)—translated as *I Pass Through the Lu Dukedom With a Sigh and a Sacrifice for Confucius*—opens with an interrogation that is simultaneously reverent and diagnostically ruthless: **Fu zi he wei zhe, xi xi yi dai zhong.** (夫子何为者，栖栖一代中。). The emperor addresses the sage not as a distant icon but as a subject whose existential project demands accounting. "What did the Master do?" (*fu zi he wei zhe*)—the question is not naive; it is a sovereign's audit of a life spent in perpetual motion. The answer arrives in the second phrase: "restless, hurried, throughout an entire generation" (*xi xi yi dai zhong*). The reduplicative *xi xi* (栖栖) encodes a state of perpetual unsettlement, a body that never arrives at its destination. The emperor, traveling through the same territory with the security of imperial power, looks back at the sage's itinerant exhaustion and recognizes it as the structural condition of pre-imperial philosophy: Confucius possessed no state, no army, no territorial mandate. He had only the relentless kinetic energy of persuasion. The opening couplet thus establishes a political physics of contrast: the emperor moves through Lu with sacrificial entourage and absolute authority; the sage moved through Lu with empty hands and the anxiety of the unheeded.
+#### Lines 1–2: Addressing the Master Who Wandered Restlessly Through His Generation
 
-#### The Spatial Palimpsest: The Zou Clan Town and the Overwriting of the Royal Residence
+The opening couplet (*shoulian*, 首联) opens with an intimate, reflective question modeled on the *Analects* (*Lunyu · Xianwen*, 《论语·宪问》, where the recluse Weisheng Mou asks Confucius why he keeps hurrying restlessly from state to state): *fu zi he wei zhe, xi xi yi dai zhong.* (夫子何为者，栖栖一代中。) — "Master, what was your life's endeavor, hurrying restlessly back and forth throughout an entire generation?" Using the respectful disciple's title *Fuzi* (夫子) and the reduplicative *xixi* (栖栖, anxious, restless, never staying long in one place), Xuanzong looks past imperial ritual to recall Confucius (551–479 BCE) as a tireless moral teacher who spent decades traveling among rival feudal courts without ever securing lasting political trust.
 
-The second couplet executes a devastating archaeological reading of the Lu landscape: **Di you Zou shi yi, zhai ji Lu wang gong.** (地犹鄹氏邑，宅即鲁王宫。). "The land is still the town of the Zou clan" (*di you Zou shi yi*)—the toponymic identity persists, the geographical substrate retains its ancient name. Yet the "residence" (*zhai*) is now "the palace of the Lu king" (*Lu wang gong*). This is not mere historical observation; it is a palimpsestic diagnosis. The sage's natal territory has been overwritten by the architectural program of secular royalty. The Zou clan's modest settlement, the birthplace of the man who defined Chinese civilization, has been physically absorbed into the dynastic residence of the local feudal lord. The emperor's gaze records this spatial violence without condemning it, because he himself is the apex of the very dynastic system that overwrote the sage's house. The couplet thus contains a profound structural irony: the emperor, arriving to sacrifice to Confucius, stands within a palace that represents the political order which historically excluded and supplanted the philosopher. The sacrifice is performed on occupied ground.
+#### Lines 3–4: Still the Town of the Zou Clan, and a Home Beside the Palace of the Prince of Lu
 
-#### The Bestiary Prophecy: The Phoenix and the Unicorn as Biopolitical Omens
+The chin couplet (*hanlian*, 颔联) anchors historical memory in the physical ground of Qufu: *di you Zou shi yi, zhai ji Lu wang gong.* (地犹鄹氏邑，宅即鲁王宫。) — "The land is still the old town of the Zou clan; your former residence stands right beside the palace of the Prince of Lu." *Zou shi yi* (鄹氏邑) recalls Zouyi, the local district governed by Confucius's father Shuliang He (叔梁纥), where the sage grew up. *Lu wang gong* (鲁王宫) alludes to Prince Gong of Lu (Liu Yu, 鲁恭王) during the Western Han dynasty, who enlarged his palace adjacent to Confucius's old home and, according to the *Book of Han* (*Hanshu*, 《汉书》), uncovered ancient-script classics hidden inside its walls. By balancing enduring geography (*di you*, 地犹) against dynastic transformation (*zhai ji*, 宅即), the couplet bridges spring-and-autumn antiquity, Han scholarship, and the Tang present.
 
-The third couplet introduces the mythological fauna that served as the sage's biopolitical barometers: **Tan feng jie shen fou, shang lin yuan dao qiong.** (叹凤嗟身否，伤麟怨道穷。). The "phoenix" (*feng*) and the "unicorn" (*lin*) are not decorative allegories; they are zoological indices of political legitimacy in the Confucian cosmology. The sage's lament that "the phoenix does not arrive" (Analects 9.9) signaled the absence of the sage-king and the deferral of the Great Peace. The emperor "sighs for the phoenix" (*tan feng*) and "laments that the body was blocked" (*jie shen fou*)—*fou* (否) being the hexagram of obstruction, stagnation, the negation of flourishing. The "wounded unicorn" (*shang lin*) alludes to the *Spring and Autumn Annals* record of the unicorn captured during a hunt in the west—a zoological event that Confucius interpreted as the death-knell of his own doctrine, since the unicorn appeared in the "wrong" time and was killed by "wrong" hands. The emperor "grieves for the unicorn" and "blames the exhaustion of the Way" (*yuan dao qiong*). The couplet thus positions the emperor as the posthumous witness to Confucius's own prophetic despair: the sage knew his body and his doctrine were out of sync with the historical moment, and the emperor, arriving centuries later, confirms this temporal misalignment while simultaneously claiming the power to repair it through ritual.
+#### Lines 5–6: Sighing Over the Absent Phoenix and Grieving Over the Wounded Unicorn
 
-#### The Mortuary Architecture of Doctrine: The Two Pillars and the Dream of Sacrificial Consummation
+The neck couplet (*jinglian*, 颈联) distills Confucius's deepest personal and philosophical sorrow through two famous omens: *tan feng jie shen fou, shang lin yuan dao qiong.* (叹凤嗟身否，伤麟怨道穷。) — "You sighed over the phoenix, lamenting your own blocked fortune; you grieved over the wounded unicorn, mourning that your Way had reached its end." In *Analects* 9.9, Confucius remarked that the mythical *fenghuang* (凤, phoenix—traditionally believed to appear only under a sage ruler) had failed to come, signaling that his own career was obstructed (*shen fou*, 身否, using *fou*, pronounced *pǐ*, the *Book of Changes* hexagram of stagnation and misfortune). Similarly, in 481 BCE, when hunters in western Lu captured and wounded a *qilin* (麟, unicorn), Confucius wept that his moral Way (*dao*, 道) had come to an impasse (*dao qiong*, 道穷) and brought the *Spring and Autumn Annals* to a close.
 
-The final couplet resolves the poem in the space of ritual performance and oneiric fulfillment: **Jin kan liang ying dian, dang yu meng shi tong.** (今看两楹奠，当与梦时同。). The "two pillars" (*liang ying*) refer to the architectural convention of the main hall, where the guest of honor sits between the two front pillars. Confucius, in his final dream, saw himself seated between the two pillars of his ancestral temple, receiving the sacrificial offerings of a sage-king—a vision he interpreted as his own death omen. The emperor now stands before those same two pillars, performing the sacrifice (*dian*) that the sage dreamed of but never received in life. The phrase "it must be the same as in the dream" (*dang yu meng shi tong*) is a declaration of historical rectification. The Tang emperor, as the current occupant of the Mandate of Heaven, performs the ritual that Confucius prophetically envisioned, thereby closing the temporal gap between the sage's frustrated dream and the imperial present. The poem thus concludes not merely as an elegy, but as a political theology: the emperor's sacrifice retroactively validates Confucius's dream, transforming the death omen into a posthumous coronation. The sage who wandered without a state is now permanently anchored between the two pillars, receiving the smoke of imperial incense from the Son of Heaven himself.
+#### Lines 7–8: Today's Libation Between the Two Pillars, Matching the Dream of Long Ago
+
+In the tail couplet (*weilian*, 尾联), the poem closes with a quiet, poignant moment of historical fulfillment: *jin kan liang ying dian, dang yu meng shi tong.* (今看两楹奠，当与梦时同。) — "Today, looking upon this libation offered between the two pillars, surely it must be just like the scene in your dream." According to the *Book of Rites* (*Liji · Tangong Shang*, 《礼记·檀弓上》), shortly before his death in 479 BCE, Confucius told his disciple Zigong of dreaming that he sat receiving sacrificial offerings between the two front pillars (*liang ying*, 两楹) of a ceremonial hall—the position of royal honor in Shang funerary ritual—recognizing it as an omen that he would die without seeing a sage-king arise. Standing before those very pillars centuries later as reigning emperor, Xuanzong observes the state sacrifice (*dian*, 奠) and reflects that his own royal homage finally matches the vision Confucius foresaw at the end of his life.
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This unrhymed English rendering is by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954), published in *The Jade Mountain* (1929). Using measured, dignified cadence and conversational punctuation, the translators weave the classical allusions directly into self-explanatory phrasing—unpacking *tan feng* (叹凤) and *shang lin* (伤麟) as prophetic signs of the sage's thwarted fortunes and the "close of your teaching," and framing the final couplet as a reflective question linking the present temple sacrifice to Confucius's deathbed dream.

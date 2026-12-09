@@ -3,12 +3,13 @@ title: "A Brief But Happy Meeting With My Brother-in Law \"Meeting By Accident, 
 title_zh: "喜见外弟又言别"
 poet: "li-yi"
 dynasty: "tang"
-aliases:
-  - "/liyi-poems/meeting-brother-in-law.html"
-image: "https://static.cn-poetry.com/meeting-brother-in-law.webp"
 form: "5-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner & Kiang Kang-hu"
+aliases:
+- "/liyi-poems/meeting-brother-in-law.html"
+image: "https://static.cn-poetry.com/meeting-brother-in-law.webp"
 english: |
   After these ten torn wearisome years
   We have met again. We were both so changed
@@ -26,31 +27,37 @@ chinese_simplified: |
 chinese_traditional: |
   十年離亂後，長大一相逢。
   問姓驚初見，稱名憶舊容。
-  別來滄海事，語罷暮天鍾。
+  別來滄海事，語罷暮天鐘。
   明日巴陵道，秋山又幾重。
 legacy_tags:
-  - "Regulated Verse"
-  - "Reunion"
-  - "Parting"
-  - "Change"
+- "Reunion"
+- "Parting"
+- "War"
+- "Mid-Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Phenomenology of the Accidental Reunion: The Chronometric Shock of the Grown Body, the Cognitive Archaeology of Recognition, and the Geological Accumulation of the Parting Mountain in Li Yi's "A Brief But Happy Meeting With My Brother-in-Law"
+### Ten Years of Upheaval, Sudden Recognition, and Autumn Ridges in Li Yi's "Xi Jian Waidi You Yan Bie" (喜见外弟又言别)
 
-#### The Chronometric Shock: The Decade of Chaos and the Somatic Mutation of the Kinship Body
+Composed by Mid-Tang poet Li Yi (李益, c. 748–c. 829)—best known for his seven-character frontier quatrains, yet equally accomplished in intimate lyric verse—*Xi Jian Waidi You Yan Bie* (喜见外弟又言别, "Delighted to Meet My Maternal Cousin, Only to Bid Farewell Again") captures the bittersweet reality of family life in the wake of the An Lushan Rebellion (755–763). Years of civil war and displacement had scattered relatives across the empire; meeting a *waidi* (外弟, a younger male cousin on the maternal or paternal aunt's side) by chance after a decade apart, Li Yi traces the entire emotional arc from startled non-recognition to renewed affection and imminent parting in forty spare characters. Cast as a five-character regulated verse (*wuyan lüshi*, 五言律诗) in the level-opening, unrhymed-first-line pattern, it rhymes lines 2, 4, 6, and 8 on four resonant level-tone (*pingsheng*, 平声) syllables in the upper-level *dong* (上平二冬) rhyme group (*feng*, 逢; *rong*, 容; *zhong*, 钟; *chong*, 重), giving the poem a deep, lingering cadence suited to remembrance and farewell.
 
-Li Yi's *Xi Jian Wai Di You Yan Bie* (喜见外弟又言别)—a pentasyllabic regulated verse (*wuyan lüshi*) that compresses the entire Mid-Tang trauma of the An Lushan Rebellion and its aftermath into a single, devastating kinship encounter—opens with a temporal and somatic violence that precedes all emotional content: **Shi nian li luan hou, zhang da yi xiang feng.** (十年离乱后，长大一相逢。). "Ten years" (*shi nian*) of "separation and chaos" (*li luan*)—the *luan* (乱 / chaos) encoding not merely personal dispersal but the imperial catastrophe of the An Lushan Rebellion, the civil war that permanently fractured the Tang social body. The "grown up" (*zhang da*) introduces a somatic shock that destabilizes the entire kinship archive: the cousin is no longer the child remembered from the pre-war domestic sphere but an adult body whose emergence has occurred entirely outside the speaker's perceptual field. The "one encounter" (*yi xiang feng*) is not a reunion but a collision, the accidental intersection of two trajectories that the chaos has rendered mutually unrecognizable. The opening couplet thus establishes the poem's central precondition: the decade of war has not merely separated the cousins but has re-manufactured their bodies in incompatible chronologies, making the present meeting a forensic rather than a sentimental event.
+#### Lines 1–2: Meeting Grown Up After Ten Years of Separation and Turmoil
 
-#### The Cognitive Archaeology: The Surname as Shock and the Name as Mnemonic Key
+The opening couplet (*shoulian*, 首联) sets the human encounter squarely against the historical upheaval that shaped it: *shi nian li luan hou, zhang da yi xiang feng.* (十年离乱后，长大一相逢。) — "After ten years of separation and turmoil, grown to adulthood, we suddenly meet again." Opening with *shinian liluan* (十年离乱, a decade of war and scattering), Li Yi explains in a single phrase why two close relatives no longer know each other on sight: parted as children before the rebellion, they have grown into adults (*zhangda*, 长大) entirely out of each other's view, turning an unexpected encounter (*yi xiang feng*, 一相逢) into a poignant measure of lost time.
 
-The regulated verse's pivotal couplet executes a devastating cognitive drama that tracks the precise mechanics of recognition under conditions of amnesia: **Wen xing jing chu jian, cheng ming yi jiu rong.** (问姓惊初见，称名忆旧容。). The speaker "asks the surname" (*wen xing*) and is "shocked at the first sight" (*jing chu jian*), the *jing* (惊 / shock) registering a cognitive failure: the visual data of the adult body does not match the stored template of the child-cousin, triggering an epistemological panic in which the present face is rejected as an impostor. The "speaking of the name" (*cheng ming*) then operates as a mnemonic key that unlocks the "recollection of the old countenance" (*yi jiu rong*), the *yi* (忆 / recollect) performing a retroactive projection in which the adult face is mentally stripped of its war-years accretions to reveal the child beneath. Through a phenomenological lens, this couplet is not a description of greeting etiquette but a clinical diagnosis of post-traumatic recognition: the war has deposited such a thick sediment of somatic change upon the kinship body that only the arbitrary signifier of the name can penetrate the visual obstruction. The "surname" and the "name" thus function as a double authentication system, the first triggering alarm and the second triggering relief, converting the reunion into a bureaucratic verification ritual.
+#### Lines 3–4: Startled at First Sight When Asking Surnames, Recalling an Old Face Upon Hearing the Given Name
 
-#### The Temporal Compression: The Oceanic Transformation and the Bell as Terminal Punctuation
+Celebrated by traditional critics for its psychological truth, the chin couplet (*hanlian*, 颔联) slows down the exact instant of recognition: *wen xing jing chu jian, cheng ming yi jiu rong.* (问姓惊初见，称名忆旧容。) — "Asking his surname, I am startled at first sight; hearing his given name spoken, I recall his childhood face." Passing each other like strangers, they first inquire politely after family surnames (*wen xing*, 问姓) with a start of unfamiliarity (*jing chu jian*, 惊初见). Only when personal names are exchanged (*cheng ming*, 称名) does memory bridge the ten-year gap, recovering the boy's familiar features (*yi jiu rong*, 忆旧容) beneath the grown man's face.
 
-The neck couplet introduces a narrative acceleration that collapses the decade into a single conversational interval: **Bie lai cang hai shi, yu ba mu tian zhong.** (别来沧海事，语罢暮天钟。). "Since parting, matters like the ocean" (*bie lai cang hai shi*), the *cang hai* (沧海 / blue sea) invoking the classical topos of the "sea turning into mulberry fields" (*cang hai sang tian*), a cosmological metaphor for the total transformation of the world through temporal violence. The "matters" (*shi*) are not merely biographical updates but geological events, the decade's chaos having re-territorialized the entire social landscape with the same violence that the sea re-territorializes the shoreline. The "speech finishes" (*yu ba*) and the "evening sky bell" (*mu tian zhong*) rings, the bell functioning not as a religious signal but as a temporal punctuation mark that terminates the conversational interval and announces the expiration of the reunion's allotted duration. Through a structuralist reading, the couplet enforces a devastating economy: the decade of experience is compressed into a single dialogue, and the dialogue is itself compressed into a single bell-stroke, proving that the chaos has made narrative impossible and time itself has become a scarce, rationed commodity.
+#### Lines 5–6: Sea-Change Tales Since Parting Spoken Until the Evening Temple Bell
 
-#### The Geological Accumulation: The Ba-ling Road and the Mountain as Recursive Barrier
+The neck couplet (*jinglian*, 颈联) compresses a decade of shared history into a single afternoon's conversation cut short by dusk: *bie lai cang hai shi, yu ba mu tian zhong.* (别来沧海事，语罢暮天钟。) — "All the vast, sea-changing events since we parted are spoken of until the evening bell rings across the sky." Alluding to the classical idiom *canghai sangtian* (沧海桑田, blue seas turning into mulberry fields), *canghai shi* (沧海事) evokes the sweeping reversals of fortune both families endured during the war. Before they can finish catching up (*yu ba*, 语罢), the deep tolling of a temple bell at dusk (*mu tian zhong*, 暮天钟) brings the brief reunion to a close.
 
-The poem's final couplet abandons the present meeting for the future separation that has already begun to colonize the evening: **Ming ri Ba ling dao, qiu shan you ji chong.** (明日巴陵道，秋山又几重。). "Tomorrow" (*ming ri*)—the future tense introduces a preemptive grief that dissolves the present joy before it has been fully consumed. The "Ba-ling road" (*Ba ling dao*) designates the route toward the southern lake region, the directional vector of the cousin's departure. The "autumn mountains" (*qiu shan*) are "again how many layers" (*you ji chong*), the interrogative *ji chong* (几重 / how many layers/folds) transforming the mountain range from a geographical obstacle into a geological recursion, each fold of the terrain representing another stratum of separation that the cousins must accumulate. The *you* (又 / again) is the poem's most devastating adverb: it signals that the mountain barrier is not a new phenomenon but a repetitive, iterative structure, the Tang empire having been permanently converted into a landscape of folds that separate kin and prevent the reconstitution of the pre-war domestic sphere. The regulated verse completes its architectural arc: from the chronometric shock of the grown body and the decade of chaos, through the cognitive archaeology of the surname and the name, past the oceanic compression of experience and the bell's terminal punctuation, into the final, preemptive grief in which the autumn mountains are already counted before the road has been traveled. The poem stands as the definitive Mid-Tang monument to the tragedy of the accidental reunion—the recognition that the chaos has made kinship unrecognizable, conversation impossible, and every meeting merely a rehearsal for the next separation.
+#### Lines 7–8: Tomorrow's Road to Baling and How Many More Ranges of Autumn Hills
+
+In the tail couplet (*weilian*, 尾联), present joy gives way immediately to tomorrow's separation: *ming ri Baling dao, qiu shan you ji chong.* (明日巴陵道，秋山又几重。) — "Tomorrow on the road to Baling, how many more ranges of autumn mountains will rise between us?" Looking ahead to the cousin's departure south toward *Baling* (巴陵, modern Yueyang on Dongting Lake), Li Yi closes on the quiet, open-ended question *qiu shan you ji chong* (秋山又几重)—measuring the renewed distance not in miles, but in layered autumn peaks that will soon hide the traveler from view.
+
+### Translation Notes: Witter Bynner & Kiang Kang-hu
+
+This unrhymed English rendering is by American poet Witter Bynner (1881–1968) and Chinese scholar Kiang Kang-hu (1883–1954), published in *The Jade Mountain* (1929). Using conversational pacing and ellipses to capture the pauses of sudden recognition and dusk conversation, the translators unpack the classical allusion *canghai shi* (沧海事) vividly as "All that has happened with the tides." Two notable adaptations appear in the rendering: *waidi* (外弟, younger maternal or paternal-aunt's cousin) is translated in the title as "Brother-in-Law," and the southern destination *Baling* (巴陵, modern Yueyang in Hunan) is rendered in line 7 as the northern city "Youzhou."

@@ -3,8 +3,10 @@ title: "The Double Ninth Festival Delayed by Rain"
 title_zh: "重阳阻雨"
 poet: "yu-xuanji"
 dynasty: "tang"
+form: "7-char Quatrain"
+translator: "David Young & Jiann I. Lin"
 aliases:
-  - "/yuxuanji-poems/double-ninth-festival-rain.html"
+- "/yuxuanji-poems/double-ninth-festival-rain.html"
 image: "https://static.cn-poetry.com/double-ninth-festival-rain.webp"
 english: |
   The courtyard is full of yellow chrysanthemums
@@ -22,29 +24,26 @@ chinese_traditional: |
   滿庭黃菊籬邊拆，兩朵芙蓉鏡裏開。
   落帽臺前風雨阻，不知何處醉金杯。
 legacy_tags:
-  - "Jueju"
-  - "Autumn"
-  - "Rain"
-  - "Festival"
-  - "Longing"
+- "Double Ninth"
+- "Autumn"
+- "Rain"
+- "Late Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Saturated Threshold: Floral Excess, Mirror Narcissism, and the Impossibility of Festival Arrival in Yu Xuanji's "The Double Ninth Festival Delayed by Rain"
+### Blooming Chrysanthemums, a Mirror Reflection, and Storm-Blocked Revelry in Yu Xuanji's "Chongyang Zu Yu" (重阳阻雨)
 
-#### The Saturated Threshold: Chrysanthemum Excess and the Violence of Bloom
+Composed by Late Tang poet and Daoist priestess Yu Xuanji (鱼玄机, c. 844–c. 868, courtesy name Youwei)—one of the most distinctive female voices in Tang literature—*Chongyang Zu Yu* (重阳阻雨, "Hindered by Rain on the Double Ninth Festival") captures a lively blend of self-possession, wit, and holiday disappointment when autumn weather spoils an outing. Celebrated on the ninth day of the ninth lunar month, the Double Ninth Festival (*Chongyang*, 重阳) called for climbing high ridges, admiring chrysanthemums, and drinking chrysanthemum wine with friends. Kept indoors by wind and rain, Yu Xuanji pairs outdoor blossoms with her own reflection before wondering where the day's festivities are taking place. Cast in twenty-eight characters as a seven-character quatrain (*qiyan jueju*, 七言绝句) in the oblique-opening, unrhymed-first-line pattern (ending line 1 on the entering-tone syllable *chai*, 拆), it rhymes lines 2 and 4 on two open level-tone (*pingsheng*, 平声) syllables in the upper-level *hui* (上平十灰) rhyme group (*kai*, 开; *bei*, 杯), giving the poem a bright, spirited cadence.
 
-Yu Xuanji's quatrain initiates with a spatial regime of floral overproduction: **Man ting huang ju li bian chai.** (满庭黄菊篱边拆。). The *man ting* (满庭—full courtyard, saturated courtyard) describes a space that has reached its botanical capacity, a domestic enclosure overwhelmed by the yellow chrysanthemums of the Double Ninth. The verb *chai* (拆—to split open, to burst, to crack apart) is the poem's first act of violence. The chrysanthemums do not merely bloom; they rupture the boundary of the *li* (篱—hedge, fence), tearing through the vegetal architecture that is supposed to contain them. This is *floral excess* as spatial aggression: the flowers have occupied the courtyard to the point of structural damage. The yellow is not merely a color; it is a demographic, a population that has outgrown its housing. The poet stands in a space that has been colonized by the season, and the season's signature flower is refusing to observe the property lines.
+#### Lines 1–2: Golden Chrysanthemums Bursting by the Hedge and Twin Hibiscus Blossoms in the Mirror
 
-#### The Mirror Narcissism: Quantified Beauty and the Interiorization of the Floral
+The opening couplet sets outdoor autumn splendor beside an intimate, confident self-portrait: *man ting huang ju li bian chai, liang duo fu rong jing li kai.* (满庭黄菊篱边拆，两朵芙蓉镜里开。) — "Across the whole courtyard, golden chrysanthemums burst into bloom beside the hedge; inside my dressing mirror, two hibiscus blossoms open." In Tang poetic usage, *chai* (拆, literally "splitting open") describes flower buds breaking into full bloom, echoing Tao Yuanming's famous chrysanthemums beside the eastern hedge (*dongli*, 东篱). Line 2 then shifts playfully from garden to boudoir: *furong* (芙蓉, hibiscus or lotus, a traditional poetic figure for a radiant woman's face) blooms *jingli* (镜里, inside the mirror)—comparing her own dressed-up reflection to fresh autumn blossoms ready for the festival.
 
-The second line performs a devastating spatial contraction from the saturated courtyard to the interior mirror: **Liang duo fu rong jing li kai.** (两朵芙蓉镜里开。). The numerical precision *liang duo* (两朵—two blossoms, a pair) is a radical reduction from the "full courtyard" of the previous line. Where the chrysanthemums were innumerable and invasive, the hibiscus (*fu rong*) are countable, minimal, and domesticated. The prepositional phrase *jing li* (镜里—inside the mirror, within the glass) transforms the bloom from an external botanical event into an interior optical one. The flowers are not in the garden; they are in the mirror, which means they are either a reflection of actual flowers or an image of the poet's own face. In Tang female poetics, the mirror is the primary apparatus of self-surveillance, the *guan* (observation) that converts the woman into both subject and object of the gaze. The *jing li kai* (blooming in the mirror) is therefore a moment of *mirror narcissism*: the poet sees herself as a flower, or the flower as herself, and the "two blossoms" become a paired image of her own beauty, isolated, countable, and under control. The courtyard's chaos has been replaced by the mirror's order, and the yellow invasion has been answered by the pink interior.
+#### Lines 3–4: Wind and Rain Blocking Fallen Hat Terrace, and Wondering Where Golden Cups Are Raised
 
-#### The Ritual Interruption: The Fallen Hat Terrace and the Politics of Rain
+In the closing couplet, stormy weather interrupts the holiday excursion and turns the speaker's thoughts outward: *luo mao tai qian feng yu zu, bu zhi he chu zui jin bei.* (落帽台前风雨阻，不知何处醉金杯。) — "Before Fallen Hat Terrace, wind and rain block the path; I wonder where people are getting tipsy over golden wine cups today." *Luomao Tai* (落帽台, Fallen Hat Terrace) alludes to the famous Eastern Jin anecdote of scholar Meng Jia (孟嘉), whose hat blew off in the autumn breeze during a Double Ninth banquet at Longshan without disturbing his composure—a classic emblem of carefree scholarly conviviality. Prevented by *fengyu* (风雨, wind and rain) from joining any gathering at the terrace, Yu Xuanji ends with *bu zhi he chu zui jin bei* (不知何处醉金杯), imagining friends or fellow revelers raising golden goblets elsewhere while she remains weather-bound at home.
 
-The third line introduces the poem's catastrophic meteorological event: **Luo mao tai qian feng yu zu.** (落帽台前风雨阻。). The *luo mao tai* (落帽台—Fallen Hat Terrace) invokes the Jin dynasty legend of Meng Jia, whose hat was blown off by the wind during a Double Ninth outing, a story that became the signature anecdote of the festival's literary culture. The terrace is therefore a site of masculine literary tradition, a place where men gathered to drink, compose, and perform their cultural identity. The *feng yu* (风雨—wind and rain) does not merely inconvenience; it *zu* (阻—blocks, obstructs, prevents) access to this site. The rain is a political actor that has closed the road to the terrace, canceling the ritual of ascent. This is *ritual interruption* operating through meteorology: the weather has assumed the power to veto cultural performance. The poet, confined to her courtyard and her mirror, cannot reach the site of masculine festival tradition. The rain has performed a spatial segregation, trapping her in the domestic sphere while the literary elite, presumably, are elsewhere. The terrace is not merely wet; it is inaccessible, and the inaccessibility is the poem's central trauma.
+### Translation Notes: David Young & Jiann I. Lin
 
-#### The Impossibility of Arrival: The White-Robed One and the Blocked River
-
-The poem's terminal line delivers the full force of its spatial despair: **Bai yi he chu du jiang lai.** (白衣何处渡江来。). The *bai yi* (白衣—white-robed one) invokes the legend of Wang Hong sending a white-robed servant to deliver wine to Tao Yuanming on the Double Ninth, a story of festival hospitality across distance. The white robe is therefore the signifier of the expected guest, the one who should arrive to complete the ritual of drinking and companionship. The interrogative *he chu* (何处—where, from what place) transforms the expected arrival into a search that yields no coordinates. The verb phrase *du jiang lai* (渡江来—to cross the river and come) describes a heroic spatial traversal, a water crossing that should overcome the rain's obstruction. Yet the line is a question, not a statement. The white-robed one is not crossing; he is absent, his location unknown, his journey impossible. The river, which should be a bridge, has become a wall. The poem ends not with the disappointment of a canceled party but with the ontological impossibility of the guest's existence: the rain has not merely delayed the festival; it has dissolved the social bond that the festival was supposed to confirm. The poet is left with a courtyard full of yellow flowers, a mirror with two pink reflections, and a river that no one is crossing.
+This unrhymed English rendering is by American poet David Young (1936–) and Chinese scholar Jiann I. Lin (1940–2023), published in *The Clouds Float North: The Complete Poems of Yu Xuanji* (1998). Expanding each seven-character Chinese line into a two-line free-verse unit, the translators make several vivid interpretive choices: *chai* (拆, buds bursting open) is rendered as storm-battered blooms ("all broken and drooping along the hedge"), *Luomao Tai* (落帽台, Fallen Hat Terrace) is domesticated into setting one's hat back on a table indoors, and the closing outward-looking wonder (*bu zhi he chu zui jin bei*, "wondering where golden cups are drained") is recast as a personal, tipsy afterthought ("and I'm too tipsy to recall where / I put down my golden cup").

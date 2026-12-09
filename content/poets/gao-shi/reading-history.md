@@ -3,8 +3,10 @@ title: "On Reading History"
 title_zh: "咏史"
 poet: "gao-shi"
 dynasty: "tang"
+form: "5-char Quatrain"
+translator: "Xu Yuanchong"
 aliases:
-  - "/gaoshi-poetry/reading-history.html"
+- "/gaoshi-poetry/reading-history.html"
 # image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   The envoy gave a silken gown
@@ -15,28 +17,29 @@ chinese_simplified: |
   尚有綈袍赠，应怜范叔寒。
   不知天下士，犹作布衣看。
 chinese_traditional: |
-  尚有綈袍贈，應憐範叔寒。
+  尚有綈袍贈，應憐范叔寒。
   不知天下士，猶作布衣看。
 legacy_tags:
-  - "Quatrain"
-  - "History"
-  - "Irony"
-  - "Ambition"
-  - "Poverty"
+- "History"
+- "Ambition"
+- "Irony"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Textile Economy of Misrecognition: Sartorial Pity, Epistemological Blindness, and the Class Pathology of Talent in Gao Shi's "On Reading History"
+### A Coarse Silk Robe and Unrecognized Talent in Gao Shi's "Yong Shi" (咏史)
 
-#### The Sartorial Pity and the Textile Economy of Misrecognition
+Composed during the early years of High Tang poet Gao Shi (高适, c. 704–765)—who spent decades farming and wandering in poverty across Henan and Hebei before passing a special imperial examination in middle age and rising to become a frontier military governor—*Yong Shi* (咏史, "Reflecting on History") uses a famous Warring States anecdote to critique how worldly authorities fail to recognize genuine talent. Drawing on the biography of Fan Ju (范雎, courtesy name Shu 叔) in Sima Qian's *Records of the Grand Historian* (*Shiji*, 《史记·范雎蔡泽列传》), the poem recalls the moment when the Wei envoy Xu Jia (须贾)—who had once slandered Fan Ju and nearly caused his death—met him in Qin disguised in tattered clothes and gave him a warm coarse-silk robe out of pity, unaware that the "poor commoner" standing before him was now Qin's chief minister. Cast in twenty characters as a five-character quatrain (*wuyan jueju*, 五言绝句) in the oblique-opening, unrhymed-first-line pattern, it rhymes lines 2 and 4 on two level-tone (*pingsheng*, 平声) syllables in the upper-level *han* (上平十四寒) rhyme group (*han*, 寒; *kan*, 看, taking its classical level-tone pronunciation *kān*), giving the epigrammatic verse a crisp, pointed finish.
 
-Gao Shi's *Yong Shi* (咏史)—composed during the poet's youth in the High Tang period, a time when the poet was living in extreme poverty and obscurity before his eventual military and bureaucratic rise, and was written as a direct allegorical intervention into the systemic failure of the Tang examination and patronage apparatus to recognize genuine talent—opens with a devastating material and emotional audit of a historical micro-gesture: **Shang you ti pao zeng, ying lian Fan Shu han.** (尚有绨袍赠，应怜范叔寒。). The "still having" (*shang you*) a "ti-pao to bestow" (*ti pao zeng*) is a devastating quantification of minimal charity: the "still" (*shang*) implies that even a figure as morally compromised as Xu Jia—the Wei diplomat who had falsely accused Fan Ju of treason, causing him to be beaten nearly to death—retains some residual capacity for human sympathy. The "ti-pao" is a coarse silk robe, a textile of intermediate luxury that is neither the rough hemp of the absolute poor nor the fine silk of the aristocracy, and its bestowal is a sartorial act of pity that addresses the body's thermal needs without acknowledging the mind's intellectual capacity. The "should pity" (*ying lian*) Fan Shu's "cold" (*han*) is the poem's masterful emotional diagnosis: the "cold" is not merely meteorological but a comprehensive condition of material deprivation, and the "pity" (*lian*) is a top-down affective gesture that reinforces the giver's social superiority. The opening couplet thus establishes a regime of sartorial misrecognition: the robe is given, the body is warmed, the pity is exercised, and yet the recipient's true identity as the architect of Qin's imperial strategy remains completely invisible to the giver's cognitive apparatus.
+#### Lines 1–2: Bestowing a Coarse Silk Robe Out of Pity for Fan Shu's Cold
 
-#### The Epistemological Blindness and the Class Pathology of Talent
+The opening couplet recounts Xu Jia's gesture of condescension with restrained irony: *shang you ti pao zeng, ying lian Fan Shu han.* (尚有綈袍赠，应怜范叔寒。) — "He still had a thick silk robe to bestow, taking pity on Fan Shu's wintry chill." Opening with *shang you* (尚有, "still had"), Gao Shi grants Xu Jia his sole redeeming act—offering a *tipao* (綈袍, a warm robe of coarse, heavy silk) to relieve his former subordinate's shivering poverty (*ying lian*, 应怜, "presumably pitying"). Yet the line's quiet edge lies in the perspective of the giver: Xu Jia dispenses charity from a position of imagined superiority, noticing only outward rags while remaining blind to the person wearing them.
 
-The second couplet delivers the poem's devastating philosophical and political climax, transforming the historical anecdote into a universal theory of class-based cognitive failure: **Bu zhi tian xia shi, you zuo bu yi kan.** (不知天下士，犹作布衣看。). The "not knowing" (*bu zhi*) the "talent of the empire" (*tian xia shi*) is an epistemological catastrophe of the first order: the "talent" (*shi*) is not merely intelligence but the capacity for grand strategic thought that Fan Ju demonstrated in his "far alliance, near attack" (*yuan jiao jin gong*) doctrine, and the "not knowing" (*bu zhi*) is not innocent ignorance but a structural blindness produced by the observer's class position. The "still regarding" (*you zuo*) him as "cloth-clad" (*bu yi*) is the poem's masterful class pathology: the "cloth-clad" (*bu yi*) is not merely a description of dress but a taxonomic category of social non-existence, a label that converts the strategic genius into a statistical unit of the undifferentiated poor. The "looking" (*kan*) is a visual act of classification that reduces the complex subject to a single sartorial signifier, and the "still" (*you*) indicates the persistence of this misclassification even after the subject has demonstrated his extraordinary capabilities. The couplet thus establishes a regime of epistemological blindness: the empire's talent is present, the observer's eye is active, and yet the cognitive framework of class prejudice prevents the recognition of genius beneath the rags.
+#### Lines 3–4: Failing to Recognize an Empire's Statesman and Seeing Only a Commoner
 
-#### The Poet's Self-Insertion and the Allegory of Tang Bureaucratic Failure
+In the closing couplet, the poem delivers its sharp historical and personal verdict: *bu zhi tian xia shi, you zuo bu yi kan.* (不知天下士，犹作布衣看。) — "Not recognizing a statesman capable of ordering the realm, he still looked upon him as an ordinary commoner." Setting *tianxia shi* (天下士, a preeminent talent of the whole empire) squarely against *buyi* (布衣, "plain cloth," the traditional metonym for an unranked commoner), Gao Shi exposes the blindness of officialdom: judging strictly by outward station, the envoy continues to treat a master strategist (*you zuo ... kan*, 犹作……看) as a helpless pauper. Writing while still a *buyi* himself, Gao Shi turns a Warring States episode into a timeless protest on behalf of gifted scholars overlooked by their own age.
 
-The poem achieves its terminal resolution through a devastating self-reflexive turn that converts the Warring States anecdote into a direct indictment of the Tang dynasty's own personnel system: Gao Shi, writing from the position of the "cloth-clad" (*bu yi*) himself, identifies with Fan Ju's pre-recognition obscurity and projects his own frustrated ambition onto the historical figure. The "I" that is absent from the poem's surface grammar is omnipresent in its subterranean logic: the poet who would later become the military governor of Huainan and Xichuan, who would be enfeoffed as the Marquis of Bohai, is here nothing but a poor youth whose "books and sword" (*shu jian*) have failed to penetrate the cognitive blindness of the metropolitan aristocracy. The poem's title—"On Reading History" (*Yong Shi*)—is thus a masterful exercise in ironic displacement: the poet reads the history of Fan Ju and Xu Jia not as a closed narrative of the Warring States but as an open allegory of the Tang present, in which the examination system and the patronage networks function as structural equivalents of Xu Jia's sartorial pity. The poem thus concludes as a manifesto of misrecognition: the ti-pao is bestowed, the cold is temporarily relieved, the pity is recorded, and the empire's greatest strategist is sent away still classified as a commoner. The poem stands as the definitive document of the Tang dynasty's class pathology: the poor are seen, their poverty is pitied, their bodies are clothed, but their minds remain permanently invisible to the cognitive apparatus of power.
+### Translation Notes: Xu Yuanchong
+
+This rhymed English rendering is by Chinese translator Xu Yuanchong (许渊冲, 1921–2021). Arranged in four crisp lines with an *AABB* rhyme scheme ("gown / down," "minister / commoner"), the translation unpacks the historical name *Fan Shu* (范叔) directly as "the prime minister," enabling English readers to grasp the dramatic irony of Xu Jia's misjudgment immediately without needing an explanatory footnote.

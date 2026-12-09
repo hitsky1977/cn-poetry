@@ -4,8 +4,9 @@ title_zh: "送人游吴"
 poet: "du-xunhe"
 dynasty: "tang"
 form: "5-char Regulated"
+translator: "J. P. Seaton"
 aliases:
-  - "/duxunhe-poems/friend-off-to-wu.html"
+- "/duxunhe-poems/friend-off-to-wu.html"
 # image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   I see you to Ku-su.
@@ -26,26 +27,35 @@ chinese_traditional: |
   古宮閒地少，水港小橋多。
   夜市賣菱藕，春船載綺羅。
   遙知未眠月，鄉思在漁歌。
+legacy_tags:
+- "Farewell"
+- "Suzhou"
+- "Travel"
+- "Late Tang"
 ---
 
 ## Meaning & Analysis
 
-### A Portrait of Suzhou Sent Downriver in Du Xunhe's "Song Ren You Wu" (送人游吴)
+### Canals, Little Bridges, and Fisherman's Songs in Du Xunhe's "Song Ren You Wu" (送人游吴)
 
-Du Xunhe, a late-Tang poet born into humble circumstances in the south and best known for his plain-spoken poems of social concern, here turns to the more traditional office of the farewell poem. His friend is setting out for Wu — the region around Suzhou (Gusu), whose water-town landscape had no rival in the Chinese imagination. Rather than lament the separation, the poem performs a different service: it tells the traveler what he is about to see, and in telling him, paints Suzhou so completely that the poem has been read ever since as the standard poetic portrait of the city. (The English rendering here is J. P. Seaton's translation.)
+Composed by Late Tang poet Du Xunhe (杜荀鹤, 846–904)—best known for his plain-spoken, socially conscious verse collected in *Tangfeng Ji* (《唐风集》)—*Song Ren You Wu* (送人游吴, "Seeing a Friend Off to Travel in Wu") approaches the traditional farewell poem through vivid imaginative anticipation (*xuxie*, 虚写). Rather than lingering over tears at departure, Du Xunhe sketches what his friend will soon see upon reaching Wu—the region centered on Suzhou (ancient Gusu)—painting such an exact portrait of the southern water city that the poem has served ever since as its classic literary emblem. Cast in forty characters as a five-character regulated verse (*wuyan lüshi*, 五言律诗) in the level-opening, unrhymed-first-line pattern, it rhymes lines 2, 4, 6, and 8 on four open level-tone (*pingsheng*, 平声) syllables in the lower-level *ge* (下平五歌) rhyme group (*he*, 河; *duo*, 多; *luo*, 罗; *ge*, 歌), giving the verse a smooth, unhurried cadence suited to boat travel along quiet waterways.
 
-#### When You Reach Gusu
+#### Lines 1–2: Arriving in Gusu Where Every House Pillows on the River
 
-The opening couplet sends the friend off with a prophecy: *jun dao Gu su jian, ren jia jin zhen he* (君到姑苏见，人家尽枕河) — "when you arrive in Gusu, you will find every household sleeping beside a river." *Gusu* (姑苏) is Suzhou's ancient name, and *zhen he* (枕河, "pillowing on the river") is the image that has defined the city's poetic identity ever since: houses whose back steps descend directly to the water, whose windows open onto canals rather than streets. The poem's whole first line is a promise — you will see this — making the friend, before he has even departed, the confirmation of the poet's knowledge and love of the south.
+The opening couplet (*shoulian*, 首联) sets the traveler's destination in a single, unforgettable image: *jun dao Gusu jian, ren jia jin zhen he.* (君到姑苏见，人家尽枕河。) — "When you arrive in Gusu, you will see that every household rests its pillow right beside the river." Naming Suzhou by its ancient title *Gusu* (姑苏), Du Xunhe introduces the defining phrase *zhen he* (枕河, "pillowing on the river")—houses whose rear steps descend straight into canals and whose windows open directly over water rather than dusty streets—immersing the departing friend in the city's charm before his journey has even begun.
 
-#### The Palace Grounds, the Little Bridges
+#### Lines 3–4: Few Idle Grounds of the Ancient Palace and Many Little Bridges Over Water Lanes
 
-The second couplet surveys the city's two textures, stone and water: *gu gong xian di shao, shui gang xiao qiao duo* (古宫闲地少，水港小桥多) — "of the ancient palace, little idle land remains; by the water lanes, little bridges are many." The *gu gong* (古宫) is the old palace of the Wu kings, whose grounds have been so built over that scarcely an empty corner survives; and threading the city are the *shui gang* (水港), the water lanes, crossed by innumerable small arched bridges. The couplet counts in opposites — few vacant spots, many bridges — and in doing so gives Suzhou its characteristic density: a city so settled, so bridged, so complete that nothing in it seems left over.
+The chin couplet (*hanlian*, 颔联) surveys Suzhou's urban layout through a crisp numerical contrast between land and water: *gu gong xian di shao, shui gang xiao qiao duo.* (古宫闲地少，水港小桥多。) — "Around the ancient palace grounds, little idle land remains; across the branching waterways, small bridges are countless." Set against the densely settled site of the old Wu royal palace (*gu gong*, 古宫), where almost no vacant ground (*xian di*, 闲地) lies unused, the city's crisscross canals (*shui gang*, 水港) are spanned by innumerable arched stone footbridges (*xiao qiao*, 小桥), capturing a compact, thriving townscape built in intimate harmony with water.
 
-#### Night Market, Spring Barges
+#### Lines 5–6: Night Markets Selling Water-Caltrops and Lotus Roots, Spring Boats Laden with Silks
 
-The third couplet moves from geography to life: *ye shi mai ling ou, chun chuan zai qi luo* (夜市卖菱藕，春船载绮罗) — "in the night market they sell water-caltrops and lotus root; on the spring barges they carry gauzes and damasks." The night market with its *ling ou* (菱藕), the region's aquatic produce, is Suzhou's everyday commerce; the spring barges laden with *qi luo* (绮罗), silks and gauzes, are its luxury trade. Du Xunhe, himself of southern origin, presents both with an insider's unshowy precision — no golden splendor, just the accurate inventory of a working water city, which is precisely what makes the portrait credible.
+The neck couplet (*jinglian*, 颈联) shifts from architecture to the daily commerce and seasonal color of Jiangnan life: *ye shi mai ling ou, chun chuan zai qi luo.* (夜市卖菱藕，春船载绮罗。) — "In the night markets they sell water-caltrops and lotus roots; on spring pleasure-boats they carry fine damasks and gauzes." Pairing local aquatic produce sold by lantern light (*ye shi mai ling ou*, 夜市卖菱藕) with the renowned silk textiles adorning springtime barges (*chun chuan zai qi luo*, 春船载绮罗), Du Xunhe—himself a native of the south—balances everyday livelihood against refined elegance without exaggeration.
 
-#### The Moon Will Watch; Remember Me in the Fisherman's Song
+#### Lines 7–8: Sleepless Beneath a Distant Moon and Homesickness Woven into Fisherman's Songs
 
-The final couplet turns from description to the bond between the two men: *yao zhi wei mian yue, xiang si zai yu ge* (遥知未眠月，乡思在渔歌) — "far off, I know the moon that keeps you sleepless; your homesickness will lodge in the fishermen's songs." The poet imagines his friend, arrived in all that beauty, unable to sleep under the southern moon; and he predicts where the homesickness will find its voice — in the *yu ge* (渔歌), the fishermen's songs drifting over the night water. The closing gesture is generous and sly at once: the friend is told that when he hears those songs and misses home, part of what he will be missing is the friend who sent him off with this portrait. The farewell thus embeds itself in Suzhou's own music, waiting to be remembered.
+In the tail couplet (*weilian*, 尾联), description yields gracefully to friendship and shared longing: *yao zhi wei mian yue, xiang si zai yu ge.* (遥知未眠月，乡思在渔歌。) — "From afar I know that beneath a moon that keeps you sleepless, your thoughts of home will stir inside the fishermen's songs." Projecting himself into his friend's future nights in Suzhou through *yao zhi* (遥知, "from afar I know"), the poet imagines his companion lying awake under bright moonlight (*wei mian yue*, 未眠月), listening to local *yuge* (渔歌, fishermen's songs) drifting across the water and feeling homesickness—and remembrance of the friend who sent him off—awaken together.
+
+### Translation Notes: J. P. Seaton
+
+This unrhymed English rendering is by American Sinologist and translator Jerome P. Seaton (J. P. Seaton). Using spare, elliptical phrasing that omits connective verbs in the middle couplets ("Homes there, sleeping by the stream. / Ancient palace, few abandoned spots."), Seaton mirrors the compact, imagistic density of Du Xunhe's five-character lines, unpacking *ling ou* (菱藕, water-caltrops and lotus roots) as "lotus, fruit and roots" while preserving the quiet emotional turn of the closing couplet.

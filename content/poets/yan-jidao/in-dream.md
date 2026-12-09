@@ -3,21 +3,22 @@ title: "In the dream"
 title_zh: "临江仙·梦后楼台高锁"
 poet: "yan-jidao"
 dynasty: "song"
+form: "Ci"
 aliases:
-  - "/yanjidao-poems/in-dream.html"
+- "/yanjidao-poems/in-dream.html"
 image: "https://static.cn-poetry.com/in-dream.webp"
 english: |
-  In the dream,the red door of your home was closed.
-  after i woke up,beady curtains cover the scenery outside.
-  but i still remember how it looked at the day you left.
-  Stand alone i in the fallen cherry flowers,
-  fly both swallows in the misty spring rain.
+  In the dream, the red door of your home was closed.
+  After I woke up, beady curtains cover the scenery outside.
+  But I still remember how it looked at the day you left.
+  Stand alone I in the fallen cherry flowers,
+  Fly both swallows in the misty spring rain.
 
   Recall to the first date with you under the cherry tree,
-  you wore a blue shirt with a heart-shaped picture.
-  Now i play the lyre to confess how i feel about you.
-  That year,the bright moonshine and you came here,
-  until now,i still yearn the shadow of yours under the moonshine.
+  You wore a blue shirt with a heart-shaped picture.
+  Now I play the lyre to confess how I feel about you.
+  That year, the bright moonshine and you came here,
+  Until now, I still yearn the shadow of yours under the moonshine.
 chinese_simplified: |
   梦后楼台高锁，酒醒帘幕低垂。
   去年春恨却来时。
@@ -33,29 +34,26 @@ chinese_traditional: |
   琵琶弦上說相思。
   當時明月在，曾照彩雲歸。
 legacy_tags:
-  - "Ci"
-  - "Dream"
-  - "Loss"
-  - "Spring"
-  - "Memory"
+- "Dream"
+- "Memory"
+- "Spring"
+- "Loss"
 ---
 
 ## Meaning & Analysis
 
-### The Post-Dream Incarceration: Spatial Double-Lock, Temporal Resentment, and the Kinetic Solitude of the Falling Petal in Yan Jidao's "In the Dream"
+### Waking to Locked Pavilions, Paired Swallows, and an Unchanging Moon in Yan Jidao's "Linjiangxian" (临江仙·梦后楼台高锁)
 
-#### The Double Lockdown and the Compression of Consciousness
+Composed by Northern Song lyricist Yan Jidao (晏几道, c. 1038–1110, courtesy name Shuyuan, sobriquet Xiaoshan)—youngest son of grand councilor and *ci* master Yan Shu (晏殊)—*Linjiangxian: Meng Hou Loutai Gao Suo* (临江仙·梦后楼台高锁, "To the Tune of 'Immortal by the River': After the Dream, High Pavilions Are Locked") stands as the signature masterpiece of his collection *Xiaoshan Ci* (《小山词》). According to Song literary anecdotes, Yan Jidao had grown fond of a talented singing girl named Xiaoping (小蘋) in the household of his friend Shen Lian; years later, after his family's fortunes had declined and their circle had dispersed, a brief re-encounter inspired this lyric of dream, spring sorrow, and remembrance. Written in the fifty-eight-character *shuangdiao* (双调, double-stanza) variant of *Linjiangxian*—two symmetrical twenty-nine-character stanzas arranged in a `6–6–7–5–5` syllabic pattern—the lyric rhymes lines 2, 3, and 5 of each stanza on six smooth level-tone (*pingsheng*, 平声) syllables in Group 3 (*di san bu*, 第三部平声) of *Ci Lin Zheng Yun* (*chui*, 垂; *shi*, 时; *fei*, 飞; *yi*, 衣; *si*, 思; *gui*, 归), creating a gentle, lingering musical cadence.
 
-Yan Jidao's *Lin Jiang Xian* (临江仙)—a foundational Song *ci* that transforms the tower room into a psychiatric chamber—opens with a catastrophic double awakening that seals the subject inside a spatial prison: **Meng hou lou tai gao suo, jiu xing lian mu di chui.** (梦后楼台高锁，酒醒帘幕低垂。). The "post-dream" (*meng hou*) and "post-intoxication" (*jiu xing*) establish a dual regime of consciousness: the subject awakens not once but twice, first from the dream and then from the wine, and each awakening installs a new layer of spatial lockdown. The "tower high-locked" (*lou tai gao suo*) is a vertical incarceration, a bolted architecture that prevents the body from ascending or descending. The "curtains low-hanging" (*lian mu di chui*) is a horizontal incarceration, a textile ceiling that presses down upon the reclining subject. Together, the high lock and the low drape convert the chamber into a three-dimensional compression cell, a room that has been sealed from above and below. The opening couplet thus establishes the poem's governing topology: the subject is not merely sad; he is architecturally trapped inside the aftermath of a dream that has already ended.
+#### Upper Stanza (上片): Awakening to Locked Pavilions, Returning Spring Grief, and Solitude Amid Falling Petals
 
-#### The Return of the Spring Resentment and the Chronological Loop
+The upper stanza moves from the chill of waking after a dream into a poignant spring tableau: *meng hou lou tai gao suo, jiu xing lian mu di chui. Qu nian chun hen que lai shi. Luo hua ren du li, wei yu yan shuang fei.* (梦后楼台高锁，酒醒帘幕低垂。去年春恨却来时。落花人独立，微雨燕双飞。) — "After the dream, the high pavilions are tightly locked; sobering from wine, the curtains hang low. Last year's spring sorrow has come back again. Amid falling blossoms, a lone figure stands; in fine drizzle, swallows fly in pairs." Opening with parallel phrases (*menghou*, 梦后, and *jiuxing*, 酒醒), Yan Jidao captures the double letdown of waking from both dream and wine to find doors bolted (*gaosuo*, 高锁) and blinds lowered (*dichui*, 低垂). In line 3, the adverb *que* (却, yet/again) underscores how *qunian chunhen* (去年春恨, last year's spring grief) returns uninvited with the season. The closing couplet—famously adapted from an earlier verse by Five Dynasties poet Weng Hong (翁宏)—sets the speaker's motionless solitude (*ren duli*, 人独立) against drifting *luohua* (落花, fallen petals) and *yan shuangfei* (燕双飞, swallows gliding in pairs through fine rain), turning a quiet courtyard into an unforgettable emblem of loneliness.
 
-The second line introduces a temporal catastrophe that transforms the calendar into a loop of trauma: **Qu nian chun hen que lai shi.** (去年春恨却来时。). The "last year's spring resentment" (*qu nian chun hen*) is not a memory but a recurring entity, a seasonal affect that has "returned" (*que lai*) at the precise moment when the subject thought he had survived it. The particle "que" (*que*, unexpectedly, yet) carries the full force of temporal betrayal: the spring has come again, and with it the same grief, as if the intervening year had never occurred. The "spring resentment" is not directed at the season but at the absence that the season exposes—the warm air, the returning birds, and the blooming flowers all serve as indices of the person who is no longer present to share them. The line thus establishes a chronological pathology: time does not heal; it merely rotates the wound back into position.
+#### Lower Stanza (下片): Remembering Xiaoping's Heart-Patterned Silk, Pipa Strings, and the Moonlit Cloud
 
-#### The Kinetic Solitude and the Contrastive Aesthetics of the Micro-Rain
+In the lower stanza, present solitude opens directly into vivid memory: *ji de Xiao Ping chu jian, liang chong xin zi luo yi. Pi pa xian shang shuo xiang si. Dang shi ming yue zai, zeng zhao cai yun gui.* (记得小蘋初见，两重心字罗衣。琵琶弦上说相思。当时明月在，曾照彩云归。) — "I remember when I first met Xiaoping, wearing a silk gauze robe with double heart-shaped patterns; upon the strings of her *pipa*, she spoke of longing. The bright moon of that night is still in the sky—the very moon that once lit that bright cloud on her way home." Recalling their first meeting (*chujian*, 初见), Yan Jidao singles out a tactile detail: *liangchong xinzi luoyi* (两重心字罗衣), a lightweight silk robe either embroidered with interlocking heart motifs or scented with heart-shaped incense (*xinzi xiang*, 心字香), paired with the intimate voice of her *pipa* lute (*pipa xianshang shuo xiangsi*, 琵琶弦上说相思). Rather than ending with explicit lament, the final couplet looks up at the enduring *mingyue* (明月, bright moon)—a silent witness to impermanence that once shone upon Xiaoping as she departed like a radiant, fleeting *caiyun* (彩云, colorful cloud).
 
-The poem's central couplet delivers one of the most devastating visual and kinetic contrasts in the Song lyric tradition: **Luo hua ren du li, wei yu yan shuang fei.** (落花人独立，微雨燕双飞。). The "falling petals" (*luo hua*) are in vertical descent, a vegetal precipitation that mirrors the subject's own emotional collapse. The "human stands alone" (*ren du li*) is a vertical stasis, a body frozen in upright isolation while the petals fall around it. The "fine rain" (*wei yu*) is a meteorological veil that softens the edges of the scene without warming it. Against this triple solitude—falling flower, standing human, fine rain—the "swallows fly in pairs" (*yan shuang fei*) introduce a horizontal, coupled mobility that the subject cannot possess. The swallows are not merely birds; they are a biological insult, a demonstration of the paired existence that the subject has lost. The couplet thus establishes a contrastive aesthetics in which every element of the natural world (falling, raining, flying in pairs) conspires to expose the subject's frozen singularity.
+### Translation Notes
 
-#### The Mnemonic Preamble and the Spectral Return of the Colorful Cloud
-
-The poem achieves its terminal resolution through a devastating act of memory that collapses the past into the present moon: **Ji de xiao ping chu jian, liang chong xin zi luo yi. Pi pa xian shang shuo xiang si. Dang shi ming yue zai, zeng zhao cai yun gui.** (记得小蘋初见，两重心字罗衣。琵琶弦上说相思。当时明月在，曾照彩云归。). The "remember" (*ji de*) is a surgical incision into memory, a deliberate reopening of the wound. The "Xiao Ping" is the courtesan, the lost beloved, and the "first encounter" (*chu jian*) is the primal scene that all subsequent grief refers back to. The "two layers of heart-patterned silk" (*liang chong xin zi luo yi*) is a textile signature: the *xin zi* (heart character) is a decorative pattern on the robe, but it also functions as a double heart—her heart and his, superimposed on the fabric. The "pipa strings" (*pi pa xian*) do not "play" music but "speak" (*shuo*) "longing" (*xiang si*), converting the instrument into a vocal prosthetic. The closing couplet delivers the poem's spectral coup de grâce: the "same bright moon" (*dang shi ming yue*) "still exists" (*zai*), but it now illuminates an empty stage. The "colorful cloud" (*cai yun*) that it "once illuminated returning" (*zeng zhao cai yun gui*) is the courtesan herself, her figure now dissolved into a meteorological metaphor. The cloud has returned to the sky, and the moon can only remember the light it once cast upon her. The poem stands as the definitive monument to the Song tower dream: the tower is locked, the curtains are low, the spring has returned with its resentment, the petals fall, the swallows fly in pairs, and the moon remains the only witness to a cloud that will never descend again.
+This unattributed English rendering divides the lyric into two five-line stanzas corresponding to the upper and lower halves of *Linjiangxian*. While preserving the core contrast of the solitary speaker among falling petals and paired swallows, the translator adapts several classical details for an English-speaking audience: *loutai* (楼台, upper pavilions) becomes "the red door of your home," *Xiao Ping* (小蘋) is generalized into an unnamed beloved beneath "the cherry tree," the four-stringed Chinese *pipa* (琵琶) is rendered as a "lyre," and the closing metaphor *caiyun* (彩云, radiant cloud) is paraphrased as "the shadow of yours under the moonshine."

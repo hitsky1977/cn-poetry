@@ -5,7 +5,7 @@ poet: "fan-zhongyan"
 dynasty: "song"
 form: "5-char Quatrain"
 aliases:
-  - "/fanzhongyan-poems/stormy-weather-huai-river.html"
+- "/fanzhongyan-poems/stormy-weather-huai-river.html"
 # image: "https://static.cn-poetry.com/poem-photo.jpg"
 english: |
   A boat could be perilous as a leaf,
@@ -19,30 +19,26 @@ chinese_traditional: |
   一棹危於葉，傍觀亦損神。
   他時在平地，無忽險中人。
 legacy_tags:
-  - "Song Dynasty"
-  - "Storm and Peril"
-  - "Sympathy for Others"
-  - "Journey and Travel"
+- "Storm"
+- "Empathy"
+- "Travel"
+- "Northern Song"
 ---
 
 ## Meaning & Analysis
 
-### The Boat Like a Leaf in Fan Zhongyan's "Fu Tonglu Jun Huai Shang Yu Feng, Qi Yi" (赴桐庐郡淮上遇风·其一)
+### A Leaf in the Gale and an Ethic of Empathy in Fan Zhongyan's "Fu Tonglu Jun Huaishang Yu Feng (Qi Yi)" (赴桐庐郡淮上遇风·其一)
 
-Written on the journey south to take up his post at Tonglu — a demotion-era assignment that took Fan Zhongyan down the waterways of the Huai — this quatrain begins in physical peril and ends in moral counsel. Its occasion was a storm on the Huai River; its subject is what peril does to the imagination of safety. In twenty characters, Fan performs the signature movement of his character: a moment of private danger becomes a permanent instruction in how to treat strangers.
+Composed in 1034 (the first year of the Jingyou era) by Northern Song statesman and writer Fan Zhongyan (范仲淹, 989–1052), *Fu Tonglu Jun Huaishang Yu Feng (Qi Yi)* (赴桐庐郡淮上遇风·其一, "Encountering a Gale on the Huai River While Journeying to Tonglu Prefecture, No. 1") is the opening piece of a three-quatrain sequence written while traveling south to take up a demoted post as Prefect of Muzhou (whose seat lay in Tonglu, Zhejiang). Penalized for speaking out against Emperor Renzong's deposition of Empress Guo, Fan Zhongyan encountered a violent storm on the Huai River and distilled his brush with danger into a twenty-character moral maxim—one that anticipates his famous creed in *Yueyang Lou Ji* (《岳阳楼记》, 1046) to "worry before the world worries." Cast as a five-character quatrain (*wuyan jueju*, 五言绝句) in the oblique-opening, unrhymed-first-line pattern, it rhymes lines 2 and 4 on two clear level-tone (*pingsheng*, 平声) syllables in the upper-level *zhen* (上平十一真) rhyme group (*shen*, 神; *ren*, 人), lending the verse the crisp, memorable cadence of a classical proverb.
 
-#### One Boat, More Perilous Than a Leaf
+#### Lines 1–2: A Single Oar Frailer Than a Leaf and Onlookers Shaken by the Sight
 
-The opening line gives the storm its measure: *yi zhao wei yu ye* (一棹危于叶) — "one boat, more precarious than a leaf." The comparison is exact and has never been improved upon: a leaf on the water is helpless, but at least a leaf is meant for drifting; a boat full of people is not. The word *wei* (危, perilous) against *ye* (叶, leaf) compresses an entire storm into a single image of weightlessness — all human contrivance reduced to a green scrap at the mercy of the river. It is one of the most quoted images of danger in Chinese poetry.
+The opening couplet sketches the storm's terror in ten spare characters, moving immediately from the vessel to those watching from the bank: *yi zhao wei yu ye, bang guan yi sun shen.* (一棹危于叶，傍观亦损神。) — "A single oar-driven boat tosses more precariously than a leaf; even bystanders watching from the shore feel their spirits drained with alarm." Using *zhao* (棹, an oar) by synecdoche for the small craft itself, Fan Zhongyan compares the boat's helplessness in churning waves to a fallen leaf (*wei yu ye*, 危于叶). Rather than cataloguing thunder or spray, line 2 measures the gale's severity through the reaction of observers on solid ground (*bang guan*, 傍观, preserving the classical Song spelling of *pang*, 旁), whose nerves are shaken (*yi sun shen*, 亦损神) merely by witnessing the peril.
 
-#### Even Watching Wears Out the Spirit
+#### Lines 3–4: Standing Someday on Level Ground and Never Forgetting Those Still in Peril
 
-The second line widens the circle: *bang guan yi sun shen* (傍观亦损神) — "even watching from the bank wears out one's spirit." The peril is not confined to those aboard; it reaches the bystanders. To stand on the shore and watch the boat struggle is itself a trial — the imagination of danger exhausting nearly as much as danger itself. The line quietly establishes the poem's real subject: not the storm, but the relationship between those in peril and those outside it. The watcher on the bank is the person the last two lines will address.
+In the closing couplet, the poet pivots from immediate physical danger to enduring civic ethics: *ta shi zai ping di, wu hu xian zhong ren.* (他时在平地，无忽险中人。) — "When another day finds you standing safely on level ground, never disregard those still caught in danger." Looking ahead to *ta shi* (他时, future days) when the storm has passed and the traveler—or any fortunate official—stands securely on *pingdi* (平地, flat, solid earth), Fan Zhongyan issues the stern imperative *wu hu* (无忽, never overlook or treat lightly). Earned in the middle of a turbulent river, these closing ten characters turn personal survival into a lasting reminder of empathy for vulnerable travelers and common subjects alike.
 
-#### When Another Day Finds You on Level Ground
+### Translation Notes
 
-The third line pivots to the future: *ta shi zai ping di* (他时在平地) — "at another time, when you stand on level ground." The *ta shi* (他时, some other day) reaches past the storm entirely: this night of peril will end, the river will flatten, and the watcher will become the comfortable one, standing on the solid bank as others ride the water. The pivot is where the poem turns from scene to counsel — the level ground is not a certainty but a rotation, a position everyone eventually occupies.
-
-#### Do Not Forget Those in Peril
-
-The final line delivers the instruction: *wu hu xian zhong ren* (无忽险中人) — "do not forget, do not neglect, the people within peril." *Wu hu* (无忽) — two characters carrying the whole of practical ethics: never disregard. The line has the quality of a maxim precisely because it was earned in a storm: Fan Zhongyan, drenched and frightened on the Huai, looked up at imagined future safety and extracted from it one commandment — when you are the one on level ground, remember those still on the water. It is the same conscience that, twenty years later, would phrase the founding rule of the Song charitable estate ("先天下之忧而忧"), here reduced to its smallest, most portable form: remember the people in the boat.
+This unattributed four-line English rendering follows the quatrain's line-by-line movement from physical peril on the water to moral remembrance on land. While preserving the direct admonitory force of the closing line ("Never forget..."), the translation introduces two small lexical shifts: rendering *bang guan* (傍观, watching from the bank) as "look at shipside," and reading *ta shi* (他时, another day or future times) literally as "During the day."
