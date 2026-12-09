@@ -3,21 +3,22 @@ title: "I've undergone too much sadness in love"
 title_zh: "蝶恋花·阅尽天涯离别苦"
 poet: "wang-guowei"
 dynasty: "qing"
+form: "Ci"
 aliases:
-  - "/wangguowei-poems/sadness-in-love.html"
+- "/wangguowei-poems/sadness-in-love.html"
 image: "https://static.cn-poetry.com/sadness-in-love.webp"
 english: |
   I've undergone too much sadness in love,
-  but revisited here,still i was surprised that
+  but revisited here, still I was surprised that
   all those beautiful things fade away like sakuras.
   Remembered we were quiet under the cherry tree,
-  that year was so beautiful,now only grass grew.
+  that year was so beautiful, now only grass grew.
 
   I wanted to tell my yearning to her under candle,
-  but sniffed the sakuras,finally i was heartbroken that
+  but sniffed the sakuras, finally I was heartbroken that
   all those beautiful things withered away like May.
   What's the most valuable thing in this world?
-  That's the past youth and the gorgeous flowers that only bloom for a moment
+  That's the past youth and the gorgeous flowers that only bloom for a moment.
 chinese_simplified: |
   阅尽天涯离别苦，不道归来，零落花如许。
   花底相看无一语，绿窗春与天俱莫。
@@ -29,29 +30,26 @@ chinese_traditional: |
   待把相思燈下訴，一縷新歡，舊恨千千縷。
   最是人間留不住，朱顏辭鏡花辭樹。
 legacy_tags:
-  - "Ci"
-  - "Love"
-  - "Loss"
-  - "Time"
-  - "Beauty"
+- "Time"
+- "Loss"
+- "Beauty"
+- "Late Qing"
 ---
 
 ## Meaning & Analysis
 
-### The Chronological Bankruptcy of the Returned Lover: Floral Annihilation, Silent Optics, and the Ontological Impossibility of Retaining Beauty in Wang Guowei's "I've undergone too much sadness in love"
+### Fallen Blossoms, Silent Reunions, and Youth Leaving the Mirror in Wang Guowei's "Die Lian Hua" (蝶恋花·阅尽天涯离别苦)
 
-#### The Exhausted Cartography and the Catastrophic Return of the Floral Remainder
+Composed by late-Qing scholar, aesthetician, and lyricist Wang Guowei (王国维, 1877–1927, courtesy name Jing'an, sobriquet Guantang)—whose *Renjian Ci* (《人间词》, 1906) revitalized classical *ci* by infusing traditional boudoir and seasonal imagery with existential reflection—*Die Lian Hua: Yuejin Tianya Libie Ku* (蝶恋花·阅尽天涯离别苦, "To the Tune of 'Butterflies Lingering Over Flowers': Having Tasted All the Bitterness of Parting at the Ends of the Earth") is his most celebrated lyric. Blending the delicate restraint of Northern Song masters like Yan Shu and Ouyang Xiu with a keen awareness of human transience, the poem moves from an unexpectedly bleak homecoming to a famous closing aphorism on aging and impermanence. Written in the sixty-character *shuangdiao* (双调, double-stanza) form of *Die Lian Hua*—two symmetrical thirty-character stanzas arranged in a `7–4–5–7–7` syllabic pattern—it rhymes lines 1, 3, 4, and 5 of both stanzas on eight oblique-tone syllables in Group 4 (*di si bu*, 第四部上去通押) of *Ci Lin Zheng Yun* (*ku*, 苦; *xu*, 许; *yu*, 语; *mu*, 莫, the classical orthography for *mu*, 暮; *su*, 诉; *lü*, 缕; *zhu*, 住; *shu*, 树), sustaining a measured, lingering cadence throughout.
 
-Wang Guowei's *Die Lian Hua* (蝶恋花)—a late Qing *ci* that distills the poet's philosophical pessimism into a domestic tragedy of temporal misalignment—opens with a devastating audit of the lover's cumulative suffering: **Yue jin tian ya li bie ku.** (阅尽天涯离别苦。). The "having examined exhaustively" (*yue jin*) transforms the "horizon's edge" (*tian ya*) from a spatial coordinate into a cartographic archive, a territorial mass that the subject has surveyed and catalogued in its entirety. The "parting grief" (*li bie ku*) is not a single event but a cumulative datum, a grief so thoroughly experienced that it has become a professional credential. The "not expecting" (*bu dao*) the "return" (*gui lai*) introduces a temporal rupture: the subject has calculated for departure but not for arrival, and the return is thus a catastrophic statistical anomaly. The "fallen flowers like this" (*ling luo hua ru xu*) is the vegetal evidence of the temporal debt: while the lover was away, the spring completed its cycle and destroyed the blossoms, and the return coincides not with renewal but with ruin. The opening lines thus establish a regime of chronological bankruptcy: the subject has paid for his absence with the flowers, and the reunion is staged in a cemetery of petals.
+#### Upper Stanza (上片): Returning to Scattered Blossoms and Speechless Dusk Beside the Green Window
 
-#### The Silent Optics and the Chromatic Closure of the Green Window
+The upper stanza opens with a sharp contrast between long-endured separation and the quiet letdown of return: *yue jin tian ya li bie ku, bu dao gui lai, ling luo hua ru xu. Hua di xiang kan wu yi yu, lü chuang chun yu tian ju mu.* (阅尽天涯离别苦，不道归来，零落花如许。花底相看无一语，绿窗春与天俱莫。) — "Having tasted to the full the bitterness of parting at the ends of the earth, little did I expect upon returning to find blossoms scattered so thickly on the ground. Beneath the flowers we gaze at one another without a single word, while outside the green window both spring and the day draw to a close." Having survived years of distance (*libie ku*, 离别苦), the speaker arrives home only to find spring already spent (*lingluo hua ruxu*, 零落花如许). When the separated pair finally meet beneath the fading trees (*huadi xiangkan*, 花底相看), emotion runs too deep—or too altered by time—for speech (*wu yiyu*, 无一语), while outside the *lüchuang* (绿窗, green-gauze window), dusk falls simultaneously on the sky and on the season (*chun yu tian ju mu*, 春与天俱莫).
 
-The second stanza introduces a devastating visual and acoustic void: **Hua di xiang kan wu yi yu, lv chuang chun yu tian ju mu.** (花底相看无一语，绿窗春与天俱暮。). The "beneath the flowers" (*hua di*) "mutual gazing" (*xiang kan*) is an optical event without acoustic accompaniment, a confrontation of eyes that has exhausted language. The "not one word" (*wu yi yu*) indicates that the reunion has been stripped of the very medium that once sustained the relationship; the lovers can see each other but cannot speak, and the silence is not peaceful but a symptom of the temporal gap that has opened between them. The "green window" (*lv chuang*) is the domestic frame, a chromatic aperture that should admit the spring light, yet the "spring" (*chun*) is "with the sky both dusk" (*yu tian ju mu*). The green window is thus a false promise: it frames not the spring but the end of the spring, and the light that enters is not dawn but twilight. The stanza thus establishes a visual regime of terminal silence: the flowers are fallen, the gaze is mute, the window is green, and the spring is already evening.
+#### Lower Stanza (下片): A Single Thread of New Joy Against Thousandfold Old Grief, and Beauty Taking Leave
 
-#### The Nocturnal Confession and the Arithmetic of Emotional Debt
+In the lower stanza, an attempt to speak of longing under lamplight gives way to a timeless meditation on loss: *dai ba xiang si deng xia su, yi lü xin huan, jiu hen qian qian lü. Zui shi ren jian liu bu zhu, zhu yan ci jing hua ci shu.* (待把相思灯下诉，一缕新欢，旧恨千千缕。最是人间留不住，朱颜辞镜花辞树。) — "Ready to pour out my longing beside the lamp, I find only a single wisp of new joy set against thousands upon thousands of threads of old sorrow. What is hardest of all to keep in this human world is a youthful face taking leave of the mirror, and blossoms taking leave of the tree." Beneath the evening lamp (*dengxia*, 灯下), the slender thread of present reunion (*yilü xinhuan*, 一缕新欢) is immediately outweighed by tangled memories of past separation (*jiuhen qianqian lü*, 旧恨千千缕). Wang Guowei then lifts personal grief into one of the most memorable couplets in Chinese literature: using the verb *ci* (辞, to bid farewell or take leave), he reverses the usual human perspective—it is not the mirror that dims or the tree that casts off petals, but youthful beauty (*zhuyan*, 朱颜) and spring flowers (*hua*, 花) themselves that depart, leaving mirror and bough behind.
 
-The third stanza attempts a desperate fiscal accounting of the affective economy: **Dai ba xiang si deng xia su, yi lv xin huan, jiu hen qian qian lv.** (待把相思灯下诉，一缕新欢，旧恨千千缕。). The "waiting to take" (*dai ba*) the "mutual longing" (*xiang si*) and "under the lamp confess" (*deng xia su*) introduces a nocturnal ritual of verbal restitution, a plan to convert the accumulated silence into speech. Yet the arithmetic is catastrophic: the "one thread" (*yi lv*) of "new joy" (*xin huan*) is opposed by the "old resentment" (*jiu hen*) of "a thousand thousand threads" (*qian qian lv*). The ratio is not merely unfavorable but structurally impossible: one thread of joy cannot amortize a thousand threads of hatred, and the confession is doomed before it begins. The lamp is not an instrument of illumination but a witness to the bankruptcy, its light too weak to dissolve the accumulated density of the old grief. The stanza thus establishes an emotional insolvency: the lovers owe more in resentment than they possess in joy, and the lamp-lit confession is a ritual of fiscal fantasy.
+### Translation Notes
 
-#### The Ontological Impossibility and the Dual Resignation of Mirror and Tree
-
-The poem achieves its terminal resolution through a devastating philosophical generalization that converts personal loss into cosmic law: **Zui shi ren jian liu bu zhu, zhu yan ci jing hua ci shu.** (最是人间留不住，朱颜辞镜花辞树。). The "most of all" (*zui shi*) introduces a superlative hierarchy of loss: among all the things that cannot be retained, beauty is the most irreversible. The "human world" (*ren jian*) is the spatial coordinate of this impossibility, a realm structurally incapable of preserving what passes through it. The "crimson face" (*zhu yan*) that "takes leave of the mirror" (*ci jing*) is the human subject's own reflection, a chromatic self that abandons the reflective surface because the surface can no longer faithfully reproduce it. The "flower" (*hua*) that "takes leave of the tree" (*ci shu*) is the vegetal complement, a botanical self that abandons the organic support because the season has withdrawn its sponsorship. The poem stands as the definitive monument to the late Qing philosophical lyric: the horizon has been surveyed, the flowers have fallen, the return is silent, the window is green, the spring is dusk, the lamp cannot balance the accounts, and the only remaining certainty is that the mirror and the tree will both be abandoned by the beauty they were meant to sustain.
+This unattributed English rendering mirrors the two-stanza structure of *Die Lian Hua* in two five-line free-verse stanzas. Adopting an accessible, colloquial register, the translator specifies Wang Guowei's general spring blossoms (*hua*, 花) as "sakuras" and "the cherry tree," renders *chun yu tian ju mu* (春与天俱莫, spring and day ending together) as "withered away like May," and paraphrases the concentrated parallel imagery of the closing line (*zhuyan cijing hua cishu*, "rosy cheeks bidding farewell to the mirror, blossoms bidding farewell to the tree") into a direct reflection on "past youth and the gorgeous flowers that only bloom for a moment."

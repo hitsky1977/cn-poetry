@@ -3,11 +3,13 @@ title: "To the Duke of Changsha"
 title_zh: "赠长沙公"
 poet: "tao-yuanming"
 dynasty: "six-dynasties"
+form: "4-char Ancient"
+translator: "Wang Rongpei"
 aliases:
-  - "/tao-yuanming-poems/duke-of-changsha.html"
+- "/tao-yuanming-poems/duke-of-changsha.html"
 image: "https://static.cn-poetry.com/duke-of-changsha.webp"
 english: |
-  The Duke of Changsha and I are both descendants of Tao Kan.As we are distant relatives,we have never got in touch.When we meet in Xunyang,I dedicate this poem to him before we part.
+  The Duke of Changsha and I are both descendants of Tao Kan. As we are distant relatives, we have never got in touch. When we meet in Xunyang, I dedicate this poem to him before we part.
 
   As rivers branch in many streams,
   So men descend in various teams.
@@ -55,46 +57,44 @@ chinese_simplified: |
   何以写心，贻此话言。进篑虽微，终焉为山。
   敬哉离人，临路凄然。款襟或辽，音问其先。
 chinese_traditional: |
-  餘於長沙公爲族，祖同出大司馬。昭穆既遠，以爲路人。經過潯陽，臨別贈此。
+  余於長沙公為族，祖同出大司馬。昭穆既遠，以為路人。經過潯陽，臨別贈此。
   同源分流，人易世疏。慨然寤嘆，念茲厥初。
   禮服遂悠，歲月眇徂。感彼行路，眷然躊躇。
   於穆令族，允構斯堂。諧氣冬暄，映懷圭璋。
   爰採春華，載警秋霜。我曰欽哉，實宗之光。
-  伊餘雲遘，在長忘同。笑言未久，逝焉西東。
+  伊余云遘，在長忘同。笑言未久，逝焉西東。
   遙遙三湘，滔滔九江。山川阻遠，行李時通。
-  何以寫心，貽此話言。進簣雖微，終焉爲山。
+  何以寫心，貽此話言。進簣雖微，終焉為山。
   敬哉離人，臨路悽然。款襟或遼，音問其先。
 legacy_tags:
-  - "Siyan Gushi"
-  - "Genealogical Topology"
-  - "Ritual Decay"
-  - "Clan Nostalgia"
+- "Kinship"
+- "Parting"
+- "Friendship"
+- "Six Dynasties"
 ---
 
 ## Meaning & Analysis
 
-### The Genealogical Fracture: Hydrological Kinship, Ritual Decay, and the Poetics of Clan Nostalgia in Tao Yuanming's "To the Duke of Changsha"
+### Shared Ancestry, Brief Reunion, and Parting Counsel in Tao Yuanming's "Zeng Changsha Gong" (赠长沙公)
 
-#### The Prefatory Trauma: From Kinship to Estrangement as Bureaucratic Topology
+Composed by Eastern Jin poet Tao Yuanming (陶渊明, c. 365–427, also known as Tao Qian, 陶潜), *Zeng Changsha Gong* (赠长沙公, "Presented to the Duke of Changsha") is a warm, dignified farewell poem written for a distant clansman whom the poet met by chance in Xunyang (modern Jiujiang, Jiangxi). Both men descended from Tao Kan (陶侃, 259–334), the renowned Jin-dynasty Grand Marshal (*Da Sima*, 大司马) enfeoffed as Duke of Changsha. While Tao Yuanming's branch of the family had settled into modest retirement in Xunyang, the senior line inherited the ducal title and fief in Changsha (modern Hunan). Over several generations, the two branches had grown so far apart in *zhaomu* (昭穆, the generational order of ancestral temple tablets) and *lifu* (礼服, the ritual mourning grades defining kinship ties) that they had become virtual strangers until the Duke passed through Xunyang. Following the archaic four-character meter (*siyan gushi*, 四言古诗) of the *Classic of Poetry* (*Shijing*, 《诗经》)—a stately form Tao Yuanming reserved for family, lineage, and moral reflection—the poem is preceded by a thirty-one-character prose preface (*xiaoxu*, 小序) and arranged in four eight-line stanzas (128 characters total), with each stanza changing its even-line end-rhyme (*shu/chu/cu/chu*; *tang/zhang/shuang/guang*; *tong/dong/jiang/tong*; and *yan/shan/ran/xian* in archaic phonology).
 
-Tao Yuanming’s *Zeng Changsha Gong* (赠长沙公) is preceded by a devastating sociological confession that functions as the poem’s true emotional foundation: the Duke, though sharing ancestry from the Grand Marshal (*da sima*, 大司马), has become a *luren* (路人—a stranger on the road, a passerby) due to the distance of *zhaomu* (昭穆—ancestral lineage generations). The term *zhaomu* is not merely a genealogical measurement; it is a ritual-spatial system that assigns each generation a position in the ancestral temple’s left or right aisle. When the *zhaomu* distance becomes too great, the branches lose their temple co-presence, and kinship is converted into mere coincidence. The poet’s admission that the Duke is already a "stranger" before the poem even begins transforms the *zeng* (赠—farewell presentation) from a conventional ritual into a desperate, almost absurd gesture: one does not write poems to strangers, yet the poem is precisely the last instrument that can prevent the stranger from becoming permanent. The preface is therefore the poem’s first wound, a sociological diagnosis of the Jin dynasty’s aristocratic fragmentation.
+#### Preface and Stanza 1: Shared Waters, Distant Generations, and Meeting Like Strangers
 
-#### The Hydrological Genealogy: Shared Origin and the Trauma of Divergence
+The prose preface sets the biographical occasion concisely: *yu yu Changsha Gong wei zu, zu tong chu Da Sima. Zhaomu ji yuan, yi wei luren. Jingguo Xunyang, linbie zeng ci.* (余于长沙公为族，祖同出大司马。昭穆既远，以为路人。经过浔阳，临别赠此。) — "The Duke of Changsha and I belong to the same clan, both tracing our ancestry to the Grand Marshal. Since our generational branches had grown distant, we had come to regard one another as strangers on the road. When he passed through Xunyang, I presented him with this poem upon parting." Stanza 1 develops that lineage history through the image of branching rivers: *tong yuan fen liu, ren yi shi shu. Kai ran wu tan, nian zi jue chu. Li fu sui you, sui yue miao cu. Gan bi xing lu, juan ran chou chu.* (同源分流，人易世疏。慨然寤叹，念兹厥初。礼服遂悠，岁月眇徂。感彼行路，眷然踌躇。) — "Flowing from one source yet branching into separate streams, people change and generations grow apart. Waking with a deep sigh, I reflect upon our common origin. Formal mourning ties have grown remote as years slip quietly away; moved to think we had been like passersby, I linger here reluctant to see you go."
 
-The poem itself initiates with a geological metaphor of kinship: **Tong yuan fen liu, ren yi shi shu.** (同源分流，人易世疏。). The *tong yuan* (同源—same origin) establishes a hydraulic genealogy: the clan is not a tree but a river system, a single watershed that splits into distributary channels. The *fen liu* (分流—divergent streams, branching currents) is the traumatic moment of separation, not by malice but by hydrological necessity. The second half delivers the temporal verdict: *ren yi* (人易—people change, human affairs transform) and *shi shu* (世疏—generations grow distant). The poem does not merely state that the cousins have drifted apart; it diagnoses the mechanism: human affairs are subject to perpetual exchange and replacement, and each generation adds another layer of sedimentary insulation between the branches of the family. This is the *genealogical topology* of the poem: kinship is a spatial network that degrades over time, and the shared ancestor is a source that becomes increasingly inaccessible as the streams lengthen. The origin is not lost; it is buried under the alluvium of history.
+#### Stanza 2: Praising the Duke's Character and Upholding the Ancestral Hall
 
-#### The Ritual Archaeology: Vestments as Fading Memory and the Economy of Ceremony
+In the second stanza, Tao Yuanming turns to commend the Duke's personal bearing and stewardship of their ancestor's legacy: *wu mu ling zu, yun gou si tang. Xie qi dong xuan, ying huai gui zhang. Yuan cai chun hua, zai jing qiu shuang. Wo yue qin zai, shi zong zhi guang.* (于穆令族，允构斯堂。谐气冬暄，映怀圭璋。爰采春华，载警秋霜。我曰钦哉，实宗之光。) — "How admirable is this worthy clansman, who truly upholds our ancestral hall! His gentle warmth is like winter sunshine, and his heart shines pure as ritual jade. He gathers the literary grace of spring blossoms while keeping the moral vigilance of autumn frost; how deeply I admire him—truly the glory of our clan." Opening with the solemn *Shijing* exclamation *wumu* (于穆), Tao pairs *guizhang* (圭璋, ceremonial jade tablets symbolizing integrity) with the classical balance between *chunhua* (春华, cultivated elegance) and *qiushuang* (秋霜, self-discipline), honoring the younger kinsman without flattery.
 
-The second couplet introduces the material evidence of this decay: **Li fu sui you,...** (礼服遂悠，...). The *li fu* (礼服—ceremonial dress, ritual vestments) are not merely clothing; they are the material archive of kinship rank, the textile code that once visibly encoded the relationship between the branches of the clan. The adverbial phrase *sui you* (遂悠—thereupon distant, thus far-reaching) describes a temporal elongation that has thinned the ritual fabric to the point of invisibility. The vestments have become *you* (distant, faint, remote), meaning that the ceremonial obligations that once bound the kinship branches have dissolved into a vague memory. This is *ritual decay* operating as a material semiotics: when the clothing code can no longer be read, the relationship it encoded ceases to exist in the social world. The poet is not merely sad about distance; he is documenting the bankruptcy of the ritual economy that once maintained the clan as a coherent institution. The title "Duke" (公) is a rank that should guarantee proximity through shared ceremonial obligation; instead, it marks the very hierarchy that has driven the branches apart. The vestments are too *you* (distant) to be worn, and thus the relationship is too distant to be performed.
+#### Stanza 3: Chance Reunion in Xunyang and Separation Across Sanxiang and Jiujiang
 
-#### The Awakened Sigh: Nocturnal Cognition and the Archaeology of the Origin
+The third stanza captures the fleeting warmth of their unexpected meeting and the geography about to divide them: *yi yu yun gou, zai zhang wang tong. Xiao yan wei jiu, shi yan xi dong. Yao yao San Xiang, tao tao Jiu Jiang. Shan chuan zu yuan, xing li shi tong.* (伊余云遘，在长忘同。笑言未久，逝焉西东。遥遥三湘，滔滔九江。山川阻远，行李时通。) — "As for me, I happened by chance to meet you here; though holding senior rank, you set aside all distinction of status. Scarcely have we laughed and talked together before we must part ways east and west. Far away lie the Three Xiang rivers, while here surge the Nine Streams of Jiujiang; though mountains and rivers separate us afar, let messengers pass between us from time to time." Noting gratefully how the Duke set aside noble rank (*zai zhang wang tong*, 在长忘同) to converse as an equal, Tao contrasts the Duke's southern domain in *Sanxiang* (三湘, Hunan) with his own home beside *Jiujiang* (九江), asking that letters bridge the distance (*xingli shitong*, 行李时通).
 
-The poem’s emotional fulcrum arrives with: **Kai ran wu tan, nian zi jue chu.** (慨然寤叹，念兹厥初。). The *kai ran* (慨然—sighing deeply, moved with irrepressible emotion) is a respiratory event, a somatic response to the cognitive shock of recognition. The *wu tan* (寤叹—awakened sigh, sighing while fully awake) specifies that this is not a dream-state emotion but a nocturnal, fully conscious realization. The poet is awake to the trauma of separation, and the sigh is the body’s involuntary testimony. The verb *nian* (念—to think of, to long for, to mourn) redirects the emotional energy backward, toward *zi jue chu* (兹厥初—this origin, that beginning). The *jue chu* is the foundational moment of the clan, the Grand Marshal’s era when the streams were still a single river, when the vestments were still legible, and when the *zhaomu* generations had not yet accumulated into a wall of estrangement. The poet’s sigh is therefore an act of *genealogical archaeology*: he is excavating the origin beneath the layers of historical sediment, attempting to touch the moment before the divergence. Yet the sigh is also a recognition of failure: the origin can be remembered but not recovered, mourned but not restored. The *wu* (awakened) is the cruellest modifier: the poet is awake precisely to what he has lost in sleep, and this awakening offers no consolation.
+#### Stanza 4: Heaping a Mountain Basket by Basket and Keeping Letters Flowing
 
-#### The Parting Sovereignty: The Traveler’s Departure and the Kinetic Impotence of the Host
+The final stanza closes with encouraging counsel drawn from the *Analects* and an affectionate farewell: *he yi xie xin, yi ci hua yan. Jin kui sui wei, zhong yan wei shan. Jing zai li ren, lin lu qi ran. Kuan jin huo liao, yin wen qi xian.* (何以写心，贻此话言。进篑虽微，终焉为山。敬哉离人，临路凄然。款襟或辽，音问其先。) — "How shall I pour out my heart? By offering you these parting words: though each added basket of earth is small, in the end it builds a mountain. Take care, my departing kinsman—standing at the road's edge, I feel a quiet sorrow; though chances to open our hearts face to face may be far apart, let letters always come first." Alluding to Confucius's image of mounding a hill basket by basket (*Analects* 9.19), Tao urges his kinsman to build lasting virtue through steady perseverance, leaving him with sincere, unpretentious warmth.
 
-The refrain that echoes through the poem’s four stanzas—<**Zhi zi yu zheng,...** (之子于征，...)—is a catastrophic declaration of mobility that restructures the spatial relationship between the two men. The *zhi zi* (之子—this person, that man, the traveler) is the Duke himself, and *yu zheng* (于征—on campaign, on journey, departing) transforms the kinsman from a presence into an absence-in-motion. The term *zheng* carries military and administrative weight: the Duke is not merely leaving; he is proceeding on the business of the Jin state. The poet, left behind in Xunyang, is immobilized by comparison. The refrain’s terminal variations—<*bu huang chu* (不遑处—no leisure to remain seated), *bu huang qi* (不遑起—no leisure to rise), *bu huang jiang* (不遑将—no leisure to offer proper accompaniment)—document the progressive paralysis of the host. The poet cannot sit, cannot stand, cannot offer the ritual gestures of farewell. This is the *parting sovereignty* of the traveler: his mobility deprives the stationary poet of his own bodily autonomy. The Duke’s departure is not merely a social event; it is a spatial trauma that reduces the poet to a state of kinetic impotence. The refrain is not a lament; it is a stutter, a bodily breakdown in the face of the other’s unbearable freedom to move.
+### Translation Notes: Wang Rongpei
 
-#### The Poetics of Fracture: Writing as Suturing the Genealogical Wound
-
-The poem’s final stanzas introduce the compensatory act of literary production: the poet writes to *write the clan back together*, to use the poem as a suture across the hydrological fracture. The preface’s declaration that the Duke has become a "stranger" is both the wound and the occasion: the poem is a desperate attempt to reverse the entropy of kinship by converting it into textual permanence. Yet the poem knows its own futility. The ritual vestments are too distant, the generations too many, the streams too long. The poem ends not with reconciliation but with the documentation of irreversible loss. The *zeng* (赠—to present, to give as a farewell gift) is the final ritual act available to a poet who has no other ceremonial currency. The poem is the last *li fu*, the only vestment that can still travel from Xunyang to Changsha, a textual thread connecting two branches that the river of history has already torn apart. In this sense, the poem is not a gift to the Duke; it is a gift to the clan itself, a last-ditch attempt to keep the origin from being buried completely.
+This rhymed English translation is by Chinese scholar Wang Rongpei (汪榕培, 1942–2023), published in his complete English edition of Tao Yuanming's works (*Poetry of Tao Yuanming* / *The Works of Tao Yuanming*, Library of Chinese Classics). Rendering the prose preface in straightforward narrative sentences, Wang casts the thirty-two four-character lines into sixteen brisk `AABB` rhyming couplets across four stanzas. The version preserves historical place names (*Xunyang*, *Sanxiang*, *Jiujiang*) and captures the *Analects* maxim in crisp, memorable phrasing ("Pail by pail you heap a hill; / Deed by deed you prove your will").
