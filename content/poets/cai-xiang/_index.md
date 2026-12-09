@@ -10,9 +10,3 @@ aliases:
 ---
 
 Cai Xiang (Chinese: 蔡襄; pinyin: Cài Xiāng; Wade–Giles: Ts'ai Hsiang) (1012–1067) was a Chinese calligrapher, politician, structural engineer, and poet. He had the reputation as the greatest calligrapher in the Song dynasty.
-
-© 
-
-  document.write(new Date().getFullYear());
-
- [CN-Poetry.com](https://www.cn-poetry.com/) Chinese Poems in English
