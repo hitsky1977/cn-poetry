@@ -5,7 +5,7 @@ poet: "lu-you"
 dynasty: "song"
 aliases:
   - "/luyou-poems/to-son-poem.html"
-image: "https://static.cn-poetry.com/to-son-poem.webp"
+# image: "https://static.cn-poetry.com/to-son-poem.webp"
 vibes:
   - "chinese-poems-about-death"
 english: |
