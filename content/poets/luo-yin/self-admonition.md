@@ -3,8 +3,9 @@ title: "Self-Admonition"
 title_zh: "自谴"
 poet: "luo-yin"
 dynasty: "tang"
+form: "7-char Quatrain"
 aliases:
-  - "/luoyin-poems/self-admonition.html"
+- "/luoyin-poems/self-admonition.html"
 image: "https://static.cn-poetry.com/self-admonition.webp"
 english: |
   If aught is gained, then sing; if lost, then let it lie.
@@ -19,24 +20,26 @@ chinese_traditional: |
   得即高歌失即休，多愁多恨亦悠悠。
   今朝有酒今朝醉，明日愁來明日愁。
 legacy_tags:
-  - "Late Tang Dynasty"
-  - "Decadent Realism"
-  - "Cynical Hedonism"
-  - "Political Disillusionment"
+- "Carpe Diem"
+- "Wine"
+- "Disillusionment"
+- "Late Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Hedonistic Defiance of Failure: Cynicism, Nihilism, and Temporal Fragmentation in Luo Yin's "Zi Qian"
+### Wry Detachment, Repetitive Cadence, and Living in the Moment in Luo Yin's "Zi Qian" (自谴)
 
-#### The Philosophy of Immediate Termination: Erasing the Ambition Grid
+Composed by Late Tang poet and essayist Luo Yin (罗隐, 833–910, courtesy name Zhaojian)—celebrated for his candid, colloquial verse and sharp social commentary—*Zi Qian* (自谴, "Self-Admonition" or "Dispelling One's Own Melancholy") is one of the most widely quoted quatrains in Chinese literature. Having failed the imperial *jinshi* examinations ten times (*shishang buzhong*, 十上不中) during the declining decades of the Tang dynasty, Luo Yin knew firsthand the sting of thwarted ambition and political favoritism. In classical poetic usage, the title word *qian* (谴) carries both the sense of self-reproach and *paiqian* (排遣)—talking oneself out of lingering gloom. Rather than indulging in ornate allusion, Luo Yin adopts direct, spoken-language phrasing and bold verbal repetition. Cast as a twenty-eight-character seven-character quatrain (*qiyan jueju*, 七言绝句) in the level-opening, rhymed-first-line pattern (*pingqi shouju ruyun*, 平起首句入韵), the poem rhymes lines 1, 2, and 4 on three resonant level-tone (*pingsheng*, 平声) syllables in the lower-level *you* (下平十一尤) rhyme group (*xiu*, 休; *you*, 悠; *chou*, 愁), giving its philosophy of unburdened resilience a crisp, proverbial cadence.
 
-Luo Yin’s *Zi Qian* (自谴)—translated elegantly as "Self-Reproach" or "Self-Consolation"—opens with a radical, defensive retreat from the competitive socio-political hierarchies of the Tang Empire. The blunt opening declaration—**de ji gao ge shi ji xiu** (得即高歌失即休), meaning "if aught is gained, sing at the top of your lungs; if lost, let it drop into absolute nothingness"—functions as a violent termination of the traditional Confucian ambition grid. To understand the raw trauma driving this verse, one must look at Luo Yin's brutal biographical context: he sat for the imperial civil service examinations and was systematically rejected ten times (known historically as **十上不第, shi shang bu di**). Having his immense literary brilliance permanently locked out of the imperial bureaucracy by corrupt court factions, Luo Yin weaponizes the word **休 (xiu)**—to cease, to quit—as a supreme act of emotional sovereignty, refusing to let the state's metric of failure define his existential worth.
+#### Lines 1–2: Letting Go of Gain and Loss Amid Endless Sorrows
 
-#### The Abyssal Indifference of "Youyou": Deconstructing Grief and Grudge
+The opening couplet sets a tone of brisk self-counsel, juxtaposing decisive action with the futility of prolonged brooding: *de ji gao ge shi ji xiu, duo chou duo hen yi you you.* (得即高歌失即休，多愁多恨亦悠悠。) — "When fortune favors you, sing out loud; when it slips away, let it go—for endless sorrow and resentment simply drift on without end." Balancing *de ji* (得即, upon gaining) against *shi ji* (失即, upon losing), Luo Yin pairs *gaoge* (高歌, singing unrestrainedly) with *xiu* (休, stopping clean without regret), refusing to let external success or failure dictate his peace of mind. In line 2, the paired *duo chou duo hen* (多愁多恨, accumulated grief and grievance) dissolves into the open-ended *youyou* (悠悠, vast, lingering, and inconsequential), recognizing that clinging to disappointment alters nothing.
 
-The psychological defense mechanism deepens in the second line as the poet attempts to liquidate the accumulated emotional injuries of a lifetime: **duo chou duo hen yi you you** (多愁多恨亦悠悠). While the translation captures the structural decay of sorrow ("Too much of grief and grudge will in the long run die"), the original Chinese utilizes the haunting, expansive compound **悠悠 (youyou)**. In classical poetics, *youyou* denotes a vast, infinite, and ultimately meaningless stretch of time and space. Through a psychoanalytic reading, Luo Yin is experiencing a profound state of emotional numbness or depressive detachment. He looks at his own deep grievances and intense political grudges, then projects them against the immense, indifferent void of a collapsing dynasty. By declaring that even the most agonizing personal failures are ultimately flattened out by the wheel of time, he achieves a grim, nihilistic peace—proving that when the structural reality outside becomes a living hell, apathy becomes the ultimate shield for the shattered ego.
+#### Lines 3–4: Wine for Today and Leaving Tomorrow's Troubles to Tomorrow
 
-#### The Manifesto of Temporal Fragmentation: Carpe Diem as Radical Survival
+In the closing couplet, Luo Yin distills his outlook into an unforgettable motto of present-moment composure: *jin zhao you jiu jin zhao zui, ming ri chou lai ming ri chou.* (今朝有酒今朝醉，明日愁来明日愁。) — "If there is wine today, get drunk today; when tomorrow's troubles arrive, meet them tomorrow." By repeating *jinzhao* (今朝, this very day) twice in line 3 and *mingri* (明日, tomorrow) twice in line 4, the poet creates an insistent, conversational rhythm that turns resignation into buoyant defiance. Read against the turmoil and uncertainty of the Late Tang, the couplet is less a plea for reckless escapism than a practical strategy for endurance: enjoying whatever modest warmth is at hand today while refusing to borrow tomorrow's anxieties in advance.
 
-The masterpiece culminates in what is arguably the most famous, defiant manifesto of defensive hedonism in the history of world literature: **jin zhao you jiu jin zhao zui, ming ri chou lai ming ri chou** (今朝有酒今朝醉，明日愁来明日愁). Through the framework of spatial and temporal criticism, this legendary couplet represents a radical fragmentation of linear time. The poet consciously breaks his reality into isolated, disconnected 24-hour fragments. Tomorrow’s anxieties and systemic failures are barred from contaminating the absolute immediacy of the present moment ("If there is drink today, be drunken while you may"). Living during the agonizing twilight of the Late Tang Dynasty—an era defined by endless warlord rebellions, massive peasant uprisings, and institutional decay—Luo Yin realizes that long-term planning is an illusion. The act of getting drunk today is not a sign of superficial privilege; it is the desperate, subversive survival psychology of the marginalized subaltern intellectual who chooses to consume whatever localized joy remains before the empire completely implodes around him.
+### Translation Notes
+
+This unattributed English rendering expands Luo Yin's four-line Chinese quatrain into five rhyming lines (`aabb` plus a repeated closing word: "lie / die," "may," "care / care"). By splitting the final seven-character line (*mingri chou lai mingri chou*) into two short, emphatic lines ("And if tomorrow brings its care, / Then tomorrow is the day for care"), the translator captures the rhythmic symmetry of the original's repeated words, while translating *Zi Qian* as "Self-Admonition" underscores the poem's tone of wry self-correction.
