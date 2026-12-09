@@ -5,7 +5,7 @@ poet: "wen-tianxiang"
 dynasty: "song"
 aliases:
   - "/wentianxiang-poems/friend-post-house.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   The water's boundless like the skies,
   But favourable wind won't rise,
