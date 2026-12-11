@@ -5,7 +5,7 @@ poet: "huang-tingjian"
 dynasty: "song"
 form: "7-char Quatrain"
 aliases:
-  - "/huang-tingjian-poems/leaving-fennin-night.html"
+- "/huang-tingjian-poems/leaving-fennin-night.html"
 image: "https://static.cn-poetry.com/leaving-fennin-night.webp"
 english: |
   "The Sunlit Pass" — the tune. The water goes
@@ -19,31 +19,26 @@ chinese_traditional: |
   陽關一曲水東流，燈火旌陽一釣舟。
   我自只如常日醉，滿川風月替人愁。
 legacy_tags:
-  - "Song Dynasty"
-  - "Parting"
-  - "Hometown"
-  - "Night Departure"
-  - "Yang Pass Tune"
+- "Parting"
+- "Hometown"
+- "Wine"
+- "Night"
 ---
 
 ## Meaning & Analysis
 
-### Letting the Wind and Moon Grieve in Huang Tingjian's "Ye Fa Fen Ning Ji Du Jiansou" (夜发分宁寄杜涧叟)
+### Lantern Lights on Jingyang Hill, a Lonely Skiff, and River-Wide Grief in Huang Tingjian's "Ye Fa Fenning Ji Du Jiansou" (夜发分宁寄杜涧叟)
 
-In 1083, the sixth year of the Yuanfeng era, Huang Tingjian — thirty-eight years old and already a veteran of the official treadmill — was transferred from his post as magistrate of Taihe County to a supervisory position at Deping Town, far in the north. En route he stopped at Fenning, present-day Xiushui in Jiangxi, the county of his birth and family; and after the brief visit he pushed on by night, down the river past Jingyang Hill, while his family and friends stood at the shore singing the old parting song, "Three Refrains of Yang Pass." This quatrain was sent afterward to Du Jiansou, a friend of the family circle. It is among the most famous of all Chinese leave-takings, and its distinction is a single inversion: the poet declines to grieve, and deputizes the landscape to do it for him.
+Composed in 1083 (the sixth year of Emperor Shenzong's Yuanfeng reign), *Ye Fa Fenning Ji Du Jiansou* (夜发分宁寄杜涧叟, "Setting Out from Fenning at Night, Sent to Du Jiansou") is preserved in *Shangu Waiji* (《山谷外集》) and *Shangu Bieji* (《山谷别集》), the collected works of Northern Song poet and calligrapher Huang Tingjian (黄庭坚, 1045–1105, courtesy name Luzhi, 鲁直, sobriquet Shangu Daoren, 山谷道人). At age thirty-eight, while transferring from his post as Magistrate of Taihe County (in southern Jiangxi) to supervise salt and tax administration at distant Deping Town in Dezhou (modern Linyi, Shandong), Huang stopped briefly at his ancestral home in Fenning (分宁, modern Xiushui, Jiangxi). Departing by boat at night down the Xiu River as relatives and friends saw him off, he sent this poem back to his local friend Du Pan (杜槃, sobriquet Jiansou, 涧叟). A celebrated early exemplar of the Jiangxi Poetry School's technique of *duotai huangu* (夺胎换骨, "snatching the embryo and changing the bone"), the quatrain transforms a predecessor's farewell motif into a remarkably understated masterpiece. Cast in twenty-eight characters as a seven-character quatrain (*qiyan jueju*, 七言绝句) in the level-opening, rhymed-first-line pattern (*pingqi shouju ruyun*, 平起首句入韵), the poem rhymes lines 1, 2, and 4 on level-tone (*pingsheng*, 平声) syllables (*liu*, 流; *zhou*, 舟; *chou*, 愁) in the lower-level *you* (下平十一尤) rhyme group.
 
-#### One Tune of Yang Pass, the Water Flowing East
+#### Lines 1–2: A Tune of Yang Pass, Eastward-Flowing Waters, and a Lone Skiff Below Jingyang's Lights
 
-The opening line fuses sound and direction: *yang guan yi qu shui dong liu* (阳关一曲水东流) — "one tune of Yang Pass; the water flows east." The *yang guan* (阳关) tune was the standard farewell music, and its mention alone signaled parting to any Tang or Song reader; but the line's power lies in the collision of the two clauses. The friends' song rises from the bank behind; the river carries the boat forward regardless. Music belongs to the staying; the current belongs to the going. *Shui dong liu* (水东流) — the water flowing east — is the oldest directional image of irreversibility in the language, and the boat is riding it.
+The opening couplet pairs traditional farewell music with a poignant nocturnal vista of the departing traveler: *yang guan yi qu shui dong liu, deng huo Jingyang yi diao zhou.* (阳关一曲水东流，灯火旌阳一钓舟。) — "One tune of 'Yang Pass' sounds as the river flows eastward; beneath the lantern lights of Jingyang Hill glides a single fishing skiff." In line 1, *Yangguan yiqu* (阳关一曲) evokes *Yangguan Sandie* (《阳关三叠》, "Three Refrains of Yang Pass," adapted from Wang Wei's famous parting song), sung by friends on the bank even as the relentless current (*shui dongliu*, 水东流) sweeps the boat away. Line 2 narrows the visual field to a striking contrast of light and scale: *denghuo Jingyang* (灯火旌阳, the warm cluster of household lanterns glowing along Jingyang Hill, the landmark overlooking Fenning) recedes behind, while *yi diaozhou* (一钓舟, a tiny, solitary fishing boat) carries the poet into the dark waters.
 
-#### One Fishing Boat, a Light, by Jingyang's Glow
+#### Lines 3–4: Getting Drunk as on Ordinary Days While River Wind and Moon Grieve in His Stead
 
-The second line narrows to the single image he carried away: *deng huo Jing yang yi diao zhou* (灯火旌阳一钓舟) — "lantern-lights of Jingyang, one small fishing boat." *Jingyang* (旌阳) was the hill at Fenning, from whose slopes the family's lanterns glowed down to the water. Against that human light, the boat — a *diao zhou* (钓舟), a fisher's skiff, tiny and borrowed — bears the magistrate-turned-exile away. The scale contrast is the picture's whole meaning: the warm cluster of home-light shrinking behind, the single dim point of the traveler widening the distance by the stroke.
+In the closing couplet, Huang Tingjian turns inward with a quiet refusal of overt lamentation that only deepens the pathos: *wo zi zhi ru chang ri zui, man chuan feng yue ti ren chou.* (我自只如常日醉，满川风月替人愁。) — "I, for my part, simply get drunk as on any ordinary day, leaving the wind and moon across the whole river to grieve in my place." As modern scholar Qian Zhongshu (钱锺书) observed in *Songshi Xuanzhu* (《宋诗选注》), this couplet directly reworks Ouyang Xiu's (欧阳修) parting lines in *Bie Chu* (《别滁》)—*wo yi qie ru changri zui, mo jiao xianguan zuo lisheng* (我亦且如常日醉，莫教弦管作离声, "I too will simply get drunk as on ordinary days; do not let the strings and flutes make parting sounds"). Whereas Ouyang Xiu asks musicians to silence their instruments, Huang Tingjian claims stoic indifference through habitual wine (*wo zi zhiru changri zui*, 我自只如常日醉) and deftly transfers his suppressed sorrow onto nature itself: the cool breeze and bright moonlight filling the river valley (*manchuan fengyue*, 满川风月) stay awake all night to mourn on the traveler's behalf (*tiren chou*, 替人愁).
 
-#### I Shall Only Get Drunk, as on Ordinary Days
+### Translation Notes
 
-The third couplet's first line makes the poem's famous refusal: *wo zi zhi ru chang ri zui* (我自只如常日醉) — "I, for my part, will simply get drunk, as on any ordinary day." *Zi* (自) — "for my part, as for me" — sets the poet apart from the grieving company; *zhi ru chang ri* (只如常日) — "just like ordinary days" — insists on routine against rupture. He will drink, because he always drinks, and the implication is double: wine as armor, and wine as honesty. The refusal to perform sorrow is itself the most eloquent performance of sorrow, and every reader since has heard it that way.
-
-#### Let the Wind and Moon of the Whole River Grieve
-
-The final line releases the landscape into the emotion the poet has declined: *man chuan feng yue ti ren chou* (满川风月替人愁) — "the wind and moon of the full river grieve in place of the person." *Ti ren* (替人), "in place of the man" — the same deputizing phrase as the candle's in Du Mu's parting poem, and equally famous. The *feng yue* (风月), wind and moon, are the traditional comforters of the Chinese drinker; here they are conscripted as mourners. Every river-bank willow, every patch of moonlight on the water east of Fenning, performs the parting for him, all night, bank after bank — so that the man in the boat can keep his promise to himself and simply be drunk. The poem has been memorized for nine centuries precisely because of this economy: one refusal, one delegation, and a whole riverful of grief delegated to the landscape.
+This unattributed four-line English rendering adopts an `AABB` rhyming couplet structure ("goes"/"rows," "before"/"shore") to give the quatrain an immediate lyrical cadence in English. In line 1, the translator renders the place-name and song title *Yangguan* (阳关, "Yang Pass") literally as `"The Sunlit Pass"`. In line 2, the local landmark *Jingyang* (旌阳) is generalized as "from the town" to keep the image accessible without footnotes, while in line 4 *manchuan* (满川, "filling the entire river") is expanded naturally to fill out the meter as "from shore to shore."

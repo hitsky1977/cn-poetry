@@ -3,12 +3,13 @@ title: "A Message to Han Cho the Yangzhou Magistrate"
 title_zh: "寄扬州韩绰判官"
 poet: "du-mu"
 dynasty: "tang"
-aliases:
-  - "/dumu-poetry/message-to-hancho.html"
-image: "https://static.cn-poetry.com/message-to-hancho.webp"
 form: "7-char Quatrain"
+aliases:
+- "/dumu-poetry/message-to-hancho.html"
+image: "https://static.cn-poetry.com/message-to-hancho.webp"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
 english: |
   There are faint green mountains and far green waters,
   And grasses in this river region not yet faded by autumn;
@@ -19,31 +20,28 @@ chinese_simplified: |
   二十四桥明月夜，玉人何处教吹箫。
 chinese_traditional: |
   青山隱隱水迢迢，秋盡江南草未凋。
-  二十四橋明月夜，玉人何處教吹簫？
+  二十四橋明月夜，玉人何處教吹簫。
 legacy_tags:
-  - "Jueju"
-  - "Friendship"
-  - "Jiangnan"
-  - "Memory"
-  - "Longing"
+- "Friendship"
+- "Jiangnan"
+- "Memory"
+- "Longing"
 ---
 
 ## Meaning & Analysis
 
-### The Epistolary Gaze: Distance Aesthetics, Jiangnan Topophilia, and the Banter Politics of Bureaucratic Memory in Du Mu's "Sent to Han Chuo, Assistant Magistrate of Yangzhou"
+### Misty Hills, Unfading Autumn Grass, and Moonlit Flute Music in Du Mu's "Ji Yangzhou Han Chuo Panguan" (寄扬州韩绰判官)
 
-#### The Cartographic Blur: Distance Aesthetics and the Visual Compression of Jiangnan
+Composed after Du Mu (杜牧, 803–c. 852, courtesy name Muzhi, 牧之) returned to Chang'an from his early-career posting in Yangzhou (modern Yangzhou, Jiangsu), *Ji Yangzhou Han Chuo Panguan* (寄扬州韩绰判官, "Sent to Administrative Assistant Han Chuo in Yangzhou") is preserved in Volume 523 of *Quan Tang Shi* (《全唐诗》) and anthologized in *Three Hundred Tang Poems* (*Tangshi Sanbaishou*, 《唐诗三百首》). Between 833 and 835, Du Mu had served on the secretarial staff of Huainan Military Governor Niu Sengru (牛僧孺) in Yangzhou, then the wealthiest commercial and cultural metropolis of southern China—years he later immortalized as a "ten-year dream of Yangzhou" (*shinian yijue Yangzhou meng*, 十年一觉扬州梦). Writing from the northern capital to his former colleague Han Chuo, who remained on the provincial governor's staff as *Panguan* (判官, Administrative Assistant), Du Mu blends warm epistolary banter with luminous nostalgia. Cast in twenty-eight characters as a seven-character quatrain (*qiyan jueju*, 七言绝句) in the level-opening, rhymed-first-line pattern (*pingqi shouju ruyun*, 平起首句入韵), the poem rhymes lines 1, 2, and 4 on level-tone (*pingsheng*, 平声) syllables (*tiao*, 迢; *diao*, 凋; *xiao*, 箫) in the lower-level *xiao* (下平二萧) rhyme group, achieving an effortless, songlike grace.
 
-Du Mu’s quatrain initiates its spatial regime from a position of absolute geographic separation: **Qing shan yin yin shui tiao tiao.** (青山隐隐水迢迢。). The reduplicative compounds *yin yin* (faint, blurred, indistinct) and *tiao tiao* (distant, far-reaching, stretching) operate as optical instruments that compress the entire Jiangnan landscape into a hazy, watercolor-like depth field. The blue-green mountains (*qing shan*) dissolve into atmospheric obscurity; the waters (*shui*) extend beyond the horizon of visual retrieval. This is not a landscape observed; it is a landscape remembered from exile. The poet, writing from the northern capital (or another bureaucratic posting), deploys *epistolary distance* as an aesthetic technology: the farther the physical space, the more intensely it is reconstituted through emotional projection. The opening line establishes the poem’s governing visual logic—Jiangnan is not a place the poet currently inhabits; it is a place he administrates through memory, a blurred cartographic object that gains clarity only through longing.
+#### Lines 1–2: Faint Green Mountains, Far-Stretching Waters, and Unwithered Grass in Late-Autumn Jiangnan
 
-#### The Temporal Exception: Autumnal Denial and the Anti-Seasonal Space
+The opening couplet establishes both vast physical separation and vivid seasonal contrast: *qing shan yin yin shui tiao tiao, qiu jin Jiangnan cao wei diao.* (青山隐隐水迢迢，秋尽江南草未凋。) — "Green mountains loom faint in the mist and rivers stretch far into the distance; though autumn is ending, the grass in Jiangnan has not yet withered." Pairing the reduplicative adjectives *yinyi* (隐隐, faint, veiled in haze) and *tiaotiao* (迢迢, distant, far-reaching), line 1 traces the long water-and-mountain route separating Chang'an from the lower Yangzi valley. Line 2—*qiujin Jiangnan cao weidiao* (秋尽江南草未凋)—contrasts the bleak late-autumn chill of the north (*qiujin*, 秋尽) with the mild, verdant climate of *Jiangnan* (江南, south of the Huai and Yangzi rivers), subtly expressing how fresh and unfading Yangzhou remains in the poet's memory.
 
-The second line introduces a devastating temporal-spatial paradox: **Qiu jin Jiangnan cao wei diao.** (秋尽江南草未凋。). The phrase *qiu jin* (autumn exhausted, the end of autumn) marks the terminal phase of the seasonal cycle in the north, where the poet presumably writes. In the northern climatic regime, this moment signals vegetal death, chromatic decay, and thermal withdrawal. Yet the conjunction *Jiangnan* (south of the Yangtze) installs a geographic exception: *cao wei diao* (the grass has not yet withered). Jiangnan operates here as an *anti-seasonal space*, a climatic and mnemonic enclave that refuses the death-drive of northern autumn. The poet is not merely reporting meteorological data; he is constructing a *topophilic* argument. Jiangnan is encoded as a region of perpetual resilience, a green counter-space to the bureaucratic grayness of the north. The grass that refuses to wither is the vegetal correlate of the poet’s own refusal to let go of his Yangzhou past. Memory, like Jiangnan flora, operates outside the calendar of the present.
+#### Lines 3–4: Moonlit Nights on the Twenty-Four Bridges and Jade-Like Figures Teaching the Flute
 
-#### The Mnemonic Coordinate: Twenty-Four Bridges and the Lunar Illumination of Shared Past
+In the closing couplet, the poet's imagination zooms from broad regional geography into an iconic nocturnal tableau of Yangzhou: *er shi si qiao ming yue ye, yu ren he chu jiao chui xiao.* (二十四桥明月夜，玉人何处教吹箫。) — "On bright moonlit nights across the Twenty-Four Bridges, where are the jade-like beauties—or you, my jade-like friend—teaching the bamboo flute?" *Ershisi Qiao* (二十四桥, the Twenty-Four Bridges, celebrated in Tang-Song lore and Shen Kuo's *Mengxi Bitan* 《梦溪笔谈》) bathed in autumn moonlight (*mingyue ye*, 明月夜) creates one of classical Chinese poetry's most enduring visual images. Classical commentators have long prized the rich double resonance of the final line: *yuren* (玉人, literally "jade person") refers primarily to Yangzhou's graceful, fair-skinned musicians and courtesans, yet also serves as an affectionate, witty compliment to Han Chuo himself (echoing Six Dynasties usage in *Shishuo Xinyu* 《世说新语》 for a handsome, cultivated gentleman), while *jiao* (教) may be read either in the level tone (*jiāo*, "teaching [musicians] to play the *xiao* vertical flute") or the falling tone (*jiào*, "bidding them play"). Framed as a playful question (*hechu*, 何处, "where?"), the ending turns physical distance into shared camaraderie.
 
-The third line performs a precise spatial zoom from the blurred macro-landscape to the exact mnemonic coordinate: **Er shi si qiao ming yue ye.** (二十四桥明月夜。). The *er shi si qiao* (Twenty-Four Bridges) is the legendary topographic node of Yangzhou’s pleasure economy—whether interpreted as twenty-four distinct bridges or a single bridge named "Twenty-Four," its function in the poem is cartographic precision within the dreamscape. The poet replaces atmospheric blur with architectural specificity. The modifier *ming yue ye* (bright moon night) operates as a lunar illumination system, a shared lighting condition that synchronizes the poet’s memory with the recipient’s present. The moon is the epistolary medium: it shines on both the writer and the reader, collapsing the distance between them into a shared temporal sphere. The night is not merely a backdrop; it is the operating theater of Yangzhou’s nocturnal culture, the precise hours when the city’s aesthetic and sensual capital is liquidated into music, wine, and companionship. The poet activates this scene not to describe it, but to re-enter it.
+### Translation Notes: Witter Bynner
 
-#### The Banter Politics: Shared Elegance and the Rhetoric of Camaraderie
-
-The poem’s terminal line delivers its emotional payload through the syntax of masculine banter: **Yu ren he chu jiao chui xiao.** (玉人何处教吹箫。). The *yu ren* (jade-like beauty, refined woman) and *chui xiao* (playing the flute) are standard signifiers of Yangzhou’s entertainment economy. The interrogative *he chu* (where) appears to ask for geographic information, but structurally it functions as a *rhetorical confirmation* of shared memory. The poet does not need to know the location; he knows the activity. The question is a password, a piece of *bureaucratic camaraderie* that binds the sender and recipient through their mutual participation in Yangzhou’s nocturnal culture. Du Mu himself was the infamous author of "Ten Years a Dream in Yangzhou," a poet who earned the reputation of a *qing lou* (pleasure quarter) habitué. By asking Han Chuo where he is teaching the flute to beauties, Du Mu is not accusing him of debauchery; he is envying him, remembering with him, and confirming that they belong to the same tribe of displaced Yangzhou elegants. The line is the masterpiece of *camara-derie nostalgia*: it transforms bureaucratic distance into masculine intimacy through the shared language of lost pleasure.
+This four-line unrhymed English rendering is by American poet Witter Bynner (1881–1968), translated in collaboration with Chinese scholar Kiang Kang-hu (江亢虎, 1883–1954) for *The Jade Mountain: A Chinese Anthology* (1929). In the title, Bynner uses the Wade-Giles spelling "Han Cho" for Han Chuo and approximates the provincial staff post *Panguan* (判官) as "Magistrate." In the final line, rather than preserving the playful interrogative *hechu* (何处, "where?") or the double meaning of *yuren* (玉人), Bynner resolves the scene into a serene descriptive statement ("Girls white as jade are teaching flute-music"), foregrounding the romantic atmosphere of Yangzhou's moonlit waterways.

@@ -3,12 +3,13 @@ title: "I Climb to the Leyou Tombs Before Leaving for Wuxing"
 title_zh: "将赴吴兴登乐游原一绝"
 poet: "du-mu"
 dynasty: "tang"
-aliases:
-  - "/dumu-poetry/climb-leyou-tombs.html"
-image: "https://static.cn-poetry.com/climb-leyou-tombs.webp"
 form: "7-char Quatrain"
+aliases:
+- "/dumu-poetry/climb-leyou-tombs.html"
+image: "https://static.cn-poetry.com/climb-leyou-tombs.webp"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
 english: |
   Even in this good reign, how can I serve?
   The lone cloud rather, the Buddhist peace....
@@ -21,29 +22,26 @@ chinese_traditional: |
   清時有味是無能，閒愛孤雲靜愛僧。
   欲把一麾江海去，樂遊原上望昭陵。
 legacy_tags:
-  - "Jueju"
-  - "Bureaucracy"
-  - "Irony"
-  - "History"
-  - "Nostalgia"
+- "Bureaucracy"
+- "Irony"
+- "History"
+- "Nostalgia"
 ---
 
 ## Meaning & Analysis
 
-### The Panoramic Tomb: Bureaucratic Irony, Withdrawal Aesthetics, and the Visual Politics of Dynastic Memory in Du Mu's "Ascending Leyou Plateau Before Departing for Wuxing"
+### Bitter Irony, Drifting Clouds, and a Backward Glance at Zhaoling in Du Mu's "Jiang Fu Wuxing Deng Leyou Yuan Yijue" (将赴吴兴登乐游原一绝)
 
-#### The Paradox of the Peaceful Era: Self-Deprecation as Structural Critique
+Composed in the autumn of 850 (the fourth year of Emperor Xuanzong's Dazhong reign) in Chang'an, *Jiang Fu Wuxing Deng Leyou Yuan Yijue* (将赴吴兴登乐游原一绝, "A Quatrain Written on Ascending Leyou Plateau Before Departing for Wuxing") is preserved in Volume 521 of *Quan Tang Shi* (《全唐诗》) and anthologized in *Three Hundred Tang Poems* (*Tangshi Sanbaishou*, 《唐诗三百首》). At age forty-eight, Late Tang poet Du Mu (杜牧, 803–c. 852, courtesy name Muzhi, 牧之)—grandson of the eminent Tang chancellor and historian Du You—had spent much of his career shuffled between minor secretarial posts and provincial prefectures while his bold strategic writings on curbing regional warlords went unheeded at a factionalized court. On the eve of leaving the capital once more to serve as Prefect of Huzhou (historically known as Wuxing, 吴兴, modern Huzhou, Zhejiang), Du Mu climbed Leyou Plateau in southeastern Chang'an and distilled decades of political frustration into twenty-eight incisive characters. Cast as a seven-character quatrain (*qiyan jueju*, 七言绝句) in the level-opening, rhymed-first-line pattern (*pingqi shouju ruyun*, 平起首句入韵), the poem rhymes lines 1, 2, and 4 on level-tone (*pingsheng*, 平声) syllables (*neng*, 能; *seng*, 僧; *ling*, 陵) in the lower-level *zheng* (下平十蒸) rhyme group, moving from wry self-deprecation to solemn dynastic remembrance.
 
-Du Mu’s quatrain opens with a syntactic trap that has snared readers for centuries: **Qing shi you wei shi wu neng.** (清时有味是无能。). The phrase *qing shi* (clear/peaceful times) invokes the official state narrative of a well-governed, stable empire—ostensibly the ideal condition under which talent should flourish. Yet the poet immediately installs a devastating logical short-circuit: in such times, to possess *you wei* (taste, interest, savor) is structurally identical to being *wu neng* (without ability, incompetent). This is not genuine self-abasement; it is *bureaucratic irony* operating at maximum voltage. Du Mu weaponizes the rhetoric of humility to expose a political reality: the so-called "clear times" of the Late Tang have become a mechanism for the systemic exclusion of capable men. The poet who possesses genuine administrative and military talent finds himself with nothing to do but cultivate "taste"—aesthetic, idle, useless. The line is a masterclass in displaced aggression: the surface admits personal failure; the structure indicts the state for its failure to use him.
+#### Lines 1–2: Finding Savor in Uselessness and Loving Solitary Clouds and Monks
 
-#### The Aesthetics of Withdrawal: Cloud and Monk as Political Refuge
+The opening couplet cloaks sharp political frustration in seeming humility: *qing shi you wei shi wu neng, xian ai gu yun jing ai seng.* (清时有味是无能，闲爱孤云静爱僧。) — "In these peaceful, well-ordered times, the only ones who find life savory are the incompetent; in my idleness I love solitary clouds, and in stillness I love Buddhist monks." Invoking *qingshi* (清时, "an enlightened, tranquil reign") with pointed irony, Du Mu observes that when talent and strategic ambition are sidelined by the court, genuine relish (*youwei*, 有味) belongs only to mediocrities (*wuneng*, 无能), while a capable official is left with forced leisure (*xian*, 闲) and quietude (*jing*, 静). Turning his affection toward *guyun* (孤云, a lone drifting cloud untethered to worldly ambition) and *seng* (僧, Buddhist monks detached from official rank), the poet adopts a posture of calm detachment whose very grace underscores how deeply he feels excluded from statecraft.
 
-The second line documents the compensatory aesthetic regime that emerges from bureaucratic exclusion: **Xian ai gu yun jing ai seng.** (闲爱孤云静爱僧。). Two parallel objects of affection are introduced, each encoding a specific mode of political withdrawal. The *gu yun* (solitary cloud) is a classical signifier of rootless, high-altitude freedom—unmoored from territorial power, drifting beyond the gravitational pull of the court. The *seng* (monk) represents the institutionalized opposite of the bureaucratic world: silence, non-competition, and the renunciation of administrative time. The paired modifiers *xian* (leisurely, idle) and *jing* (quiet, still) do not describe active spiritual choices; they describe the thermal state of a political body that has been cooled down by exclusion. Du Mu’s "love" is not elective; it is a survival aesthetic. The cloud and the monk are not hobbies; they are the only available companions for a talent that the state has rendered superfluous.
+#### Lines 3–4: Taking a Prefect's Banner Toward Rivers and Seas While Gazing at Zhaoling
 
-#### The Flag of Exile: Bureaucratic Displacement and the Geography of Dismissal
+In the closing couplet, inward irony gives way to a sweeping, poignant outward gaze: *yu ba yi hui jiang hai qu, Leyou yuan shang wang Zhao ling.* (欲把一麾江海去，乐游原上望昭陵。) — "About to take up a prefect's banner and depart for the rivers and seas, I stand atop Leyou Plateau gazing toward Zhaoling." In line 3, *ba yihui* (把一麾, "taking hold of a single commander's standard") alludes to Southern Dynasties poet Yan Yanzhi's (颜延之) *Wujun Yong* (《五君咏》), where the upright Ruan Xian was pushed out of court to govern an outer prefecture (*yihui nai chushou*, 一麾乃出守)—a classical idiom for polite exile to provincial Jiangnan (*jianghai*, 江海). Before setting out, Du Mu ascends *Leyou Yuan* (乐游原), the highest vantage point in southeastern Chang'an, and looks northwest across the Wei River plain toward *Zhaoling* (昭陵), the mountain mausoleum of Emperor Taizong of Tang (唐太宗李世民, r. 626–649), founder of the dynasty's Zhenguan Golden Age. By directing his final farewell not at the reigning palace but at the tomb of the empire's greatest ruler, Du Mu closes with a silent, powerful lament for a dynasty whose heroic vigor now lies buried in the past.
 
-The third line performs the poem’s narrative pivot with brutal administrative clarity: **Yu ba yi hui jiang hai qu.** (欲把一麾江海去。). The *yi hui* (one banner/flag) is the metonymic reduction of the prefect’s authority—a single ceremonial standard that marks the poet’s new posting as Governor of Wuxing (modern Huzhou, Zhejiang). The verb *yu ba* (about to take hold of) carries a grim determination; there is no celebration in this appointment, only the mechanical acceptance of geographic banishment. The destination *jiang hai* (rivers and seas) is not merely a physical location; it is a spatial category opposite to the court. In Tang bureaucratic topology, "rivers and seas" signified the provincial periphery, the aqueous margin where central power dissolves into local administration. Du Mu is not being promoted; he is being flushed out. The line transforms the prefectural banner from a symbol of authority into a flag of exile.
+### Translation Notes: Witter Bynner
 
-#### The Panoramic Tomb: Dynastic Memory and the Visual Politics of Imperial Decline
-
-The poem’s terminal line delivers one of the most politically charged visual acts in Tang poetry: **Leyou yuan shang wang Zhao ling.** (乐游原上望昭陵。). The *Leyou yuan* (Leyou Plateau) is a topographic elevation in the southern suburbs of Chang’an, a spatial platform designed for panoramic gaze. From this height, the poet directs his sight toward *Zhao ling* (Zhao Mausoleum)—the tomb of Emperor Taizong of Tang (Li Shimin), the architect of the Zhenguan Golden Age and the semiotic apex of Tang imperial power. The verb *wang* (to gaze, to look into the distance) is a unidirectional, non-reciprocal act of visual longing. The poet can see the tomb; the tomb cannot see the poet. This asymmetry is the poem’s final political statement. Du Mu stands at the geographic center of the empire, looking toward the buried center of its historical greatness, even as he is being expelled from that center into the aqueous margins. The gaze toward Taizong’s tomb is an act of *imperial nostalgia* that functions as structural critique: the Late Tang has so thoroughly betrayed the Zhenguan ideal that the only remaining relationship a capable official can have with the empire’s golden age is visual—distant, static, and memorial. The poem ends not with hope, but with the panoramic recognition that the best of the dynasty is already buried, and the living are being systematically excluded from its legacy.
+This four-line unrhymed English rendering is by American poet Witter Bynner (1881–1968), translated in collaboration with Chinese scholar Kiang Kang-hu (江亢虎, 1883–1954) for *The Jade Mountain: A Chinese Anthology* (1929). To convey the biting irony of line 1 immediately in English, Bynner recasts *qingshi you wei shi wuneng* (清时有味是无能) as a pointed rhetorical question ("Even in this good reign, how can I serve?"), and uses an ellipsis in line 2 to separate the parallel emblems of withdrawal ("The lone cloud rather, the Buddhist peace...."). In the closing couplet, he omits the technical allusion *yihui* (一麾, "a prefect's banner") in favor of the journey itself ("Once more, before crossing river and sea") and glosses *Zhaoling* (昭陵) transparently for Western readers as "the great Emperor's mountain-tomb."

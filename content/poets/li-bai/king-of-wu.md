@@ -3,9 +3,11 @@ title: "Crows Going Back to Their Nest - Satire on the King of Wu"
 title_zh: "乌栖曲"
 poet: "li-bai"
 dynasty: "tang"
+form: "7-char Ancient"
 aliases:
-  - "/libai-poetry/king-of-wu.html"
+- "/libai-poetry/king-of-wu.html"
 image: "https://static.cn-poetry.com/king-of-wu.webp"
+translator: "Xu Yuanchong"
 english: |
   O'er Royal Terrace when crows flew back to their nest,
   The king in Royal Palace feast'd his mistress drunk.
@@ -25,29 +27,30 @@ chinese_traditional: |
   銀箭金壺漏水多，起看秋月墜江波。
   東方漸高奈樂何！
 legacy_tags:
-  - "Gushi"
-  - "History"
-  - "Night"
-  - "Wine"
-  - "Palace"
+- "History"
+- "Night"
+- "Wine"
+- "Palace"
 ---
 
 ## Meaning & Analysis
 
-### A Palace Drunk at Dusk: Li Bai's Warning Hidden in a Song
+### Dusk on Gusu Terrace, Sinking Moonlight, and an Unspoken Warning in Li Bai's "Wu Qi Qu" (乌栖曲)
 
-#### The Crows Know When to Go Home
+Preserved in Volume 20 of *Quan Tang Shi* (《全唐诗》) and Volume 48 of Guo Maoqian's *Yuefu Shiji* (《乐府诗集》, under *Qingshang Qunci · Xiqu Ge* 《清商曲辞·西曲歌》), *Wu Qi Qu* (乌栖曲, "Song of the Crows Roosting") is one of the earliest masterpieces by High Tang poet Li Bai (李白, 701–762, courtesy name Taibai, 太白). According to Meng Qi's Tang anecdotal record *Benshi Shi* (《本事诗》), when a young Li Bai presented this ballad upon arriving in Chang'an, the senior court poet He Zhizhang (贺知章) sighed in wonder and declared, "This poem can make ghosts and spirits weep!" (*Ci shi keyi qi guishen yi*, 此诗可以泣鬼神矣). Composed around 731 during Li Bai's travels through the ancient Wu and Yue regions (modern Jiangsu and Zhejiang), the piece revisits the downfall of King Fuchai of Wu (吴王夫差, r. 495–473 BCE), who squandered his kingdom in endless banquets with the celebrated beauty Xi Shi (西施) atop Gusu Terrace (姑苏台, southwest of modern Suzhou)—an implicit historical warning aimed at Emperor Xuanzong's growing court extravagance. Breaking away from the conventional four-line Southern Dynasties *Wu Qi Qu* love song, Li Bai casts his poem in forty-nine characters as an innovative seven-line, seven-character ancient-style ballad (*qiyan gushi*, 七言古诗) structured around three swift rhyme shifts (*huanyun*, 换韵) and an unpaired closing line: lines 1–2 rhyme on level-tone (*pingsheng*, 平声) *shi* (时 / 施) in *zhi* (上平四支); lines 3–4 pivot abruptly to clipped entering-tone (*rusheng*, 入声) *bi* (毕) and *ri* (日) in *zhi* (入声四质); and lines 5–7 shift to level-tone *duo* (多), *bo* (波), and *he* (何) in *ge* (下平五歌), leaving the final line resonating alone at dawn.
 
-Li Bai's *Wu Qi Qu* (乌栖曲) is a seven-character ballad (*gushi*) written in 731 CE while he was wandering in the ancient Wu lands (modern Suzhou). The poem opens at that hour when birds know the day is ending: **Gusu tai shang wu qi shi, Wu wang gong li zui Xi Shi.** (姑苏台上乌栖时，吴王宫里醉西施。) On the Terrace of Gusu, crows are flying back to their nests. Inside the palace of King Wu, the king is already drunk with Lady Xi Shi. The "crows going home" tells us the sun is setting, but the party has only just begun. There is a quiet warning here: even the birds know when to stop, but the king does not.
+#### Lines 1–2: Crows Roosting on Gusu Terrace and Xi Shi Intoxicated in the Palace of Wu
 
-#### The Mountain That Eats the Sun
+The opening couplet establishes an immediate contrast between natural twilight order and royal excess: *Gu su tai shang wu qi shi, Wu wang gong li zui Xi Shi.* (姑苏台上乌栖时，吴王宫里醉西施。) — "At the hour when crows return to roost atop Gusu Terrace, inside the Palace of Wu, Xi Shi is flushed with wine." As dusk falls over *Gusu Tai* (姑苏台, the pleasure terrace King Fuchai built for Xi Shi), even wild crows (*wuqi*, 乌栖) know when to settle for the night. Inside the palace, however, the revelry is only beginning: the compact syntax of *zui Xi Shi* (醉西施) suggests simultaneously that Xi Shi herself is tipsy and that the King of Wu is intoxicated by wine and beauty alike.
 
-The music and dancing reach their height, yet nature moves on without asking: **Wu ge Chu wu huan wei bi, qing shan yu xian ban bian ri.** (吴歌楚舞欢未毕，青山欲衔半边日。) The songs of Wu and the dances of Chu have not yet finished, but the green mountain is already swallowing half the sun. The word "xian" (衔) means to hold in the mouth, like a beast with its prey. While the palace laughs, the mountain quietly eats the daylight. The pleasure is at its peak, but the darkness is winning. This is the ancient idea that joy at its highest point must turn to sorrow.
+#### Lines 3–4: Unfinished Songs of Wu and Dances of Chu as Green Hills Swallow Half the Sun
 
-#### Time Runs Out in the Night
+In the second couplet, indoor festivity collides with the inexorable advance of evening: *Wu ge Chu wu huan wei bi, qing shan yu xian ban bian ri.* (吴歌楚舞欢未毕，青山欲衔半边日。) — "Songs of Wu and dances of Chu have not yet finished their merriment, while green hills are already about to swallow half the setting sun." While southern court music and dance (*Wuge Chuwu*, 吴歌楚舞) remain in full swing (*huan weibi*, 欢未毕), Li Bai turns outward to a startling personification: the western hills appear to clamp their jaws around half the sinking sun (*qingshan yu xian banbian ri*, 青山欲衔半边日, using *xian* 衔, "to hold in the mouth or beak"). Reinforced by the abrupt shift to entering-tone rhymes (*bi* 毕 / *ri* 日), the image captures the exact threshold where peak pleasure begins slipping toward darkness.
 
-The night deepens, and the poem watches the clock: **Yin jian jin hu lou shui duo, qi kan qiu yue zhui jiang bo.** (银箭金壶漏水多，起看秋月坠江波。) The golden water-clock drips away hour after hour. The king rises to look at the autumn moon, only to see it fall into the river waves. Time is slipping through his fingers like water. Then the final blow arrives: **Dong fang jian gao nai le he!** (东方渐高奈乐何！) The eastern sky is turning white. Dawn is coming. What can be done about the pleasure now? The party must end, the night is over, and the king who thought he owned the darkness is left with nothing but the cold morning.
+#### Lines 5–7: Dripping Water-Clocks, a Sinking Autumn Moon, and Dawn Rising in the East
 
-#### A Smile That Hides a Knife
+In the final three lines, the poem compresses an entire night of dissipation into three stark visual moments: *yin jian jin hu lou shui duo, qi kan qiu yue zhui jiang bo. Dong fang jian gao nai le he!* (银箭金壶漏水多，起看秋月坠江波。东方渐高奈乐何！) — "Through silver indicator-rods and bronze clepsydra urns, much water has dripped away; rising to look out, they see the autumn moon plunge into the river waves. Now the eastern sky grows bright—what can be done with their revelry?" In line 5, *yinjian jinhu* (银箭金壶) denotes the palace water-clock (*louhu*, 漏壶), whose bronze vessel drips water to move a graduated silver pointer marking the night watches; *loushui duo* (漏水多) quietly registers that the night has nearly drained away. Rising from the banquet (*qi kan*), the revelers witness the *qiuyue* (秋月, autumn moon—emblematic of both seasonal chill and dynastic decline) sinking into the river waves (*zhui jiangbo*, 坠江波). The unpaired seventh line—*dongfang jiangao nai le he!* (东方渐高奈乐何！, where *gao* 高 is read either as "growing high/bright" or as a graphic loan for *hao* 皜, "turning pale white at dawn")—delivers a cool, devastating finale: without uttering a single word of overt moralizing, Li Bai leaves the king stranded at daybreak before impending ruin.
 
-Li Bai wrote this as a young man showing his work to the famous poet He Zhizhang. He was so impressed that he said, "This poem can make ghosts weep." The poem never once uses an angry word. It simply describes a beautiful evening in a palace: wine, dancing, moonlight, and dawn. Yet every image—the crows, the mountain eating the sun, the moon falling into the river, the helpless dawn—whispers that the kingdom is dying. Many readers believe Li Bai was not only writing about the ancient King Wu of the Spring and Autumn period, but also sending a quiet warning to his own emperor, Xuanzong of Tang, who was building palaces and throwing banquets while the empire slowly drifted toward darkness.
+### Translation Notes: Xu Yuanchong
+
+This seven-line English rendering is by Chinese translator Xu Yuanchong (许渊冲, 1921–2021), published in his *300 Tang Poems* (*Tangshi Sanbaishou*, 《唐诗三百首》) and *Selected Poems of Li Bai*. Xu faithfully mirrors the original poem's three-part rhyme progression (`AABBCCC`: "nest"/"rest," "drunk"/"sunk," "flow"/"low"/"glow"), preserving the haunting effect of the unpaired seventh line. To sharpen visual symmetry in English, he generalizes *Gusu Tai* (姑苏台) as "Royal Terrace" to pair with "Royal Palace" in line 2, expands the bird-beak imagery implicit in *xian* (衔, "to hold in the beak") into "beak-like mountain-peaks would peck the sun half-sunk" in line 4, renders *yinjian jinhu* (银箭金壶) concisely as "golden clepsydra," and recasts the final exclamation *dongfang jiangao nai le he!* (东方渐高奈乐何！) as a pointed rhetorical question ("But wouldn't the king enjoy his fill in Eastern glow?").

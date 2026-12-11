@@ -9,6 +9,7 @@ aliases:
 image: "https://static.cn-poetry.com/ode-willow.webp"
 vibes:
 - "chinese-spring-poems"
+translator: "Andrew W.F. Wong"
 english: |
   Up to your crown, O willow, dressed in the green of jades,
   Myriads of twigs so verdant, droop like your silken braids.
@@ -41,6 +42,6 @@ The opening couplet constructs a vivid visual metaphor that balances vertical st
 
 In the closing couplet, static admiration shifts into playful inquiry and an ingenious figurative leap: *bu zhi xi ye shui cai chu, er yue chun feng si jian dao.* (不知细叶谁裁出，二月春风似剪刀。) — "I wonder who tailored these slender leaves so finely? The spring wind of the second month is like a pair of scissors." Focusing closely on the newly unfurled, finely serrated willow leaves (*xiye*, 细叶), He Zhizhang asks what unseen artisan cut them out (*shui caichu*, 谁裁出). Line 4 supplies the answer through one of the most celebrated similes in classical Chinese poetry: *eryue chunfeng si jiandao* (二月春风似剪刀). In the traditional lunar calendar, the second month (*eryue*, 二月) marks mid-spring (*zhongchun*, 仲春), when warm breezes awaken dormant buds across the landscape. By likening the invisible, intangible spring breeze (*chunfeng*, 春风) to sharp tailor's shears (*jiandao*, 剪刀), the poet turns a gentle seasonal phenomenon into an active, creative force—animating the entire scene with brisk, tactile vitality.
 
-### Translation Notes
+### Translation Notes: Andrew W.F. Wong
 
-This unattributed four-line English rendering uses an `AABA` end-rhyme scheme ("jades"/"braids"/"blades") to echo the rhyme placement of the original quatrain, employing a bold enjambment across the third and fourth lines ("It's / The vernal winds") to preserve rhythmic momentum. Curly apostrophes in the source text ("who’s" and "scissors’") have been standardized to straight ASCII apostrophes. To orient English readers, the translator adapts the lunar seasonal marker *eryue chunfeng* (二月春风, "spring wind of the second lunar month") to the Gregorian calendar equivalent "vernal winds past February."
+This four-line English rendering is by Hong Kong translator Andrew W.F. Wong (Huang Hongfa, 黄宏发, translated in 2008). Cast in English hexameter (six metrical feet per line) to parallel the seven-character measure of the Chinese original, the translation mirrors the quatrain's `AABA` end-rhyme scheme ("jades"/"braids"/"blades") and introduces an energetic enjambment between lines 3 and 4 ("It's / The vernal winds") to preserve conversational momentum. In line 1, Wong interprets *yishu gao* (一树高) as referring to the entire tree rising to its summit ("Up to your crown"), while in line 4 he adapts the lunar seasonal marker *eryue chunfeng* (二月春风, "spring wind of the second lunar month") to the Gregorian calendar equivalent "vernal winds past February."

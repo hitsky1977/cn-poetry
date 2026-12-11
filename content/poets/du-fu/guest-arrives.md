@@ -3,12 +3,13 @@ title: "A Guest Arrives ( A Hearty Welcome to Vice-prefect Cui )"
 title_zh: "客至"
 poet: "du-fu"
 dynasty: "tang"
-aliases:
-  - "/dufu-poetry/guest-arrives.html"
-image: "https://static.cn-poetry.com/guest-arrives.webp"
 form: "7-char Regulated"
+aliases:
+- "/dufu-poetry/guest-arrives.html"
+image: "https://static.cn-poetry.com/guest-arrives.webp"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
+translator: "Witter Bynner"
 english: |
   North of me, south of me, spring is in flood,
   Day after day I have seen only gulls....
@@ -29,29 +30,34 @@ chinese_traditional: |
   盤飧市遠無兼味，樽酒家貧只舊醅。
   肯與鄰翁相對飲，隔籬呼取盡餘杯。
 legacy_tags:
-  - "Lüshi"
-  - "Hospitality"
-  - "Solitude"
-  - "Spring"
-  - "Friendship"
+- "Hospitality"
+- "Friendship"
+- "Spring"
+- "Solitude"
 ---
 
 ## Meaning & Analysis
 
-### The Domestic Geography of Reluctant Welcome: Canine Indifference, Aquatic Isolation, and the Provisional Feast of the Marginal Host in Du Fu's "A Guest Arrives (A Hearty Welcome to Vice-prefect Cui)"
+### Spring Floodwaters, an Unswept Flower Path, and Unpretentious Hospitality in Du Fu's "Ke Zhi" (客至)
 
-#### The Canine Indifference and the Cartographic Neglect of the Marginal Domicile
+Composed in the spring of 761 (the second year of the Shangyuan reign) at Du Fu's newly built Thatched Cottage (*Caotang*, 草堂) beside Huanhua Brook in western Chengdu, *Ke Zhi* (客至, "A Guest Arrives") is preserved in Volume 226 of *Quan Tang Shi* (《全唐诗》) and anthologized in *Three Hundred Tang Poems* (*Tangshi Sanbaishou*, 《唐诗三百首》). Du Fu's original authorial note adds the subtitle *Xi Cui mingfu xiangguo* (喜崔明府相过, "Delighted by a Visit from Magistrate Cui," using *mingfu* 明府, the standard Tang honorific for a county magistrate, likely a maternal kinsman from the Cui clan). Written during a rare interval of rural peace following years of displacement in the An Lushan Rebellion, the poem stands as one of classical Chinese literature's warmest celebrations of unpretentious friendship. Cast in fifty-six characters as a seven-character regulated verse (*qiyan lüshi*, 七言律诗) in the level-opening, rhymed-first-line pattern (*pingqi shouju ruyun*, 平起首句入韵), it sustains five level-tone (*pingsheng*, 平声) end-rhymes (*lai*, 来; *kai*, 开; *pei*, 醅; *bei*, 杯) in the upper-level *hui* (上平十灰) rhyme group, balancing intricate middle-couplet parallelism (*duizhang*, 对仗) with effortless conversational warmth.
 
-Du Fu's *Ke Zhi* (客至)—a canonical Mid-Tang *lüshi* composed during the poet's Chengdu period, a masterpiece of ironic hospitality that has been consistently misread as uncomplicated celebration—opens with a devastating cartographic and zoological confession of domestic obscurity: **She nan she bei jie chun shui, dan jian qun ou ri ri lai.** (舍南舍北皆春水，但见群鸥日日来。). The "south of the hut" (*she nan*) and "north of the hut" (*she bei*) are both "all spring water" (*jie chun shui*), a hydraulic encirclement that transforms the poet's dwelling from a home into an island. The water is not a scenic amenity but a liquid barrier, a moat that severs the hut from the terrestrial network of roads and sociality. The "only seeing" (*dan jian*) the "flock of gulls" (*qun ou*) "coming daily" (*ri ri lai*) establishes the gull as the sole regular visitor, a non-human interlocutor that substitutes for the absent human community. The gull is a classical signifier of the recluse's solitude, yet here it functions as a reproach: the poet has been abandoned by men and must make do with birds. The opening couplet thus establishes the poem's governing irony: the guest's arrival is not a confirmation of the poet's social centrality but an exceptional event in a life of hydraulic isolation.
+#### Lines 1–2: Spring Waters Surrounding the Cottage and Daily Visits from Flocks of Gulls
 
-#### The Pathless Arrival and the First Human Footfall
+The opening couplet establishes the tranquil seclusion of Du Fu's riverside retreat before any guest arrives: *she nan she bei jie chun shui, dan jian qun ou ri ri lai.* (舍南舍北皆春水，但见群鸥日日来。) — "South of my cottage and north of my cottage, everywhere flows spring water; I see only flocks of gulls coming day after day." Surrounded by swollen *chunshui* (春水, spring creek waters) on both sides (*shenan shebei*, 舍南舍北), the dwelling sits immersed in quiet rural nature. By noting that only *qunou* (群鸥, flocks of river gulls—classical Daoist emblems of guileless harmony with the natural world from *Liezi* 《列子·黄帝》) visit daily (*riri lai*, 日日来), Du Fu sets a serene baseline of solitude that makes the unexpected arrival of a cherished friend all the more joyful.
 
-The second couplet introduces the guest through a negative topology of access: **Hua jing bu ceng yuan ke sao, peng men jin shi wei jun kai.** (花径不曾缘客扫，蓬门今始为君开。). The "flower path" (*hua jing*) has "never" (*bu ceng*) been "swept for guests" (*yuan ke sao*), a confession of domestic neglect that reveals the poet's prior abandonment. The path is overgrown, the flowers have colonized the walkway, and the maintenance of hospitality has been suspended for so long that the vegetation has reclaimed the infrastructure. The "wicker gate" (*peng men*) "now for the first time" (*jin shi*) "opens for you" (*wei jun kai*) is a devastating temporal marker: the gate has been closed until this moment, and the poet's entire Chengdu exile has been a period of sealed domesticity. The "you" (*jun*) is Vice-Prefect Cui, and the honorific elevates the guest while exposing the poet's own degradation: the gate opens not for a friend but for a bureaucratic superior, and the hospitality is compelled by rank rather than offered by choice. The couplet thus establishes a regime of provisional welcome: the path is swept now because it must be, and the gate opens because the guest's status demands it.
+#### Lines 3–4: A Flower-Strewn Path Never Swept for Guests and a Wicker Gate Opened at Last for You
 
-#### The Market Distance and the Domestic Shortage as Social Diagnosis
+In the second couplet, stillness gives way to delighted welcome through a famous parallel antithesis: *hua jing bu ceng yuan ke sao, peng men jin shi wei jun kai.* (花径不曾缘客扫，蓬门今始为君开。) — "My flower-lined path has never before been swept for a guest; my thatched wicker gate opens today for the very first time for you." Pairing *huajing* (花径, a garden walkway strewn with fallen petals) with *pengmen* (蓬门, a humble gate woven of brushwood or thatch), Du Fu contrasts the temporal adverbs *buceng* (不曾, "never until now") and *jinshi* (今始, "only today"). Rather than complaining of neglect, the couplet turns prior isolation into the highest compliment a host can pay: the guest is no ordinary caller, but a kindred spirit worth breaking a long hermitage to receive.
 
-The third couplet delivers the poem's most devastating fiscal and culinary confession: **Pan sun shi yuan wu jian wei, zun jiu jia pin zhi jiu pei.** (盘飧市远无兼味，樽酒家贫只旧醅。). The "market is far" (*shi yuan*), and therefore there are "no multiple flavors" (*wu jian wei*) on the platter—a logistical explanation that masks the structural poverty of the exile's kitchen. The "wine jar" (*zun jiu*) reflects "family poverty" (*jia pin*), and the "only old brew" (*zhi jiu pei*) is a fermented residue, a wine that has been kept past its prime because new wine cannot be afforded. The couplet is not mere apology but sociological autopsy: the poet reveals that his domestic economy has collapsed to the point where he cannot provision a proper feast, and the guest must accept the leftovers of a diminished household. The "old brew" is particularly telling: it is not aged wine but stale wine, a liquid that has survived longer than the poet's capacity to replace it. The couplet thus establishes a culinary regime of scarcity: the host offers what he has, but what he has is the residue of better times.
+#### Lines 5–6: Simple Fare Far from the Market and Home-Brewed Unfiltered Wine
 
-#### The Aquatic Supplement and the Provisional Completion of the Feast
+The third couplet maintains strict grammatical parallelism while shifting from the garden gate to the modest dinner table: *pan sun shi yuan wu jian wei, zun jiu jia pin zhi jiu pei.* (盘飧市远无兼味，樽酒家贫只旧醅。) — "Because the market is far away, my platter holds no variety of delicacies; because my household is poor, my wine jar offers only aged, unfiltered home brew." Explaining with disarming candor that distance from town (*shiyuan*, 市远) leaves the dish (*pansun*, 盘飧) without elaborate courses (*wu jianwei*, 无兼味), and that slender means (*jiapin*, 家贫) limit the wine vessel (*zunjiu*, 樽酒) to *jiupei* (旧醅, rustic unstrained rice wine saved from an earlier batch), Du Fu rejects false apology. As traditional commentators have long observed, such plainspoken honesty expresses complete trust that true friendship prizes sincerity over luxury.
 
-The poem achieves its terminal resolution through a devastating act of environmental improvisation: **Ke yu lin qing jian dui yin, ge wu hu qu jin yu bei.** (肯与邻翁相对饮，隔篱呼取尽余杯。). The "willing to" (*ken yu*) the "neighboring old man" (*lin weng*) "face each other and drink" (*xiang dui yin*) introduces a third party not out of generosity but out of necessity: the wine is insufficient for two, and the neighbor must be summoned to finish the dregs. The "calling across the fence" (*ge li hu qu*) is an acoustic intrusion into the neighbor's domestic space, a shouted invitation that violates the etiquette of formal hospitality. The "taking and finishing the remaining cups" (*jin yu bei*) is the final indignity: the feast concludes not with abundance but with the communal liquidation of leftovers. The poem stands as the definitive monument to the Mid-Tang exile's hospitality: the water surrounds the hut, the gulls are the only regular visitors, the path is swept for the first time, the gate opens for a superior, the platter lacks variety, the wine is stale, and the neighbor must be shouted at across the fence to help finish the dregs. The welcome is hearty because it must be, and the heartiness is the only wealth the poet has left.
+#### Lines 7–8: Inviting the Elderly Neighbor Across the Hedge to Drain the Remaining Cups
+
+In the closing couplet, the poem opens outward into spontaneous village camaraderie: *ken yu lin weng xiang dui yin, ge li hu qu jin yu bei.* (肯与邻翁相对饮，隔篱呼取尽余杯。) — "If you are willing to drink face-to-face with my elderly neighbor, I will call him right across the hedge so we can finish the remaining cups together." Introduced by the polite, conversational query *ken yu* (肯与, "would you be willing to"), Du Fu proposes inviting *linweng* (邻翁, his old country neighbor) by shouting casually through the garden hedge (*geli huqu*, 隔篱呼取) to share the rest of the wine (*jin yubei*, 尽余杯). By bringing an ordinary peasant neighbor into the company of a visiting magistrate without a trace of social stiffness, Du Fu closes the lyric on an unforgettable note of human warmth and egalitarian joy.
+
+### Translation Notes: Witter Bynner
+
+This eight-line unrhymed English rendering is by American poet Witter Bynner (1881–1968), translated in collaboration with Chinese scholar Kiang Kang-hu (江亢虎, 1883–1954) for *The Jade Mountain: A Chinese Anthology* (1929). The parenthetical subtitle "(A Hearty Welcome to Vice-prefect Cui)" renders Du Fu's original prose note *Xi Cui mingfu xiangguo* (喜崔明府相过; while *mingfu* historically denoted a county magistrate, Bynner and Kiang gloss the title as "Vice-prefect"). To preserve the natural cadence and unhurried pauses of Du Fu's hospitality without forcing English rhyme, Bynner employs ellipses and em-dashes in lines 2–6 and closes with an inviting rhetorical question that mirrors the colloquial ease of *ken yu* (肯与).
