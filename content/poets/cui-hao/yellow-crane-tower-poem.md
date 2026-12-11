@@ -4,11 +4,11 @@ title_zh: "黄鹤楼"
 poet: "cui-hao"
 dynasty: "tang"
 aliases:
-  - "/cuihao-poetry/yellow-crane-tower-poem.html"
+- "/cuihao-poetry/yellow-crane-tower-poem.html"
 image: "https://static.cn-poetry.com/yellow-crane-tower-poem.webp"
 form: "7-char Regulated"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
 english: |
   The yellow crane has long since gone away,
   All that here remains is yellow crane tower.
@@ -18,7 +18,6 @@ english: |
   And fragrant grass grows thick on parrot isle.
   In this dusk, I don't know where my homeland lies,
   The river's mist-covered waters bring me sorrow.
-  -- Poem translator: Kiang Kanghu
 chinese_simplified: |
   昔人已乘黄鹤去，此地空余黄鹤楼。
   黄鹤一去不复返，白云千载空悠悠。
@@ -30,22 +29,34 @@ chinese_traditional: |
   晴川歷歷漢陽樹，芳草萋萋鸚鵡洲。
   日暮鄉關何處是？煙波江上使人愁。
 legacy_tags:
-  - "Architectural Metaphysics"
-  - "Existential Nostalgia"
+- "Nostalgia"
+- "Homesickness"
+- "Landscape"
+- "High Tang"
 ---
 
 ## Meaning & Analysis
 
-### The Monument of Absens: Mythic Evacuation, Spatial Grids, and the Dusk Dissolve in Cui Hao's "Yellow Crane Tower"
+### Mythic Flight, Sunlit Riverbanks, and Dusk Homesickness in Cui Hao's "Huanghe Lou" (黄鹤楼)
 
-#### The Mythic Evacuation: Breaking the Regulated Grid to Capture Vacancy
+Preserved in Volume 130 of *Quan Tang Shi* (《全唐诗》) and placed first among the seven-character regulated verses in Sun Zhu's *Tangshi Sanbaishou* (《唐诗三百首》), *Huanghe Lou* (黄鹤楼, "Yellow Crane Tower") is the crowning masterpiece of High Tang poet Cui Hao (崔颢, c. 704–754, native of Bianzhou, modern Kaifeng, Henan). Standing atop Snake Hill (蛇山) in Wuchang (modern Wuhan, Hubei) overlooking the Yangtze River, the historic pavilion drew its name from Daoist legends of immortals—variously identified as Fei Wenyi (费文祎) or Wang Zi'an (王子安)—ascending to heaven on the back of a yellow crane. In *Canglang Shihua* (《沧浪诗话》), Southern Song critic Yan Yu (严羽) acclaimed this work as the finest seven-character regulated poem of the entire Tang dynasty, and literary tradition holds that Li Bai (李白, 701–762) set down his brush upon climbing the tower, declaring he could not write with Cui Hao's lines inscribed overhead. Cast in fifty-six characters as a seven-character regulated verse (*qiyan lüshi*, 七言律诗) in the level-opening, unrhymed-first-line pattern (*pingqi shouju buruyun*, 平起首句不入韵), the poem famously bends regulated-verse conventions—opening with four lines of sweeping, ancient-style (*guti*, 古体) cadence that repeat *huanghe* (黄鹤) three times and *kong* (空) twice before locking into immaculate parallelism in lines 5–6. Its even-numbered lines rhyme on level-tone (*pingsheng*, 平声) syllables (*lou*, 楼; *you*, 悠; *zhou*, 洲; *chou*, 愁) in the lower-level *you* (下平十一尤) rhyme group.
 
-Cui Hao’s *Huanghe Lou* (黄鹤楼) stands historically as an architectural marvel of classical Chinese poetics, universally celebrated by critics as the supreme benchmark of the Seven-Character Regulated Verse (*Qi Lu* 七言律诗) form. The poem begins by executing a radical, deliberate rupture of structural rules: **xi ren yi cheng huang he qu, ci di kong yu huang he lou. huang he yi qu bu fu fan, bai kuang qian zai kong you you** (昔人已乘黄鹤去，此地空余黄鹤楼。黄鹤一去不复返，白云千载空悠悠). Traditional formal constraints strictly forbid the repetition of the exact same noun within a single quatrain, yet Cui Hao violently hammers the phrase "Yellow Crane" three times in the first three lines. Through a deconstructive lens, this syntactic obsession mirrors a profound psychological fixation. The repetition creates an incantatory rhythm that maps a devastating ontological void. The mythic immortal has exited linear history, leaving behind a sterile, physical shell of stone and timber—the "empty" tower (*kong yu*). The infinite vertical expansion of time is captured by the white clouds drifting aimlessly for a thousand years (*qian zai kong you you*), emphasizing that the human observer is permanently marooned in a world drained of its sacred presence.
+#### Lines 1–2: The Immortal Departed on a Yellow Crane and Only the Empty Tower Remaining
 
-#### The Crisp Terrestrial Grid: Daylight and Pictorial Precision
+The opening couplet contrasts mythic transcendence with the enduring physical landmark left behind: *xi ren yi cheng huang he qu, ci di kong yu huang he lou.* (昔人已乘黄鹤去，此地空余黄鹤楼。) — "The ancient immortal has long since ridden off on the yellow crane; in this place there remains only the empty Yellow Crane Tower." By pairing *xiren* (昔人, the legendary sage of antiquity) with *kongyu* (空余, carrying the dual sense of "merely remaining" and "left hollow of its sacred presence"), Cui Hao opens with an unforced, conversational directness that immediately establishes a tone of wistful retrospection.
 
-The internal movement of the poem pivots sharply from abstract, temporal infinity down to a highly stabilized, hyper-clear horizontal landscape flooded with daylight: **qing chuan li li han yang shu, fang cao qi qi ying wu zhou** (晴川历历汉阳树，芳草萋萋鹦鹉洲). Standing on the elevated balcony, the poet's gaze sweeps across the vast Yangtze river basin, organizing the wilderness into a pristine pictorial grid. Every element is rendered with razor-sharp definition. The water is clear, the distant forests of Hanyang are perfectly individualised and distinct (*li li*), and the lush, fragrant grasses of Parrot Island are densely layered (*qi qi*). This masterful use of parallel antithesis acts as an aesthetic anchoring mechanism. It temporarily soothes the existential vertigo of the opening lines by offering the reader a comforting, balanced blueprint of the physical planet, proving that even in the absence of gods and immortals, the natural world maintains a flawless, radiant geometry.
+#### Lines 3–4: The Crane Never Returning and White Clouds Drifting for a Thousand Years
 
-#### The Encroaching Mist: Existential Homelessness at the Edge of Time
+In the second couplet, bold lexical repetition deepens the meditation on irreversible time: *huang he yi qu bu fu fan, bai yun qian zai kong you you.* (黄鹤一去不复返，白云千载空悠悠。) — "Once the yellow crane departed, it never returned again; white clouds drift leisurely across a thousand years in vain." Classical regulated prosody ordinarily forbids repeating the same noun within a quatrain, yet Cui Hao's third invocation of *huanghe* within twenty-one characters creates an incantatory cadence of irrevocable loss. Line 4 answers that finality with *baiyun qianzai kong youyou* (白云千载空悠悠): the timeless, unhurried drift of white clouds across a millennium frames human existence as brief and transient beneath an indifferent sky.
 
-The masterpiece reaches its legendary psychological and thematic resolution by plunging this crisp daylight grid into the murky, suffocating shadows of twilight: **ri mu xiang guan he chu shi? yan bo jiang shang shi ren chou** (日暮乡关何处是？烟波江上使人愁). As the sun sinks (*ri mu*), the clear boundaries of Hanyang and Parrot Island are systematically wiped out by an opaque, rising shroud of river fog—the "mist-covered waters" (*yan bo*). Through the framework of spatial criticism, this physical occlusion triggers an immediate crisis of identity. The loss of geographic orientation mirrors a profound state of existential homelessness. The ancestral homeland (*xiang guan*) is rendered invisible, transforming the river into a vast, boundless mirror of human displacement. This ending is so artistically devastating that when the 'Poet Immortal' Li Bai later climbed the tower to compose his own verse, he famously threw down his brush in humility, declaring: 'I cannot write a single word, for Cui Hao’s poem blocks my view.' The quatrain leaves the reader suspended at a terrifying threshold, demonstrating that when the structures of civilization and the clarity of nature dissolve into the dark, the unmoored human soul is left to float alone within a sea of infinite, unanswerable sorrow.
+#### Lines 5–6: Sunlit Hanyang Trees and Lush Fragrant Grasses on Parrot Isle
+
+The third couplet shifts from vast temporal abstraction to crisp spatial clarity directly across the Yangtze, pivoting at the same time into strict regulated parallelism (*duizhang*, 对仗): *qing chuan li li han yang shu, fang cao qi qi ying wu zhou.* (晴川历历汉阳树，芳草萋萋鹦鹉洲。) — "Across the sunlit river plain stand the distinct trees of Hanyang; thick and lush grows the fragrant grass upon Parrot Isle." Looking northwest across the water, the poet picks out the individual trees of Hanyang (*Hanyang shu*, 汉阳树) in sharp relief (*lili*, 历历) along the bright riverbank (*qingchuan*, 晴川), balanced against the dense carpet of scented grass (*fangcao qiqi*, 芳草萋萋) covering *Yingwuzhou* (鹦鹉洲, Parrot Isle, a Yangtze sandbar named after Eastern Han scholar Mi Heng 祢衡, who composed his celebrated *Parrot Rhapsody*《鹦鹉赋》there). The vivid greens and sunlit stillness provide a moment of visual poise before the emotional turn of the finale.
+
+#### Lines 7–8: Asking Where One's Homeland Lies at Dusk Amid Mist-Shrouded River Waves
+
+In the closing couplet, gathering twilight dissolves the crisp afternoon vista into an ache of homesickness: *ri mu xiang guan he chu shi? yan bo jiang shang shi ren chou.* (日暮乡关何处是？烟波江上使人愁。) — "At sunset, where is my native homeland to be found? Mist-veiled waves rolling across the great river fill a traveler with sorrow." As sunset (*rimu*, 日暮) dims the trees of Hanyang and the grass of Parrot Isle, the speaker turns inward with the urgent question *xiangguan hechu shi* (乡关何处是, "Where lies my home?"). Rather than pointing toward a reassuring horizon, line 8 answers with *yanbo jiangshang* (烟波江上, misty ripples stretching endlessly across the Yangtze), gathering the poem's reflections on departed immortals, drifting clouds, and fading daylight into one resonant chord of human longing.
+
+### Translation Notes
+
+Although sometimes misattributed online to Kiang Kanghu (whose actual collaboration with Witter Bynner in *The Jade Mountain* begins *"Where once a yellow crane bore a sage to heaven"*), this eight-line English rendering is an unattributed modern line-by-line translation. Avoiding forced end-rhymes, the translator stays close to the syntax and phrasing of the Chinese original—preserving the triple repetition of "yellow crane" across lines 1–3, retaining the place names "Hanyang" and "parrot isle," and carrying the poem's quiet emotional climax directly into the final line ("The river's mist-covered waters bring me sorrow").
