@@ -4,6 +4,23 @@
 {{- $poetName := cond $hasPoetParent .Parent.Title (humanize (.Params.poet | default "")) -}}
 {{- $poetUrl := cond $hasPoetParent .Parent.RelPermalink ("/poets/" | relURL) -}}
 
+{{/* 优先读取单首诗自身的 dynasty，未配置时自动继承诗人 _index.md 的 dynasty */}}
+{{- $dynastyRaw := .Params.dynasty -}}
+{{- if and (not $dynastyRaw) $hasPoetParent -}}
+  {{- $dynastyRaw = .Parent.Params.dynasty -}}
+{{- end -}}
+{{- $dynastyUrl := "" -}}
+{{- $dynastyLabel := "" -}}
+{{- with $dynastyRaw -}}
+  {{- $dynastySlug := replaceRE "-dynasty$" "" (urlize .) -}}
+  {{- $dynastyPage := site.GetPage (printf "/dynasties/%s" $dynastySlug) -}}
+  {{- $dynastyUrl = printf "/dynasties/%s/" $dynastySlug | relURL -}}
+  {{- $dynastyLabel = printf "%s Dynasty" ($dynastySlug | humanize | title) -}}
+  {{- if $dynastyPage -}}
+    {{- $dynastyUrl = $dynastyPage.RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+
 {{/* 主体双栏区 (8/4 网格) */}}
 <main class="section pt-5 pb-6">
   <div class="container">
@@ -25,6 +42,9 @@
             <span class="has-text-grey is-italic">
               Poetry of <a href="{{ $poetUrl }}" class="classical-link">{{ $poetName }}</a>
             </span>
+            {{- end -}}
+            {{- if $dynastyLabel -}}
+            <span class="has-text-grey">· <a href="{{ $dynastyUrl }}" class="classical-link">{{ $dynastyLabel }}</a></span>
             {{- end -}}
             {{- with .Params.title_zh -}}
             <span class="poem-title-zh" lang="zh-Hans">《{{ . }}》</span>

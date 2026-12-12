@@ -6,6 +6,20 @@
 {{- $dates := .Params.dates | default .Params.lifespan -}}
 {{- $isMaster := ge $count 15 -}}
 
+{{/* 解析所属朝代名称与目标路径 */}}
+{{- $dynastySlug := "" -}}
+{{- $dynastyUrl := "" -}}
+{{- $dynastyLabel := "" -}}
+{{- with .Params.dynasty -}}
+  {{- $dynastySlug = replaceRE "-dynasty$" "" (urlize .) -}}
+  {{- $dynastyPage := site.GetPage (printf "/dynasties/%s" $dynastySlug) -}}
+  {{- $dynastyUrl = printf "/dynasties/%s/" $dynastySlug | relURL -}}
+  {{- $dynastyLabel = printf "%s Dynasty" ($dynastySlug | humanize | title) -}}
+  {{- if $dynastyPage -}}
+    {{- $dynastyUrl = $dynastyPage.RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+
 {{/* 筛选有专属配图的诗歌（排除空值及 poem-photo. 默认占位图），排在前面 */}}
 {{- $orderedPoems := slice -}}
 {{- range $poems -}}
@@ -34,22 +48,27 @@
           </h1>
 
           {{- if or .Params.epithet $dates -}}
-          <p class="subtitle is-6 has-text-bamboo has-text-weight-semibold {{ if $isMaster }}mb-3{{ else }}mb-4{{ end }}">
+          <p class="subtitle is-6 has-text-bamboo has-text-weight-semibold {{ if or $isMaster $dynastyLabel .Params.aka }}mb-3{{ else }}mb-4{{ end }}">
             {{- with .Params.epithet -}}{{ . }}{{- end -}}
             {{- if and .Params.epithet $dates }} ({{ $dates }}){{ else if $dates }}{{ $dates }}{{ end -}}
           </p>
           {{- end -}}
 
-          {{/* 大家专属核心参数徽章条 */}}
-          {{- if $isMaster -}}
-          <div class="is-flex is-flex-wrap-wrap is-align-items-center is-size-7 has-text-grey mb-4" style="gap: 0.4rem 0.75rem; padding: 0.5rem 0.85rem; background-color: #ffffff; border: 1px solid #e2e8e4; border-radius: 4px;">
-            {{- with .Params.dynasty -}}
-            <span><strong class="has-text-dark">Era:</strong> {{ humanize . | title }} Dynasty</span>
-            <span aria-hidden="true">·</span>
+          {{/* 核心参数徽章条（所有配置了朝代、作品或别名的诗人通用） */}}
+          {{- if or $isMaster $dynastyLabel .Params.aka -}}
+          <div class="is-flex is-flex-wrap-wrap is-align-items-center is-size-7 has-text-grey mb-4" style="gap: 0.4rem 0.75rem; padding: 0.5rem 0.85rem; background-color: {{ if $isMaster }}#ffffff{{ else }}#f8faf8{{ end }}; border: 1px solid #e2e8e4; border-radius: 4px;">
+            {{- $hasPrevMeta := false -}}
+            {{- if $dynastyLabel -}}
+            <span><strong class="has-text-dark">Era:</strong> <a href="{{ $dynastyUrl }}" class="classical-link">{{ $dynastyLabel }}</a></span>
+            {{- $hasPrevMeta = true -}}
             {{- end -}}
-            <span><strong class="has-text-dark">Archive:</strong> {{ $count }} Translated Works</span>
+            {{- if gt $count 0 -}}
+            {{- if $hasPrevMeta }}<span aria-hidden="true">·</span>{{ end -}}
+            <span><strong class="has-text-dark">Archive:</strong> {{ $count }} Translated {{ cond (eq $count 1) "Work" "Works" }}</span>
+            {{- $hasPrevMeta = true -}}
+            {{- end -}}
             {{- with .Params.aka -}}
-            <span aria-hidden="true">·</span>
+            {{- if $hasPrevMeta }}<span aria-hidden="true">·</span>{{ end -}}
             <span><strong class="has-text-dark">Also known as:</strong> {{ . }}</span>
             {{- end -}}
           </div>
@@ -250,7 +269,12 @@
         {{- $otherPeers := first 8 ($peers | complement (slice .)) -}}
         {{- if gt (len $otherPeers) 0 -}}
         <section>
-          <h2 class="title is-5 serif mb-4">Contemporaries of the {{ humanize .Params.dynasty }} Dynasty</h2>
+          <div class="is-flex is-justify-content-space-between is-align-items-baseline is-flex-wrap-wrap mb-4" style="gap: 0.5rem;">
+            <h2 class="title is-5 serif mb-0">Contemporaries of the {{ $dynastyLabel }}</h2>
+            {{- if $dynastyUrl -}}
+            <a href="{{ $dynastyUrl }}" class="is-size-7 has-text-bamboo has-text-weight-semibold">Explore {{ $dynastyLabel }} →</a>
+            {{- end -}}
+          </div>
           <div class="columns is-multiline">
             {{- range $otherPeers -}}
             <div class="column is-3">
