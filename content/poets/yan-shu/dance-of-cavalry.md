@@ -5,7 +5,7 @@ poet: "yan-shu"
 dynasty: "song"
 aliases:
   - "/yanshu-poems/dance-of-cavalry.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   When swallows come,we worship gods of spring;
   Then flowers fall,we mourn for the dear dead.
