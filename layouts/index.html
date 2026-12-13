@@ -152,13 +152,15 @@
     </div>
   </section>
 
-  {{/* 4. 经典名篇图集：Famous Chinese Poems (方案2：上图下文信息卡片) */}}
+{{/* 4. 经典名篇图集：Famous Chinese Poems (方案2：上图下文信息卡片) */}}
   {{- if gt (len $featuredPoems) 0 -}}
   <section class="section pt-4 pb-4">
     <div class="container">
       <h2 class="title is-4 serif mb-4">Famous Chinese Poems</h2>
       <div class="columns is-multiline is-variable is-4">
         {{- range $featuredPoems -}}
+        {{- $hasPoetParent := and .Parent (in (slice "poet" "poets") .Parent.Type) (ne .Parent.RelPermalink ("/poets/" | relURL)) -}}
+        {{- $poetDisplay := cond $hasPoetParent .Parent.Title (humanize (.Params.poet | default "") | title) -}}
         <div class="column is-4-desktop is-6-tablet">
           <article class="famous-poem-card">
             <a href="{{ .RelPermalink }}" title="{{ .Title }}" class="famous-poem-thumb">
@@ -176,8 +178,8 @@
                   {{- with .Params.title_zh -}}
                   <span class="has-text-bamboo has-text-weight-medium" lang="zh-Hans">{{ . }}</span>
                   {{- end -}}
-                  {{- if and .Params.title_zh .Params.poet }} · {{ end -}}
-                  {{- with .Params.poet -}}
+                  {{- if and .Params.title_zh $poetDisplay }} · {{ end -}}
+                  {{- with $poetDisplay -}}
                   <span>{{ . }}</span>
                   {{- end -}}
                 </span>
