@@ -1,66 +1,61 @@
 ---
-title: "On Qiantang Lake in Spring"
-title_zh: "钱塘湖春行"
-poet: "bai-juyi"
+title: "A Cicada"
+title_zh: "蝉"
+poet: "li-shangyin"
 dynasty: "tang"
-index_show: true
-aliases:
-- "/baijuyi-poems/qiantang-lake-in-spring.html"
-image: "https://static.cn-poetry.com/qiantang-lake-in-spring.webp"
-form: "7-char Regulated"
-anthologies:
-- "three-hundred-tang-poems"
+form: "Wulü"
 translator: "Xu Yuanchong"
-vibes:
-- "chinese-spring-poems"
+aliases:
+- "/lishangyin-poetry/a-cicada.html"
+image: "https://static.cn-poetry.com/a-cicada.webp"
 english: |
-  West of Jia Pavilion and north of Lonely Hill,
-  Water brims level with the bank and clouds hang low.
-  Disputing for sunny trees, early orioles trill;
-  Pecking vernal mud in, young swallows come and go.
-  A riot of blooms begins to dazzle the eye;
-  Amid short grass the horse hoofs can barely be seen.
-  I love best the east of the lake under the sky;
-  The bank paved with white sand is shaded by willows green.
+  Pure of heart and therefore hungry,
+  All night long you have sung in vain --
+  Oh, this final broken indrawn breath
+  Among the green indifferent trees!
+  Yes, I have gone like a piece of driftwood,
+  I have let my garden fill with weeds....
+  I bless you for your true advice
+  To live as pure a life as yours.
 chinese_simplified: |
-  孤山寺北贾亭西，水面初平云脚低。
-  几处早莺争暖树，谁家新燕啄春泥。
-  乱花渐欲迷人眼，浅草才能没马蹄。
-  最爱湖东行不足，绿杨阴里白沙堤。
+  本以高难饱，徒劳恨费声。
+  五更疏欲断，一树碧无情。
+  薄宦梗犹泛，故园芜已平。
+  烦君最相警，我亦举家清。
 chinese_traditional: |
-  孤山寺北賈亭西，水面初平雲腳低。
-  幾處早鶯爭暖樹，誰家新燕啄春泥。
-  亂花漸欲迷人眼，淺草才能沒馬蹄。
-  最愛湖東行不足，綠楊陰裏白沙堤。
+  本以高難飽，徒勞恨費聲。
+  五更疏欲斷，一樹碧無情。
+  薄宦梗猶泛，故園蕪已平。
+  煩君最相警，我亦舉家清。
 legacy_tags:
-- "Spring"
-- "West Lake"
-- "Nature"
-- "Mid-Tang"
+- "Summer"
+- "Solitude"
+- "Integrity"
+- "Bureaucracy"
 ---
 
 ## Meaning & Analysis
 
-### Early Orioles, Shallow Grass, and the White Sand Embankment in Bai Juyi's "Qiantang Hu Chun Xing" (钱塘湖春行)
+### High-Branch Hunger, Indifferent Leaves, and Shared Poverty in Li Shangyin's "Chan" (蝉)
 
-Composed around 823 or 824 CE during Bai Juyi's (772–846) tenure as Prefect of Hangzhou—an appointment famous for his restoration of West Lake's dikes and irrigation channels—*Qiantang Hu Chun Xing* (钱塘湖春行, "A Spring Ride Along Qiantang Lake") traces an unhurried horseback circuit along the northern and eastern shores of the lake (then widely called Qiantang Lake). Rather than describing spring at its lush peak, the poem captures the exact threshold of *zaochun* (早春, early spring), registering subtle signs of seasonal awakening with effortless clarity. Cast in fifty-six characters as a seven-character regulated verse (*qiyan lüshi*, 七言律诗) in the level-opening, rhymed-first-line pattern, it rhymes lines 1, 2, 4, 6, and 8 on five bright level-tone (*pingsheng*, 平声) syllables in the upper-level *qi* (上平八齐) rhyme group (*xi*, 西; *di*, 低; *ni*, 泥; *ti*, 蹄; *di*, 堤), lending a buoyant, walking-pace cadence to the entire itinerary.
+Preserved in *Yuxisheng Shiji Jianzhu* (《玉溪生诗集笺注》, annotated by Qing scholar Feng Hao, 冯浩) and Vol. 539 of *Quan Tang Shi* (《全唐诗》), *Chan* (蝉, "A Cicada") is a masterwork of *yongwu* (咏物, "singing of objects") lyricism by late Tang poet Li Shangyin (李商隐, c. 813–858, courtesy name Yishan, 义山, literary name Yuxisheng, 玉溪生, native of Henei, modern Qinyang, Henan). Likely written during the Huichang or early Dazhong years (c. 840s), when factional rivalries between the Niu and Li court cliques confined Li to minor provincial and secretarial posts, the poem transforms a classic Tang emblem of noble purity. Where earlier poets such as Yu Shinan (虞世南) and Luo Binwang (骆宾王) celebrated the cicada's high perch as proof that virtue carries far on its own, Li Shangyin turns that convention inward to reflect the vulnerability of an uncorrupted official. Composed as a forty-character five-character regulated verse (*wulü*, 五言律诗) in the level-start, first-line-unrhymed (*pingqi shouju buruyun*, 平起首句不入韵) pattern, the poem features strict parallelism (*duizhang*, 对仗) in both inner couplets and rhymes at the ends of lines 2, 4, 6, and 8 (*sheng*, 声; *qing*, 情; *ping*, 平; *qing*, 清) in lower level-tone (*xiapingsheng*, 下平声) Group 8 *geng* (下平声八庚部) of *Pingshui Yun* (《平水韵》), using lingering nasal endings to echo a solitary insect's call fading into dawn.
 
-#### Lines 1–2: North of Gushan Temple and West of Jia Pavilion, Where High Water Meets Low Clouds
+#### Lines 1–2: Perched Too High to Be Fed and Wasting Effort in Vain Song
 
-The opening couplet (*shoulian*, 首联) anchors the ride in specific Hangzhou landmarks while setting the lake's early-spring horizon: *Gu shan si bei Jia ting xi, shui mian chu ping yun jiao di.* (孤山寺北贾亭西，水面初平云脚低。) — "North of Gushan Temple and west of Jia Pavilion, the lake's surface has just risen level with its banks, and trailing clouds hang low." Setting out from the northern side of Solitary Hill (*Gushan*, 孤山) and passing west of *Jia Ting* (贾亭, a lakeside pavilion built by earlier Hangzhou Prefect Jia Quan), the rider looks across a basin freshly filled by spring rains and hill runoff (*shui mian chu ping*, 水面初平), where low-hanging mist and rain clouds (*yun jiao di*, 云脚低) seem to touch the water's edge.
+The opening couplet immediately inverts the traditional praise of the cicada's lofty habitat: *ben yi gao nan bao, tu lao hen fei sheng.* (本以高难饱，徒劳恨费声。) — "Originally because you dwell so high, it is hard to fill your belly; in vain you grieve and spend your voice." In classical lore, cicadas were believed to subsist purely on wind and dew high in the treetops. Li Shangyin turns that symbol of moral elevation into a quiet paradox: living above the dust (*gao*, 高) leaves the insect perpetually hungry (*nan bao*, 难饱), while its ceaseless singing (*fei sheng*, 费声, "expending voice") yields neither nourishment nor understanding (*tu lao*, 徒劳).
 
-#### Lines 3–4: Early Orioles Vying for Sunlit Trees and Newly Arrived Swallows Pecking Spring Mud
+#### Lines 3–4: Sparse Notes About to Break at the Fifth Watch Amid One Tree of Indifferent Green
 
-Celebrated for its vivid observation, the chin couplet (*hanlian*, 颔联) captures spring's arrival through small, scattered bursts of avian activity: *ji chu zao ying zheng nuan shu, shei jia xin yan zhuo chun ni.* (几处早莺争暖树，谁家新燕啄春泥。) — "In a few spots early orioles vie for sun-warmed trees; at whose eaves do newly returned swallows peck at damp spring mud?" Every modifier underscores how early the season still is: the orioles are *zao ying* (早莺, early arrivals) jostling for *nuan shu* (暖树, sunny branches still scarce in cool air) in only *ji chu* (几处, "a few places"), while *xin yan* (新燕, newly migrated swallows) gather soft mud (*zhuo chun ni*, 啄春泥) to build nests under *shei jia* (谁家, "whose house?"), inviting the rider's curious, affectionate glance.
+The second couplet deepens the mood through a sharp sensory contrast between fading sound and unmoved foliage: *wu geng shu yu duan, yi shu bi wu qing.* (五更疏欲断，一树碧无情。) — "At the fifth watch your notes grow sparse and nearly break off, while the whole tree remains lush green without feeling." By *wugeng* (五更, the final watch before dawn), the cicada's cry has thinned to faltering, isolated syllables (*shu yu duan*, 疏欲断). Against that fragile exhaustion stands *yishu bi wuqing* (一树碧无情): the surrounding canopy stays coolly, vibrantly green, untouched by the insect's dwindling strength.
 
-#### Lines 5–6: Wild Blossoms Beginning to Dazzle the Eye and Young Grass Barely Covering a Horse's Hooves
+#### Lines 5–6: Drifting Like a Peachwood Puppet in Low Office While the Home Garden Lies Leveled by Weeds
 
-The neck couplet (*jinglian*, 颈联) calibrates plant growth directly against the rider's eyes and mount: *luan hua jian yu mi ren yan, qian cao cai neng mo ma ti.* (乱花渐欲迷人眼，浅草才能没马蹄。) — "Scattered wild blossoms are just beginning to dazzle the eye; shallow young grass is only just tall enough to cover a horse's hooves." Through the twin temporal adverbs *jian yu* (渐欲, "gradually starting to") and *cai neng* (才能, "only just able to"), Bai Juyi catches nature mid-transformation—wildflowers (*luan hua*, 乱花) are not yet an unbroken carpet, and fresh turf (*qian cao*, 浅草) has only just risen high enough to brush a horse's hooves (*mo ma ti*, 没马蹄).
+In the third couplet, the poem pivots openly from insect to poet without losing structural symmetry: *bo huan geng you fan, gu yuan wu yi ping.* (薄宦梗犹泛，故园芜已平。) — "In meager office I still drift like a carved peachwood figure, while in my old home garden weeds have already grown level with the paths." Naming his precarious bureaucratic career *bohuan* (薄宦, "paltry office"), Li invokes the famous parable from *Zhanguo Ce · Qi Ce* (《战国策·齐策》), in which a clay figure warns a river-borne peachwood puppet (*taogeng*, 桃梗) that floodwaters will sweep it aimlessly away (*geng you fan*, 梗犹泛). Meanwhile, prolonged absence has left his family homestead (*guyuan*, 故园) completely overgrown (*wu yi ping*, 芜已平), grounding the cicada's rootlessness in concrete personal loss.
 
-#### Lines 7–8: Lingering Tirelessly East of the Lake Along the Willow-Shaded White Sand Embankment
+#### Lines 7–8: Thanking the Cicada for Its Timely Warning Since His Whole Household Shares the Same Purity
 
-The tail couplet (*weilian*, 尾联) gathers the entire excursion into a single favorite stretch of shoreline: *zui ai hu dong xing bu zu, lü yang yin li bai sha di.* (最爱湖东行不足，绿杨阴里白沙堤。) — "Most of all I love strolling endlessly along the east side of the lake, beneath the shade of green willows on the White Sand Embankment." Confessing *xing bu zu* (行不足, "never able to walk enough of it"), the poet turns onto *Baisha Di* (白沙堤, the White Sand Embankment running along the eastern shore of West Lake toward Broken Bridge, distinct from the later Su Causeway), closing on a crisp visual pairing of tender green willow shade (*lü yang yin li*, 绿杨阴里) and pale, clean sand.
+The closing couplet unites bird-like insect and poet in wry, dignified solidarity: *fan jun zui xiang jing, wo yi ju jia qing.* (烦君最相警，我亦举家清。) — "Thank you for offering me the sharpest reminder: I too, with my entire household, remain pure and bare." Addressing the cicada courteously as *jun* (君, "sir / friend"), Li acknowledges its fading song as an unspoken admonition (*zui xiangjing*, 最相警). The final character *qing* (清) carries a poignant double meaning central to classical Chinese ethics: it affirms moral integrity and incorruptibility ("clean / pure"), while quietly confessing material destitution ("empty / impoverished") shared by the poet's entire family (*jujia*, 举家).
 
-### Translation Notes: Xu Yuanchong
+### Translation Notes
 
-This rhymed English rendering is by Chinese translator Xu Yuanchong (许渊冲, 1921–2021), published in his *300 Tang Poems* (*Tangshi Sanbai Shou*, 唐诗三百首). Structured as an *ABABCDCD* cross-rhymed octet ("Hill / trill," "low / go," "eye / sky," "seen / green"), Xu's version preserves the exact West Lake landmarks ("Jia Pavilion," "Lonely Hill," "bank paved with white sand") and faithfully reproduces the measured restraint of the middle couplets ("begins to dazzle," "can barely be seen").
+Translated by Xu Yuanchong (许渊冲), this eight-line English rendering adopts an unrhymed, speech-inflected cadence that mirrors the intimate self-reflection of Li Shangyin's *wulü*. Xu brings out the ethical nuance of the poem's opening and closing lines immediately—rendering *ben yi gao nan bao* as "Pure of heart and therefore hungry" and capturing the double sense of *qing* in "To live as pure a life as yours"—while using expressive dashes and ellipses (`--`, `....`) to echo the cicada's faltering dawn cadence and translating the *taogeng* allusion idiomatically as "gone like a piece of driftwood."
