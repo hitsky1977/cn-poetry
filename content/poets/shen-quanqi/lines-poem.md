@@ -5,7 +5,7 @@ poet: "shen-quanqi"
 dynasty: "tang"
 aliases:
   - "/shenquanqi-poems/lines-poem.html"
-image: "https://static.cn-poetry.com/poem-photo.jpg"
+# image: "https://static.cn-poetry.com/poem-photo.jpg"
 form: "5-char Regulated"
 anthologies:
   - "three-hundred-tang-poems"
