@@ -3,14 +3,15 @@ title: "A Traveller's Song"
 title_zh: "游子吟"
 poet: "meng-jiao"
 dynasty: "tang"
+translator: "Witter Bynner"
 aliases:
-  - "/mengjiao-poems/travellers-song.html"
+- "/mengjiao-poems/travellers-song.html"
 image: "https://static.cn-poetry.com/travellers-song-poem.webp"
-form: "Yuefu"
+form: "5-char Ancient"
 anthologies:
-  - "three-hundred-tang-poems"
+- "three-hundred-tang-poems"
 vibes:
-  - "chinese-kids-know-poems"
+- "chinese-kids-know-poems"
 english: |
   The thread in the hands of a fond-hearted mother
   Makes clothes for the body of her wayward boy;
@@ -27,25 +28,30 @@ chinese_traditional: |
   臨行密密縫，意恐遲遲歸。
   誰言寸草心，報得三春暉。
 legacy_tags:
-  - "Love"
-  - "Family"
-  - "Gratitude"
-  - "Journey"
-  - "Parting"
+- "Family"
+- "Gratitude"
+- "Journey"
+- "Parting"
 ---
 
 ## Meaning & Analysis
 
-### The Thread of Love: A Mother's Hand and the Heart of a Traveller in Meng Jiao's "A Traveller's Song"
+### Fine Stitches at Departure, Silent Solicitude, and Spring Sunlight in Meng Jiao's "Youzi Yin" (游子吟)
 
-#### A Quiet Scene, A World of Feeling
+Preserved in *Quan Tang Shi* (《全唐诗》, fascicle 372, accompanied by the authorial note *"Composed while welcoming my mother to Lishang"*, *yingmu Lishang zuo* 迎母溧上作) and anthologized in *Three Hundred Tang Poems* (《唐诗三百首》), *Youzi Yin* (《游子吟》, "Song of a Wandering Son") is Mid-Tang poet Meng Jiao's (孟郊, 751–814) most celebrated lyric. Written around age fifty when Meng finally secured the modest post of County Defender of Liyang (溧阳尉, in modern Jiangsu) and brought his elderly mother Lady Pei (裴氏) to live with him after decades of poverty and wandering, the poem distills maternal devotion into thirty plainspoken characters. Metrically, this six-line **five-character ancient-style *yuefu* poem (*wuyan gushi*, 五言古诗)** rhymes at the ends of lines 2, 4, and 6 (*yi*, 衣; *gui*, 归; *hui*, 晖) in **Upper Level Tone Group 5 *wei* (`上平声五微`)** of *Pingshui Yun* (《平水韵》). Those gentle, sustained `-i / -ui` level-tone finals lend the verse an intimate, unhurried cadence free of rhetorical ornament.
 
-Meng Jiao's *You Zi Yin* (游子吟) opens with a picture familiar to anyone who has ever left home: **Ci mu shou zhong xian, you zi shen shang yi.** (慈母手中线，游子身上衣。). A loving mother holds a needle and thread, sewing clothes for her son who is about to travel far away. The image is simple, yet it carries the weight of all the unspoken love between parent and child. The thread becomes a physical link that connects the mother at home to the wandering child out in the world.
+#### Couplet 1 (Lines 1–2): Thread in a Loving Mother's Hand; Clothes Upon a Wandering Son's Body
 
-#### The Secret Fear Behind Every Stitch
+The opening couplet sets two concrete, everyday nouns side by side to establish an unbreakable human bond: *ci mu shou zhong xian, you zi shen shang yi.* (慈母手中线，游子身上衣。) — "The thread held in a loving mother's hand becomes the garment worn upon a wandering son's body." Dispensing with verbs in both five-character lines, Meng lets *xian* (线, "thread") and *yi* (衣, "garment") carry the whole weight of relation: the slender thread drawn through the mother's fingers at home is literally woven into the clothing shielding her son on distant roads.
 
-The middle lines reveal the mother's hidden worry: **Lin xing mi mi feng, yi kong chi chi gui.** (临行密密缝，意恐迟迟归。). As the son prepares to leave, she sews each stitch tightly and closely. She is afraid he will be gone so long that his clothes will wear out before he returns. This is not just about making durable clothing; it is a mother's way of sending her protection and care with him on the road. Every stitch is a silent prayer for his safety and a hope that he will come back soon.
+#### Couplet 2 (Lines 3–4): Dense Stitches Sewn Before Departure, Dreading a Long-Delayed Return
 
-#### The Debt That Can Never Be Repaid
+In the second couplet, quiet physical action reveals unspoken maternal anxiety: *lin xing mi mi feng, yi kong chi chi gui.* (临行密密缝，意恐迟迟归。) — "Just before his departure, she sews each stitch densely and tightly, fearing in her heart that his return home will be long delayed." Pairing the reduplicative adverb *mimi* (密密, "closely / densely") with *chichi* (迟迟, "slowly / tardily"), Meng shows how the mother's dread of a prolonged absence translates directly into practical care—reinforcing every seam so the garment will endure however many seasons pass before he comes back.
 
-The poem reaches its emotional peak with one of the most famous metaphors in Chinese poetry: **Shui yan cun cao xin, bao de san chun hui.** (谁言寸草心，报得三春晖。). The poet asks: who would say that the heart of a tiny grass shoot can ever repay the warmth of the spring sunshine? The "tiny grass" is the child; the "spring sunshine" is a mother's love. Just as a small blade of grass cannot give back to the sun, a child can never fully repay the endless, nourishing love of a mother. The poem does not ask us to feel guilty; instead, it invites us to recognize the depth of a love that asks for nothing in return.
+#### Couplet 3 (Lines 5–6): Who Says the Heart of an Inch-High Blade of Grass Can Repay Three Months of Spring Sunshine?
+
+The closing couplet elevates domestic realism into a timeless metaphor of gratitude through a rhetorical question (*fanwen*, 反问): *shui yan cun cao xin, bao de san chun hui.* (谁言寸草心，报得三春晖。) — "Who would say that the tiny heart of an inch-high shoot of grass can ever repay the warmth of three full months of spring sunlight?" Contrasting *cuncao xin* (寸草心, the small, tender sprout of a child's filial devotion) with *sanchun hui* (三春晖, the life-giving radiance of all three months of spring), Meng captures the asymmetry of parental grace—not to burden the child with guilt, but to honor a love that gives life without expecting return.
+
+### Translation Notes
+
+This English translation is by American poet **Witter Bynner** (1881–1968), published in *The Jade Mountain: A Chinese Anthology, Being Three Hundred Poems of the T'ang Dynasty, 618–906* (1929), prepared in collaboration with Chinese scholar **Kiang Kang-hu** (江亢虎, 1883–1954). Bynner renders *youzi* (游子, "wandering son") with a touch of tender moral nuance as *"wayward boy,"* expands *mimi feng* (密密缝, "sewing dense stitches") into *"Carefully she sews and thoroughly she mends,"* and recasts the closing rhetorical question into *"But how much love has the inch-long grass / For three spring months of the light of the sun?"* In this edition, `translator: "Witter Bynner"` has been added, `form` has been standardized to `"5-char Ancient"`, `legacy_tags` has been trimmed to four core thematic tags, and the commentary has been expanded with historical background, phonological analysis, and a couplet-by-couplet close reading.
