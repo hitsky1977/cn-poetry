@@ -4,15 +4,16 @@ title_zh: "咏鹅"
 poet: "luo-binwang"
 dynasty: "tang"
 aliases:
-  - "/luobinwang-poems/ode-goose.html"
+- "/luobinwang-poems/ode-goose.html"
 image: "https://static.cn-poetry.com/ode-goose.webp"
+form: "Shi"
 vibes:
-  - "chinese-kids-know-poems"
+- "chinese-kids-know-poems"
 english: |
   Goose, goose, goose,
-  You bend your neck towards the sky and sing.
-  Your white feathers float on the emerald water,
-  Your red feet push the clear waves.
+  Neck curved, singing toward the sky.
+  White feathers float on green water;
+  Red webbed feet paddle clear ripples.
 chinese_simplified: |
   鹅、鹅、鹅，曲项向天歌。
   白毛浮绿水，红掌拨清波。
@@ -20,29 +21,45 @@ chinese_traditional: |
   鵝、鵝、鵝，曲項向天歌。
   白毛浮綠水，紅掌撥清波。
 legacy_tags:
-  - "Gushi"
-  - "Nature"
-  - "Childhood"
-  - "Color"
-  - "Simplicity"
+- "Nature"
+- "Childhood"
+- "Color"
+- "Simplicity"
 ---
 
 ## Meaning & Analysis
 
-### The Ontology of the Avian Cry: Vocal Repetition, Chromatic Hydrodynamics, and the Kinetic Appendage in Luo Binwang's "An Ode to the Goose"
+### Childlike Clarity, Color, and Hidden Craft in "Yong E" (咏鹅)
 
-#### The Triadic Hail: Onomatopoeia as Cognitive Capture and Species Recognition
+Preserved in *Quan Tang Shi* (《全唐诗》) and widely circulated in editions of *Luo Linhai Ji* (《骆临海集》), this famous **eighteen-character** lyric is traditionally attributed to the childhood of **Luo Binwang** (骆宾王, c. 619–684?), one of the **Four Paragons of the Early Tang** (*Chu Tang Si Jie*, 初唐四杰). According to long-standing anecdote, he improvised the verse at **seven *sui*** (roughly six years old by Western reckoning) upon watching a goose swim across a pond. Whether or not that story holds in every detail, the poem reads unmistakably like a fresh, unobstructed glance from water level—made all the more striking beside the ornate, thunderous political prose Luo later wrote, such as his celebrated proclamation against Wu Zetian, *Wei Xu Jingye Tao Wu Zhao Xi* (《为徐敬业讨武曌檄》).
 
-Luo Binwang's *Yong E* (咏鹅)—a text composed when the poet was approximately seven years old, yet universally anthologized as the primal scene of Early Tang literary consciousness—opens with a radical act of phonemic repetition that predates and exceeds semantic content: **E, e, e.** (鹅、鹅、鹅。). The threefold iteration of the monosyllable is not merely a juvenile naming ritual; it is an acoustic net cast upon the creature. In this tripartite hail, the speaker performs a cognitive capture: the first utterance identifies, the second confirms, the third possesses. The goose is not described; it is summoned into poetic existence through the iterative force of the voice. The commas function as rhythmic caesuras, reproducing the staccato gait of the animal across the visual field. This is not onomatopoeia in the narrow sense of mimetic sound; it is a performative linguistics in which the human mouth attempts to occupy the same sonic bandwidth as the avian subject, establishing a pre-verbal contract between species before the apparatus of description is even deployed.
+Formally, the piece is a brief **irregular ancient-style poem** (*zayan gushi*, 杂言古诗) following a `3–5–5–5` rhythmic pattern rather than a four-line regulated quatrain. Yet its sound architecture shows astonishing natural grace. All three rhyming slots—**`鹅`** (*é*), **`歌`** (*gē*), and **`波`** (*bō*)—unify cleanly inside **Lower Level Tone Group 5 (`下平五歌`)** of *Pingshui Yun* (《平水韵》), with line 3 closing on oblique **`水`** (*shuǐ*, `上声四纸`) to set up the final return to open `-o`. Even better, in Middle Chinese, **`鹅`** began with a velar nasal (**`*ngâ`**), sounding closer to the honking cry of a real goose than modern Mandarin *é*—turning the threefold call simultaneously into a label and an imitation of the bird itself. Beneath that bright melody, four clipped Middle Chinese **entering tones (*rusheng*)** anchor the sharpest physical images: **`曲`** (`入声二沃`), **`白`** (`入声十一陌`), **`绿`** (`入声二沃`), and **`拨`** (`入声七曷`).
 
-#### The Curved Neck and the Vertical Vector of Song: Anatomical Defiance and Celestial Address
+#### Lines 1–2: Calling the Goose and Lifting Its Neck
 
-The second line introduces the first descriptive act, and it arrives as an anatomical and directional revelation: **Qu xiang xiang tian ge.** (曲项向天歌。). The "curved neck" (*qu xiang*) is not a passive morphological feature but an active structural principle; the bending of the cervical vertebrae constitutes a biological defiance of the horizontal plane, redirecting the body's axis toward the vertical. The goose does not sing to the earth or to the observer; it sings "toward heaven" (*xiang tian*), establishing a celestial addressee that remains structurally absent. The "song" (*ge*) is thus an unrequited broadcast, an acoustic trajectory launched upward without guarantee of reception. Through this upward orientation, the poem transforms the waterfowl from a terrestrial or aquatic creature into an aspiring vertical entity, a feathered antenna transmitting animal sound into the atmospheric void. The child's eye detects not merely a bird but a biological architecture engineered for celestial communication.
+The poem opens with three bare syllables of pure excitement: *e, e, e, qu xiang xiang tian ge.* (鹅、鹅、鹅，曲项向天歌。) — "Goose, goose, goose, neck curved, singing toward the sky." No scene-setting, no "I saw," no pond yet—just the bird caught mid-breath. Modern printings usually place enumeration commas (`顿号`) between the three repeats to mark the cheerful staccato beat of a child pointing out a favorite creature.
 
-#### The Chromatic Hydrodynamics: White Buoyancy on the Green Surface
+The five-character clause that follows pairs shape with sound. **`曲项`** (*qū xiàng*, "curved neck") traces the unmistakable arch of a goose's neck before aiming its voice straight upward (*xiàng tiān*, 向天). Notice how the **tones themselves act out the posture**: `曲` (entering), `项` (rising), and `向` (departing) stack three consecutive oblique beats (**`仄仄仄`**) that tighten upward before resolving into two open level tones—**`天歌`** (**`平平`**)—just as the bird releases its loud, held call toward the open sky.
 
-The third line executes a masterful reduction of the visual field to a binary chromatic and physical system: **Bai mao fu lv shui.** (白毛浮绿水。). The "white feathers" (*bai mao*) and the "green water" (*lv shui*) establish a high-contrast optical regime in which the animal body is parsed as a floating datum against a liquid ground. The verb "float" (*fu*) is not merely descriptive of buoyancy; it is a phenomenological state in which the goose is suspended between the aerial and aqueous realms, neither fully immersed nor entirely elevated. The whiteness of the plumage functions as a luminous reflector, catching and returning light from the green surface, creating a chromatic oscillation that makes the animal visible as a discrete figure against the aqueous continuum. The child's gaze operates here as a primitive optics, stripping the scene of all accessory detail and isolating the essential dialectic: light-colored body on dark-colored liquid, surface tension as the governing physical law.
+#### Lines 3–4: Primary Colors and Balanced Motion
 
-#### The Kinetic Appendage and the Turbulent Microphysics of Clear Water
+Where the opening looks up at silhouette and voice, the closing ten characters settle straight onto the water—and unexpectedly click into a **textbook five-character parallel couplet** (*wuyan duizhang*, 五言对仗): *bai mao fu lü shui, hong zhang bo qing bo.* (白毛浮绿水，红掌拨清波。) — "White feathers float on green water; red webbed feet paddle clear ripples." Every single character across the two lines aligns by part of speech *and* flips tone cleanly from oblique to level:
 
-The poem achieves its terminal resolution through an introduction of motor force and chromatic disruption: **Hong zhang bo qing bo.** (红掌拨清波。). The "red webbed feet" (*hong zhang*) erupt into the visual field as a third color, shattering the white-green binary and introducing the organic signature of blood and flesh. The verb "paddle" or "stir" (*bo*) transforms the static image of floating into a kinetic event, a microphysical turbulence generated by the animal's submerged locomotive apparatus. The "clear ripples" (*qing bo*) are not merely water; they are the visible trace of the invisible feet, a hydrodynamic signature that proves the presence of motor action beneath the surface. The poem thus concludes with a masterful division of labor: the white feathers register on the retina, the green water provides the spatial ground, and the red feet generate the hidden mechanics of propulsion. The child's eye, in its pre-theoretical precision, has produced a complete phenomenology of the waterfowl—acoustic, anatomical, chromatic, and kinetic—compressed into twenty syllables, establishing the goose not as a pastoral ornament but as a total biological system operating at the interface of air, water, and light.
+* **Color (`仄` ↔ `平`):** **`白`** (white, entering) vs. **`红`** (red, level)
+* **Body part (`平` ↔ `仄`):** **`毛`** (feathers, level) vs. **`掌`** (webbed feet, rising)
+* **Action (`平` ↔ `仄`):** **`浮`** (float, level) vs. **`拨`** (paddle, entering)
+* **Quality (`仄` ↔ `平`):** **`绿`** (green, entering) vs. **`清`** (clear, level)
+* **Water (`仄` ↔ `平`):** **`水`** (water, rising) vs. **`波`** (ripples/waves, level)
+
+That gives **`仄平平仄仄`** answered symmetrically by **`平仄仄平平`**—a seamless alternation worthy of mature regulated verse. Visually, the couplet pairs **stillness above** with **effort below**: bright white plumage glides effortlessly across dark green water, while bright red webbed feet dip beneath the surface to push ripples outward. Without a single simile, moral, or abstract word, the eighteen characters leave an entire living creature floating vividly in view.
+
+### Translation Notes
+
+This four-line English rendering tracks the exact **eighteen-character** sequence (`3 + 5 + 5 + 5`) of Luo Binwang's irregular ancient-style lyric (*zayan gushi*, 杂言古诗), removing the unstated second-person pronouns (*"You" / "Your"*) from an earlier version and keeping colors plain (`green` rather than decorative `"emerald"`). Key lexical nuances, pronunciations, and prosodic features govern the wording:
+
+* **Opening call (Line 1):** **`鹅、鹅、鹅`** (*é, é, é*, **"Goose, goose, goose"**) captures both excited naming and acoustic play; in Middle Chinese, **`鹅`** (`*ngâ`) echoed the bird's nasal honk even more closely than modern Mandarin.
+* **Neck and song (Line 2):** **`曲项`** reads **`曲`** as ***qū*** (**"curved / arched,"** distinct from *qǔ*, "melody") and **`项`** (*xiàng*) as the neck (specifically the nape or back of the neck). **`向天歌`** (*xiàng tiān gē*) means **"singing toward the sky"** (*tiān* holds both "sky" and "heaven").
+* **Color and surface (Line 3):** **`白毛`** (*bái máo*, **"white feathers"**) uses *máo* broadly for plumage. **`浮`** (*fú*, **"float"**) highlights buoyant stillness against **`绿水`** (*lǜ shuǐ*, **"green water"**—reading **`绿`** as modern *lǜ*, classical entering tone).
+* **Submerged motion (Line 4):** **`红掌`** (*hóng zhǎng*, **"red webbed feet"**) uses **`掌`** (literally "palm") for a waterfowl's broad webbed feet. **`拨`** (*bō*, **"paddle"**) conveys briskly stirring or pushing water back and forth, producing **`清波`** (*qīng bō*, **"clear ripples"**—*bō* covers both pond ripples and larger waves).
+
+In *Pingshui Yun* (《平水韵》) prosody, the three rhymes **`鹅`** (*é*), **`歌`** (*gē*), and **`波`** (*bō*) belong to **Lower Level Tone Group 5 (`下平五歌`)**, contrasting with oblique **`水`** (*shuǐ*, `上声四纸`) at the end of the third clause. Line 2 opens with three oblique tones before resolving into level (`仄仄仄平平`), while lines 3–4 form a crisp mirrored parallel couplet (`仄平平仄仄` / `平仄仄平平`) reinforced by entering tones at **`曲`** (`二沃`), **`白`** (`十一陌`), **`绿`** (`二沃`), and **`拨`** (`七曷`). The Chinese text is established from *Quan Tang Shi* (《全唐诗》) and traditional *Luo Linhai Ji* (《骆临海集》) editions, aligning Simplified and Traditional orthography character for character (`鵝`, `曲項`, `綠水`, `紅掌撥清波`). Traditional orthography notes **`鵞`** as an attested variant of **`鵝`**, and older printings frequently omit the modern enumeration commas (`鹅鹅鹅，`).
