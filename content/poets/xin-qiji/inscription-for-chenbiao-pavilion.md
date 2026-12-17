@@ -5,7 +5,7 @@ poet: "xin-qiji"
 dynasty: "song"
 aliases:
   - "/xinqiji-poems/inscription-for-chenbiao-pavilion.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   Great deeds live on ten thousand generations:
   Hard he toiled in ancient times

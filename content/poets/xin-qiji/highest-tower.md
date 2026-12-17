@@ -5,7 +5,7 @@ poet: "xin-qiji"
 dynasty: "song"
 aliases:
   - "/xinqiji-poems/highest-tower.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   I am old now.
   Do I care for wealth and rank the world prizes?
