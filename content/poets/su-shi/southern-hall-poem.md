@@ -5,7 +5,7 @@ poet: "su-shi"
 dynasty: "song"
 aliases:
   - "/su-shi-poems/southern-hall-poem.html"
-image: "https://static.cn-poetry.com/poem-photo.jpg"
+# image: "https://static.cn-poetry.com/poem-photo.jpg"
 english: |
   I
   The western hills are half hidden by river banks,
