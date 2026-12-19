@@ -9,6 +9,7 @@
 /tangshisanbaishou.json
 /唐诗三百首.json
 /hugo_stats.json
+/poets_audit.json
 
 # === 模板备份文件不同步（2026-10-25）===
 # *.bak 全站生效，layouts 下的 xxx.html.bak 自然覆盖；
