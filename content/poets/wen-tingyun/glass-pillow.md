@@ -5,7 +5,7 @@ poet: "wen-tingyun"
 dynasty: "tang"
 aliases:
   - "/wentingyun-poetry/glass-pillow.html"
-image: "https://static.cn-poetry.com/poem-photo.webp"
+# image: "https://static.cn-poetry.com/poem-photo.webp"
 english: |
   I laid on the glass pillow,spring comes here.
   incense burned and lured me to dream of you.
