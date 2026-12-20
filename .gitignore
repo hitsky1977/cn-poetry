@@ -2,6 +2,8 @@
 /public/
 /resources/
 /tools/
+/pin_img_cache/
+/pins_s2_full/
 /.hugo_build.lock
 .hugo_build.lock
 /unmatched_tang300.txt
