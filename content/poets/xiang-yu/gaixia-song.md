@@ -7,6 +7,8 @@ aliases:
 - "/xiangyu-poems/gaixia-song.html"
 image: "https://static.cn-poetry.com/gaixia-song.webp"
 form: "Chuge"
+vibes:
+- "chinese-poems-about-death"
 english: |
   My strength uproots mountains; my spirit overshadows the age.
   Yet the times do not favor me, and Dapple will run no more.

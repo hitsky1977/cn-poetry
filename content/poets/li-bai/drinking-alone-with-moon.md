@@ -14,6 +14,7 @@ anthologies:
   - "three-hundred-tang-poems"
 vibes:
   - "poems-about-moon"
+  - "chinese-drinking-poems"
 english: |
   From a pot of wine among the flowers
   I drank alone. There was no one with me --

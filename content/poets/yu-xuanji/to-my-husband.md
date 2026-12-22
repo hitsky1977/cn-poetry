@@ -7,6 +7,8 @@ aliases:
 - "/yuxuanji-poems/to-my-husband.html"
 image: "https://static.cn-poetry.com/to-my-husband.webp"
 form: "Seven-character Quatrain"
+vibes:
+- "chinese-poems-by-women"
 english: |
   Maple forest near the river,leaves turn red.
   i wait for you coming back on the Bridge.

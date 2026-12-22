@@ -9,6 +9,8 @@ image: "https://static.cn-poetry.com/blacktail-row.webp"
 form: "7-char Quatrain"
 anthologies:
   - "three-hundred-tang-poems"
+vibes:
+- "chinese-poems-about-time"
 english: |
   Grass has run wild now by the Bridge of Red-Birds;
   And swallows' wings, at sunset, in Blacktail Row

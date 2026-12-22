@@ -12,6 +12,8 @@ image: "https://static.cn-poetry.com/invitation-wine-poem.webp"
 form: "Yuefu"
 anthologies:
   - "three-hundred-tang-poems"
+vibes:
+  - "chinese-drinking-poems"
 english: |
   Do you not see the Yellow River come from the sky,
   Rushing into the sea and ne'er come back?

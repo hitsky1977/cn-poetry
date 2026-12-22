@@ -13,6 +13,8 @@ image: "https://static.cn-poetry.com/retreat-among-bamboos.webp"
 form: "5-char Quatrain"
 anthologies:
   - "three-hundred-tang-poems"
+vibes:
+  - "chinese-nature-poems"
 english: |
   Leaning alone in the close bamboos,
   I am playing my lute and humming a song

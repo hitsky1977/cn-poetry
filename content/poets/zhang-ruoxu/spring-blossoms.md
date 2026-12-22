@@ -4,6 +4,8 @@ title_zh: "春江花月夜"
 poet: "zhang-ruoxu"
 dynasty: "tang"
 form: "Seven-character Ancient Verse"
+vibes:
+- "chinese-poems-about-death"
 aliases:
 - "/zhangruoxu-poems/spring-blossoms.html"
 image: "https://static.cn-poetry.com/spring-blossoms.webp"

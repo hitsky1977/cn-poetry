@@ -165,33 +165,6 @@
   </div>
 </section>
 
-{{/* 5. CollectionPage 结构化数据 */}}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": {{ .Title | jsonify }},
-  "url": {{ .Permalink | jsonify }},
-  "description": {{ (.Description | default .Params.lead_en) | jsonify }},
-  {{- with .Params.image }}
-  "image": {{ . | jsonify }},
-  {{- end }}
-  "mainEntity": {
-    "@type": "ItemList",
-    "numberOfItems": {{ len $poems }},
-    "itemListElement": [
-      {{- range $idx, $p := $poems -}}
-      {{- if gt $idx 0 }},{{ end }}
-      {
-        "@type": "ListItem",
-        "position": {{ add $idx 1 }},
-        "name": {{ $p.Title | jsonify }},
-        "url": {{ $p.Permalink | jsonify }}
-      }
-      {{- end }}
-    ]
-  }
-}
-</script>
+
 
 {{- end -}}

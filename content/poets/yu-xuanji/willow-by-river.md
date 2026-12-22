@@ -4,6 +4,8 @@ title_zh: "赋得江边柳"
 poet: "yu-xuanji"
 dynasty: "tang"
 form: "5-char Regulated"
+vibes:
+- "chinese-poems-by-women"
 aliases:
 - "/yuxuanji-poems/willow-by-river.html"
 image: "https://static.cn-poetry.com/willow-by-river.webp"

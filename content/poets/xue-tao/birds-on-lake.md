@@ -7,6 +7,8 @@ aliases:
 - "/xuetao-poems/birds-on-lake.html"
 image: "https://static.cn-poetry.com/birds-on-lake.webp"
 form: "5-char Quatrain"
+vibes:
+- "chinese-poems-by-women"
 english: |
   Two birds on the limpid lake
   fly away and come back together every day.

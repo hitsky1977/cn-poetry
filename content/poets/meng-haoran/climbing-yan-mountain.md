@@ -9,6 +9,8 @@ image: "https://static.cn-poetry.com/climbing-yan-mountain.webp"
 form: "5-char Regulated"
 anthologies:
   - "three-hundred-tang-poems"
+vibes:
+- "chinese-poems-about-death"
 english: |
   While worldly matters take their turn,
   Ancient, modern, to and fro,

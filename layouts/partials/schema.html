@@ -166,6 +166,29 @@
   {{- with .Params.image -}}
     {{- $colNode = merge $colNode (dict "image" (. | absURL)) -}}
   {{- end -}}
+  {{- /* 意象专题单页：合并当前专题展示的诗歌列表为 mainEntity (ItemList) */ -}}
+  {{- if and .IsPage (eq .Section "vibes-index") -}}
+    {{- with .File -}}
+      {{- $vibeSlug := .ContentBaseName -}}
+      {{- $poems := where (where site.RegularPages "Section" "poets") "Params.vibes" "intersect" (slice $vibeSlug) -}}
+      {{- if gt (len $poems) 0 -}}
+        {{- $listItems := slice -}}
+        {{- range $idx, $p := $poems -}}
+          {{- $listItems = $listItems | append (dict
+            "@type" "ListItem"
+            "position" (add $idx 1)
+            "name" $p.Title
+            "url" $p.Permalink
+          ) -}}
+        {{- end -}}
+        {{- $colNode = merge $colNode (dict "mainEntity" (dict
+          "@type" "ItemList"
+          "numberOfItems" (len $poems)
+          "itemListElement" $listItems
+        )) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
   {{- $graph = $graph | append $colNode -}}
 {{- end -}}
 

@@ -8,6 +8,8 @@ aliases:
 image: "https://static.cn-poetry.com/sitting-peak-jingting.webp"
 form: "5-char Quatrain"
 translator: "Xu Yuanchong"
+vibes:
+  - "chinese-nature-poems"
 english: |
   All birds have flown away, so high;
   A lonely cloud drifts on, so free.

@@ -3,6 +3,8 @@ title: "Eighteen Songs of a Nomad Flute Song 15 Cai Yan"
 title_zh: "胡笳十八拍·第十五拍"
 poet: "cai-wenji"
 dynasty: "six-dynasties"
+vibes:
+  - "chinese-poems-by-women"
 aliases:
   - "/caiwenji-poems/nomad-flute-song.html"
 image: "https://static.cn-poetry.com/nomad-flute-song.webp"

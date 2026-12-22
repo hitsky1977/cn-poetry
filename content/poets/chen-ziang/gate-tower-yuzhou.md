@@ -9,6 +9,8 @@ image: "https://static.cn-poetry.com/gate-tower-yuzhou.webp"
 form: "Irregular Ancient"
 anthologies:
 - "three-hundred-tang-poems"
+vibes:
+- "chinese-poems-about-time"
 translator: "Witter Bynner & Kiang Kang-hu"
 english: |
   Where, before me, are the ages that have gone?

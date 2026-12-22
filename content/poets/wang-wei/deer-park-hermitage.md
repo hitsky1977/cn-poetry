@@ -13,6 +13,8 @@ image: "https://static.cn-poetry.com/deer-park-hermitage.webp"
 form: "5-char Quatrain"
 anthologies:
   - "three-hundred-tang-poems"
+vibes:
+  - "chinese-nature-poems"
 english: |
   There seems to be no one on the empty mountain....
   And yet I think I hear a voice,

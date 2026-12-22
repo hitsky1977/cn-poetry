@@ -4,6 +4,8 @@ title_zh: "短歌行"
 poet: "cao-cao"
 dynasty: "six-dynasties"
 form: "4-char Yuefu"
+vibes:
+  - "chinese-drinking-poems"
 aliases:
 - "/caocao-poems/short-song-ballad.html"
 image: "https://static.cn-poetry.com/short-song-ballad.webp"

@@ -8,6 +8,8 @@ aliases:
 image: "https://static.cn-poetry.com/drinking-wine.webp"
 vibes:
   - "chinese-poems-about-flowers"
+  - "chinese-nature-poems"
+  - "chinese-drinking-poems"
 english: |
   I made my home amidst this human bustle,
   Yet I hear no clamour from the carts and horses.
