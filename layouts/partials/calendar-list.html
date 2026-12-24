@@ -1,0 +1,279 @@
+{{- $page := .page -}}
+{{- $section := .section | default $page.Section -}}
+
+{{- /* 收集当前栏目条目；节气列表页自动合并 festivals/ 下标记 also_solar_term: true 的页面 */ -}}
+{{- $items := slice -}}
+{{- range $page.RegularPages -}}
+  {{- $items = $items | append . -}}
+{{- end -}}
+
+{{- if eq $section "solar-terms" -}}
+  {{- $alsoTerms := where (where site.RegularPages "Section" "festivals") "Params.also_solar_term" true -}}
+  {{- range $alsoTerms -}}
+    {{- $items = $items | append . -}}
+  {{- end -}}
+
+  {{- /* 按 solar_term_order 升序排列；未填序号的条目安全排在后面 */ -}}
+  {{- $ordered := slice -}}
+  {{- $unordered := slice -}}
+  {{- range $items -}}
+    {{- if gt (int (.Params.solar_term_order | default 0)) 0 -}}
+      {{- $ordered = $ordered | append . -}}
+    {{- else -}}
+      {{- $unordered = $unordered | append . -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- $items = slice -}}
+  {{- if gt (len $ordered) 0 -}}
+    {{- range sort $ordered "Params.solar_term_order" "asc" -}}
+      {{- $items = $items | append . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if gt (len $unordered) 0 -}}
+    {{- range sort $unordered "Weight" "asc" -}}
+      {{- $items = $items | append . -}}
+    {{- end -}}
+  {{- end -}}
+{{- else if gt (len $items) 0 -}}
+  {{- $items = sort $items "Weight" "asc" -}}
+{{- end -}}
+
+{{- /* 条目少于等于 2 个时使用双栏，3 个及以上自动切为三栏 */ -}}
+{{- $colClass := cond (le (len $items) 2) "is-6-tablet is-6-desktop" "is-6-tablet is-4-desktop" -}}
+
+<style>
+  .calendar-index-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: #fff;
+    border: 1px solid #e2e5e2;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .calendar-index-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+    border-color: #d5ddd6;
+  }
+  .calendar-index-cover {
+    display: block;
+    background: #f5f7f5;
+    overflow: hidden;
+  }
+  .calendar-index-cover img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 600 / 315;
+    height: auto;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  .calendar-index-card:hover .calendar-index-cover img {
+    transform: scale(1.02);
+  }
+  .calendar-index-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    padding: 1.35rem 1.4rem 1.25rem;
+  }
+  .calendar-index-title a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .calendar-index-title a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .calendar-index-quote {
+    margin: 0.75rem 0 0;
+    padding-top: 0.7rem;
+    border-top: 1px solid #eef0ee;
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+  .calendar-index-footer {
+    margin-top: auto;
+    padding-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+  .vibe-hero-band.calendar-hero-band {
+    background: transparent;
+    border-top: 0;
+    border-bottom: 1px solid #eef0ee; /* 想更极简可直接改成 0 */
+    padding-top: 1.5rem;
+    padding-bottom: 2.25rem;
+  }
+</style>
+
+{{/* 1. 顶部通栏 Hero 区 */}}
+<header class="vibe-hero-band calendar-hero-band">
+  <div class="container">
+    <div class="columns is-vcentered is-variable is-7">
+      <div class="column {{ if $page.Params.image }}is-7-desktop{{ else }}is-10-desktop{{ end }}">
+        <h1 class="title is-1 is-size-2-mobile serif has-text-dark mb-2">{{ $page.Title }}</h1>
+
+        {{- with $page.Params.subtitle -}}
+        <p class="subtitle is-5 has-text-bamboo has-text-weight-medium mb-3">{{ . }}</p>
+        {{- end -}}
+
+        {{- with $page.Params.lead_en -}}
+        <p class="has-text-grey-dark mb-0" style="line-height: 1.8;">{{ . }}</p>
+        {{- end -}}
+
+        {{- if and $page.Params.lead_en $page.Params.lead_zh -}}
+        <hr class="vibe-hero-divider">
+        {{- end -}}
+
+        {{- with $page.Params.lead_zh -}}
+        <p class="is-size-6 has-text-grey mb-0" lang="zh-Hans" style="line-height: 1.85;">{{ . }}</p>
+        {{- end -}}
+      </div>
+
+      {{- with $page.Params.image -}}
+      <div class="column is-5-desktop">
+        <figure class="vibe-hero-media">
+          <img src="{{ . }}"
+               alt="{{ $page.Params.breadcrumb_title | default $page.Title }}"
+               width="600"
+               height="315"
+               loading="eager"
+               decoding="async">
+        </figure>
+      </div>
+      {{- end -}}
+    </div>
+  </div>
+</header>
+
+{{/* 2. 主体区域：卡片网格 */}}
+<main class="section pt-5 pb-6">
+  <div class="container">
+
+    {{- if $page.Content -}}
+    <article class="content analysis-content mb-5" style="max-width: 820px;">
+      {{ $page.Content }}
+    </article>
+    {{- end -}}
+
+    {{- if gt (len $items) 0 -}}
+    <section aria-label="{{ $page.Params.breadcrumb_title | default $page.Title }} Collection">
+      <div class="columns is-multiline is-variable is-5">
+        {{- range $items -}}
+        {{- $item := . -}}
+        {{- $itemParamKey := cond (eq $item.Section "festivals") "festivals" "solar_terms" -}}
+        {{- $itemSlug := "" -}}
+        {{- with $item.File -}}
+          {{- $itemSlug = .ContentBaseName -}}
+        {{- end -}}
+        {{- $poemCount := 0 -}}
+        {{- if $itemSlug -}}
+          {{- $poemCount = len (where (where site.RegularPages "Section" "poets") (printf "Params.%s" $itemParamKey) "intersect" (slice $itemSlug)) -}}
+        {{- end -}}
+
+        <div class="column {{ $colClass }}">
+          <article class="calendar-index-card">
+            {{- with $item.Params.image -}}
+            <a href="{{ $item.RelPermalink }}" class="calendar-index-cover" aria-label="{{ $item.Title }}">
+              <img src="{{ . }}"
+                   alt="{{ $item.Params.breadcrumb_title | default $item.Title }}"
+                   width="600"
+                   height="315"
+                   loading="lazy"
+                   decoding="async">
+            </a>
+            {{- end -}}
+
+            <div class="calendar-index-body">
+              <div class="tags mb-2">
+                {{- with $item.Params.calendar_window -}}
+                <span class="tag is-light has-text-grey-dark" style="border: 1px solid #d5ddd6;">{{ . }}</span>
+                {{- end -}}
+                {{- if and (eq $section "solar-terms") (eq $item.Section "festivals") -}}
+                <span class="tag is-light has-text-bamboo has-text-weight-semibold" style="border: 1px solid #d5ddd6;">
+                  Festival &amp; Solar Term{{ with $item.Params.solar_term_order }} #{{ . }}{{ end }}
+                </span>
+                {{- else if $item.Params.also_solar_term -}}
+                <span class="tag is-light has-text-bamboo has-text-weight-semibold" style="border: 1px solid #d5ddd6;">
+                  Solar Term{{ with $item.Params.solar_term_order }} #{{ . }}{{ end }}
+                </span>
+                {{- end -}}
+              </div>
+
+              <h2 class="title is-4 serif calendar-index-title mb-1">
+                <a href="{{ $item.RelPermalink }}">{{ $item.Params.breadcrumb_title | default $item.Title }}</a>
+              </h2>
+
+              {{- with $item.Params.pinyin_name -}}
+              <p class="is-size-7 has-text-grey mb-2">{{ . }}</p>
+              {{- end -}}
+
+              {{- with ($item.Description | default $item.Params.subtitle) -}}
+              <p class="is-size-6 has-text-grey-dark mb-0" style="line-height: 1.65;">{{ . }}</p>
+              {{- end -}}
+
+              {{- with $item.Params.quote_zh -}}
+              <p class="calendar-index-quote has-text-bamboo" lang="zh-Hans">“{{ . }}”</p>
+              {{- end -}}
+
+              <div class="calendar-index-footer">
+                <a href="{{ $item.RelPermalink }}" class="vibe-read-more">Read story &amp; poems →</a>
+                {{- if gt $poemCount 0 -}}
+                <span class="is-size-7 has-text-grey">{{ $poemCount }} {{ cond (eq $poemCount 1) "poem" "poems" }}</span>
+                {{- end -}}
+              </div>
+            </div>
+          </article>
+        </div>
+        {{- end -}}
+      </div>
+    </section>
+    {{- else -}}
+    <div class="notification is-light" style="border: 1px solid #e2e5e2;">
+      <p class="has-text-grey-dark mb-0">Seasonal stories and curated poems for this collection are coming soon.</p>
+    </div>
+    {{- end -}}
+
+  </div>
+</main>
+
+{{/* 3. 底部通栏互链引导区 */}}
+{{- $siblingSection := cond (eq $section "festivals") "solar-terms" "festivals" -}}
+{{- $siblingFallback := cond (eq $section "festivals") "24 Solar Terms" "Traditional Festivals" -}}
+<section class="vibes-cta-band has-text-centered">
+  <div class="container">
+    <div class="vibe-icon-mini mb-3" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"></circle>
+        <polyline points="12 16 16 12 12 8"></polyline>
+        <line x1="8" y1="12" x2="16" y2="12"></line>
+      </svg>
+    </div>
+
+    <p class="is-size-5 has-text-dark mb-2">
+      {{ $page.Params.cta_en | default "Continue exploring seasonal stories and poetry?" }}
+      {{- with site.GetPage (printf "/%s" $siblingSection) -}}
+      Explore
+      <a href="{{ .RelPermalink }}" class="vibe-cta-link has-text-weight-semibold">
+        <span class="serif">{{ .Params.breadcrumb_title | default $siblingFallback }}</span>
+      </a>
+      or browse our
+      {{- else -}}
+      Browse more collections in our
+      {{- end }}
+      <a href="{{ "/vibes-index/" | relURL }}" class="vibe-cta-link has-text-weight-semibold">
+        <span class="serif">Vibes Index</span>.
+      </a>
+    </p>
+
+    <p class="is-size-7 has-text-grey mb-0" lang="zh-Hans">
+      {{ $page.Params.cta_zh | default "欢迎继续探索更多节日、节气与古诗词意象主题。" }}
+    </p>
+  </div>
+</section>

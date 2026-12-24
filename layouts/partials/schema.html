@@ -151,7 +151,7 @@
   {{- end -}}
   {{- $graph = $graph | append $profileNode -}}
 
-{{- /* 4C. 诗人总名录 / 意象专题 / 朝代列表 -> CollectionPage */ -}}
+{{- /* 4C. 诗人总名录 / 意象专题 / 传统节日 / 节气专辑 / 朝代列表 -> CollectionPage */ -}}
 {{- else if not .IsHome -}}
   {{- $colNode := dict
     "@type" "CollectionPage"
@@ -166,11 +166,13 @@
   {{- with .Params.image -}}
     {{- $colNode = merge $colNode (dict "image" (. | absURL)) -}}
   {{- end -}}
-  {{- /* 意象专题单页：合并当前专题展示的诗歌列表为 mainEntity (ItemList) */ -}}
-  {{- if and .IsPage (eq .Section "vibes-index") -}}
+  {{- /* 意象专题 / 传统节日 / 节气专辑单页：合并当前展示的诗歌列表为 mainEntity (ItemList) */ -}}
+  {{- $sectionParamMap := dict "vibes-index" "vibes" "festivals" "festivals" "solar-terms" "solar_terms" -}}
+  {{- $paramKey := index $sectionParamMap .Section | default "" -}}
+  {{- if and .IsPage (ne $paramKey "") -}}
     {{- with .File -}}
-      {{- $vibeSlug := .ContentBaseName -}}
-      {{- $poems := where (where site.RegularPages "Section" "poets") "Params.vibes" "intersect" (slice $vibeSlug) -}}
+      {{- $slug := .ContentBaseName -}}
+      {{- $poems := where (where site.RegularPages "Section" "poets") (printf "Params.%s" $paramKey) "intersect" (slice $slug) -}}
       {{- if gt (len $poems) 0 -}}
         {{- $listItems := slice -}}
         {{- range $idx, $p := $poems -}}
