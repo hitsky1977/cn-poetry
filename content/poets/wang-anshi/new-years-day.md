@@ -7,6 +7,7 @@ aliases:
 - "/wanganshi-poems/new-years-day.html"
 image: "https://static.cn-poetry.com/new-years-day.webp"
 form: "7-char Quatrain"
+festivals: ["spring-festival"]
 english: |
   Amid the boom of firecrackers a year has come to an end,
   And the spring wind has wafted warm breath to the wine.

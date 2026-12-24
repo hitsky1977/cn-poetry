@@ -4,6 +4,7 @@ title_zh: "除夜作"
 poet: "gao-shi"
 dynasty: "tang"
 form: "7-char Quatrain"
+festivals: ["spring-festival"]
 translator: "Andrew W. F. Wong"
 aliases:
 - "/gaoshi-poetry/written-new-years-night.html"

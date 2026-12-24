@@ -9,6 +9,7 @@ image: "https://static.cn-poetry.com/new-years-changsha.webp"
 form: "5-char Regulated"
 anthologies:
   - "three-hundred-tang-poems"
+festivals: ["spring-festival"]
 english: |
   New Year's only deepens my longing,
   Adds to the lonely tears of an exile

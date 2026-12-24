@@ -4,6 +4,7 @@ title_zh: "邯郸冬至夜思家"
 poet: "bai-juyi"
 dynasty: "tang"
 form: "7-char Quatrain"
+festivals: ["winter-solstice"]
 aliases:
   - "/baijuyi-poems/thinking-home.html"
 # image: "https://static.cn-poetry.com/poem-photo.jpg"

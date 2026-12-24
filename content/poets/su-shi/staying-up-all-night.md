@@ -7,6 +7,7 @@ aliases:
 - "/su-shi-poems/staying-up-all-night.html"
 # image: "https://static.cn-poetry.com/poem-photo.webp"
 form: "Shi"
+festivals: ["spring-festival"]
 english: |
   If you wish to know the year drawing to its close,
   It resembles a snake gliding into a ravine.
